@@ -1,0 +1,213 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-344",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "344",
+  "problemText": " You have a door in the office that needs to be propped open. The doorstop has been misplaced and you cannot find anything traditionally used to stop a door. You have a clipboard, a desk lamp, a stapler, a coat hanger, a binder, a magazine, a trash bin, highlighter, a paperweight. But the paperweight shape and material prevent it from holding the door. It's round and made of glass. How can this be solved?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.182Z"
+ },
+ "scene": {
+  "id": "office",
+  "name": "the office",
+  "description": "This is the office where the situation occurs."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to keep an entrance open, but the usual doorstop is missing."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "office_door",
+   "name": "the office door",
+   "description": "This door needs to remain propped open.",
+   "at": "office",
+   "properties": {
+    "open_retention": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "clipboard",
+   "name": "the clipboard",
+   "description": "This is the available clipboard.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 32,
+     "min": 0,
+     "max": 32,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "desk_lamp",
+   "name": "the desk lamp",
+   "description": "This is the available desk lamp.",
+   "at": "office",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "stapler",
+   "name": "the stapler",
+   "description": "This is the available stapler.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "coat_hanger",
+   "name": "the coat hanger",
+   "description": "This is the available coat hanger.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "binder",
+   "name": "the binder",
+   "description": "This is the available binder.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "magazine",
+   "name": "the magazine",
+   "description": "This is the available magazine.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "trash_bin",
+   "name": "the trash bin",
+   "description": "This is the available trash bin.",
+   "at": "office",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "highlighter",
+   "name": "the highlighter",
+   "description": "This is the available highlighter.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "paperweight",
+   "name": "the round glass paperweight",
+   "description": "This round glass paperweight cannot hold the entrance open because of its shape and material.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "office_door",
+    "property": "open_retention",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

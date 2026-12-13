@@ -1,0 +1,205 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-412",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "412",
+  "problemText": " Your watering can has gone missing, and your garden plants need to be watered. Tools available to you include a drinking straw, a teapot, a ladle with a short handle, a heavy bucket filled with water, and a colander. How can you water the garden using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:36:46.670Z"
+ },
+ "scene": {
+  "id": "garden",
+  "name": "the garden",
+  "description": "An outdoor garden containing growing plants."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person able to move around and handle nearby objects."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "garden_plants",
+   "name": "the garden plants",
+   "description": "A group of living garden plants, modeled as one item.",
+   "at": "garden",
+   "properties": {
+    "hydration": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "drinking_straw",
+   "name": "the drinking straw",
+   "description": "A narrow tube intended for drinking liquids.",
+   "at": "garden",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "teapot",
+   "name": "the teapot",
+   "description": "A vessel for holding and pouring tea, with a spout and handle.",
+   "at": "garden",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "ladle",
+   "name": "the ladle",
+   "description": "A bowl-shaped scooping utensil with a short handle.",
+   "at": "garden",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bucket",
+   "name": "the bucket",
+   "description": "A heavy container for carrying liquids.",
+   "at": "garden",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fullness": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "water",
+   "name": "the water",
+   "description": "The water contained in the bucket.",
+   "at": "garden",
+   "properties": {}
+  },
+  {
+   "id": "colander",
+   "name": "the colander",
+   "description": "A bowl-shaped kitchen utensil with many drainage holes.",
+   "at": "garden",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "garden_plants",
+    "property": "hydration",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

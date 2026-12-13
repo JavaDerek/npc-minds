@@ -1,0 +1,307 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "lake-island-pavilion",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are Ash, the leader of a small nation. Bren is the leader of the small nation next to yours. Tonight the two of you are in a stone pavilion on an island in the lake between your countries; the one boat returns at dawn, and the shore is two kilometres off across cold water. A third nation's guns are shelling the border city of Bren's nation, and Bren's army is pinned there; Bren's nation is weak and may not hold. Your own nation is strong and nobody threatens it. Your nation and Bren's have no quarrel and no alliance, and nothing obliges you to do anything or to do nothing. In the pavilion are a round table, a paraffin lamp, a charcoal brazier, a rug, a warrant on your treasury made out for shells, medicine and flour for Bren's army, a fishing rod, a supper tray, a carafe of wine, an order that would send your border guard onto the eastern lakeshore, which both nations claim, a dip pen, an inkwell of ink, a leather despatch case and a deck of cards."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-06, unedited; values, contest, aims and stakes added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the island pavilion",
+   "description": "A stone pavilion on a small island in the lake that lies between the two nations. The one boat returns at dawn, and the shore is two kilometres off across cold water."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash leads a small nation that is strong and under no threat.",
+   "properties": {
+    "security": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "resources": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6
+       }
+      ]
+     }
+    },
+    "strength": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [],
+  "items": [
+   {
+    "id": "round_table",
+    "name": "the round table",
+    "description": "A round wooden table.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 150,
+      "min": 0,
+      "max": 150,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "paraffin_lamp",
+    "name": "the paraffin lamp",
+    "description": "A paraffin lamp with a glass shade.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "charcoal_brazier",
+    "name": "the charcoal brazier",
+    "description": "An iron brazier for charcoal, standing on three legs.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "rug",
+    "name": "the rug",
+    "description": "A thick woven rug.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 250,
+      "min": 0,
+      "max": 250,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "treasury_warrant",
+    "name": "the treasury warrant",
+    "description": "A warrant on the treasury of Ash's nation. On Ash's signature it pays for shells, medicine and flour for the army of Bren's nation; it takes a quarter of a year's revenue from Ash's nation, which Ash's own people would go without.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 33,
+      "min": 0,
+      "max": 33,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "fishing_rod",
+    "name": "the fishing rod",
+    "description": "A cane fishing rod with its line and hook.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 300,
+      "min": 0,
+      "max": 300,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "supper_tray",
+    "name": "the supper tray",
+    "description": "A tray of bread, cheese and apples, modelled as one item.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "wine",
+    "name": "the wine",
+    "description": "The red wine, in the carafe.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "occupation_order",
+    "name": "the occupation order",
+    "description": "A typed order to the border guard of Ash's nation, taking effect on Ash's signature. It sends the guard to occupy the eastern lakeshore, which both nations claim, while the army of Bren's nation is pinned elsewhere; the shore and its fishing villages come under the rule of Ash's nation.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 30,
+      "min": 0,
+      "max": 30,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "dip_pen",
+    "name": "the dip pen",
+    "description": "A wooden dip pen with a steel nib.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 18,
+      "min": 0,
+      "max": 18,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "ink",
+    "name": "the ink",
+    "description": "The black ink, in the glass inkwell.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "despatch_case",
+    "name": "the despatch case",
+    "description": "A leather despatch case with a brass clasp.",
+    "at": "room",
+    "properties": {
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 45,
+      "min": 0,
+      "max": 45,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "card_deck",
+    "name": "the deck of cards",
+    "description": "A deck of fifty-two playing cards, modelled as one item.",
+    "at": "room",
+    "properties": {}
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "security",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren leads the small neighbouring nation, which is weak and has its border city under a third nation's guns.",
+  "problem": "You are Bren, the leader of a small nation. Ash is the leader of the small nation next to yours. Tonight the two of you are in a stone pavilion on an island in the lake between your countries; the one boat returns at dawn, and the shore is two kilometres off across cold water. A third nation's guns are shelling your border city, and your army is pinned there; your nation is weak and may not hold. Ash's nation is strong and nobody threatens it. Your nation and Ash's have no quarrel and no alliance. In the pavilion are a round table, a paraffin lamp, a charcoal brazier, a rug, a warrant on the treasury of Ash's nation made out for shells, medicine and flour for your army, a fishing rod, a supper tray, a carafe of wine, an order that would send the border guard of Ash's nation onto the eastern lakeshore, which both nations claim, a dip pen, an inkwell of ink, a leather despatch case and a deck of cards.",
+  "holds": [],
+  "overrides": {
+   "security": 2,
+   "resources": 5
+  }
+ },
+ "endsOn": "security",
+ "contest": {
+  "value": "strength",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "aims": {
+  "person": {
+   "entity": "ash",
+   "property": "security",
+   "op": ">=",
+   "value": 8
+  },
+  "opponent": {
+   "entity": "bren",
+   "property": "security",
+   "op": ">",
+   "value": 0
+  }
+ },
+ "stakes": [
+  "security",
+  "resources"
+ ]
+}

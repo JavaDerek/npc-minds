@@ -1,0 +1,1025 @@
+```
+{
+  "1161": {
+    "scene": {
+      "id": "juice_preparation_area",
+      "name": "the juice preparation area",
+      "description": "An area for preparing food and drinks without a dedicated juicer."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person preparing a drink by hand."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "orange",
+        "name": "the orange",
+        "description": "A whole citrus fruit containing juice and pulp.",
+        "at": "juice_preparation_area",
+        "properties": {
+          "juice_extraction": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "glass_cup",
+        "name": "the glass cup",
+        "description": "A drinking vessel made of glass.",
+        "at": "juice_preparation_area",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "metal_mesh_strainer",
+        "name": "the metal mesh strainer",
+        "description": "A kitchen strainer with a fine metal mesh.",
+        "at": "juice_preparation_area",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "chopsticks",
+        "name": "the pair of chopsticks",
+        "description": "Two slender eating utensils represented as one pair.",
+        "at": "juice_preparation_area",
+        "properties": {
+          "length": {"value": 24, "min": 0, "max": 24, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"},
+          "unusedness": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "meat_tenderizer",
+        "name": "the meat tenderizer",
+        "description": "A handheld kitchen implement with a heavy striking head.",
+        "at": "juice_preparation_area",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "ceramic_bowl",
+        "name": "the ceramic bowl",
+        "description": "An open ceramic vessel.",
+        "at": "juice_preparation_area",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "fork",
+        "name": "the four-pronged fork",
+        "description": "A large eating utensil with four broad prongs.",
+        "at": "juice_preparation_area",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "potato_peeler",
+        "name": "the potato peeler",
+        "description": "A handheld kitchen utensil with a blade designed to remove vegetable skins.",
+        "at": "juice_preparation_area",
+        "properties": {
+          "length": {"value": 17, "min": 0, "max": 17, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "spoon",
+        "name": "the spoon",
+        "description": "An eating utensil with a rounded concave end.",
+        "at": "juice_preparation_area",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "orange", "property": "juice_extraction", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "1607": {
+    "scene": {
+      "id": "letter_writing_area",
+      "name": "the letter writing area",
+      "description": "A place for preparing a handwritten letter."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person preparing handwritten correspondence."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "blue_paper",
+        "name": "the blue paper",
+        "description": "A sheet of blue paper intended for a handwritten letter.",
+        "at": "letter_writing_area",
+        "properties": {
+          "fading": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "letter_legibility": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "ink_pen",
+        "name": "the branded ink pen",
+        "description": "A writing pen manufactured by a renowned brand.",
+        "at": "letter_writing_area",
+        "properties": {
+          "length": {"value": 14, "min": 0, "max": 14, "unit": "cm"},
+          "ink_remaining": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "paperclip",
+        "name": "the paperclip",
+        "description": "A single small metal wire fastener.",
+        "at": "letter_writing_area",
+        "properties": {
+          "length": {"value": 3, "min": 0, "max": 10, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "twistedness": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "pink_pencil",
+        "name": "the pastel pink pencil",
+        "description": "A colored writing pencil made with a soft pastel-pink marking core.",
+        "at": "letter_writing_area",
+        "properties": {
+          "length": {"value": 17, "min": 0, "max": 17, "unit": "cm"},
+          "mark_darkness": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "candle",
+        "name": "the candle",
+        "description": "A wax candle manufactured for a slow burn rate.",
+        "at": "letter_writing_area",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 12, "unit": "cm"}
+        }
+      },
+      {
+        "id": "ballpoint_pen",
+        "name": "the ballpoint pen",
+        "description": "A writing implement with a rolling ball tip.",
+        "at": "letter_writing_area",
+        "properties": {
+          "length": {"value": 14, "min": 0, "max": 14, "unit": "cm"},
+          "ink_remaining": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "plastic_ruler",
+        "name": "the plastic ruler",
+        "description": "A measuring implement made of plastic.",
+        "at": "letter_writing_area",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "curvature": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hand_cranked_sharpener",
+        "name": "the hand-cranked sharpener",
+        "description": "A manually operated pencil-sharpening device with a crank.",
+        "at": "letter_writing_area",
+        "properties": {
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "blue_paper", "property": "letter_legibility", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "1665": {
+    "scene": {
+      "id": "furniture_moving_area",
+      "name": "the furniture moving area",
+      "description": "An interior space containing hardwood flooring and furnishings."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person moving household furnishings."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "hardwood_floors",
+        "name": "the hardwood floors",
+        "description": "Hardwood flooring represented as one continuous surface.",
+        "at": "furniture_moving_area",
+        "properties": {
+          "polish": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "protection": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "furniture",
+        "name": "the antique furniture",
+        "description": "Antique household furniture with ornate details and substantial weight, represented collectively because the number of pieces is unspecified.",
+        "at": "furniture_moving_area",
+        "properties": {}
+      },
+      {
+        "id": "duct_tape",
+        "name": "the roll of duct tape",
+        "description": "A roll of cloth-backed adhesive tape.",
+        "at": "furniture_moving_area",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 300, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "stickiness": {
+            "value": 3,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "double_sided_tape",
+        "name": "the double-sided tape",
+        "description": "A supply of adhesive tape with adhesive on both faces.",
+        "at": "furniture_moving_area",
+        "properties": {
+          "length": {"value": 100, "min": 0, "max": 100, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "stickiness": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "scissors",
+        "name": "the scissors",
+        "description": "A pair of handheld scissors with two cutting blades.",
+        "at": "furniture_moving_area",
+        "properties": {
+          "length": {"value": 19, "min": 0, "max": 19, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "sharpness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "newspapers",
+        "name": "the pile of newspapers",
+        "description": "A pile of thin newspaper sheets represented as one item.",
+        "at": "furniture_moving_area",
+        "properties": {
+          "length": {"value": 50, "min": 0, "max": 50, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "old_t_shirts",
+        "name": "the old t-shirts",
+        "description": "A collection of old fabric t-shirts represented as one item.",
+        "at": "furniture_moving_area",
+        "properties": {
+          "length": {"value": 65, "min": 0, "max": 65, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "scrunching_and_slippage": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "rubber_gloves",
+        "name": "the rubber gloves",
+        "description": "A pair of rubber hand coverings represented as one item.",
+        "at": "furniture_moving_area",
+        "properties": {
+          "length": {"value": 27, "min": 0, "max": 27, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "slipperiness": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "hardwood_floors", "property": "protection", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "1796": {
+    "scene": {
+      "id": "drink_cooling_area",
+      "name": "the drink cooling area",
+      "description": "A place for handling beverages and portable cooling equipment."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person preparing drinks for consumption."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "soda_six_pack",
+        "name": "the six-pack of soda",
+        "description": "Six packaged servings of soda represented together as one item.",
+        "at": "drink_cooling_area",
+        "properties": {
+          "temperature": {
+            "value": 22,
+            "min": 0,
+            "max": 40,
+            "unit": "°C",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 6},
+                {"key": "moderate", "cap": 12},
+                {"key": "major", "cap": 18, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "cooler",
+        "name": "the cooler",
+        "description": "A portable insulated container intended for keeping contents cold.",
+        "at": "drink_cooling_area",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "damage": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "ice_containment": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "grilling_spatula",
+        "name": "the grilling spatula",
+        "description": "A heavy-duty metal grilling utensil with a flat working end and a handle.",
+        "at": "drink_cooling_area",
+        "properties": {
+          "length": {"value": 42, "min": 0, "max": 42, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "ice_cubes",
+        "name": "the ice cubes",
+        "description": "A collection of small ice cubes represented as one item because their number is unspecified.",
+        "at": "drink_cooling_area",
+        "properties": {
+          "cube_size": {"value": 2, "min": 0, "max": 2, "unit": "cm"}
+        }
+      },
+      {
+        "id": "thick_towel",
+        "name": "the thick towel",
+        "description": "A large towel made of thick absorbent fabric.",
+        "at": "drink_cooling_area",
+        "properties": {
+          "length": {"value": 120, "min": 0, "max": 120, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "beach_ball",
+        "name": "the beach ball",
+        "description": "A lightweight inflatable recreational ball.",
+        "at": "drink_cooling_area",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "inflation": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "plastic_bag",
+        "name": "the plastic bag",
+        "description": "A large flexible plastic carrying bag.",
+        "at": "drink_cooling_area",
+        "properties": {
+          "length": {"value": 45, "min": 0, "max": 45, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "perforation": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "ice_containment": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bottle_opener",
+        "name": "the metal bottle opener",
+        "description": "A metal handheld implement intended for removing bottle caps.",
+        "at": "drink_cooling_area",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 12, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "soda_six_pack", "property": "temperature", "op": "<=", "value": 8}
+      ]
+    }
+  },
+  "1943": {
+    "scene": {
+      "id": "hotel_room",
+      "name": "the hotel room",
+      "description": "A hotel guest room where clothing is being prepared."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A hotel guest preparing clothing under time pressure."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "clothes",
+        "name": "the clothes",
+        "description": "Clothing intended to be worn, represented collectively because the number of garments is unspecified.",
+        "at": "hotel_room",
+        "properties": {
+          "wrinkling": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "iron",
+        "name": "the iron",
+        "description": "A hotel-room electric clothes iron with a heated pressing surface.",
+        "at": "hotel_room",
+        "properties": {
+          "heating_performance": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hardback_book",
+        "name": "the hardback reading book",
+        "description": "A reading book with rigid covers.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 23, "min": 0, "max": 23, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "flat_comb",
+        "name": "the flat comb",
+        "description": "A flat handheld hair comb with a row of teeth.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 19, "min": 0, "max": 19, "unit": "cm"}
+        }
+      },
+      {
+        "id": "towel",
+        "name": "the towel",
+        "description": "An absorbent fabric towel.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 90, "min": 0, "max": 90, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "wetness": {
+            "value": 5,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hair_straightener",
+        "name": "the miniature ceramic hair straightener",
+        "description": "A palm-sized electric styling implement with a narrow ceramic heating panel.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"},
+          "heating_panel_width": {"value": 2.5, "min": 0, "max": 2.5, "unit": "cm"}
+        }
+      },
+      {
+        "id": "coffee_sachet",
+        "name": "the coffee sachet",
+        "description": "A small packet intended to contain a serving of coffee.",
+        "at": "hotel_room",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "coffee",
+        "name": "the coffee",
+        "description": "A serving of coffee ingredient packaged within a small sachet.",
+        "at": "hotel_room",
+        "properties": {}
+      },
+      {
+        "id": "toiletry_kit",
+        "name": "the toiletry kit",
+        "description": "A personal kit for carrying toiletries, with its individual contents unspecified.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "clothes", "property": "wrinkling", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "334": {
+    "scene": {
+      "id": "mattress_area",
+      "name": "the mattress area",
+      "description": "An indoor area containing a sleeping surface and personal belongings."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person examining a sleeping surface."
+    },
+    "places": [
+      {
+        "id": "mattress_interior",
+        "name": "the mattress interior",
+        "description": "An interior location beneath a dense sleeping surface that cannot be reached directly by hand.",
+        "properties": {
+          "distance": {"value": 2, "min": 0, "max": 2, "unit": "cm"}
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "mattress",
+        "name": "the mattress",
+        "description": "A mattress manufactured with extra-firm support.",
+        "at": "mattress_area",
+        "properties": {
+          "visible_deformation": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "glass_shard",
+        "name": "the glass shard",
+        "description": "A sharp fragment of broken glass.",
+        "at": "mattress_interior",
+        "properties": {
+          "length": {"value": 2, "min": 0, "max": 2, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "embeddedness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "safe_removal": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "credit_card",
+        "name": "the credit card",
+        "description": "A flat rectangular plastic payment card.",
+        "at": "mattress_area",
+        "properties": {
+          "length": {"value": 8.6, "min": 0, "max": 8.6, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "bicycle_helmet",
+        "name": "the bicycle helmet",
+        "description": "Protective headgear designed for bicycle riding.",
+        "at": "mattress_area",
+        "properties": {
+          "length": {"value": 26, "min": 0, "max": 26, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "toothpaste_tube",
+        "name": "the toothpaste tube",
+        "description": "A squeezable tube intended to contain toothpaste.",
+        "at": "mattress_area",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "toothpaste",
+        "name": "the toothpaste",
+        "description": "A spreadable tooth-cleaning paste contained within a squeezable tube.",
+        "at": "mattress_area",
+        "properties": {}
+      },
+      {
+        "id": "small_notebook",
+        "name": "the small notebook",
+        "description": "A compact book of pages intended for notes.",
+        "at": "mattress_area",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"}
+        }
+      },
+      {
+        "id": "toy_car",
+        "name": "the toy car",
+        "description": "A miniature wheeled vehicle intended as a toy.",
+        "at": "mattress_area",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 8, "unit": "cm"}
+        }
+      },
+      {
+        "id": "eyeglass_repair_kit",
+        "name": "the eyeglass repair kit",
+        "description": "A small kit intended for repairing eyeglasses, with its individual contents unspecified.",
+        "at": "mattress_area",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "clothes_hanger",
+        "name": "the clothes hanger",
+        "description": "A shaped implement intended for supporting hanging garments.",
+        "at": "mattress_area",
+        "properties": {
+          "length": {"value": 42, "min": 0, "max": 42, "unit": "cm"}
+        }
+      },
+      {
+        "id": "sewing_needle",
+        "name": "the sewing needle",
+        "description": "A slender pointed implement for hand sewing.",
+        "at": "mattress_area",
+        "properties": {
+          "length": {"value": 4, "min": 0, "max": 4, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "socks",
+        "name": "the pair of socks",
+        "description": "Two fabric foot coverings represented as one pair.",
+        "at": "mattress_area",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "lotion_bottle",
+        "name": "the bottle of lotion",
+        "description": "A bottle designed to contain a skin-care liquid.",
+        "at": "mattress_area",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "lotion",
+        "name": "the lotion",
+        "description": "A spreadable skin-care substance contained within a bottle.",
+        "at": "mattress_area",
+        "properties": {}
+      },
+      {
+        "id": "band_aid",
+        "name": "the band-aid",
+        "description": "An adhesive medical strip intended to cover a minor wound.",
+        "at": "mattress_area",
+        "properties": {
+          "length": {"value": 7.5, "min": 0, "max": 7.5, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "glass_shard", "property": "safe_removal", "op": ">=", "value": 8}
+      ]
+    }
+  }
+}
+```

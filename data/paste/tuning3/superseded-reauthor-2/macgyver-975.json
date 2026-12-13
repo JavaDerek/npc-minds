@@ -1,0 +1,263 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-975",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "975",
+  "problemText": "You're tasked with wrapping up your fragile china set for a move, but you've run out of bubble wrap. You have access to old newspapers, a roll of scotch tape, a roll of cling wrap, some old towels, a pair of scissors, a pack of cotton balls, a roll of toilet paper, a pack of tissues. But the newspapers are too brittle and crumbly, and could scratch the china. Also, the old towels are too rough for the china. How do you adequately wrap up your china set using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:14:41.114Z"
+ },
+ "scene": {
+  "id": "packing_area",
+  "name": "the packing area",
+  "description": "An indoor area where household possessions are being prepared for a move."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing delicate possessions for transportation."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "china_set",
+   "name": "the china set",
+   "description": "A collection of fragile ceramic tableware, treated as one set.",
+   "at": "packing_area",
+   "properties": {
+    "protection": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "old_newspapers",
+   "name": "the old newspapers",
+   "description": "A collection of aging newspaper sheets made from thin paper.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 55,
+     "min": 0,
+     "max": 55,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "integrity": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "scotch_tape",
+   "name": "the scotch tape",
+   "description": "A roll of thin, transparent adhesive tape.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cling_wrap",
+   "name": "the cling wrap",
+   "description": "A roll of thin, flexible plastic film that clings to surfaces.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "old_towels",
+   "name": "the old towels",
+   "description": "A collection of used fabric towels with coarse, rough surfaces.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 90,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "surface_softness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "scissors",
+   "name": "the scissors",
+   "description": "A pair of handheld cutting scissors.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cotton_balls",
+   "name": "the cotton balls",
+   "description": "A pack of small, soft cotton balls, modeled as one collection.",
+   "at": "packing_area",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "toilet_paper",
+   "name": "the toilet paper",
+   "description": "A roll of thin, flexible tissue paper.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 1000,
+     "min": 0,
+     "max": 1000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "tissues",
+   "name": "the tissues",
+   "description": "A pack of soft disposable paper tissues, modeled as one collection.",
+   "at": "packing_area",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "china_set",
+    "property": "protection",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

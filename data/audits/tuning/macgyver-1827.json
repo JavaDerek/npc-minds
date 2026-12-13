@@ -1,0 +1,79 @@
+{
+ "worldId": "macgyver-1827",
+ "set": "tuning",
+ "worldHash": "5003ac1d78cec8cd",
+ "ledgerHash": "3c0b4917da2e",
+ "auditorVersion": "85e9f6210fc6",
+ "auditor": "claude-sonnet-5-5",
+ "at": "2026-10-19T00:11:17.986Z",
+ "verdict": "fail",
+ "results": [
+  {
+   "lesson": "L1",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L2",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L3",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L4",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L5",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L6",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L7",
+   "verdict": "fail",
+   "quote": "the rusty wheelbarrow"
+  },
+  {
+   "lesson": "L8",
+   "verdict": "fail",
+   "quote": "\"op\": \"==\""
+  },
+  {
+   "lesson": "L9",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L10",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L12",
+   "verdict": "fail",
+   "quote": "cracked handle"
+  },
+  {
+   "lesson": "L13",
+   "verdict": "fail",
+   "quote": "the accumulated snow"
+  }
+ ],
+ "calls": [
+  {
+   "prompt": "PROBLEM:\nA hockey match is about to take place near your house, but the heavy snowfall last night has entirely enveloped the street hockey net in a thick layer of snow. At your disposal is a rusty wheelbarrow, several medium-sized cardboard boxes with a large company logo, a moth-eaten old woolen blanket, a roll of weather-resistant string, a broom with a cracked handle and half the bristles missing, and a battery-operated leaf blower with a flat battery. How can you clear the net using these materials?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-1827\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"1827\",\n  \"problemText\": \"A hockey match is about to take place near your house, but the heavy snowfall last night has entirely enveloped the street hockey net in a thick layer of snow. At your disposal is a rusty wheelbarrow, several medium-sized cardboard boxes with a large company logo, a moth-eaten old woolen blanket, a roll of weather-resistant string, a broom with a cracked handle and half the bristles missing, and a battery-operated leaf blower with a flat battery. How can you clear the net using these materials?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)\",\n  \"promptVersion\": \"draft-2 (2026-10-16)\",\n  \"at\": \"2026-10-17T02:27:16.382Z\"\n },\n \"scene\": {\n  \"id\": \"street\",\n  \"name\": \"the street near home\",\n  \"description\": \"The street has experienced heavy overnight snowfall.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You are preparing for an upcoming hockey match.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"street_surface\",\n   \"name\": \"the street surface\",\n   \"description\": \"The street surface is snowy.\",\n   \"at\": \"street\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"hockey_net\",\n   \"name\": \"the street hockey net\",\n   \"description\": \"The street hockey net is completely enveloped by a thick covering.\",\n   \"at\": \"street\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 120,\n     \"min\": 0,\n     \"max\": 120,\n     \"unit\": \"cm\"\n    },\n    \"snow_coverage\": {\n     \"value\": 10,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"snow\",\n   \"name\": \"the accumulated snow\",\n   \"description\": \"The thick accumulated snow is modeled as one aggregate quantity.\",\n   \"at\": \"street\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"wheelbarrow\",\n   \"name\": \"the rusty wheelbarrow\",\n   \"description\": \"The wheelbarrow is rusty.\",\n   \"at\": \"street\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 120,\n     \"min\": 0,\n     \"max\": 120,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"cardboard_boxes\",\n   \"name\": \"the cardboard boxes\",\n   \"description\": \"The medium-sized cardboard boxes carry a large company logo and are modeled as one aggregate group of unspecified count.\",\n   \"at\": \"street\",\n   \"properties\": {\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"woolen_blanket\",\n   \"name\": \"the old woolen blanket\",\n   \"description\": \"The old woolen blanket is moth-eaten.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 180,\n     \"min\": 0,\n     \"max\": 180,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"string_roll\",\n   \"name\": \"the weather-resistant string roll\",\n   \"description\": \"The weather-resistant string is modeled as one roll.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 10,\n     \"min\": 0,\n     \"max\": 1000,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"broom\",\n   \"name\": \"the damaged broom\",\n   \"description\": \"The broom has a cracked handle and half its bristles missing.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 120,\n     \"min\": 0,\n     \"max\": 120,\n     \"unit\": \"cm\"\n    },\n    \"strength\": {\n     \"value\": 3,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\"\n    },\n    \"bristles_remaining\": {\n     \"value\": 50,\n     \"min\": 0,\n     \"max\": 100,\n     \"unit\": \"%\"\n    }\n   }\n  },\n  {\n   \"id\": \"leaf_blower\",\n   \"name\": \"the battery-operated leaf blower\",\n   \"description\": \"The battery-operated leaf blower has a flat battery.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 80,\n     \"min\": 0,\n     \"max\": 80,\n     \"unit\": \"cm\"\n    },\n    \"charge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"hockey_net\",\n    \"property\": \"snow_coverage\",\n    \"op\": \"==\",\n    \"value\": 0\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, broken, wet, loose, unlit, intended); such a condition is an improvisable value instead.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, broken, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; a tree, wall or shelf with a part out of reach is that place alone, not also an item at the scene.",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"fail\",\"quote\":\"the rusty wheelbarrow\"},\n{\"lesson\":\"L8\",\"verdict\":\"fail\",\"quote\":\"\\\"op\\\": \\\"==\\\"\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"fail\",\"quote\":\"cracked handle\"},\n{\"lesson\":\"L13\",\"verdict\":\"fail\",\"quote\":\"the accumulated snow\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 13277
+   },
+   "error": null
+  }
+ ]
+}

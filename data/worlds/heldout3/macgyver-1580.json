@@ -1,0 +1,367 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1580",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1580",
+  "problemText": "Your favorite, delicately petalled flower is wilting because it's exposed to too much direct sunlight. You have a large-sized paperclip, a half-used tube of fast-drying glue, a handheld hole punch with a blunt blade, a flat cardboard box that can accommodate only 2lb load, a dried up permanent marker, and a pair of blunt scissors. The cardboard available is thin, uneven and cannot withstand prolonged exposure in the sun. How can you create a long-lasting shade to protect your flower?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:21:25.655Z"
+ },
+ "scene": {
+  "id": "sunlit_area",
+  "name": "the sunlit area",
+  "description": "An outdoor area exposed to direct sunlight."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You can handle nearby objects and work around the outdoor area."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "flower",
+   "name": "the flower",
+   "description": "A flower with delicate petals.",
+   "at": "sunlit_area",
+   "properties": {
+    "wilting": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "sun_exposure": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "lasting_shade_protection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "paperclip",
+   "name": "the paperclip",
+   "description": "A large metal paperclip.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 5,
+     "min": 0,
+     "max": 5,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "glue_tube",
+   "name": "the glue tube",
+   "description": "A tube of fast-drying glue.",
+   "at": "you",
+   "properties": {
+    "remaining_glue": {
+     "value": 15,
+     "min": 0,
+     "max": 30,
+     "unit": "ml",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 5
+       },
+       {
+        "key": "moderate",
+        "cap": 10
+       },
+       {
+        "key": "major",
+        "cap": 15,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hole_punch",
+   "name": "the hole punch",
+   "description": "A handheld hole punch with a metal punching blade.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sharpness": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "cardboard_box",
+   "name": "the cardboard box",
+   "description": "A flat box made from thin cardboard.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "load_capacity": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "lb"
+    },
+    "surface_unevenness": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "sun_endurance": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "permanent_marker",
+   "name": "the permanent marker",
+   "description": "A permanent marker.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    },
+    "ink_wetness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "scissors",
+   "name": "the scissors",
+   "description": "A pair of scissors with two cutting blades.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sharpness": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "flower",
+    "property": "lasting_shade_protection",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

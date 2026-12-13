@@ -1,0 +1,255 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1967",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1967",
+  "problemText": "You need to cool a bottle of champagne quickly for a last-minute celebration, but you don't have any ice. However, you do have some rock salt, a hole-free plastic bag, a freezer crammed with food, a dry sponge, paper towels which are thin, and a ceramic bowl filled with fruits. Paradoxically, the freezer is ice-filled but doesn't have enough space for the champagne bottle, the bowl is already occupied, and the sponge, even when soaked in cold water, cannot be refrigerated due to its large size. What could you do?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.382Z"
+ },
+ "scene": {
+  "id": "celebration_setting",
+  "name": "the celebration setting",
+  "description": "A last-minute celebration is being prepared."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You have little preparation time."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "champagne_bottle",
+   "name": "the champagne bottle",
+   "description": "The champagne bottle needs rapid cooling.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "temperature": {
+     "value": 22,
+     "min": -20,
+     "max": 50,
+     "unit": "degC",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 10
+       },
+       {
+        "key": "major",
+        "cap": 40,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "rock_salt",
+   "name": "the rock salt",
+   "description": "The rock salt is modeled as one aggregate quantity.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "plastic_bag",
+   "name": "the hole-free plastic bag",
+   "description": "The plastic bag has no holes.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "freezer",
+   "name": "the crammed freezer",
+   "description": "The freezer is crammed, ice-filled and lacks room for a large addition.",
+   "at": "celebration_setting",
+   "properties": {
+    "length": {
+     "value": 80,
+     "min": 0,
+     "max": 80,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "free_space": {
+     "value": 0,
+     "min": 0,
+     "max": 200,
+     "unit": "L",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 10
+       },
+       {
+        "key": "moderate",
+        "cap": 50
+       },
+       {
+        "key": "major",
+        "cap": 200,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "stored_food",
+   "name": "the stored food",
+   "description": "The stored food is modeled as one aggregate quantity of unspecified composition.",
+   "at": "celebration_setting",
+   "properties": {}
+  },
+  {
+   "id": "ice",
+   "name": "the freezer ice",
+   "description": "The freezer ice is modeled as one aggregate quantity.",
+   "at": "celebration_setting",
+   "properties": {
+    "temperature": {
+     "value": -18,
+     "min": -30,
+     "max": 10,
+     "unit": "degC"
+    }
+   }
+  },
+  {
+   "id": "sponge",
+   "name": "the large dry sponge",
+   "description": "The dry sponge is too large for refrigeration even when soaked.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "wetness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "paper_towels",
+   "name": "the thin paper towels",
+   "description": "The thin paper towels are modeled as one aggregate quantity with an unspecified count.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "ceramic_bowl",
+   "name": "the occupied ceramic bowl",
+   "description": "The ceramic bowl is already occupied by fruit.",
+   "at": "celebration_setting",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fill": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "champagne_bottle",
+    "property": "temperature",
+    "op": "<=",
+    "value": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,903 @@
+```
+{
+  "1037": {
+    "scene": {
+      "id": "snowy_yard",
+      "name": "the snowy yard",
+      "description": "An outdoor yard with snow covering the ground."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person preparing an outdoor snow playground for pet dogs."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "kiddie_pool",
+        "name": "the kiddie pool",
+        "description": "A shallow plastic pool intended for small children.",
+        "at": "snowy_yard",
+        "properties": {
+          "snow_fill": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "snow",
+        "name": "the snow",
+        "description": "A quantity of loose snow lying on the ground.",
+        "at": "snowy_yard",
+        "properties": {}
+      },
+      {
+        "id": "large_blanket",
+        "name": "the large blanket",
+        "description": "A large piece of flexible fabric.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 220, "min": 0, "max": 220, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "pool_float",
+        "name": "the pool float",
+        "description": "An inflatable recreational pool float.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 160, "min": 0, "max": 160, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "grill_spatula",
+        "name": "the grill spatula",
+        "description": "A small metal grilling spatula with many holes through its blade.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 35, "min": 0, "max": 35, "unit": "cm"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "dustpan",
+        "name": "the dustpan",
+        "description": "A small dustpan with many holes in its collecting surface.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "hollow": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "garden_hose",
+        "name": "the garden hose",
+        "description": "A flexible tubular garden hose.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 600, "min": 0, "max": 600, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "barbecue_grill",
+        "name": "the barbecue grill",
+        "description": "An outdoor barbecue grill used for cooking.",
+        "at": "snowy_yard",
+        "properties": {}
+      },
+      {
+        "id": "gardening_gloves",
+        "name": "the gardening gloves",
+        "description": "A pair of protective gardening gloves.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "dogs",
+        "name": "the dogs",
+        "description": "The pet dogs for whom the snow playground is intended.",
+        "at": "snowy_yard",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "kiddie_pool",
+          "property": "snow_fill",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1152": {
+    "scene": {
+      "id": "eating_area",
+      "name": "the eating area",
+      "description": "An ordinary indoor area where a person is preparing to eat soup."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person preparing to eat soup."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "soup",
+        "name": "the soup",
+        "description": "A serving of prepared liquid soup.",
+        "at": "eating_area",
+        "properties": {
+          "heat": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "taste_change": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "paper_plate",
+        "name": "the paper plate",
+        "description": "A disposable plate made from paper.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "cotton_swab",
+        "name": "the cotton swab",
+        "description": "A small stick with cotton tips.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 8, "unit": "cm"}
+        }
+      },
+      {
+        "id": "sponge",
+        "name": "the sponge",
+        "description": "A soft, absorbent household sponge.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "napkin",
+        "name": "the napkin",
+        "description": "A lightweight absorbent napkin.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "straw",
+        "name": "the straw",
+        "description": "A narrow drinking straw.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "serving_spoon",
+        "name": "the serving spoon",
+        "description": "A large spoon intended for serving food.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"}
+        }
+      },
+      {
+        "id": "fork",
+        "name": "the fork",
+        "description": "An ordinary eating fork.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 19, "min": 0, "max": 19, "unit": "cm"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "juice_ice_cubes",
+        "name": "the fruit-juice ice cubes",
+        "description": "A collection of frozen cubes made from fruit juice.",
+        "at": "you",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "soup",
+          "property": "heat",
+          "op": "<=",
+          "value": 3
+        },
+        {
+          "entity": "soup",
+          "property": "taste_change",
+          "op": "==",
+          "value": 0
+        }
+      ]
+    }
+  },
+  "1312": {
+    "scene": {
+      "id": "dining_room",
+      "name": "the dining room",
+      "description": "An indoor dining room being used for a picnic."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person having a picnic indoors."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "floor",
+        "name": "the floor",
+        "description": "The floor surface of the dining room.",
+        "at": "dining_room",
+        "properties": {
+          "mustard_residue": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "stickiness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "mustard_bottle",
+        "name": "the mustard bottle",
+        "description": "A bottle used to hold mustard.",
+        "at": "dining_room",
+        "properties": {
+          "uprightness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "napkin",
+        "name": "the napkin",
+        "description": "A lightweight absorbent napkin.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "spatula",
+        "name": "the spatula",
+        "description": "A handheld kitchen spatula.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      },
+      {
+        "id": "plastic_fork",
+        "name": "the plastic fork",
+        "description": "A lightweight disposable plastic eating fork.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "bread",
+        "name": "the piece of bread",
+        "description": "A single piece of edible bread.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paper_plates",
+        "name": "the stack of paper plates",
+        "description": "A stack of disposable paper plates treated as one collection.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "sponge",
+        "name": "the sponge",
+        "description": "An absorbent household sponge.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "wetness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "soap_content": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "floor",
+          "property": "mustard_residue",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "1419": {
+    "scene": {
+      "id": "beach_event",
+      "name": "the beach event",
+      "description": "An outdoor event area on a sandy beach exposed to strong wind."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person attending an outdoor beach event."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "signage",
+        "name": "the signage",
+        "description": "A very lightweight piece of event signage.",
+        "at": "beach_event",
+        "properties": {
+          "anchoring": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "beach_towel",
+        "name": "the beach towel",
+        "description": "A fabric beach towel with fringes along its edges.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 160, "min": 0, "max": 160, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paperback_novel",
+        "name": "the paperback novel",
+        "description": "A paperback book containing a novel.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "toy_shovel",
+        "name": "the toy shovel",
+        "description": "A small plastic shovel made for toddlers.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 35, "min": 0, "max": 35, "unit": "cm"}
+        }
+      },
+      {
+        "id": "smartphone",
+        "name": "the smartphone",
+        "description": "A handheld smartphone with no batteries installed.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "plastic_buckets",
+        "name": "the plastic buckets",
+        "description": "A collection of plastic buckets with large holes through their bottoms, treated as one collection.",
+        "at": "beach_event",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "damage": {
+            "value": 5,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "basket",
+        "name": "the basket",
+        "description": "A portable basket used for carrying assorted objects.",
+        "at": "beach_event",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "sand",
+        "name": "the sand",
+        "description": "A quantity of loose beach sand.",
+        "at": "beach_event",
+        "properties": {
+          "wetness": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "seashells",
+        "name": "the seashells",
+        "description": "A collection of hard seashells treated as one item.",
+        "at": "beach_event",
+        "properties": {}
+      },
+      {
+        "id": "beachballs",
+        "name": "the beachballs",
+        "description": "A collection of lightweight recreational beachballs treated as one item.",
+        "at": "beach_event",
+        "properties": {}
+      },
+      {
+        "id": "clingfilm",
+        "name": "the roll of clingfilm",
+        "description": "A roll of flexible freezer-grade plastic clingfilm.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 1500, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "plastic_bag",
+        "name": "the plastic bag",
+        "description": "A lightweight flexible plastic carrying bag.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "frisbee",
+        "name": "the frisbee",
+        "description": "A plastic flying disc whose colouring has faded.",
+        "at": "you",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "signage",
+          "property": "anchoring",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1463": {
+    "scene": {
+      "id": "yard",
+      "name": "the yard",
+      "description": "An outdoor yard containing a dead tree and a shed."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person working outdoors near a dead tree."
+    },
+    "places": [
+      {
+        "id": "upper_tree",
+        "name": "the upper tree",
+        "description": "The elevated upper part of a dead tree, beyond ordinary hand reach.",
+        "properties": {
+          "distance": {"value": 120, "min": 0, "max": 120, "unit": "cm"}
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "branch",
+        "name": "the branch",
+        "description": "A substantial woody branch extending from a tree.",
+        "at": "upper_tree",
+        "properties": {
+          "fall_risk": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "shed",
+        "name": "the shed",
+        "description": "A small outdoor storage shed.",
+        "at": "yard",
+        "properties": {}
+      },
+      {
+        "id": "wire",
+        "name": "the roll of wire",
+        "description": "A roll of thin metal wire.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 800, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "basketball",
+        "name": "the basketball",
+        "description": "An inflatable basketball.",
+        "at": "you",
+        "properties": {
+          "inflation": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "woolen_scarf",
+        "name": "the woolen scarf",
+        "description": "A thick woolen scarf made from flexible fabric.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 170, "min": 0, "max": 170, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "coat_hanger",
+        "name": "the metal coat hanger",
+        "description": "A coat hanger made from metal wire.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 45, "min": 0, "max": 45, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "box_of_nails",
+        "name": "the box of nails",
+        "description": "A box containing a collection of metal nails, treated as one item.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "stepladder",
+        "name": "the stepladder",
+        "description": "A portable folding stepladder intended to support a person standing above ground level.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "branch",
+          "property": "fall_risk",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "1655": {
+    "scene": {
+      "id": "garden",
+      "name": "the garden",
+      "description": "An outdoor garden facing an impending heavy downpour."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person tending garden crops before heavy rainfall."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "garden_crops",
+        "name": "the garden crops",
+        "description": "A group of cultivated outdoor garden plants treated as one collection.",
+        "at": "garden",
+        "properties": {
+          "rain_protection": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "compost_bag",
+        "name": "the bag of compost",
+        "description": "A bag containing organic compost material.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "wetness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "garden_trowel",
+        "name": "the garden trowel",
+        "description": "A small handheld gardening trowel with a blade and handle.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "handle_stability": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bedsheet",
+        "name": "the king-sized bedsheet",
+        "description": "A large flexible fabric bedsheet sized for a king-sized bed.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 260, "min": 0, "max": 260, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "mildew": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "watering_can",
+        "name": "the watering can",
+        "description": "A portable garden watering can without a sprinkler cap.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "string_lights",
+        "name": "the string lights",
+        "description": "A set of decorative lights connected along a flexible electrical cord.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 500, "min": 0, "max": 500, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "brightness": {
+            "value": 3,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "garden_stakes",
+        "name": "the garden stakes",
+        "description": "A set of short, sturdy garden stakes treated as one collection.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 60, "min": 0, "max": 60, "unit": "cm"},
+          "wear": {
+            "value": 5,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "garden_crops",
+          "property": "rain_protection",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+```

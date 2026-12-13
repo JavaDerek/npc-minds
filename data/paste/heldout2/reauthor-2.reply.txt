@@ -1,0 +1,939 @@
+```
+{
+  "1727": {
+    "scene": {
+      "id": "exercise_area",
+      "name": "the exercise area",
+      "description": "A space available for physical exercise without parallel bars.",
+      "properties": {
+        "dip_exercise_completion": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {"key": "minor", "cap": 3},
+              {"key": "moderate", "cap": 6},
+              {"key": "major", "cap": 9, "requiresConfirmation": true}
+            ]
+          }
+        },
+        "table_height_mismatch": {
+          "value": 8,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {"key": "minor", "cap": 2},
+              {"key": "moderate", "cap": 5},
+              {"key": "major", "cap": 9, "requiresConfirmation": true}
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are preparing to perform a tricep dip exercise."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "broomstick",
+        "name": "the broomstick",
+        "description": "A broomstick of unusually thick diameter.",
+        "at": "exercise_area",
+        "properties": {
+          "length": {"value": 130, "min": 0, "max": 130, "unit": "cm"},
+          "diameter": {"value": 5, "min": 0, "max": 5, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "first_table",
+        "name": "the first table",
+        "description": "A sturdy table with an uneven surface and a comparatively high top.",
+        "at": "exercise_area",
+        "properties": {
+          "levelness": {
+            "value": 4,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "second_table",
+        "name": "the second table",
+        "description": "A sturdy table with an uneven surface and a comparatively low top.",
+        "at": "exercise_area",
+        "properties": {
+          "levelness": {
+            "value": 4,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "skipping_rope",
+        "name": "the skipping rope",
+        "description": "A soft skipping rope.",
+        "at": "exercise_area",
+        "properties": {
+          "length": {"value": 250, "min": 0, "max": 250, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "shower_rod",
+        "name": "the shower rod",
+        "description": "A sturdy metal shower rod.",
+        "at": "exercise_area",
+        "properties": {
+          "length": {"value": 140, "min": 0, "max": 140, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"},
+          "rust": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "yoga_blocks",
+        "name": "the yoga blocks",
+        "description": "A set of brittle yoga blocks.",
+        "at": "exercise_area",
+        "properties": {
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"},
+          "brittleness": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "exercise_area", "property": "dip_exercise_completion", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "1745": {
+    "scene": {
+      "id": "packing_area",
+      "name": "the packing area",
+      "description": "An area where belongings can be arranged and prepared for transport."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are preparing to transport several valuable bottles of vintage wine without damage."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "first_wine_bottle",
+        "name": "the first wine bottle",
+        "description": "A thick glass bottle containing expensive vintage wine.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      },
+      {
+        "id": "second_wine_bottle",
+        "name": "the second wine bottle",
+        "description": "A thick glass bottle containing expensive vintage wine.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      },
+      {
+        "id": "third_wine_bottle",
+        "name": "the third wine bottle",
+        "description": "A thick glass bottle containing expensive vintage wine.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      },
+      {
+        "id": "cooler_box",
+        "name": "the cooler box",
+        "description": "A mildew-resistant cooler box without internal rigid dividers.",
+        "at": "packing_area",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "packing_safety": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "rubber_bands",
+        "name": "the rubber bands",
+        "description": "A collection of thin, elastic rubber bands.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 22, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "terry_cloth_towels",
+        "name": "the terry cloth towels",
+        "description": "A collection of thin terry cloth beach towels that offer minimal shock absorption in a single layer.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "jeans",
+        "name": "the jeans",
+        "description": "A pair of tight-fitting stretchable jeans with narrow openings.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 100, "min": 0, "max": 110, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "shower_cap",
+        "name": "the shower cap",
+        "description": "A flimsy, constricting shower cap with an elastic opening.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 35, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "fragility": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "paper_plates",
+        "name": "the paper plates",
+        "description": "A stack of coarse, easily torn paper plates.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 23, "min": 0, "max": 23, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "tear_damage": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "cooler_box", "property": "packing_safety", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "1821": {
+    "scene": {
+      "id": "coastal_water",
+      "name": "the coastal water",
+      "description": "Open water near a rocky stretch of coastline, with persistent wind blowing toward the shore."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are aboard a vessel in coastal water."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "boat",
+        "name": "the boat",
+        "description": "A small boat capable of traveling on water.",
+        "at": "coastal_water",
+        "properties": {
+          "rock_collision_risk": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "engine",
+        "name": "the engine",
+        "description": "A boat propulsion engine.",
+        "at": "coastal_water",
+        "properties": {
+          "functionality": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "sharp_rocks",
+        "name": "the sharp rocks",
+        "description": "A formation of hard, jagged shoreline rocks.",
+        "at": "coastal_water",
+        "properties": {}
+      },
+      {
+        "id": "plastic_bag",
+        "name": "the plastic bag",
+        "description": "A large bag made from thin plastic film.",
+        "at": "coastal_water",
+        "properties": {
+          "length": {"value": 85, "min": 0, "max": 85, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "glass_bottle",
+        "name": "the glass bottle",
+        "description": "A glass bottle with jagged edges.",
+        "at": "coastal_water",
+        "properties": {
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "integrity": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "surfboard",
+        "name": "the surfboard",
+        "description": "A full-sized surfboard.",
+        "at": "coastal_water",
+        "properties": {
+          "length": {"value": 200, "min": 0, "max": 200, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"},
+          "crack_severity": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "rope",
+        "name": "the rope",
+        "description": "A piece of medium-thickness rope.",
+        "at": "coastal_water",
+        "properties": {
+          "length": {"value": 304.8, "min": 0, "max": 304.8, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "end_integrity": {
+            "value": 3,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "wooden_paddle",
+        "name": "the wooden paddle",
+        "description": "A wooden paddle with a separate handle section.",
+        "at": "coastal_water",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"},
+          "handle_tightness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "inflatable_ring",
+        "name": "the inflatable ring",
+        "description": "A large inflatable flotation ring.",
+        "at": "coastal_water",
+        "properties": {
+          "inflation": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "leak": {
+            "value": 3,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "boat", "property": "rock_collision_risk", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "1825": {
+    "scene": {
+      "id": "snowy_terrain",
+      "name": "the snowy terrain",
+      "description": "An outdoor area with a broad covering of snow."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are planning and creating a navigable snow maze using footprints as its only instructions."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "snow_surface",
+        "name": "the snow surface",
+        "description": "A continuous surface of snow capable of retaining footprints.",
+        "at": "snowy_terrain",
+        "properties": {
+          "footprint_maze_quality": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "sled",
+        "name": "the sled",
+        "description": "A heavy-duty sled with a broad base and raised edges.",
+        "at": "snowy_terrain",
+        "properties": {
+          "length": {"value": 120, "min": 0, "max": 120, "unit": "cm"},
+          "right_edge_warp": {
+            "value": 6,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "whistle",
+        "name": "the whistle",
+        "description": "A metal whistle that produces a high-pitched sound.",
+        "at": "snowy_terrain",
+        "properties": {}
+      },
+      {
+        "id": "ski_pole",
+        "name": "the ski pole",
+        "description": "A single aluminium ski pole.",
+        "at": "snowy_terrain",
+        "properties": {
+          "length": {"value": 120, "min": 0, "max": 120, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "straightness": {
+            "value": 4,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "umbrella",
+        "name": "the umbrella",
+        "description": "A large patterned umbrella with a wooden handle.",
+        "at": "snowy_terrain",
+        "properties": {
+          "length": {"value": 95, "min": 0, "max": 95, "unit": "cm"}
+        }
+      },
+      {
+        "id": "geographical_map",
+        "name": "the geographical map",
+        "description": "A paper geographical map depicting the local mountain range.",
+        "at": "snowy_terrain",
+        "properties": {
+          "length": {"value": 60, "min": 0, "max": 60, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "tear_damage": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "tin_can",
+        "name": "the tin can",
+        "description": "A metal tin can with a reflective surface.",
+        "at": "snowy_terrain",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "dent_severity": {
+            "value": 5,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "snow_surface", "property": "footprint_maze_quality", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "1840": {
+    "scene": {
+      "id": "home",
+      "name": "the home",
+      "description": "A domestic setting where a pet receives care."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are responsible for administering vital medication to a pet."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "dog",
+        "name": "the dog",
+        "description": "A stubborn dog with a severe allergy to peanuts.",
+        "at": "home",
+        "properties": {
+          "pill_acceptance": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "safe_medication_received": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "medication_pill",
+        "name": "the medication pill",
+        "description": "A pill containing vital medication.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "hairbrush",
+        "name": "the hairbrush",
+        "description": "A hairbrush with stiff bristles.",
+        "at": "home",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"}
+        }
+      },
+      {
+        "id": "multigrain_bread",
+        "name": "the multigrain bread",
+        "description": "A loaf of multigrain bread.",
+        "at": "home",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "plastic_cup",
+        "name": "the plastic cup",
+        "description": "A plastic drinking cup.",
+        "at": "home",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "cup_lid",
+        "name": "the cup lid",
+        "description": "A tight-fitting plastic lid.",
+        "at": "home",
+        "properties": {}
+      },
+      {
+        "id": "peanut_butter_jar",
+        "name": "the peanut butter jar",
+        "description": "A jar containing creamy peanut butter.",
+        "at": "home",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "dog_leash",
+        "name": "the dog leash",
+        "description": "A flexible leash intended for handling a dog.",
+        "at": "home",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "kitchen_knife",
+        "name": "the kitchen knife",
+        "description": "A kitchen knife with a sharp blade.",
+        "at": "home",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "dog", "property": "safe_medication_received", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "1917": {
+    "scene": {
+      "id": "reading_area",
+      "name": "the reading area",
+      "description": "A reading space with a table for everyday objects."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are engaged in a lengthy reading session and need to maintain your eyeglasses."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "eyeglasses",
+        "name": "the eyeglasses",
+        "description": "A pair of eyeglasses with a small screw fastening.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "eyeglass_screw",
+        "name": "the eyeglass screw",
+        "description": "A tiny screw with a narrow screw head.",
+        "at": "you",
+        "properties": {
+          "tightness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "table",
+        "name": "the table",
+        "description": "A table with a flat top surface.",
+        "at": "reading_area",
+        "properties": {}
+      },
+      {
+        "id": "tweezers",
+        "name": "the tweezers",
+        "description": "A pair of metal tweezers with narrow gripping tips.",
+        "at": "reading_area",
+        "properties": {
+          "length": {"value": 11, "min": 0, "max": 11, "unit": "cm"},
+          "rust": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "tip_stickiness": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "tip_closure": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "potato_peeler",
+        "name": "the potato peeler",
+        "description": "A potato peeler with a thick, rounded blade.",
+        "at": "reading_area",
+        "properties": {
+          "length": {"value": 17, "min": 0, "max": 17, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "kitchen_knives",
+        "name": "the kitchen knives",
+        "description": "A full set of kitchen knives with round handles and broad blades.",
+        "at": "reading_area",
+        "properties": {
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "blade_sharpness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bronze_coin",
+        "name": "the bronze coin",
+        "description": "An old coin made of bronze.",
+        "at": "reading_area",
+        "properties": {}
+      },
+      {
+        "id": "key",
+        "name": "the key",
+        "description": "A metal key with decorative embellishments.",
+        "at": "reading_area",
+        "properties": {}
+      },
+      {
+        "id": "ballpoint_pen",
+        "name": "the ballpoint pen",
+        "description": "An ordinary ballpoint writing pen.",
+        "at": "reading_area",
+        "properties": {
+          "length": {"value": 14, "min": 0, "max": 14, "unit": "cm"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "eyeglass_screw", "property": "tightness", "op": ">=", "value": 8}
+      ]
+    }
+  }
+}
+```

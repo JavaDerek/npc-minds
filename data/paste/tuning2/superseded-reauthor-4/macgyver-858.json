@@ -1,0 +1,226 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-858",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "858",
+  "problemText": "A set of medium-sized dumbbells needs to be packed for a move, but you don't have a sturdy box that can hold the weight. Your tools include a lunchbox, bubble wrap, a pack of sticky notes, several old semi-hardcover books, a yoga mat, duct tape, and a pack of zip ties. However, the dumbbells are too heavy that they ruin the form of the books and the bubble wrap can't hold them securely. How can you package the dumbbells without them rolling around?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:55:47.583Z"
+ },
+ "scene": {
+  "id": "packing_area",
+  "name": "the packing area",
+  "description": "You are preparing household belongings for a move."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are packing a set of medium-sized dumbbells for moving."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "dumbbells",
+   "name": "the dumbbells",
+   "description": "A set of medium-sized, heavy exercise weights, modeled as one collection.",
+   "at": "packing_area",
+   "properties": {
+    "weight": {
+     "value": 16,
+     "min": 0,
+     "max": 40,
+     "unit": "kg"
+    },
+    "packing_stability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "lunchbox",
+   "name": "the lunchbox",
+   "description": "A portable container ordinarily used for carrying lunch.",
+   "at": "packing_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bubble_wrap",
+   "name": "the bubble wrap",
+   "description": "A flexible sheet of plastic cushioning material that cannot securely support heavy weights by itself.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "load_strength": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "sticky_notes",
+   "name": "the pack of sticky notes",
+   "description": "A pack of small paper notes with adhesive edges, modeled as one item.",
+   "at": "packing_area",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "books",
+   "name": "the old books",
+   "description": "Several old books with semi-hard covers, modeled as one collection.",
+   "at": "packing_area",
+   "properties": {
+    "shape_integrity": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "load_resistance": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "yoga_mat",
+   "name": "the yoga mat",
+   "description": "A flexible exercise mat.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "A roll of strong adhesive tape.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 1000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "zip_ties",
+   "name": "the pack of zip ties",
+   "description": "A pack of flexible plastic fastening ties, modeled as one collection.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "dumbbells",
+    "property": "packing_stability",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

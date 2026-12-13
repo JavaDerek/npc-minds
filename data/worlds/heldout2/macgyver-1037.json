@@ -1,0 +1,204 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1037",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1037",
+  "problemText": "You want to fill up a kiddie pool with snow to create a snow playground for your dogs, but you don't have a shovel or bucket. You have a large blanket, a pool float, a grill spatula, a dustpan, a garden hose, a barbecue grill, and gardening gloves. The grill spatula and dustpan are small and have many holes, and the snow sifts right through them when you try to scoop. How do you fill up the pool with snow using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:30:18.924Z"
+ },
+ "scene": {
+  "id": "snowy_outdoor_area",
+  "name": "the snowy outdoor area",
+  "description": "An outdoor area with accumulated snow."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing an outdoor playground."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "kiddie_pool",
+   "name": "the kiddie pool",
+   "description": "A small pool designed for children.",
+   "at": "snowy_outdoor_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "snow_fill": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "snow",
+   "name": "the snow",
+   "description": "A quantity of accumulated snow.",
+   "at": "snowy_outdoor_area",
+   "properties": {}
+  },
+  {
+   "id": "dogs",
+   "name": "the dogs",
+   "description": "The person's dogs.",
+   "at": "snowy_outdoor_area",
+   "properties": {}
+  },
+  {
+   "id": "large_blanket",
+   "name": "the large blanket",
+   "description": "A large, flexible blanket.",
+   "at": "snowy_outdoor_area",
+   "properties": {
+    "length": {
+     "value": 220,
+     "min": 0,
+     "max": 220,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pool_float",
+   "name": "the pool float",
+   "description": "A recreational floating pool accessory.",
+   "at": "snowy_outdoor_area",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "grill_spatula",
+   "name": "the grill spatula",
+   "description": "A small grill spatula with many holes in its blade.",
+   "at": "snowy_outdoor_area",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "dustpan",
+   "name": "the dustpan",
+   "description": "A small dustpan with many holes.",
+   "at": "snowy_outdoor_area",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "garden_hose",
+   "name": "the garden hose",
+   "description": "A flexible garden hose.",
+   "at": "snowy_outdoor_area",
+   "properties": {
+    "length": {
+     "value": 1000,
+     "min": 0,
+     "max": 1000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "barbecue_grill",
+   "name": "the barbecue grill",
+   "description": "An outdoor barbecue grill.",
+   "at": "snowy_outdoor_area",
+   "properties": {}
+  },
+  {
+   "id": "gardening_gloves",
+   "name": "the gardening gloves",
+   "description": "A pair of gardening gloves.",
+   "at": "snowy_outdoor_area",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "kiddie_pool",
+    "property": "snow_fill",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

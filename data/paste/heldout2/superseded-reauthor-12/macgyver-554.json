@@ -1,0 +1,197 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-554",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "554",
+  "problemText": "You need to arrange your files but your file rack is not available. Tools available are stack of books, a shoebox (filled with miscellaneous items), metal paperclips, and rubber bands. How can you manage the filing given that the shoebox is out of limits?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:23:02.935Z"
+ },
+ "scene": {
+  "id": "filing_area",
+  "name": "the filing area",
+  "description": "An area where paper files are being organized."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person responsible for organizing files."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "files",
+   "name": "the files",
+   "description": "A collection of physical paper files.",
+   "at": "filing_area",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "organization": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "stack_of_books",
+   "name": "the stack of books",
+   "description": "A collection of books arranged in a stack.",
+   "at": "filing_area",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "shoebox",
+   "name": "the shoebox",
+   "description": "A cardboard box ordinarily used for storing shoes.",
+   "at": "filing_area",
+   "properties": {
+    "length": {
+     "value": 32,
+     "min": 0,
+     "max": 32,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "allowed_for_use": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fullness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "miscellaneous_items",
+   "name": "the miscellaneous items",
+   "description": "A collection of assorted, unspecified objects.",
+   "at": "filing_area",
+   "properties": {}
+  },
+  {
+   "id": "paperclips",
+   "name": "the paperclips",
+   "description": "A collection of small metal paperclips.",
+   "at": "filing_area",
+   "properties": {
+    "length": {
+     "value": 3,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_bands",
+   "name": "the rubber bands",
+   "description": "A collection of elastic rubber loops.",
+   "at": "filing_area",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "files",
+    "property": "organization",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1576",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1576",
+  "problemText": "You need to change the channel on your analog TV but the knob has gone missing. The channel selector mechanism is deeply recessed into the TV and has small protrusions that require a precise object to manipulate. You have a flimsy toothpick, a small magnet with limited strength, a pencil with no eraser at the end, a metallic paperclip that has been straightened out, a heavy metal spoon, and a highly elastic rubber band. How can you change the channel?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2e01e7fe081918cfe622aa6b24aaa, the 'continue' reply)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:52:43.326Z"
+ },
+ "scene": {
+  "id": "television_setting",
+  "name": "the television setting",
+  "description": "The surrounding location is unspecified."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to make an adjustment."
+ },
+ "places": [
+  {
+   "id": "selector_recess",
+   "name": "the deep selector recess",
+   "description": "The recess is deep and narrow.",
+   "properties": {
+    "distance": {
+     "value": 5,
+     "min": 0,
+     "max": 5,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "television",
+   "name": "the analog television",
+   "description": "The analog television is missing its channel knob.",
+   "at": "television_setting",
+   "properties": {
+    "length": {
+     "value": 70,
+     "min": 0,
+     "max": 70,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "selector",
+   "name": "the recessed channel selector",
+   "description": "The channel selector has small protrusions and requires precise manipulation.",
+   "at": "selector_recess",
+   "properties": {
+    "length": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    },
+    "protrusion_size": {
+     "value": 0.2,
+     "min": 0,
+     "max": 0.2,
+     "unit": "cm"
+    },
+    "channel_change": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "recess_opening",
+   "name": "the narrow recess opening",
+   "description": "The opening is narrow.",
+   "at": "television_setting",
+   "properties": {
+    "length": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    },
+    "width": {
+     "value": 1.5,
+     "min": 0,
+     "max": 1.5,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "toothpick",
+   "name": "the flimsy toothpick",
+   "description": "The toothpick is flimsy.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 6.5,
+     "min": 0,
+     "max": 6.5,
+     "unit": "cm"
+    },
+    "strength": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "magnet",
+   "name": "the small weak magnet",
+   "description": "The magnet is small and has limited strength.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    },
+    "strength": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "pencil",
+   "name": "the pencil without an eraser",
+   "description": "The pencil has no eraser at its end.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "paperclip",
+   "name": "the straightened metallic paperclip",
+   "description": "The metallic paperclip has already been straightened.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "metal_spoon",
+   "name": "the heavy metal spoon",
+   "description": "The spoon is heavy and made of metal.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "mass": {
+     "value": 0.1,
+     "min": 0,
+     "max": 0.1,
+     "unit": "kg"
+    }
+   }
+  },
+  {
+   "id": "rubber_band",
+   "name": "the highly elastic rubber band",
+   "description": "The rubber band is highly elastic.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 5,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "elasticity": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "selector",
+    "property": "channel_change",
+    "op": "==",
+    "value": 10
+   }
+  ]
+ }
+}

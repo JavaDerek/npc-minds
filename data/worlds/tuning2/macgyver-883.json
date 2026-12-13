@@ -1,0 +1,267 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-883",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "883",
+  "problemText": "You want to collect some seashells but don't have a bucket. How do you create a container to hold the shells using these items? The poncho has tears in it, making it unsuitable for holding objects while the sunscreen spray is empty. You want to collect some seashells but don't have a bucket. You have a rain poncho, a beach hat, a sunscreen spray, a roll of plastic wrap, a pair of sunglasses, an empty water bottle, a tube of suntan lotion, and a plastic shovel."
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:03:00.462Z"
+ },
+ "scene": {
+  "id": "beach",
+  "name": "the beach",
+  "description": "A coastal beach with sand and seashells."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A beach visitor collecting seashells."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "seashells",
+   "name": "the seashells",
+   "description": "A collection of small, hard shells from marine animals.",
+   "at": "beach",
+   "properties": {
+    "collection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "rain_poncho",
+   "name": "the rain poncho",
+   "description": "A lightweight, flexible waterproof garment worn over clothing.",
+   "at": "beach",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "tear_extent": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "beach_hat",
+   "name": "the beach hat",
+   "description": "A lightweight hat with a brim and a shaped crown.",
+   "at": "beach",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sunscreen_spray",
+   "name": "the sunscreen spray",
+   "description": "A portable spray container designed to dispense sunscreen.",
+   "at": "beach",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "contents": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "plastic_wrap",
+   "name": "the roll of plastic wrap",
+   "description": "A long, thin, flexible sheet of transparent plastic wound into a roll.",
+   "at": "beach",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sunglasses",
+   "name": "the pair of sunglasses",
+   "description": "A pair of tinted eyeglasses designed to reduce sunlight exposure.",
+   "at": "beach",
+   "properties": {}
+  },
+  {
+   "id": "water_bottle",
+   "name": "the water bottle",
+   "description": "A portable container designed for carrying drinking water.",
+   "at": "beach",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "contents": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "suntan_lotion",
+   "name": "the tube of suntan lotion",
+   "description": "A squeezable tube containing a lotion intended for application to skin.",
+   "at": "beach",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_shovel",
+   "name": "the plastic shovel",
+   "description": "A lightweight digging implement made of plastic.",
+   "at": "beach",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "seashells",
+    "property": "collection",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

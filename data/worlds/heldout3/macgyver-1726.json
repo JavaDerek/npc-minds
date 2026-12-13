@@ -1,0 +1,241 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1726",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1726",
+  "problemText": "You want to do squats with additional load but don't have your weighted vest. You have a backpack with torn sides, bags of rice that could spill, dumbbells that are too heavy to hold while doing squats, empty bottles with no caps to seal them, and fragile ropes. The backpack has a broken latch so it cannot close; hence, the rice bags may spill out during the exercise. How do you create a weighted squat setup?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:39:00.907Z"
+ },
+ "scene": {
+  "id": "exercise_area",
+  "name": "the exercise area",
+  "description": "An area where weighted squat exercises are planned.",
+  "properties": {
+   "weighted_squat_readiness": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 3
+      },
+      {
+       "key": "moderate",
+       "cap": 6
+      },
+      {
+       "key": "major",
+       "cap": 10,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You want to perform squats with additional weight without your weighted vest."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "backpack",
+   "name": "the backpack",
+   "description": "A backpack with fabric sides and a closing latch.",
+   "at": "exercise_area",
+   "properties": {
+    "side_damage": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "latch_function": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rice_bags",
+   "name": "the bags of rice",
+   "description": "Several bags containing rice, represented together as one item.",
+   "at": "exercise_area",
+   "properties": {
+    "spill_risk": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "dumbbells",
+   "name": "the dumbbells",
+   "description": "A set of dumbbells whose weight is too great to hold while performing squats.",
+   "at": "exercise_area",
+   "properties": {}
+  },
+  {
+   "id": "bottles",
+   "name": "the bottles",
+   "description": "Several bottles with neck openings, supplied without caps and represented together as one item.",
+   "at": "exercise_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fill_level": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "seal_quality": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "ropes",
+   "name": "the ropes",
+   "description": "Several fragile ropes that can break under excessive tension, represented together as one item.",
+   "at": "exercise_area",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "exercise_area",
+    "property": "weighted_squat_readiness",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

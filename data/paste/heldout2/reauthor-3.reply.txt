@@ -1,0 +1,946 @@
+```
+
+{
+  "1937": {
+    "scene": {
+      "id": "art_area",
+      "name": "the art area",
+      "description": "An area where you are preparing a detailed clay art project."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are preparing a clay model for an upcoming art project."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "clay_model",
+        "name": "the clay model",
+        "description": "A clay model intended to have detailed shaping.",
+        "at": "art_area",
+        "properties": {
+          "hardness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "moisture": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "model_detail": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "ruler",
+        "name": "the ruler",
+        "description": "A smooth ruler made from a rigid material.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "integrity": {
+            "value": 3,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "scissors",
+        "name": "the scissors",
+        "description": "A pair of sharp scissors.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "eraser",
+        "name": "the eraser",
+        "description": "A large rubber eraser.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 8, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "hair_comb",
+        "name": "the hair comb",
+        "description": "A fine-toothed hair comb with thin, flexible teeth.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 19, "min": 0, "max": 19, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "tooth_stability": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "paintbrush",
+        "name": "the paintbrush",
+        "description": "A paintbrush with soft bristles.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"}
+        }
+      },
+      {
+        "id": "cotton_yarn",
+        "name": "the cotton yarn",
+        "description": "A small ball of flexible cotton yarn, represented as one continuous length.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 250, "min": 0, "max": 250, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "clay_model", "property": "model_detail", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "2084": {
+    "scene": {
+      "id": "interior_room",
+      "name": "the interior room",
+      "description": "An interior room being decorated with an artistic statement piece."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are decorating an interior room."
+    },
+    "places": [
+      {
+        "id": "wall_hooks",
+        "name": "the wall hooks",
+        "description": "High hooks mounted on an interior wall, beyond direct hand reach.",
+        "properties": {
+          "distance": {"value": 85, "min": 0, "max": 85, "unit": "cm"}
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "carpet",
+        "name": "the Cambridge blue Moroccan carpet",
+        "description": "A Moroccan carpet colored Cambridge blue, intended as an artistic wall hanging.",
+        "at": "interior_room",
+        "properties": {
+          "length": {"value": 200, "min": 0, "max": 200, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "toolbox",
+        "name": "the toolbox",
+        "description": "A red toolbox used for holding hand tools.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "chisel_one",
+        "name": "the first chisel",
+        "description": "A hand chisel with a cutting edge.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "chisel_two",
+        "name": "the second chisel",
+        "description": "A second hand chisel with a cutting edge.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "screwdriver_one",
+        "name": "the first screwdriver",
+        "description": "A hand screwdriver.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"}
+        }
+      },
+      {
+        "id": "screwdriver_two",
+        "name": "the second screwdriver",
+        "description": "A second hand screwdriver.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"}
+        }
+      },
+      {
+        "id": "hammer",
+        "name": "the hammer",
+        "description": "A hand hammer with a rigid handle.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 32, "min": 0, "max": 32, "unit": "cm"}
+        }
+      },
+      {
+        "id": "dressing_gown_rope",
+        "name": "the dressing gown rope",
+        "description": "A flexible dressing gown rope three meters long.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 300, "min": 0, "max": 300, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "mop_bucket",
+        "name": "the mop bucket",
+        "description": "A plastic mop bucket.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "encyclopedia",
+        "name": "the encyclopedia",
+        "description": "A heavy, leather-bound encyclopedia.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      },
+      {
+        "id": "duct_tape",
+        "name": "the duct tape",
+        "description": "A roll of silver-grey duct tape.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 1000, "min": 0, "max": 1000, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "broom",
+        "name": "the broom",
+        "description": "A synthetic broom with a fiberglass handle.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 140, "min": 0, "max": 140, "unit": "cm"},
+          "surface_grip": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"item": "carpet", "at": "wall_hooks"}
+      ]
+    }
+  },
+  "399": {
+    "scene": {
+      "id": "bedroom",
+      "name": "the bedroom",
+      "description": "A bedroom inside a home."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are inside a bedroom and want to leave."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "bedroom_door",
+        "name": "the bedroom door",
+        "description": "A bedroom door with a key-operated lock.",
+        "at": "bedroom",
+        "properties": {
+          "exit_access": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "newspaper",
+        "name": "the newspaper",
+        "description": "A newspaper made of flexible sheets of paper.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 55, "min": 0, "max": 55, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "drinking_straw",
+        "name": "the drinking straw",
+        "description": "A hollow drinking straw.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "coat_hanger",
+        "name": "the coat hanger",
+        "description": "A coat hanger.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 42, "min": 0, "max": 42, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "chewing_gum",
+        "name": "the chewing gum",
+        "description": "A piece of chewing gum.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "tape",
+        "name": "the tape",
+        "description": "A roll of adhesive tape.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 800, "min": 0, "max": 800, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "compass",
+        "name": "the compass",
+        "description": "A compass.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 12, "unit": "cm"}
+        }
+      },
+      {
+        "id": "nail_polish_bottle",
+        "name": "the nail polish bottle",
+        "description": "A bottle containing nail polish.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "headphones",
+        "name": "the headphones",
+        "description": "A pair of headphones.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "magazine",
+        "name": "the magazine",
+        "description": "An old paper magazine.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paper_clip_one",
+        "name": "the first paper clip",
+        "description": "A plastic-coated paper clip.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 3, "min": 0, "max": 3, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paper_clip_two",
+        "name": "the second paper clip",
+        "description": "A second plastic-coated paper clip.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 3, "min": 0, "max": 3, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paper_clip_three",
+        "name": "the third paper clip",
+        "description": "A third plastic-coated paper clip.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 3, "min": 0, "max": 3, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "bedroom_door", "property": "exit_access", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "469": {
+    "scene": {
+      "id": "kitchen",
+      "name": "the kitchen",
+      "description": "A kitchen in a home."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are in the kitchen and need to clean up."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "kitchen_floor",
+        "name": "the kitchen floor",
+        "description": "The floor surface of the kitchen.",
+        "at": "kitchen",
+        "properties": {
+          "glass_contamination": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "fragment_fineness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "vacuum_cleaner",
+        "name": "the vacuum cleaner",
+        "description": "A household vacuum cleaner.",
+        "at": "kitchen",
+        "properties": {
+          "operability": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "lint_roller",
+        "name": "the lint roller",
+        "description": "A lint roller with an adhesive rolling surface.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"}
+        }
+      },
+      {
+        "id": "wet_cloth",
+        "name": "the cloth",
+        "description": "A flexible cleaning cloth.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 35, "min": 0, "max": 35, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "wetness": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "tongs",
+        "name": "the tongs",
+        "description": "A pair of hand-operated tongs.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 24, "min": 0, "max": 24, "unit": "cm"}
+        }
+      },
+      {
+        "id": "sticky_tape",
+        "name": "the sticky tape",
+        "description": "A length of adhesive tape.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 500, "min": 0, "max": 500, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "fragment_pickup": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "broom",
+        "name": "the broom",
+        "description": "A household broom with bristles.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 125, "min": 0, "max": 125, "unit": "cm"},
+          "bristle_integrity": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "kitchen_floor", "property": "glass_contamination", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "658": {
+    "scene": {
+      "id": "rug_room",
+      "name": "the room",
+      "description": "An indoor room furnished with a rug."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are arranging a rug in a room."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "rug",
+        "name": "the rug",
+        "description": "A new flexible floor rug.",
+        "at": "rug_room",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "slip_resistance": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "wooden_floor",
+        "name": "the wooden floor",
+        "description": "An indoor wooden floor surface.",
+        "at": "rug_room",
+        "properties": {
+          "tape_adhesion": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "double_sided_tape",
+        "name": "the double-sided tape",
+        "description": "A roll of adhesive tape with adhesive on both sides.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 800, "min": 0, "max": 800, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "newspaper",
+        "name": "the newspaper",
+        "description": "A newspaper made of flexible paper sheets.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 55, "min": 0, "max": 55, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rubber_band_one",
+        "name": "the first rubber band",
+        "description": "An elastic rubber band.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 20, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rubber_band_two",
+        "name": "the second rubber band",
+        "description": "A second elastic rubber band.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 20, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rubber_band_three",
+        "name": "the third rubber band",
+        "description": "A third elastic rubber band.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 20, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "cork_one",
+        "name": "the first bottle cork",
+        "description": "A bottle cork.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 4, "min": 0, "max": 4, "unit": "cm"}
+        }
+      },
+      {
+        "id": "cork_two",
+        "name": "the second bottle cork",
+        "description": "A second bottle cork.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 4, "min": 0, "max": 4, "unit": "cm"}
+        }
+      },
+      {
+        "id": "yoga_mat",
+        "name": "the yoga mat",
+        "description": "A flexible exercise mat used for yoga.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "sock_one",
+        "name": "the first sock",
+        "description": "An old fabric sock.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 27, "min": 0, "max": 27, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "sock_two",
+        "name": "the second sock",
+        "description": "A second old fabric sock.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 27, "min": 0, "max": 27, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paper_clip_packet",
+        "name": "the packet of paper clips",
+        "description": "A packet containing multiple paper clips, represented as one packet.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "rice_bag",
+        "name": "the bag of rice",
+        "description": "A bag containing rice.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "rug", "property": "slip_resistance", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "685": {
+    "scene": {
+      "id": "hotel_room",
+      "name": "the hotel room",
+      "description": "An interior room in a hotel."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are staying in a hotel room and need to clean a carpet."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "white_carpet",
+        "name": "the white carpet",
+        "description": "A white hotel carpet made from a material with limited liquid absorption.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 250, "min": 0, "max": 250, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "wine_stain": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "liquid_absorption": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "coffee_filter",
+        "name": "the coffee filter",
+        "description": "A disposable coffee filter.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "white_vinegar",
+        "name": "the white vinegar",
+        "description": "A quantity of white vinegar.",
+        "at": "you",
+        "properties": {
+          "concentration": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hairdryer",
+        "name": "the hairdryer",
+        "description": "An electric hairdryer.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "spoon",
+        "name": "the spoon",
+        "description": "A handheld spoon.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 17, "min": 0, "max": 17, "unit": "cm"}
+        }
+      },
+      {
+        "id": "dish_soap_bottle",
+        "name": "the dish soap bottle",
+        "description": "A bottle containing dish soap.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "toothpaste",
+        "name": "the toothpaste",
+        "description": "A quantity of toothpaste.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "cotton_towel",
+        "name": "the cotton towel",
+        "description": "A towel made from cotton fabric.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 65, "min": 0, "max": 65, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "coffee_pot",
+        "name": "the coffee pot",
+        "description": "A coffee pot with an interior that can hold liquid.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "white_carpet", "property": "wine_stain", "op": "<=", "value": 2}
+      ]
+    }
+  }
+}
+
+```

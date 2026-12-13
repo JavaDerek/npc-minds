@@ -1,0 +1,8 @@
+Some of those worlds did not pass the engine's validator. For each problem below, here is the validator's message. Reply with ONE JSON object and nothing else, keyed by these problem ids only, each value the corrected world object for that problem. Change only what the message requires.
+
+PROBLEM 399: Error: world: newspaper.length: min 56 must be below max 56
+PROBLEM 685: Error: world: spoon.length: min 17 must be below max 17
+PROBLEM 1037: Error: world: kiddie_pool.length: min 150 must be below max 150
+PROBLEM 1152: Error: world: cotton_swab.length: min 8 must be below max 8
+PROBLEM 1821: Error: world: sharp_rocks.distance: min 500 must be below max 500
+PROBLEM 1825: Error: world: sled.length: min 150 must be below max 150

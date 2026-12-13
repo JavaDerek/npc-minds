@@ -1,0 +1,189 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1937",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1937",
+  "problemText": "1937 You have an art project coming up for which you have to prepare a detailed clay model. Unfortunately, you have misplaced your carving knife. You have a smooth broken ruler, a pair of sharp scissors, a large rubber eraser, a fine-toothed hair comb, a soft-bristle paintbrush, and a small ball of cotton yarn. The clay is hard, thoroughly air-dried and the teeth of the comb are thin and easily bent which makes it ineffective for shaping the clay. How can you creatively use your tools to shape your clay model?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 82db53f08461",
+  "at": "2026-10-18T23:27:32.781Z"
+ },
+ "scene": {
+  "id": "art_workspace",
+  "name": "the art workspace",
+  "description": "A workspace for preparing a detailed clay model for an upcoming art project. The clay is hard and thoroughly air-dried, the carving knife is missing, and the available comb has thin teeth that bend easily rather than effectively shaping the clay."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are preparing a clay art project with several available tools."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "clay_model",
+   "name": "the clay model",
+   "description": "A piece of clay intended to become a detailed art model.",
+   "at": "art_workspace",
+   "properties": {
+    "model_detail": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "broken_ruler",
+   "name": "the ruler",
+   "description": "A broken ruler with a smooth surface.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "scissors",
+   "name": "the scissors",
+   "description": "A pair of sharp scissors, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_eraser",
+   "name": "the rubber eraser",
+   "description": "A large rubber eraser.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hair_comb",
+   "name": "the hair comb",
+   "description": "A fine-toothed hair comb with thin, easily bent teeth.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paintbrush",
+   "name": "the paintbrush",
+   "description": "A paintbrush with soft bristles.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cotton_yarn",
+   "name": "the cotton yarn",
+   "description": "A small ball of cotton yarn, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 300,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "clay_model",
+    "property": "model_detail",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

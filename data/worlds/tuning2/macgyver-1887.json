@@ -1,0 +1,292 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1887",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1887",
+  "problemText": "There is a large, daunting insect hiding, uninvited, in a skinny crack in your bedroom's brick wall. You wish to remove it but the creepy-crawly is out of arm’s reach. Your available tools consist of a stretched-out rubber band, a rusted flathead screwdriver, a brittle acrylic ruler that’s been sun-bleached, a small glass jar with a screw-top lid, a wide plastic drinking straw, and a pair of sharp-pointed tweezers. However, the insect happens to be too large to be sucked in through the straw. How do you trap the bug considering the circumstances?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:21:08.749Z"
+ },
+ "scene": {
+  "id": "bedroom",
+  "name": "the bedroom",
+  "description": "A bedroom with a brick wall."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are a person attempting to capture and remove an insect."
+ },
+ "places": [
+  {
+   "id": "wall_crack",
+   "name": "the wall crack",
+   "description": "A skinny crack within the brickwork, with a location beyond direct hand reach.",
+   "properties": {
+    "distance": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "brick_wall",
+   "name": "the brick wall",
+   "description": "An interior bedroom wall constructed from brick.",
+   "at": "bedroom",
+   "properties": {}
+  },
+  {
+   "id": "insect",
+   "name": "the insect",
+   "description": "A large crawling insect.",
+   "at": "wall_crack",
+   "properties": {
+    "length": {
+     "value": 3,
+     "min": 0,
+     "max": 3,
+     "unit": "cm"
+    },
+    "width": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    },
+    "removed_and_contained": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "rubber_band",
+   "name": "the rubber band",
+   "description": "An elastic rubber loop.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 16,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "elasticity": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "screwdriver",
+   "name": "the screwdriver",
+   "description": "A metal screwdriver with a flathead tip.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "rust": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "acrylic_ruler",
+   "name": "the acrylic ruler",
+   "description": "A sun-bleached measuring ruler made from brittle acrylic.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "integrity": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "glass_jar",
+   "name": "the glass jar",
+   "description": "A small glass container with a threaded mouth.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "jar_lid",
+   "name": "the jar lid",
+   "description": "A screw-top lid.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "plastic_straw",
+   "name": "the plastic straw",
+   "description": "A wide plastic drinking straw with an open tubular interior.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "inner_diameter": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "tweezers",
+   "name": "the tweezers",
+   "description": "A pair of handheld tweezers with sharp pointed tips.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "insect",
+    "property": "removed_and_contained",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

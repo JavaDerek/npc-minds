@@ -1,0 +1,161 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-617",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "617",
+  "problemText": "You have a bag of mulch to spread around your plants, but no gardening gloves. Available items: an old T-shirt full of holes, duct tape, and a small flat spatula. How do you spread the mulch without getting your hands dirty using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:58:04.665Z"
+ },
+ "scene": {
+  "id": "garden",
+  "name": "the garden",
+  "description": "An outdoor garden containing plants.",
+  "properties": {
+   "clean_hand_mulch_distribution": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 3
+      },
+      {
+       "key": "moderate",
+       "cap": 6
+      },
+      {
+       "key": "major",
+       "cap": 10,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person working in a garden."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "plants",
+   "name": "the plants",
+   "description": "A group of garden plants modeled as one item.",
+   "at": "garden",
+   "properties": {}
+  },
+  {
+   "id": "bag_of_mulch",
+   "name": "the bag of mulch",
+   "description": "A bag containing garden mulch material.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "t_shirt",
+   "name": "the T-shirt",
+   "description": "An old fabric T-shirt.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 70,
+     "min": 0,
+     "max": 70,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "holes": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "A length of flexible adhesive duct tape.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "spatula",
+   "name": "the spatula",
+   "description": "A small flat spatula with a handle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "garden",
+    "property": "clean_hand_mulch_distribution",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

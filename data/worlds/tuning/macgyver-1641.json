@@ -1,0 +1,198 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1641",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1641",
+  "problemText": "You are alone on a silent, snowy road, and your car is stuck in a ditch with 2 feet of snow. You have a dim flashlight with dwindling battery, a pair of gloves soaked and freezing, a torn umbrella, a bag of hardened clumping cat litter, a box of stale granola bars, and a tattered floor mat. How are you going to get your car out of this predicament?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger fffc197baec9",
+  "at": "2026-10-18T23:09:50.172Z"
+ },
+ "scene": {
+  "id": "snowy_road",
+  "name": "the snowy road",
+  "description": "A silent, snow-covered road with a roadside ditch. You are alone. Your car is stuck in the ditch amid approximately two feet of snow. The flashlight is dim and its battery is dwindling, the gloves are soaked and freezing, the umbrella is torn, the clumping cat litter has hardened, the granola bars are stale, and the floor mat is tattered."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person traveling alone."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "car",
+   "name": "the car",
+   "description": "A passenger car.",
+   "at": "snowy_road",
+   "properties": {
+    "stuckness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "snow",
+   "name": "the snow",
+   "description": "A layer of snow approximately two feet deep.",
+   "at": "snowy_road",
+   "properties": {}
+  },
+  {
+   "id": "road",
+   "name": "the road",
+   "description": "A paved road surface.",
+   "at": "snowy_road",
+   "properties": {}
+  },
+  {
+   "id": "ditch",
+   "name": "the ditch",
+   "description": "A depression alongside a road.",
+   "at": "snowy_road",
+   "properties": {}
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A handheld battery-powered flashlight.",
+   "at": "you",
+   "properties": {
+    "brightness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "battery_charge": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "gloves",
+   "name": "the gloves",
+   "description": "A pair of gloves.",
+   "at": "you",
+   "properties": {
+    "wetness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "umbrella",
+   "name": "the umbrella",
+   "description": "An umbrella with a canopy and supporting frame.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 80,
+     "min": 0,
+     "max": 80,
+     "unit": "cm"
+    },
+    "damage": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "cat_litter_bag",
+   "name": "the bag of cat litter",
+   "description": "A bag containing clumping cat litter.",
+   "at": "you",
+   "properties": {
+    "hardness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "granola_bar_box",
+   "name": "the box of granola bars",
+   "description": "A box containing granola bars.",
+   "at": "you",
+   "properties": {
+    "freshness": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "floor_mat",
+   "name": "the floor mat",
+   "description": "A flexible automotive floor mat.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 65,
+     "min": 0,
+     "max": 65,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "damage": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "car",
+    "property": "stuckness",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

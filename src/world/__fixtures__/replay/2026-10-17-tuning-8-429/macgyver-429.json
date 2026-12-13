@@ -1,0 +1,384 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-429",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "429",
+  "problemText": " You need to create a new pathway in your garden to make it easier to reach your flower beds. Tools available to you include a pile of old newspapers, a roll of masking tape, a hair dryer, a stapler, a bag of clothespins, an empty paint can, a can of shaving cream, and a fishing net, an old toothbrush, a jar of tomato sauce, a roll of aluminum foil, and a handful of bubble wrap. However, the garden ground is too wet, making the newspapers soggy instantly and unable to stay in place. How to create a new pathway using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (re-author 3, pasted by Derek)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T22:57:27.708Z"
+ },
+ "scene": {
+  "id": "garden",
+  "name": "the garden",
+  "description": "The garden is the setting."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are standing at the starting position."
+ },
+ "places": [
+  {
+   "id": "flower_beds",
+   "name": "the flower beds",
+   "description": "The flower beds are the intended destination.",
+   "properties": {
+    "distance": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "garden_ground",
+   "name": "the garden ground",
+   "description": "The garden ground is excessively wet.",
+   "at": "garden",
+   "properties": {
+    "wetness": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "pathway",
+   "name": "the new pathway",
+   "description": "The new pathway is not yet established, and its walkability measures whether the entire 200 cm route from the starting position to the destination can be walked without sinking into or slipping on wet terrain and stays in place.",
+   "at": "garden",
+   "properties": {
+    "walkability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "newspaper_pile",
+   "name": "the pile of old newspapers",
+   "description": "The old newspapers are modeled as one pile and become soggy instantly upon wet contact, becoming unable to stay in place.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "masking_tape",
+   "name": "the roll of masking tape",
+   "description": "The masking tape is supplied as one roll.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 2000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hair_dryer",
+   "name": "the hair dryer",
+   "description": "The hair dryer is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "stapler",
+   "name": "the stapler",
+   "description": "The stapler is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 16,
+     "min": 0,
+     "max": 16,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "clothespin_bag",
+   "name": "the bag of clothespins",
+   "description": "The bag of clothespins is modeled as one filled item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paint_can",
+   "name": "the empty paint can",
+   "description": "The paint can is empty.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "shaving_cream_can",
+   "name": "the can of shaving cream",
+   "description": "The can of shaving cream is modeled as one filled item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "fishing_net",
+   "name": "the fishing net",
+   "description": "The fishing net is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "toothbrush",
+   "name": "the old toothbrush",
+   "description": "The toothbrush is old.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "tomato_sauce_jar",
+   "name": "the jar of tomato sauce",
+   "description": "The jar of tomato sauce is modeled as one filled item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "aluminum_foil",
+   "name": "the roll of aluminum foil",
+   "description": "The aluminum foil is supplied as one roll.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 1000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bubble_wrap",
+   "name": "the handful of bubble wrap",
+   "description": "The bubble wrap is modeled as one handful-sized item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "pathway",
+    "property": "walkability",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

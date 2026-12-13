@@ -1,0 +1,232 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-2094",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "2094",
+  "problemText": "Given that your native garden plants require fertilization and you don't have any commercial plant food in stock. You have few tools at your disposal including a rusty wheelbarrow with one wheel, rainwater collected over days, an average-sized orange can full of decaffeinated coffee grounds, a dull spade shovel, a hot pink plastic flower pot, eggshells from this morning's breakfast of scrambled eggs, and a big brand name blender that's broken and unable to blend. How can you prepare and apply a homemade plant food?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.635Z"
+ },
+ "scene": {
+  "id": "native_garden",
+  "name": "the native garden",
+  "description": "The native garden is the current setting."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are tending a planting that needs fertilization."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "native_plants",
+   "name": "the native plants",
+   "description": "The native plants are modeled as one aggregate planting requiring fertilization.",
+   "at": "native_garden",
+   "properties": {
+    "nutrition": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wheelbarrow",
+   "name": "the rusty wheelbarrow",
+   "description": "The rusty wheelbarrow has one wheel.",
+   "at": "native_garden",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "rust": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "rainwater",
+   "name": "the collected rainwater",
+   "description": "The rainwater is modeled as one aggregate quantity collected over several days.",
+   "at": "native_garden",
+   "properties": {}
+  },
+  {
+   "id": "coffee_can",
+   "name": "the orange can of decaffeinated coffee grounds",
+   "description": "The average-sized orange can is full of decaffeinated coffee grounds.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "spade",
+   "name": "the dull spade shovel",
+   "description": "The spade shovel is dull.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "sharpness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "flower_pot",
+   "name": "the hot pink plastic flower pot",
+   "description": "The flower pot is hot pink plastic.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "eggshells",
+   "name": "the breakfast eggshells",
+   "description": "The eggshells from this morning's scrambled-egg breakfast are modeled as one aggregate quantity.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "blender",
+   "name": "the broken branded blender",
+   "description": "The blender is branded, broken and unable to blend.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "function": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "plant_food",
+   "name": "the homemade plant food",
+   "description": "The homemade plant food has not yet been prepared.",
+   "at": "native_garden",
+   "properties": {
+    "preparation": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "plant_food",
+    "property": "preparation",
+    "op": "==",
+    "value": 10
+   },
+   {
+    "entity": "native_plants",
+    "property": "nutrition",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-2027",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "2027",
+  "problemText": "A determined squirrel keeps digging up your tulip bulbs and you don't have any chicken wire to protect them. You have a small glass container of cayenne pepper that your local squirrels seem completely indifferent to, a batch of old, discoloured plastic forks that are brittle, a bucket of multi-size pebbles, a long-handled garden hoe, a sturdy small plastic bucket, and a pair of thick protective gloves. How do you keep the squirrel from digging them up now?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.479Z"
+ },
+ "scene": {
+  "id": "tulip_garden",
+  "name": "the tulip-growing area",
+  "description": "This is the setting for a persistent digging problem."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to prevent repeated digging and have no chicken wire."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "tulip_bulbs",
+   "name": "the tulip bulbs",
+   "description": "This is the group of tulip bulbs being repeatedly dug up, modeled as one collection.",
+   "at": "tulip_garden",
+   "properties": {
+    "digging_protection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "squirrel",
+   "name": "the determined squirrel",
+   "description": "This squirrel is determined and keeps digging.",
+   "at": "tulip_garden",
+   "properties": {}
+  },
+  {
+   "id": "cayenne_container",
+   "name": "the glass container of cayenne pepper",
+   "description": "This small glass container holds cayenne pepper that provides no effective local deterrence.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_forks",
+   "name": "the batch of brittle plastic forks",
+   "description": "This is the batch of old, discoloured, brittle plastic forks, modeled as one collection.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "pebble_bucket",
+   "name": "the bucket of pebbles",
+   "description": "This bucket contains pebbles of assorted sizes and is modeled with its contents as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "garden_hoe",
+   "name": "the long-handled garden hoe",
+   "description": "This garden hoe has a long handle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 140,
+     "min": 0,
+     "max": 140,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_bucket",
+   "name": "the sturdy small plastic bucket",
+   "description": "This small plastic bucket is sturdy.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "protective_gloves",
+   "name": "the thick protective gloves",
+   "description": "This is the pair of thick protective gloves, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "tulip_bulbs",
+    "property": "digging_protection",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

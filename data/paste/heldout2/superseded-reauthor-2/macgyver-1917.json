@@ -1,0 +1,172 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1917",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1917",
+  "problemText": "In the middle of a reading marathon, the small screw on your eyeglasses loosens off and needs tightening, but you lack an appropriately sized screwdriver. On your table lie a pair of tweezers with some stickiness on the tip, a potato peeler with a thick roundish blade, a full set of round handle kitchen knives, an old bronze coin, a key with embellishments, and a ballpoint pen. The kitchen knife has a too thick and blunt blade to fit into the minuscule screw head and the tweezers are too rusted coupled with stickiness to close at the tip. How could you manage to fix your glasses?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 82db53f08461",
+  "at": "2026-10-18T23:34:48.812Z"
+ },
+ "scene": {
+  "id": "reading_area",
+  "name": "the reading area",
+  "description": "You are in the middle of a reading marathon when a small screw in your eyeglasses comes loose. You lack an appropriately sized screwdriver. The kitchen knives have blades too thick and blunt to fit the tiny screw head, while the tweezers are rusted and sticky enough that their tips cannot close properly."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are reading and have several household tools available."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "table",
+   "name": "the table",
+   "description": "A table with a level surface.",
+   "at": "reading_area",
+   "properties": {}
+  },
+  {
+   "id": "eyeglasses",
+   "name": "the eyeglasses",
+   "description": "A pair of eyeglasses, modeled as one item.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "glasses_screw",
+   "name": "the glasses screw",
+   "description": "A very small metal screw with a minuscule screw head.",
+   "at": "you",
+   "properties": {
+    "tightness": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "tweezers",
+   "name": "the tweezers",
+   "description": "A pair of metal tweezers with narrow tips.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 11,
+     "min": 0,
+     "max": 11,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "potato_peeler",
+   "name": "the potato peeler",
+   "description": "A potato peeler with a thick, rounded blade.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "kitchen_knives",
+   "name": "the kitchen knives",
+   "description": "A full set of kitchen knives with round handles, modeled as one group item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bronze_coin",
+   "name": "the bronze coin",
+   "description": "An old coin made of bronze.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "key",
+   "name": "the key",
+   "description": "A metal key with decorative embellishments.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 7,
+     "min": 0,
+     "max": 7,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "ballpoint_pen",
+   "name": "the ballpoint pen",
+   "description": "An ordinary ballpoint writing pen.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "glasses_screw",
+    "property": "tightness",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

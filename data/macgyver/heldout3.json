@@ -1,0 +1,104 @@
+{
+ "description": "HELDOUT3 (2026-10-18): 24 solvable unconventional problems drawn with seed 20261020 from those never used (not the screen's, not any earlier set). Not read while building; played once for the report.",
+ "seed": 20261020,
+ "sourceSha256": "sha256:e201bd3c7057582b7a0330c65551c9387ef224e440a1579029478aea37782f24",
+ "excluded": 208,
+ "problems": [
+  {
+   "id": "2096",
+   "problem": "You need to transfer small tomato seedlings to the fertile spot in your backyard, but your spade, the usual tool for the task, is broken. Among the things you have are a red, metal wheelbarrow, a sizable, green-colored plastic bowl, a rust-free pitchfork with solid wooden handle, a metal rake with blunt teeth, rubbery gardening gloves, and an old washed-up plastic teaspoon too small for fast work. How do you accomplish this?"
+  },
+  {
+   "id": "1629",
+   "problem": "When lost in the dense, largely inhospitable wilderness, you realize that you need to signal for help. Your survival kit includes a small, finger-sized mirror with minor scratches, a lightweight whistle made from an aluminum alloy, a handheld flashlight with dimming light, a tin can of baked beans, a brightly colored cotton bandana, and a leather-bound journal containing valuable survival tips. However, the mirror is not too shiny due to its age, the whistle does not produce a very high-volume sound, and your flashlight doesn't emit much light. How can you increase your chances of being seen or heard?"
+  },
+  {
+   "id": "1260",
+   "problem": "You have a shredded pillow, a hanger, a safety pin, old T-shirts, a paintbrush, a needle, no thread, a measuring spoon, shoelaces, and a pillowcase. But the shoelaces are too thick to fit through the eye of the needle. How can you mend the pillow?"
+  },
+  {
+   "id": "732",
+   "problem": "You need to attach a new swimming lane marker, but you don't have any clips. You have available plastic pool toys, a snorkel, a pool skimmer net, duck tape, weighted diving rings, and a pool umbrella. However, the duct tape has lost its stickiness due to being stored in damp conditions. How can you attach the marker?"
+  },
+  {
+   "id": "1790",
+   "problem": "Your boat has sprung a small leak while you're fishing on a lake. You have a water gun, a tube of sunscreen, a metal lunchbox, a life jacket, a beach ball, and a fishing net. Just as you're about to use them, you find that there is just an empty tube of sunscreen, all of it has been used up during the day. The water gun has a minute capacity making continuous bailing ineffective. How would you keep the boat afloat till you reach the shore?"
+  },
+  {
+   "id": "410",
+   "problem": " Your wooden bed frame sports a conspicuous scratch that you wish to make less obvious. Tools available: a purse, a drinking glass, a post-it pad, a tube of clear glue, a bag of rubber bands, and a tube of lip balm. Unfortunately, the clear glue tube is dried up and can’t be used. How can you make the scratch less apparent using only these items?"
+  },
+  {
+   "id": "1624",
+   "problem": "While camping, you notice your tent has a small but perfectly round hole. You have a thin, translucent plastic bag which has a few small pinhole tears, a metallic thermal blanket that's bulky and doesn’t fold easily, some watery insect repellent, a small, lightweight plastic shovel, a large, heavy-duty flashlight, and a short strip of duct tape with a dirty, hence less adhesive, backside. How would you improvisationally fix the hole to prevent water from seeping in during an upcoming heavy rain forecast?"
+  },
+  {
+   "id": "1923",
+   "problem": "You need to paint a room but don't have a paintbrush. You have a long stick that is bamboo-made, lightweight and flexible, it becomes flimsy and is not able to hold the weight of the roller when it is saturated with paint. Besides, you have a circular coffee filter, a roller without a handle having a small hole for attaching to the handle, a metallic clothes hanger, a plastic straw, and duct tape. The duct tape, slightly old and dusty, has lost its adhesiveness and is not sticky enough to hold them together. How will you paint the room?"
+  },
+  {
+   "id": "516",
+   "problem": " You need to present a history timeline, but have no poster board. Available tools: an array of broken crayons, a long stretch of butcher paper, a bag of cotton balls, scissors with dull blades, glue, a stack of aluminum foil, a box of paper clips, dried-out markers, old magazines, and empty water bottles. How can you create a timeline despite the condition of the markers and scissors?"
+  },
+  {
+   "id": "617",
+   "problem": "You have a bag of mulch to spread around your plants, but no gardening gloves. Available items: an old T-shirt full of holes, duct tape, and a small flat spatula. How do you spread the mulch without getting your hands dirty using these items?"
+  },
+  {
+   "id": "484",
+   "problem": " You need to start a campfire during your hike, but you've lost your matches and lighter. Tools available: a magnifying glass, a metal water bottle, a hiking mat, a compass, a chocolate bar, a rain jacket, twigs, a camping stove, dry leaves, aluminum foil, a flashlight, and a dry cloth. Unfortunately, it's a cloudy day, so there's not enough sunlight to start a fire with a magnifying glass. How do you start a campfire using only these items?"
+  },
+  {
+   "id": "1114",
+   "problem": "You have at your disposal a leaf, a coffee mug, a shoe, a table with a smooth surface, a piece of string, and a pencil. Unfortunately, the string is of a slippery material and knots easily come undone. The shoe, leaf, and mug are not instrumental in stopping the pencil from rolling. How can you prevent the pencil from rolling off the table using only these items?"
+  },
+  {
+   "id": "1862",
+   "problem": "You are at the zoo, walking past a towering tree when you notice a fearful small creature huddled at the top. The zoo is short on ladders, and your maximum stretch falls short of reaching the creature. On your person, you carry a flashlight with depleting batteries, a pair of studded hiking boots, a wooden baseball bat of major league standards, a retired firehose, a lightweight climber's backpack, and a small bag of assorted zoological food. The creature, however, is frightened stiff. It stubbornly refuses to move, climb down or attempt to descend in any manner. How can you assist to get it down safely?"
+  },
+  {
+   "id": "719",
+   "problem": "You have to peel an orange at the park for your child, but you've forgotten a knife. Tools: a spoon, a comb, a house key, a plastic fork, and a coin. Unfortunately, your house key is a modern, smooth edge key that doesn't have a sharp edge to cut with. How do you peel the orange?"
+  },
+  {
+   "id": "414",
+   "problem": " Your garden needs to be weeded, but your weeding tool is broken. Tools available to you include an ice scraper that is too dull, a kitchen fork with tines that are too close together, a hairbrush, and a pair of kitchen tongs. The weeds are embedded in compact soil. How can you weed the garden with these items?"
+  },
+  {
+   "id": "831",
+   "problem": "You need to cut your pizza but don't have a pizza cutter. Available tools: a drinking glass, a credit card, a Swiss Army knife with a too small blade, and a pizza with a hard crust. How can you cut the pizza?"
+  },
+  {
+   "id": "927",
+   "problem": "You want to hang a picture frame wire across a wall but do not have any nails. Tools available: a pair of earbuds, thumbtacks, a lunch box, a clothes hanger, sticky tape, a ruler, a ping pong ball, a pencil. The wall is made of a hard metal material, not allowing thumbtacks to be pinned directly into it. How would you hang the wire using these items?"
+  },
+  {
+   "id": "536",
+   "problem": " You want to exercise in your room, but can't find any fitness channel on TV. Available tools are a towel, a table lamp, a chair, a TV remote, a pair of socks, a wireless internet connection, a bar of chocolate, a laptop, two filled water bottles. Constraint: The wireless internet connection is very slow and unstable, and cannot stream videos. How will you manage a small workout with these available tools?"
+  },
+  {
+   "id": "1650",
+   "problem": "You need to tighten the ropes on a climbing net, but don't have any wrench or pliers. The ropes are tough, braided nylon and very thick, so they can't be manipulated by hand. In your bag, all you have are a binder full of notes, some water-based markers, some duct tape, two sturdy bamboo sticks, a heavy duty flashlight, and nylon string. How could you tighten the ropes on the climbing net without causing breakage or damage?"
+  },
+  {
+   "id": "763",
+   "problem": "You want to share a cupcake at a date but have no knife to cut it. Tools available: a plastic spoon, a drinking straw, your car keys, a comb from your purse, a business card, a paper napkin. The business card is too weak and bendy to cut through the cupcake, and the cupcake is excessively crumbly. How to cut the cupcake into equal parts using only these items?"
+  },
+  {
+   "id": "1580",
+   "problem": "Your favorite, delicately petalled flower is wilting because it's exposed to too much direct sunlight. You have a large-sized paperclip, a half-used tube of fast-drying glue, a handheld hole punch with a blunt blade, a flat cardboard box that can accommodate only 2lb load, a dried up permanent marker, and a pair of blunt scissors. The cardboard available is thin, uneven and cannot withstand prolonged exposure in the sun. How can you create a long-lasting shade to protect your flower?"
+  },
+  {
+   "id": "1726",
+   "problem": "You want to do squats with additional load but don't have your weighted vest. You have a backpack with torn sides, bags of rice that could spill, dumbbells that are too heavy to hold while doing squats, empty bottles with no caps to seal them, and fragile ropes. The backpack has a broken latch so it cannot close; hence, the rice bags may spill out during the exercise. How do you create a weighted squat setup?"
+  },
+  {
+   "id": "2147",
+   "problem": "You have a vintage table lamp with a broken switch and a delicate glass base that can't be touched due to your slightly perforated rubber gloves, making you susceptible to an electric shock. Among your belongings is a resistant piece of wire, rigid rubber gloves with small holes, rust-resistant pliers, a stick of fragrant mint gum, thin and easily torn aluminum foil, and a fully charged cell phone. How can you safely turn on the lamp without touching the switch or disrupting the glass base?"
+  },
+  {
+   "id": "733",
+   "problem": "You want to play a game of water polo but don't have a proper water polo goalpost. You have pool noodles, duct tape, flip flops, and a floating lounger. Unfortunately, the duct tape is used up and the pool noodles are too short. How can you make a makeshift goalpost?"
+  }
+ ]
+}

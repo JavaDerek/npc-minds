@@ -1,0 +1,224 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-915",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "915",
+  "problemText": "You have to walk through a soaked field but your only pair of shoes has holes in them. A hula hoop, a frisbee, a pair of rubber gloves, a water bottle, two plastic bags, plastic wrap, and duct tape are all available when you need to step onto a soaked field, but your only pair of shoes has holes in them. Your shoes are too large to be covered by the rubber gloves. How do you waterproof your shoes using just these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.182Z"
+ },
+ "scene": {
+  "id": "field_crossing",
+  "name": "the field-crossing area",
+  "description": "This is the outdoor setting for crossing soaked terrain."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to walk through a soaked field and have only one pair of shoes."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "soaked_field",
+   "name": "the soaked field",
+   "description": "This field is soaked.",
+   "at": "field_crossing",
+   "properties": {}
+  },
+  {
+   "id": "shoes",
+   "name": "the pair of shoes",
+   "description": "This is the only pair of shoes, modeled as one item; it has holes and is large.",
+   "at": "you",
+   "properties": {
+    "water_protection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hula_hoop",
+   "name": "the hula hoop",
+   "description": "This is the available hula hoop.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 90,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "frisbee",
+   "name": "the frisbee",
+   "description": "This is the available frisbee.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 27,
+     "min": 0,
+     "max": 27,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "rubber_gloves",
+   "name": "the pair of rubber gloves",
+   "description": "This is the available pair of rubber gloves, modeled as one item; it is too small for the required footwear coverage.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "water_bottle",
+   "name": "the water bottle",
+   "description": "This is the available water bottle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_bag_one",
+   "name": "the first plastic bag",
+   "description": "This is an available plastic bag.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_bag_two",
+   "name": "the second plastic bag",
+   "description": "This is an available plastic bag.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_wrap",
+   "name": "the plastic wrap",
+   "description": "This is the available plastic wrap, modeled as one supply.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "This is the available duct tape, modeled as one supply.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "shoes",
+    "property": "water_protection",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{ "consistency": [0.80, 0.95], "flipRate": [0.20, 0.50], "generousAgreement": [0.70, 0.90] }

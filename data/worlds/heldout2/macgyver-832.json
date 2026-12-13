@@ -1,0 +1,117 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-832",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "832",
+  "problemText": "You need to reheat your takeaway, but there's no microwave on your camping trip. Available tools: a camping gas stove with a potent flame, aluminum foil, a water bottle, and liquid-based dishes. How can you heat your food?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 82db53f08461",
+  "at": "2026-10-18T23:31:34.363Z"
+ },
+ "scene": {
+  "id": "campsite",
+  "name": "the campsite",
+  "description": "A campsite where you need to reheat takeaway food without a microwave. A camping gas stove with a potent flame is available."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are on a camping trip with takeaway food and a few cooking supplies."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "takeaway_food",
+   "name": "the takeaway food",
+   "description": "A serving of takeaway food that needs reheating.",
+   "at": "campsite",
+   "properties": {
+    "temperature": {
+     "value": 20,
+     "min": 0,
+     "max": 100,
+     "unit": "C",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 8
+       },
+       {
+        "key": "moderate",
+        "cap": 20
+       },
+       {
+        "key": "major",
+        "cap": 40,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "gas_stove",
+   "name": "the gas stove",
+   "description": "A camping gas stove capable of producing a strong flame.",
+   "at": "campsite",
+   "properties": {}
+  },
+  {
+   "id": "aluminum_foil",
+   "name": "the aluminum foil",
+   "description": "A flexible sheet of aluminum foil.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "water_bottle",
+   "name": "the water bottle",
+   "description": "A portable water bottle.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "liquid_dishes",
+   "name": "the liquid-based dishes",
+   "description": "A group of liquid-based food dishes, modeled as one item because their number is unspecified.",
+   "at": "you",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "takeaway_food",
+    "property": "temperature",
+    "op": ">=",
+    "value": 55
+   }
+  ]
+ }
+}

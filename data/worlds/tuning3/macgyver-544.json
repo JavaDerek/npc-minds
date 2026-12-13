@@ -1,0 +1,234 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-544",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "544",
+  "problemText": "The hotel bathroom door handle is broken and you can't exit. Tools available: a smartphone with low battery, a hair comb, a teaspoon, a toothbrush, a wire hanger, a hotel shoe horn, a bottle of lotion. The door handle doesn't have any openings. How do you get out using only these tools?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:15:17.051Z"
+ },
+ "scene": {
+  "id": "hotel_bathroom",
+  "name": "the hotel bathroom",
+  "description": "An enclosed bathroom in a hotel room."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A hotel guest inside a bathroom with access to a small collection of personal objects."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "bathroom_door",
+   "name": "the bathroom door",
+   "description": "A door separating the hotel bathroom from the area outside.",
+   "at": "hotel_bathroom",
+   "properties": {
+    "exit_access": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "door_handle",
+   "name": "the door handle",
+   "description": "A solid bathroom-door handle without openings.",
+   "at": "hotel_bathroom",
+   "properties": {
+    "functionality": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "hollow": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "smartphone",
+   "name": "the smartphone",
+   "description": "A handheld smartphone powered by a rechargeable battery.",
+   "at": "you",
+   "properties": {
+    "battery_charge": {
+     "value": 15,
+     "min": 0,
+     "max": 100,
+     "unit": "percent",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 5
+       },
+       {
+        "key": "moderate",
+        "cap": 15
+       },
+       {
+        "key": "major",
+        "cap": 30,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hair_comb",
+   "name": "the hair comb",
+   "description": "A small comb with a row of teeth for grooming hair.",
+   "at": "hotel_bathroom",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "teaspoon",
+   "name": "the teaspoon",
+   "description": "A small spoon with a shallow bowl and narrow handle.",
+   "at": "hotel_bathroom",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "toothbrush",
+   "name": "the toothbrush",
+   "description": "A handheld toothbrush with bristles at one end.",
+   "at": "hotel_bathroom",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "wire_hanger",
+   "name": "the wire hanger",
+   "description": "A clothes hanger formed from a length of bendable wire.",
+   "at": "hotel_bathroom",
+   "properties": {
+    "length": {
+     "value": 42,
+     "min": 0,
+     "max": 95,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "shoe_horn",
+   "name": "the hotel shoe horn",
+   "description": "A slender, curved implement used when putting on shoes.",
+   "at": "hotel_bathroom",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "lotion_bottle",
+   "name": "the lotion bottle",
+   "description": "A portable container for dispensing lotion.",
+   "at": "hotel_bathroom",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "lotion",
+   "name": "the lotion",
+   "description": "A quantity of smooth, spreadable lotion inside its container.",
+   "at": "hotel_bathroom",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "bathroom_door",
+    "property": "exit_access",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

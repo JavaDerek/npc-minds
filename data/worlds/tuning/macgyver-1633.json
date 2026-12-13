@@ -1,0 +1,296 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1633",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1633",
+  "problemText": "A kitchen wall hinge has come loose and you do not have a screwdriver. You do have a plastic fork, a small and worn penny, a pair of rusty pliers, a thick paper clip, a blunt butter knife, and a heavy iron frying pan. However, the hinge screw is a deep-set Philips-head, which cannot be operated with a straight edge like a butter knife, and has a tiny slotted end that is smaller than the diameter of the penny. How can you fix the hinge?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (re-author, pasted by Derek)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T16:13:37.140Z"
+ },
+ "scene": {
+  "id": "kitchen",
+  "name": "the kitchen",
+  "description": "This is a kitchen."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are attempting a repair."
+ },
+ "places": [
+  {
+   "id": "deep_recess",
+   "name": "the deep recess",
+   "description": "The recess is deep, narrow, and beyond fingertip reach.",
+   "properties": {
+    "distance": {
+     "value": 1.5,
+     "min": 0,
+     "max": 1.5,
+     "unit": "cm"
+    },
+    "opening_width": {
+     "value": 0.6,
+     "min": 0,
+     "max": 0.6,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "wall",
+   "name": "the wall",
+   "description": "The wall is a vertical surface.",
+   "at": "kitchen",
+   "properties": {}
+  },
+  {
+   "id": "hinge",
+   "name": "the hinge",
+   "description": "The hinge has come loose but is not detached.",
+   "at": "kitchen",
+   "properties": {
+    "length": {
+     "value": 7,
+     "min": 0,
+     "max": 7,
+     "unit": "cm"
+    },
+    "looseness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "screw",
+   "name": "the screw",
+   "description": "The screw is deep-set, has a Phillips head with a tiny slotted end, and cannot be operated with a straight edge.",
+   "at": "deep_recess",
+   "properties": {
+    "length": {
+     "value": 2.5,
+     "min": 0,
+     "max": 2.5,
+     "unit": "cm"
+    },
+    "drive_width": {
+     "value": 0.3,
+     "min": 0,
+     "max": 0.3,
+     "unit": "cm"
+    },
+    "straight_edge_compatible": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_fork",
+   "name": "the plastic fork",
+   "description": "The fork is made of plastic.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "penny",
+   "name": "the penny",
+   "description": "The penny is small and worn.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 1.9,
+     "min": 0,
+     "max": 1.9,
+     "unit": "cm"
+    },
+    "diameter": {
+     "value": 1.9,
+     "min": 0,
+     "max": 1.9,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rusty_pliers",
+   "name": "the pair of rusty pliers",
+   "description": "The rusty pair of pliers is modeled as one tool.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paper_clip",
+   "name": "the thick paper clip",
+   "description": "The paper clip is thick.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 3.5,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "butter_knife",
+   "name": "the blunt butter knife",
+   "description": "The butter knife is blunt and has a straight edge.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "frying_pan",
+   "name": "the heavy iron frying pan",
+   "description": "The frying pan is heavy and made of iron.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "mass": {
+     "value": 2.5,
+     "min": 0,
+     "max": 2.5,
+     "unit": "kg"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "hinge",
+    "property": "looseness",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

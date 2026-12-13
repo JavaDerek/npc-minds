@@ -1,0 +1,269 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1756",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1756",
+  "problemText": "Your old, rusty garage shelf, heavily loaded with greased, heavy engine parts, is dangerously close to crashing. Unfortunately, you don't have sturdy clamps to secure it. However, you do have access to a lightweight, inflatable volleyball, a spare tire that cannot withstand the weight of the shelf, a wooden garden hoe with a porous and splintered handle, an old threadbare rug, a thin rope insufficient to support the shelf's weight, and a sizeable but warped piece of plywood. Can you prevent the looming disaster using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2e01e7fe081918cfe622aa6b24aaa, the 'continue' reply)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:52:43.326Z"
+ },
+ "scene": {
+  "id": "garage",
+  "name": "the garage",
+  "description": "The garage is the current setting."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are trying to prevent an imminent collapse."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "garage_shelf",
+   "name": "the old rusty garage shelf",
+   "description": "The old rusty shelf is heavily loaded and dangerously close to collapse.",
+   "at": "garage",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "mass": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "kg"
+    },
+    "rust": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "collapse_risk": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "engine_parts",
+   "name": "the greased heavy engine parts",
+   "description": "The greased heavy engine parts are modeled as one aggregate load with an unspecified count.",
+   "at": "garage",
+   "properties": {
+    "mass": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "kg"
+    },
+    "greasiness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "volleyball",
+   "name": "the lightweight inflatable volleyball",
+   "description": "The volleyball is lightweight and inflatable.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 21,
+     "min": 0,
+     "max": 21,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "mass": {
+     "value": 0.27,
+     "min": 0,
+     "max": 0.27,
+     "unit": "kg"
+    }
+   }
+  },
+  {
+   "id": "spare_tire",
+   "name": "the inadequate spare tire",
+   "description": "The spare tire cannot withstand a very heavy supporting load.",
+   "at": "garage",
+   "properties": {
+    "length": {
+     "value": 65,
+     "min": 0,
+     "max": 65,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "load_limit": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "kg"
+    }
+   }
+  },
+  {
+   "id": "garden_hoe",
+   "name": "the wooden garden hoe",
+   "description": "The wooden garden hoe has a porous, splintered handle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "roughness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "rug",
+   "name": "the old threadbare rug",
+   "description": "The rug is old and threadbare.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "integrity": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "thin_rope",
+   "name": "the insufficiently strong thin rope",
+   "description": "The thin rope cannot support a very heavy load.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 300,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "breaking_load": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "N"
+    }
+   }
+  },
+  {
+   "id": "plywood",
+   "name": "the sizeable warped plywood piece",
+   "description": "The plywood piece is sizeable but warped.",
+   "at": "garage",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "width": {
+     "value": 80,
+     "min": 0,
+     "max": 80,
+     "unit": "cm"
+    },
+    "warp": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "garage_shelf",
+    "property": "collapse_risk",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

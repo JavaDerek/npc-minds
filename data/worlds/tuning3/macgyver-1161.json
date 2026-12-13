@@ -1,0 +1,216 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1161",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1161",
+  "problemText": "You want to squeeze juice from an orange but you're not equipped with a juicer. You have a glass cup, a metal mesh strainer, an unused pair of chopsticks, a meat tenderizer, a ceramic bowl, a four-pronged fork that is too large to effectively penetrate the orange's pulp, a potato peeler, and a spoon. How can you juice the orange?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:57:09.920Z"
+ },
+ "scene": {
+  "id": "juice_preparation_area",
+  "name": "the juice preparation area",
+  "description": "An area where you can handle an orange and kitchen utensils."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person who can handle and manipulate nearby objects."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "orange",
+   "name": "the orange",
+   "description": "An orange containing pulp and juice.",
+   "at": "you",
+   "properties": {
+    "juice_extraction": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "glass_cup",
+   "name": "the glass cup",
+   "description": "A cup made of glass.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "metal_mesh_strainer",
+   "name": "the metal mesh strainer",
+   "description": "A strainer made with metal mesh.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "chopsticks",
+   "name": "the pair of chopsticks",
+   "description": "A pair of chopsticks modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "usage": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "meat_tenderizer",
+   "name": "the meat tenderizer",
+   "description": "A handheld meat tenderizer.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "ceramic_bowl",
+   "name": "the ceramic bowl",
+   "description": "A bowl made of ceramic.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "fork",
+   "name": "the four-pronged fork",
+   "description": "A four-pronged fork with tines too large for effective pulp penetration.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "potato_peeler",
+   "name": "the potato peeler",
+   "description": "A handheld potato peeler with a cutting blade.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "spoon",
+   "name": "the spoon",
+   "description": "A handheld spoon.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "orange",
+    "property": "juice_extraction",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

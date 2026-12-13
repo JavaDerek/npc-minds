@@ -1,0 +1,334 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1665",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1665",
+  "problemText": "You want to protect your polished hardwood floors while moving your antique, ornate furniture, but you don't have any felt pads. You have a roll of duct tape with limited stickiness, double-sided tape, a blunt pair of scissors, a pile of thin newspapers, old t-shirts, and slippery rubber gloves. The furniture is overly heavy which causes the cut pieces of t-shirt to scrunch and slide off when pulling the furniture. How could you protect your floors?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:36:30.915Z"
+ },
+ "scene": {
+  "id": "furniture_moving_area",
+  "name": "the furniture moving area",
+  "description": "An interior space containing hardwood flooring and furnishings."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person moving household furnishings."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "hardwood_floors",
+   "name": "the hardwood floors",
+   "description": "Hardwood flooring represented as one continuous surface.",
+   "at": "furniture_moving_area",
+   "properties": {
+    "polish": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "protection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "furniture",
+   "name": "the antique furniture",
+   "description": "Antique household furniture with ornate details and substantial weight, represented collectively because the number of pieces is unspecified.",
+   "at": "furniture_moving_area",
+   "properties": {}
+  },
+  {
+   "id": "duct_tape",
+   "name": "the roll of duct tape",
+   "description": "A roll of cloth-backed adhesive tape.",
+   "at": "furniture_moving_area",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "stickiness": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "double_sided_tape",
+   "name": "the double-sided tape",
+   "description": "A supply of adhesive tape with adhesive on both faces.",
+   "at": "furniture_moving_area",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "stickiness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "scissors",
+   "name": "the scissors",
+   "description": "A pair of handheld scissors with two cutting blades.",
+   "at": "furniture_moving_area",
+   "properties": {
+    "length": {
+     "value": 19,
+     "min": 0,
+     "max": 19,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sharpness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "newspapers",
+   "name": "the pile of newspapers",
+   "description": "A pile of thin newspaper sheets represented as one item.",
+   "at": "furniture_moving_area",
+   "properties": {
+    "length": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "old_t_shirts",
+   "name": "the old t-shirts",
+   "description": "A collection of old fabric t-shirts represented as one item.",
+   "at": "furniture_moving_area",
+   "properties": {
+    "length": {
+     "value": 65,
+     "min": 0,
+     "max": 65,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "scrunching_and_slippage": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "rubber_gloves",
+   "name": "the rubber gloves",
+   "description": "A pair of rubber hand coverings represented as one item.",
+   "at": "furniture_moving_area",
+   "properties": {
+    "length": {
+     "value": 27,
+     "min": 0,
+     "max": 27,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "slipperiness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "hardwood_floors",
+    "property": "protection",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

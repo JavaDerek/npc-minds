@@ -1,0 +1,166 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1226",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1226",
+  "problemText": "You have a set of garden tools that have become rusty. You have garden gloves, a scrub brush, some clear nail polish, a can of WD-40, pruning shears, a rake, and steel wool. The rust covers a large area of the tools, and the WD-40 can is nearly empty. How would you adjust your rust removal method to prevent further rusting?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.182Z"
+ },
+ "scene": {
+  "id": "tool_care_area",
+  "name": "the maintenance area",
+  "description": "This is the setting for removing widespread corrosion and preventing its return.",
+  "properties": {
+   "durable_rust_control": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 2
+      },
+      {
+       "key": "moderate",
+       "cap": 4
+      },
+      {
+       "key": "major",
+       "cap": 8,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to remove extensive rust and prevent further rusting."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "garden_gloves",
+   "name": "the garden gloves",
+   "description": "This is the available pair of garden gloves, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "scrub_brush",
+   "name": "the scrub brush",
+   "description": "This is the available scrub brush.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "clear_nail_polish",
+   "name": "the clear nail polish",
+   "description": "This is the available clear nail polish.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "wd_forty_can",
+   "name": "the nearly empty can of WD-40",
+   "description": "This can of WD-40 is nearly empty.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pruning_shears",
+   "name": "the rusty pruning shears",
+   "description": "This pruning-shear tool has rust covering a large area.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rake",
+   "name": "the rusty rake",
+   "description": "This rake has rust covering a large area.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "steel_wool",
+   "name": "the steel wool",
+   "description": "This is the available steel wool, modeled as one bundle.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "tool_care_area",
+    "property": "durable_rust_control",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

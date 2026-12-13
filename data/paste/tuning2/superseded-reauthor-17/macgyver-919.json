@@ -1,0 +1,281 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-919",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "919",
+  "problemText": "The rain is causing your car trunk to leak and you need to transport some delicate paperwork. To transport delicate paperwork without getting wet in your leaky car trunk, you have a large plastic crate, a plastic bag, a beach towel, a frisbee, a sponge, a rain jacket, a beach ball, and a roll of duct tape. The plastic crate has a hole at the bottom. How can you transport the paperwork without it getting wet using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:55:47.583Z"
+ },
+ "scene": {
+  "id": "car_area",
+  "name": "the car area",
+  "description": "You are beside a car during rainy weather, preparing to transport paperwork."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to transport delicate paperwork during rainy weather."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "car_trunk",
+   "name": "the car trunk",
+   "description": "The enclosed luggage compartment of a car.",
+   "at": "car_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "leak": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "paperwork",
+   "name": "the delicate paperwork",
+   "description": "A collection of delicate paper documents, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "wetness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "dry_transport_protection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "plastic_crate",
+   "name": "the large plastic crate",
+   "description": "A large, rigid plastic storage container.",
+   "at": "car_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "crate_hole",
+   "name": "the hole in the crate",
+   "description": "An opening through the bottom of a plastic container.",
+   "at": "car_area",
+   "properties": {
+    "opening": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "plastic_bag",
+   "name": "the plastic bag",
+   "description": "A flexible plastic bag.",
+   "at": "car_area",
+   "properties": {
+    "length": {
+     "value": 55,
+     "min": 0,
+     "max": 55,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "beach_towel",
+   "name": "the beach towel",
+   "description": "A large, absorbent fabric towel.",
+   "at": "car_area",
+   "properties": {
+    "length": {
+     "value": 140,
+     "min": 0,
+     "max": 140,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "frisbee",
+   "name": "the frisbee",
+   "description": "A circular flying disc.",
+   "at": "car_area",
+   "properties": {}
+  },
+  {
+   "id": "sponge",
+   "name": "the sponge",
+   "description": "A porous, absorbent sponge.",
+   "at": "car_area",
+   "properties": {}
+  },
+  {
+   "id": "rain_jacket",
+   "name": "the rain jacket",
+   "description": "A flexible outer garment made to resist rain.",
+   "at": "car_area",
+   "properties": {
+    "length": {
+     "value": 80,
+     "min": 0,
+     "max": 80,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "beach_ball",
+   "name": "the beach ball",
+   "description": "A lightweight inflatable recreational ball.",
+   "at": "car_area",
+   "properties": {}
+  },
+  {
+   "id": "duct_tape",
+   "name": "the roll of duct tape",
+   "description": "A roll of strong, flexible adhesive tape.",
+   "at": "car_area",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "paperwork",
+    "property": "dry_transport_protection",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1180",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1180",
+  "problemText": "Your sink faucet continues to drip water and you can't find the wrench. You have a paperclip, a zip tie, a bicycle inner tube, a pair of pliers, rubber bands, and a toothpick. However, the zip tie is too small to fit around the faucet. How will you stop the drip?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.130Z"
+ },
+ "scene": {
+  "id": "sink_setting",
+  "name": "the sink setting",
+  "description": "The surrounding location is unspecified."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are attempting a repair."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "sink",
+   "name": "the sink",
+   "description": "A sink is present.",
+   "at": "sink_setting",
+   "properties": {
+    "length": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "faucet",
+   "name": "the dripping faucet",
+   "description": "The faucet continues to drip water.",
+   "at": "sink_setting",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "circumference": {
+     "value": 9.4,
+     "min": 0,
+     "max": 9.4,
+     "unit": "cm"
+    },
+    "leak": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "mL/min",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 0.5
+       },
+       {
+        "key": "moderate",
+        "cap": 2
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "paper_clip",
+   "name": "the paperclip",
+   "description": "A paperclip is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 3,
+     "min": 0,
+     "max": 9,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "zip_tie",
+   "name": "the small zip tie",
+   "description": "The zip tie is too small to encircle a broad fitting.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 6,
+     "min": 0,
+     "max": 6,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "inner_tube",
+   "name": "the bicycle inner tube",
+   "description": "A bicycle inner tube is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 65,
+     "min": 0,
+     "max": 65,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pliers",
+   "name": "the pliers",
+   "description": "The pliers are modeled as one paired tool.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "rubber_bands",
+   "name": "the rubber bands",
+   "description": "The rubber bands are modeled as one aggregate group with an unspecified count.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "toothpick",
+   "name": "the toothpick",
+   "description": "A toothpick is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 6.5,
+     "min": 0,
+     "max": 6.5,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "faucet",
+    "property": "leak",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

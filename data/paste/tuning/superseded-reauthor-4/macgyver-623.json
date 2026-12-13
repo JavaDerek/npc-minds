@@ -1,0 +1,230 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-623",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "623",
+  "problemText": "You need to roll out a dough, but can't find your rolling pin. Available tools include: a dirty wine bottle that you can't clean, a large flashlight, a glass jar full of pickles also can't be cleaned, a long metal pipe with an irregular surface, a bicycle tire pump, and an old newspaper roll. How do you roll the dough with these limitations?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:15.875Z"
+ },
+ "scene": {
+  "id": "dough_setting",
+  "name": "the dough preparation setting",
+  "description": "The surrounding location is unspecified."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are preparing food with limited equipment."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "dough",
+   "name": "the dough",
+   "description": "The dough needs to be rolled out.",
+   "at": "dough_setting",
+   "properties": {
+    "thickness": {
+     "value": 4,
+     "min": 0,
+     "max": 4,
+     "unit": "cm",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 0.5
+       },
+       {
+        "key": "moderate",
+        "cap": 2
+       },
+       {
+        "key": "major",
+        "cap": 4,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "contamination": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wine_bottle",
+   "name": "the dirty wine bottle",
+   "description": "The wine bottle is dirty and cannot be cleaned.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "dirt": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "cleanable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the large flashlight",
+   "description": "The flashlight is large.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "pickle_jar",
+   "name": "the full pickle jar",
+   "description": "The glass pickle jar is full and cannot be cleaned.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "cleanable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "metal_pipe",
+   "name": "the long metal pipe",
+   "description": "The long metal pipe has an irregular surface.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "roughness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "bicycle_pump",
+   "name": "the bicycle tire pump",
+   "description": "A bicycle tire pump is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 70,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "newspaper_roll",
+   "name": "the old newspaper roll",
+   "description": "The old newspaper is modeled as one rolled aggregate item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "dough",
+    "property": "thickness",
+    "op": "<=",
+    "value": 0.5
+   },
+   {
+    "entity": "dough",
+    "property": "contamination",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

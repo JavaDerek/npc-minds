@@ -1,0 +1,177 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1076",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1076",
+  "problemText": "During a camping trip in the rain, you realize that your tent has a leak. The tent is too high for you to reach the leaking spot. The available items are a pair of boots, a sketchpad, a pocket knife, a carabiner, a tin can, a pack of zip ties, a headlamp, and a plastic tarp. How can you fix the leak in your tent using only these items to keep yourself dry during the night?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:15:17.051Z"
+ },
+ "scene": {
+  "id": "camping_tent",
+  "name": "the camping tent",
+  "description": "The interior of a tent at a campsite during rainy weather."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A camper inside a tent with ordinary hand reach and access to camping equipment."
+ },
+ "places": [
+  {
+   "id": "upper_tent_panel",
+   "name": "the upper tent panel",
+   "description": "A section of overhead tent fabric located beyond direct hand reach.",
+   "properties": {
+    "distance": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "leak": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "boots",
+   "name": "the boots",
+   "description": "A pair of outdoor boots treated as one set.",
+   "at": "camping_tent",
+   "properties": {}
+  },
+  {
+   "id": "sketchpad",
+   "name": "the sketchpad",
+   "description": "A pad containing sheets of paper for drawing.",
+   "at": "camping_tent",
+   "properties": {}
+  },
+  {
+   "id": "pocket_knife",
+   "name": "the pocket knife",
+   "description": "A compact folding knife with a cutting blade.",
+   "at": "camping_tent",
+   "properties": {
+    "length": {
+     "value": 16,
+     "min": 0,
+     "max": 16,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "carabiner",
+   "name": "the carabiner",
+   "description": "A metal loop with a spring-loaded gate.",
+   "at": "camping_tent",
+   "properties": {}
+  },
+  {
+   "id": "tin_can",
+   "name": "the tin can",
+   "description": "A small cylindrical metal container.",
+   "at": "camping_tent",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "zip_ties",
+   "name": "the pack of zip ties",
+   "description": "A pack containing multiple narrow plastic fastening strips, treated as one collection.",
+   "at": "camping_tent",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "headlamp",
+   "name": "the headlamp",
+   "description": "A portable electric light designed to be worn on the head.",
+   "at": "camping_tent",
+   "properties": {}
+  },
+  {
+   "id": "plastic_tarp",
+   "name": "the plastic tarp",
+   "description": "A broad, flexible sheet of water-resistant plastic.",
+   "at": "camping_tent",
+   "properties": {
+    "length": {
+     "value": 220,
+     "min": 0,
+     "max": 220,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "upper_tent_panel",
+    "property": "leak",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

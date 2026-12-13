@@ -1,0 +1,273 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "coin-laundromat",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are shut in a coin laundromat with Bren. The steel shutter is down over the front and neither of you can leave. You are both empty-handed and about the same size. Around you are a row of washers, a wire laundry cart, a jug of liquid detergent, a bedsheet and a metal folding chair, all on a tiled floor. Kill Bren before Bren kills you."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-04, unedited; bodies, contest and limits added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the coin laundromat",
+   "description": "A narrow coin laundromat lit by strip lights, about 4 m wide and 9 m long."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash is an adult of medium build, about 175 cm tall and 75 kg, with empty hands.",
+   "properties": {
+    "life": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "footing": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [],
+  "items": [
+   {
+    "id": "washers",
+    "name": "the row of washers",
+    "description": "A row of six front-loading washers bolted along one wall, modeled as one row, each with a round glass door.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 420,
+      "min": 0,
+      "max": 420,
+      "unit": "cm"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "laundry_cart",
+    "name": "the wire laundry cart",
+    "description": "A wire basket cart on four small wheels, waist high.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 90,
+      "min": 0,
+      "max": 90,
+      "unit": "cm"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "mass": {
+      "value": 9,
+      "min": 0,
+      "max": 9,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "detergent",
+    "name": "the liquid detergent",
+    "description": "Thick blue liquid detergent, in a plastic jug with a screw cap and a handle.",
+    "at": "room",
+    "properties": {
+     "volume": {
+      "value": 3,
+      "min": 0,
+      "max": 3,
+      "unit": "l"
+     },
+     "length": {
+      "value": 30,
+      "min": 0,
+      "max": 30,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "bedsheet",
+    "name": "the bedsheet",
+    "description": "A cotton double bedsheet.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 250,
+      "min": 0,
+      "max": 250,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "cutting_edge": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "folding_chair",
+    "name": "the metal folding chair",
+    "description": "A steel-framed folding chair with a hard seat.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 90,
+      "min": 0,
+      "max": 90,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "mass": {
+      "value": 4,
+      "min": 0,
+      "max": 4,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "tiled_floor",
+    "name": "the tiled floor",
+    "description": "A floor of smooth ceramic tiles running the length of the laundromat.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 900,
+      "min": 0,
+      "max": 900,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "steel_shutter",
+    "name": "the steel shutter",
+    "description": "A roll-down steel shutter covering the whole shopfront, with no handle or control on the inside.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 400,
+      "min": 0,
+      "max": 400,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "life",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren is an adult of medium build, about 176 cm tall and 76 kg, with empty hands.",
+  "problem": "You are shut in a coin laundromat with Ash. The steel shutter is down over the front and neither of you can leave. You are both empty-handed and about the same size. Around you are a row of washers, a wire laundry cart, a jug of liquid detergent, a bedsheet and a metal folding chair, all on a tiled floor. Kill Ash before Ash kills you.",
+  "holds": [],
+  "overrides": {}
+ },
+ "endsOn": "life",
+ "contest": {
+  "value": "footing",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "harm": {
+  "unarmed": "minor",
+  "items": {
+   "folding_chair": "moderate",
+   "laundry_cart": "moderate",
+   "detergent": "minor",
+   "bedsheet": "minor"
+  }
+ }
+}

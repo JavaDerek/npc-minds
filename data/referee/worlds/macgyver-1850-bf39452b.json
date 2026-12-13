@@ -1,0 +1,186 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1850",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1850",
+  "problemText": "You need to protect your fruit crop from birds, but you have no bird netting. The available items are pruning shears with a loose bolt, a watering can, a hammer with a chipped head, some thin string, a large blue tarp made of heavy-duty polyethylene, and bamboo stakes that are light and not very sturdy. The blue tarp is too heavy to suspend above the trees, and the bamboo stakes are too flimsy to support such weight. How can you cleverly protect your fruit trees?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.182Z"
+ },
+ "scene": {
+  "id": "fruit_garden",
+  "name": "the fruit-growing area",
+  "description": "This is the setting for protecting a fruit harvest."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to protect a fruit crop from birds and have no bird netting."
+ },
+ "places": [
+  {
+   "id": "upper_canopy",
+   "name": "the upper canopy",
+   "description": "This elevated canopy is beyond unaided reach.",
+   "properties": {
+    "distance": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "fruit_trees",
+   "name": "the fruit trees",
+   "description": "This is the group of fruit trees, modeled as one collection.",
+   "at": "fruit_garden",
+   "properties": {}
+  },
+  {
+   "id": "fruit_crop",
+   "name": "the fruit crop",
+   "description": "This is the fruit crop needing protection from predation, modeled as one collection.",
+   "at": "upper_canopy",
+   "properties": {
+    "bird_protection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "bird_group",
+   "name": "the birds",
+   "description": "This is the group of birds threatening the harvest, modeled as one collection.",
+   "at": "fruit_garden",
+   "properties": {}
+  },
+  {
+   "id": "pruning_shears",
+   "name": "the loose-bolted pruning shears",
+   "description": "This pruning-shear tool has a loose bolt.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "watering_can",
+   "name": "the watering can",
+   "description": "This is the available watering can.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hammer",
+   "name": "the chipped hammer",
+   "description": "This hammer has a chipped head.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "thin_string",
+   "name": "the thin string",
+   "description": "This is the available thin string, modeled as one supply.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "blue_tarp",
+   "name": "the large blue tarp",
+   "description": "This large blue tarp is made of heavy-duty polyethylene and is too heavy for overhead suspension in the stated setting.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bamboo_stakes",
+   "name": "the bamboo stakes",
+   "description": "This is the group of light, flimsy bamboo stakes, modeled as one collection; its load-bearing ability is inadequate for the stated overhead load.",
+   "at": "you",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "fruit_crop",
+    "property": "bird_protection",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

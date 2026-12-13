@@ -1,0 +1,339 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-658",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "658",
+  "problemText": "8. Your new rug keeps slipping on your wooden floor. You have no anti-slip liner. Your tools include: a roll of double-sided tape, some newspaper, a few rubber bands, bottle corks, a yoga mat, a pair of old socks, a packet of paper clips, and a bag of rice. The floor is of a material that double-sided tape doesn't adhere to well. How will you prevent the rug from slipping?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:20:17.195Z"
+ },
+ "scene": {
+  "id": "rug_room",
+  "name": "the room",
+  "description": "An indoor room furnished with a rug."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are arranging a rug in a room."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "rug",
+   "name": "the rug",
+   "description": "A new flexible floor rug.",
+   "at": "rug_room",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "slip_resistance": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wooden_floor",
+   "name": "the wooden floor",
+   "description": "An indoor wooden floor surface.",
+   "at": "rug_room",
+   "properties": {
+    "tape_adhesion": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "double_sided_tape",
+   "name": "the double-sided tape",
+   "description": "A roll of adhesive tape with adhesive on both sides.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 800,
+     "min": 0,
+     "max": 800,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "newspaper",
+   "name": "the newspaper",
+   "description": "A newspaper made of flexible paper sheets.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 55,
+     "min": 0,
+     "max": 55,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_band_one",
+   "name": "the first rubber band",
+   "description": "An elastic rubber band.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_band_two",
+   "name": "the second rubber band",
+   "description": "A second elastic rubber band.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_band_three",
+   "name": "the third rubber band",
+   "description": "A third elastic rubber band.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cork_one",
+   "name": "the first bottle cork",
+   "description": "A bottle cork.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 4,
+     "min": 0,
+     "max": 4,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "cork_two",
+   "name": "the second bottle cork",
+   "description": "A second bottle cork.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 4,
+     "min": 0,
+     "max": 4,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "yoga_mat",
+   "name": "the yoga mat",
+   "description": "A flexible exercise mat used for yoga.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sock_one",
+   "name": "the first sock",
+   "description": "An old fabric sock.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 27,
+     "min": 0,
+     "max": 27,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sock_two",
+   "name": "the second sock",
+   "description": "A second old fabric sock.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 27,
+     "min": 0,
+     "max": 27,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paper_clip_packet",
+   "name": "the packet of paper clips",
+   "description": "A packet containing multiple paper clips, represented as one packet.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "rice_bag",
+   "name": "the bag of rice",
+   "description": "A bag containing rice.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "rug",
+    "property": "slip_resistance",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

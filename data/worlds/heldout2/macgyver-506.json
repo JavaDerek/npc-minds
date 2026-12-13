@@ -1,0 +1,202 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-506",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "506",
+  "problemText": " Your apartment smells musty after being shut throughout winter. Available: an old pair of pantyhose, a crockpot, a bottle of essential oil, a box of dryer sheets, baking soda, and a bunch of fresh lemons. The crockpot is too small to create a noticeable change in the room. How do you use these items to freshen up your space?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:00:49.235Z"
+ },
+ "scene": {
+  "id": "apartment",
+  "name": "the apartment",
+  "description": "An apartment used as living space that was shut throughout winter.",
+  "properties": {
+   "mustiness": {
+    "value": 9,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 3
+      },
+      {
+       "key": "moderate",
+       "cap": 6
+      },
+      {
+       "key": "major",
+       "cap": 9,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are an apartment occupant able to handle nearby household objects."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "pantyhose",
+   "name": "the pantyhose",
+   "description": "An old pair of nylon pantyhose.",
+   "at": "apartment",
+   "properties": {
+    "length": {
+     "value": 95,
+     "min": 0,
+     "max": 95,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "crockpot",
+   "name": "the crockpot",
+   "description": "A small crockpot with insufficient capacity to create a noticeable room-scale effect.",
+   "at": "apartment",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "essential_oil_bottle",
+   "name": "the essential oil bottle",
+   "description": "A bottle used to contain essential oil.",
+   "at": "apartment",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "essential_oil",
+   "name": "the essential oil",
+   "description": "A quantity of aromatic essential oil contained in a bottle.",
+   "at": "apartment",
+   "properties": {}
+  },
+  {
+   "id": "dryer_sheet_box",
+   "name": "the dryer sheet box",
+   "description": "A cardboard box for storing dryer sheets.",
+   "at": "apartment",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "dryer_sheets",
+   "name": "the dryer sheets",
+   "description": "A collection of scented fabric dryer sheets stored in a box.",
+   "at": "apartment",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "baking_soda",
+   "name": "the baking soda",
+   "description": "A quantity of powdered baking soda.",
+   "at": "apartment",
+   "properties": {}
+  },
+  {
+   "id": "lemons",
+   "name": "the lemons",
+   "description": "A bunch of lemons.",
+   "at": "apartment",
+   "properties": {
+    "freshness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "apartment",
+    "property": "mustiness",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-914",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "914",
+  "problemText": "The raining water makes it way into your apartment through the two ends - ground and the bottom of your door. The tools available are a packet of cotton balls, a plastic bag, a magazine, a rubber floor mat, a lunchbox, a pair of rubber gloves, a roll of aluminum foil, and a roll of tapes. The mat may slip due to the slippery ground. How can you stop the rainwater leaking using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:14:41.114Z"
+ },
+ "scene": {
+  "id": "apartment_entrance",
+  "name": "the apartment entrance",
+  "description": "An apartment entrance exposed to rainy weather."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person inside an apartment dealing with rainwater entering the living space."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "ground",
+   "name": "the ground",
+   "description": "A ground surface at the apartment entrance.",
+   "at": "apartment_entrance",
+   "properties": {
+    "slipperiness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "water_intrusion": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "door",
+   "name": "the door",
+   "description": "An apartment entrance door with a lower edge.",
+   "at": "apartment_entrance",
+   "properties": {
+    "bottom_leak": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "rainwater",
+   "name": "the rainwater",
+   "description": "Rainwater flowing into the entrance area.",
+   "at": "apartment_entrance",
+   "properties": {}
+  },
+  {
+   "id": "cotton_balls",
+   "name": "the cotton balls",
+   "description": "A packet containing small absorbent cotton balls, modeled as one collection.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_bag",
+   "name": "the plastic bag",
+   "description": "A flexible plastic carrying bag.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "magazine",
+   "name": "the magazine",
+   "description": "A paper magazine with flexible printed pages.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_floor_mat",
+   "name": "the rubber floor mat",
+   "description": "A flexible rectangular mat made from rubber.",
+   "at": "apartment_entrance",
+   "properties": {
+    "length": {
+     "value": 75,
+     "min": 0,
+     "max": 75,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "position_stability": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "lunchbox",
+   "name": "the lunchbox",
+   "description": "A portable container normally used to carry food.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_gloves",
+   "name": "the rubber gloves",
+   "description": "A pair of flexible waterproof rubber gloves.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "aluminum_foil",
+   "name": "the aluminum foil",
+   "description": "A roll of thin, flexible aluminum foil.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "tape",
+   "name": "the tape",
+   "description": "A roll of flexible adhesive tape.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "ground",
+    "property": "water_intrusion",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

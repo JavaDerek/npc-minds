@@ -1,0 +1,279 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1622",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1622",
+  "problemText": "Though you need to measure the width of a sidewalk, you have no ruler or measuring tape. However, you do have your shoe which has a curved front, an iPhone encased in a bulky, rubber protective case that obscures the edges, a pen that's unusually shorter than a typical one due to extensive use, a credit card with a chipped corner, a wrinkly bandana, and a cylindrical bottle of water. How do you measure it accurately considering the shape and condition of your tools at hand?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:03:25.606Z"
+ },
+ "scene": {
+  "id": "streetside",
+  "name": "the streetside",
+  "description": "An outdoor pedestrian area."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person needing to measure the width of a sidewalk."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "sidewalk",
+   "name": "the sidewalk",
+   "description": "A paved pedestrian walking surface with two lateral boundaries.",
+   "at": "streetside",
+   "properties": {
+    "width": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "measurement_accuracy": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 8
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "shoe",
+   "name": "the shoe",
+   "description": "An item of footwear with a rounded front.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "toe_curvature": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "iphone",
+   "name": "the iPhone",
+   "description": "A handheld smartphone.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "phone_case",
+   "name": "the protective phone case",
+   "description": "A bulky protective enclosure made of rubber.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "edge_obstruction": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "short_pen",
+   "name": "the pen",
+   "description": "A handheld writing instrument.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "credit_card",
+   "name": "the credit card",
+   "description": "A standard-sized rigid payment card.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8.56,
+     "min": 0,
+     "max": 8.56,
+     "unit": "cm"
+    },
+    "corner_integrity": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "bandana",
+   "name": "the bandana",
+   "description": "A square piece of flexible fabric.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 55,
+     "min": 0,
+     "max": 55,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "wrinkling": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "water_bottle",
+   "name": "the water bottle",
+   "description": "A cylindrical container for drinking water.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "water",
+   "name": "the water",
+   "description": "Liquid drinking water held in a container.",
+   "at": "you",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "sidewalk",
+    "property": "measurement_accuracy",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

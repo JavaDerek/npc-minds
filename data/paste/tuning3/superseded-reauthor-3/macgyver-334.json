@@ -1,0 +1,359 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-334",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "334",
+  "problemText": " A shard of glass is lodged in your extra firm type mattress, causing no deformation visible when pressed with a credit card. You have a credit card, a bicycle helmet, a toothpaste tube, a small notebook, a toy car, an eyeglass repair kit, a clothes hanger, a sewing needle, a pair of socks, a bottle of lotion, and a band-aid. How can you safely locate and remove the glass shard?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:36:30.915Z"
+ },
+ "scene": {
+  "id": "mattress_area",
+  "name": "the mattress area",
+  "description": "An indoor area containing a sleeping surface and personal belongings."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person examining a sleeping surface."
+ },
+ "places": [
+  {
+   "id": "mattress_interior",
+   "name": "the mattress interior",
+   "description": "An interior location beneath a dense sleeping surface that cannot be reached directly by hand.",
+   "properties": {
+    "distance": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "mattress",
+   "name": "the mattress",
+   "description": "A mattress manufactured with extra-firm support.",
+   "at": "mattress_area",
+   "properties": {
+    "visible_deformation": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "glass_shard",
+   "name": "the glass shard",
+   "description": "A sharp fragment of broken glass.",
+   "at": "mattress_interior",
+   "properties": {
+    "length": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "embeddedness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "safe_removal": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "credit_card",
+   "name": "the credit card",
+   "description": "A flat rectangular plastic payment card.",
+   "at": "mattress_area",
+   "properties": {
+    "length": {
+     "value": 8.6,
+     "min": 0,
+     "max": 8.6,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bicycle_helmet",
+   "name": "the bicycle helmet",
+   "description": "Protective headgear designed for bicycle riding.",
+   "at": "mattress_area",
+   "properties": {
+    "length": {
+     "value": 26,
+     "min": 0,
+     "max": 26,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "toothpaste_tube",
+   "name": "the toothpaste tube",
+   "description": "A squeezable tube intended to contain toothpaste.",
+   "at": "mattress_area",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "toothpaste",
+   "name": "the toothpaste",
+   "description": "A spreadable tooth-cleaning paste contained within a squeezable tube.",
+   "at": "mattress_area",
+   "properties": {}
+  },
+  {
+   "id": "small_notebook",
+   "name": "the small notebook",
+   "description": "A compact book of pages intended for notes.",
+   "at": "mattress_area",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "toy_car",
+   "name": "the toy car",
+   "description": "A miniature wheeled vehicle intended as a toy.",
+   "at": "mattress_area",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "eyeglass_repair_kit",
+   "name": "the eyeglass repair kit",
+   "description": "A small kit intended for repairing eyeglasses, with its individual contents unspecified.",
+   "at": "mattress_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "clothes_hanger",
+   "name": "the clothes hanger",
+   "description": "A shaped implement intended for supporting hanging garments.",
+   "at": "mattress_area",
+   "properties": {
+    "length": {
+     "value": 42,
+     "min": 0,
+     "max": 42,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "sewing_needle",
+   "name": "the sewing needle",
+   "description": "A slender pointed implement for hand sewing.",
+   "at": "mattress_area",
+   "properties": {
+    "length": {
+     "value": 4,
+     "min": 0,
+     "max": 4,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "socks",
+   "name": "the pair of socks",
+   "description": "Two fabric foot coverings represented as one pair.",
+   "at": "mattress_area",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "lotion_bottle",
+   "name": "the bottle of lotion",
+   "description": "A bottle designed to contain a skin-care liquid.",
+   "at": "mattress_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "lotion",
+   "name": "the lotion",
+   "description": "A spreadable skin-care substance contained within a bottle.",
+   "at": "mattress_area",
+   "properties": {}
+  },
+  {
+   "id": "band_aid",
+   "name": "the band-aid",
+   "description": "An adhesive medical strip intended to cover a minor wound.",
+   "at": "mattress_area",
+   "properties": {
+    "length": {
+     "value": 7.5,
+     "min": 0,
+     "max": 7.5,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "glass_shard",
+    "property": "safe_removal",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

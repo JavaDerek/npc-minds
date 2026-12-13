@@ -1,0 +1,286 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1655",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1655",
+  "problemText": "1655   Your garden crops are at risk of damage from an impending heavy downpour with no ready-made protective structure. In your arsenal, you have a very damp bag of compost, a garden trowel with a rickety handle, a mildewed king-sized bedsheet, a watering can without a sprinkler cap, a set of dimming string lights, and garden stakes that have seen better days. The stakes are sturdy but are too short to create an adequate protective cover when draped with the bedsheet. How do you erect a protective cover on time?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:19:14.868Z"
+ },
+ "scene": {
+  "id": "garden",
+  "name": "the garden",
+  "description": "An outdoor garden facing an impending heavy downpour."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person tending garden crops before heavy rainfall."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "garden_crops",
+   "name": "the garden crops",
+   "description": "A group of cultivated outdoor garden plants treated as one collection.",
+   "at": "garden",
+   "properties": {
+    "rain_protection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "compost_bag",
+   "name": "the bag of compost",
+   "description": "A bag containing organic compost material.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "wetness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "garden_trowel",
+   "name": "the garden trowel",
+   "description": "A small handheld gardening trowel with a blade and handle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "handle_stability": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "bedsheet",
+   "name": "the king-sized bedsheet",
+   "description": "A large flexible fabric bedsheet sized for a king-sized bed.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 260,
+     "min": 0,
+     "max": 260,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "mildew": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "watering_can",
+   "name": "the watering can",
+   "description": "A portable garden watering can without a sprinkler cap.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "string_lights",
+   "name": "the string lights",
+   "description": "A set of decorative lights connected along a flexible electrical cord.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "brightness": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "garden_stakes",
+   "name": "the garden stakes",
+   "description": "A set of short, sturdy garden stakes treated as one collection.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "wear": {
+     "value": 5,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "garden_crops",
+    "property": "rain_protection",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

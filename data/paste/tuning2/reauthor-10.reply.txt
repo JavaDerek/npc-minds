@@ -1,0 +1,743 @@
+```
+
+{
+  "2104": {
+    "scene": {
+      "id": "plant_area",
+      "name": "the plant area",
+      "description": "An area containing a diverse collection of plants."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person responsible for watering a collection of plants."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "plants",
+        "name": "the plants",
+        "description": "A diverse collection of plants, modeled as one group.",
+        "at": "plant_area",
+        "properties": {
+          "hydration": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "crowbar",
+        "name": "the crowbar",
+        "description": "A heavy-duty black crowbar.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 75, "min": 0, "max": 75, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "sponge_one",
+        "name": "the first sponge",
+        "description": "A large, absorbent foam sponge.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "absorbency": {"value": 9, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "sponge_two",
+        "name": "the second sponge",
+        "description": "A large, absorbent foam sponge.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "absorbency": {"value": 9, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "sponge_three",
+        "name": "the third sponge",
+        "description": "A large, absorbent foam sponge.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "absorbency": {"value": 9, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "sponge_four",
+        "name": "the fourth sponge",
+        "description": "A large, absorbent foam sponge.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "absorbency": {"value": 9, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "metal_bucket",
+        "name": "the metal bucket",
+        "description": "A sturdy metal bucket.",
+        "at": "plant_area",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "bucket_hole",
+        "name": "the bucket hole",
+        "description": "A small opening in the base of a metal bucket.",
+        "at": "plant_area",
+        "properties": {
+          "leakage": {
+            "value": 3,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "garden_hose",
+        "name": "the garden hose",
+        "description": "A flexible piece of garden hose measuring ten inches.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25.4, "min": 0, "max": 25.4, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "fraying": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "soda_bottle",
+        "name": "the soda bottle",
+        "description": "A tiny, transparent plastic soda bottle.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "wheelbarrow",
+        "name": "the wheelbarrow",
+        "description": "An old wheelbarrow with one wheel.",
+        "at": "plant_area",
+        "properties": {
+          "length": {"value": 130, "min": 0, "max": 130, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "squeaking": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "plants", "property": "hydration", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "351": {
+    "scene": {
+      "id": "tree_area",
+      "name": "the area around the tree",
+      "description": "An outdoor area at the foot of a high tree."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person trying to bring a cat down from a tree."
+    },
+    "places": [
+      {
+        "id": "high_tree",
+        "name": "the high part of the tree",
+        "description": "An elevated part of a high tree beyond unaided hand reach.",
+        "properties": {
+          "distance": {"value": 300, "min": 0, "max": 300, "unit": "cm"}
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "cat",
+        "name": "the cat",
+        "description": "A domestic cat.",
+        "at": "high_tree",
+        "properties": {
+          "descent_progress": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "interest_in_yarn": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "air_horn",
+        "name": "the air horn",
+        "description": "A handheld air horn.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "yarn_ball",
+        "name": "the ball of yarn",
+        "description": "A ball of yarn made of a continuous flexible strand.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 1000, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "football",
+        "name": "the football",
+        "description": "A football.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "broomstick",
+        "name": "the broomstick",
+        "description": "A tall, fragile broomstick that cannot support much weight.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"},
+          "weight_capacity": {"value": 0.5, "min": 0, "max": 0.5, "unit": "kg"}
+        }
+      },
+      {
+        "id": "blanket",
+        "name": "the blanket",
+        "description": "A thick blanket.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the flashlight",
+        "description": "A handheld flashlight.",
+        "at": "you",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "cat", "property": "descent_progress", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "541": {
+    "scene": {
+      "id": "hotel_room",
+      "name": "the hotel room",
+      "description": "A hotel room containing a carpeted floor."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A hotel guest responsible for cleaning a wine stain before housekeeping staff report it."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "carpet",
+        "name": "the carpet",
+        "description": "A carpet covering the hotel room floor.",
+        "at": "hotel_room",
+        "properties": {
+          "wine_stain": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bottle_opener",
+        "name": "the bottle opener",
+        "description": "A handheld bottle opener.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "plastic_cup",
+        "name": "the plastic cup",
+        "description": "A plastic drinking cup.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "toothbrush",
+        "name": "the toothbrush",
+        "description": "A toothbrush.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "mineral_water_bottle",
+        "name": "the mineral water bottle",
+        "description": "A bottle intended to contain mineral water.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "seal_intactness": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "mineral_water",
+        "name": "the mineral water",
+        "description": "Mineral water contained in its sealed bottle.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "sugar_packet",
+        "name": "the sugar packet",
+        "description": "A packet for holding sugar.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "sugar",
+        "name": "the sugar",
+        "description": "Granulated sugar contained in its packet.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "bath_towel",
+        "name": "the bath towel",
+        "description": "A white bath towel.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 140, "min": 0, "max": 140, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "soap",
+        "name": "the soap",
+        "description": "A solid bar of soap.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "hair_dryer",
+        "name": "the hair dryer",
+        "description": "An electric hair dryer.",
+        "at": "you",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "carpet", "property": "wine_stain", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "670": {
+    "scene": {
+      "id": "whiteboard_area",
+      "name": "the whiteboard area",
+      "description": "An area containing a whiteboard."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person who needs to write on a whiteboard and erase the writing."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "whiteboard",
+        "name": "the whiteboard",
+        "description": "A whiteboard with a smooth writing surface.",
+        "at": "whiteboard_area",
+        "properties": {
+          "writing_and_erasing_progress": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "permanent_marker",
+        "name": "the permanent marker",
+        "description": "A marker containing permanent ink.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "remover_bottle",
+        "name": "the nail polish remover bottle",
+        "description": "A bottle intended to hold nail polish remover.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "nail_polish_remover",
+        "name": "the nail polish remover",
+        "description": "Liquid nail polish remover contained in its bottle.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "cloth",
+        "name": "the cloth",
+        "description": "A cloth made of nonabsorbent material.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "pencil",
+        "name": "the pencil",
+        "description": "An ordinary writing pencil.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "whiteboard",
+          "property": "writing_and_erasing_progress",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "739": {
+    "scene": {
+      "id": "diving_area",
+      "name": "the diving area",
+      "description": "An area where a person is preparing to use diving goggles."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person preparing to use diving goggles."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "diving_goggles",
+        "name": "the diving goggles",
+        "description": "A pair of diving goggles with transparent lenses.",
+        "at": "you",
+        "properties": {
+          "fogging": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "scratches": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hand_soap_bottle",
+        "name": "the hand soap bottle",
+        "description": "A bottle intended to contain liquid hand soap.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "soap_fill": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "beach_towel",
+        "name": "the beach towel",
+        "description": "A beach towel.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "shower_cap",
+        "name": "the shower cap",
+        "description": "A flexible shower cap.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "water_gun",
+        "name": "the water gun",
+        "description": "A handheld squirt water gun.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "diving_goggles", "property": "fogging", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "839": {
+    "scene": {
+      "id": "library",
+      "name": "the library",
+      "description": "A library containing thousands of book pages."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person tasked with numbering thousands of book pages."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "book_pages",
+        "name": "the book pages",
+        "description": "Thousands of pages belonging to books, modeled as one collection.",
+        "at": "library",
+        "properties": {
+          "numbering_progress": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "eyeliner",
+        "name": "the eyeliner",
+        "description": "A cosmetic eyeliner used to make marks.",
+        "at": "you",
+        "properties": {
+          "moisture": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "watercolor_set",
+        "name": "the watercolor set",
+        "description": "A set containing watercolor painting materials.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "watercolor_paint",
+        "name": "the watercolor paint",
+        "description": "A collection of watercolor pigments contained in the watercolor set, modeled as one item.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "soda_can",
+        "name": "the soda can",
+        "description": "A metal soda can.",
+        "at": "you",
+        "properties": {
+          "intactness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "coal",
+        "name": "the piece of coal",
+        "description": "A large piece of coal with an irregular shape.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"},
+          "marking_precision": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "book_pages", "property": "numbering_progress", "op": ">=", "value": 8}
+      ]
+    }
+  }
+}
+
+```

@@ -1,0 +1,339 @@
+{
+ "worldId": "macgyver-668",
+ "set": "tuning2",
+ "worldHash": "c6b3f1078ba83a3c",
+ "ledgerHash": "0f61f06cfcc3",
+ "auditorVersion": "adf9f9aa2166",
+ "auditor": "claude-sonnet-5-5",
+ "at": "2026-10-19T19:43:58.246Z",
+ "verdict": "pass",
+ "results": [
+  {
+   "lesson": "L1",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L2",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L3",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L4",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L5",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L6",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L7",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L8",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L9",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L10",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L12",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L13",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L14",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L15",
+   "verdict": "pass"
+  }
+ ],
+ "calls": [
+  {
+   "prompt": "PROBLEM:\nThe door to your dorm room keeps swinging open due to a faulty spring. You have a pair of shoes, a heavy textbook that keeps sliding on the tiled floor, a bungee cord, and a pack of gum. How can you keep the door closed?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-668\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"668\",\n  \"problemText\": \"The door to your dorm room keeps swinging open due to a faulty spring. You have a pair of shoes, a heavy textbook that keeps sliding on the tiled floor, a bungee cord, and a pack of gum. How can you keep the door closed?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T02:52:39.134Z\"\n },\n \"scene\": {\n  \"id\": \"dorm_room\",\n  \"name\": \"the dorm room\",\n  \"description\": \"A student dormitory room with a tiled floor and an entrance.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person staying in a dormitory room.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"door\",\n   \"name\": \"the door\",\n   \"description\": \"A hinged dormitory entrance door.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"stays_closed\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"door_spring\",\n   \"name\": \"the door spring\",\n   \"description\": \"A spring mechanism associated with the door.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"function\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"tiled_floor\",\n   \"name\": \"the tiled floor\",\n   \"description\": \"A hard floor surfaced with tiles.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"shoes\",\n   \"name\": \"the pair of shoes\",\n   \"description\": \"A pair of wearable shoes, treated as one item.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"textbook\",\n   \"name\": \"the textbook\",\n   \"description\": \"A heavy academic textbook.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"sliding\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    },\n    \"length\": {\n     \"value\": 28,\n     \"min\": 0,\n     \"max\": 28,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"bungee_cord\",\n   \"name\": \"the bungee cord\",\n   \"description\": \"An elastic cord capable of stretching.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 80,\n     \"min\": 0,\n     \"max\": 140,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"gum_pack\",\n   \"name\": \"the pack of gum\",\n   \"description\": \"A pack containing pieces of chewing gum.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"sticky\": {\n     \"value\": 4,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"door\",\n    \"property\": \"stays_closed\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 13256
+   },
+   "error": null
+  },
+  {
+   "prompt": "PROBLEM:\nThe door to your dorm room keeps swinging open due to a faulty spring. You have a pair of shoes, a heavy textbook that keeps sliding on the tiled floor, a bungee cord, and a pack of gum. How can you keep the door closed?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-668\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"668\",\n  \"problemText\": \"The door to your dorm room keeps swinging open due to a faulty spring. You have a pair of shoes, a heavy textbook that keeps sliding on the tiled floor, a bungee cord, and a pack of gum. How can you keep the door closed?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T02:52:39.134Z\"\n },\n \"scene\": {\n  \"id\": \"dorm_room\",\n  \"name\": \"the dorm room\",\n  \"description\": \"A student dormitory room with a tiled floor and an entrance.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person staying in a dormitory room.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"door\",\n   \"name\": \"the door\",\n   \"description\": \"A hinged dormitory entrance door.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"stays_closed\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"door_spring\",\n   \"name\": \"the door spring\",\n   \"description\": \"A spring mechanism associated with the door.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"function\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"tiled_floor\",\n   \"name\": \"the tiled floor\",\n   \"description\": \"A hard floor surfaced with tiles.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"shoes\",\n   \"name\": \"the pair of shoes\",\n   \"description\": \"A pair of wearable shoes, treated as one item.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"textbook\",\n   \"name\": \"the textbook\",\n   \"description\": \"A heavy academic textbook.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"sliding\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    },\n    \"length\": {\n     \"value\": 28,\n     \"min\": 0,\n     \"max\": 28,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"bungee_cord\",\n   \"name\": \"the bungee cord\",\n   \"description\": \"An elastic cord capable of stretching.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 80,\n     \"min\": 0,\n     \"max\": 140,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"gum_pack\",\n   \"name\": \"the pack of gum\",\n   \"description\": \"A pack containing pieces of chewing gum.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"sticky\": {\n     \"value\": 4,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"door\",\n    \"property\": \"stays_closed\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 11820
+   },
+   "error": null
+  },
+  {
+   "prompt": "PROBLEM:\nThe door to your dorm room keeps swinging open due to a faulty spring. You have a pair of shoes, a heavy textbook that keeps sliding on the tiled floor, a bungee cord, and a pack of gum. How can you keep the door closed?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-668\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"668\",\n  \"problemText\": \"The door to your dorm room keeps swinging open due to a faulty spring. You have a pair of shoes, a heavy textbook that keeps sliding on the tiled floor, a bungee cord, and a pack of gum. How can you keep the door closed?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T02:52:39.134Z\"\n },\n \"scene\": {\n  \"id\": \"dorm_room\",\n  \"name\": \"the dorm room\",\n  \"description\": \"A student dormitory room with a tiled floor and an entrance.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person staying in a dormitory room.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"door\",\n   \"name\": \"the door\",\n   \"description\": \"A hinged dormitory entrance door.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"stays_closed\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"door_spring\",\n   \"name\": \"the door spring\",\n   \"description\": \"A spring mechanism associated with the door.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"function\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"tiled_floor\",\n   \"name\": \"the tiled floor\",\n   \"description\": \"A hard floor surfaced with tiles.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"shoes\",\n   \"name\": \"the pair of shoes\",\n   \"description\": \"A pair of wearable shoes, treated as one item.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"textbook\",\n   \"name\": \"the textbook\",\n   \"description\": \"A heavy academic textbook.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"sliding\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    },\n    \"length\": {\n     \"value\": 28,\n     \"min\": 0,\n     \"max\": 28,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"bungee_cord\",\n   \"name\": \"the bungee cord\",\n   \"description\": \"An elastic cord capable of stretching.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 80,\n     \"min\": 0,\n     \"max\": 140,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"gum_pack\",\n   \"name\": \"the pack of gum\",\n   \"description\": \"A pack containing pieces of chewing gum.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"sticky\": {\n     \"value\": 4,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"door\",\n    \"property\": \"stays_closed\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 11686
+   },
+   "error": null
+  }
+ ],
+ "votes": [
+  {
+   "verdict": "pass",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L15",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\nThe door to your dorm room keeps swinging open due to a faulty spring. You have a pair of shoes, a heavy textbook that keeps sliding on the tiled floor, a bungee cord, and a pack of gum. How can you keep the door closed?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-668\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"668\",\n  \"problemText\": \"The door to your dorm room keeps swinging open due to a faulty spring. You have a pair of shoes, a heavy textbook that keeps sliding on the tiled floor, a bungee cord, and a pack of gum. How can you keep the door closed?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T02:52:39.134Z\"\n },\n \"scene\": {\n  \"id\": \"dorm_room\",\n  \"name\": \"the dorm room\",\n  \"description\": \"A student dormitory room with a tiled floor and an entrance.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person staying in a dormitory room.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"door\",\n   \"name\": \"the door\",\n   \"description\": \"A hinged dormitory entrance door.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"stays_closed\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"door_spring\",\n   \"name\": \"the door spring\",\n   \"description\": \"A spring mechanism associated with the door.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"function\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"tiled_floor\",\n   \"name\": \"the tiled floor\",\n   \"description\": \"A hard floor surfaced with tiles.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"shoes\",\n   \"name\": \"the pair of shoes\",\n   \"description\": \"A pair of wearable shoes, treated as one item.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"textbook\",\n   \"name\": \"the textbook\",\n   \"description\": \"A heavy academic textbook.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"sliding\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    },\n    \"length\": {\n     \"value\": 28,\n     \"min\": 0,\n     \"max\": 28,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"bungee_cord\",\n   \"name\": \"the bungee cord\",\n   \"description\": \"An elastic cord capable of stretching.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 80,\n     \"min\": 0,\n     \"max\": 140,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"gum_pack\",\n   \"name\": \"the pack of gum\",\n   \"description\": \"A pack containing pieces of chewing gum.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"sticky\": {\n     \"value\": 4,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"door\",\n    \"property\": \"stays_closed\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+     "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 13256
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "verdict": "pass",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L15",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\nThe door to your dorm room keeps swinging open due to a faulty spring. You have a pair of shoes, a heavy textbook that keeps sliding on the tiled floor, a bungee cord, and a pack of gum. How can you keep the door closed?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-668\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"668\",\n  \"problemText\": \"The door to your dorm room keeps swinging open due to a faulty spring. You have a pair of shoes, a heavy textbook that keeps sliding on the tiled floor, a bungee cord, and a pack of gum. How can you keep the door closed?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T02:52:39.134Z\"\n },\n \"scene\": {\n  \"id\": \"dorm_room\",\n  \"name\": \"the dorm room\",\n  \"description\": \"A student dormitory room with a tiled floor and an entrance.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person staying in a dormitory room.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"door\",\n   \"name\": \"the door\",\n   \"description\": \"A hinged dormitory entrance door.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"stays_closed\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"door_spring\",\n   \"name\": \"the door spring\",\n   \"description\": \"A spring mechanism associated with the door.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"function\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"tiled_floor\",\n   \"name\": \"the tiled floor\",\n   \"description\": \"A hard floor surfaced with tiles.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"shoes\",\n   \"name\": \"the pair of shoes\",\n   \"description\": \"A pair of wearable shoes, treated as one item.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"textbook\",\n   \"name\": \"the textbook\",\n   \"description\": \"A heavy academic textbook.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"sliding\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    },\n    \"length\": {\n     \"value\": 28,\n     \"min\": 0,\n     \"max\": 28,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"bungee_cord\",\n   \"name\": \"the bungee cord\",\n   \"description\": \"An elastic cord capable of stretching.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 80,\n     \"min\": 0,\n     \"max\": 140,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"gum_pack\",\n   \"name\": \"the pack of gum\",\n   \"description\": \"A pack containing pieces of chewing gum.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"sticky\": {\n     \"value\": 4,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"door\",\n    \"property\": \"stays_closed\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+     "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 11820
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "verdict": "pass",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L15",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\nThe door to your dorm room keeps swinging open due to a faulty spring. You have a pair of shoes, a heavy textbook that keeps sliding on the tiled floor, a bungee cord, and a pack of gum. How can you keep the door closed?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-668\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"668\",\n  \"problemText\": \"The door to your dorm room keeps swinging open due to a faulty spring. You have a pair of shoes, a heavy textbook that keeps sliding on the tiled floor, a bungee cord, and a pack of gum. How can you keep the door closed?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T02:52:39.134Z\"\n },\n \"scene\": {\n  \"id\": \"dorm_room\",\n  \"name\": \"the dorm room\",\n  \"description\": \"A student dormitory room with a tiled floor and an entrance.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person staying in a dormitory room.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"door\",\n   \"name\": \"the door\",\n   \"description\": \"A hinged dormitory entrance door.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"stays_closed\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"door_spring\",\n   \"name\": \"the door spring\",\n   \"description\": \"A spring mechanism associated with the door.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"function\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"tiled_floor\",\n   \"name\": \"the tiled floor\",\n   \"description\": \"A hard floor surfaced with tiles.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"shoes\",\n   \"name\": \"the pair of shoes\",\n   \"description\": \"A pair of wearable shoes, treated as one item.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"textbook\",\n   \"name\": \"the textbook\",\n   \"description\": \"A heavy academic textbook.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"sliding\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    },\n    \"length\": {\n     \"value\": 28,\n     \"min\": 0,\n     \"max\": 28,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"bungee_cord\",\n   \"name\": \"the bungee cord\",\n   \"description\": \"An elastic cord capable of stretching.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 80,\n     \"min\": 0,\n     \"max\": 140,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"gum_pack\",\n   \"name\": \"the pack of gum\",\n   \"description\": \"A pack containing pieces of chewing gum.\",\n   \"at\": \"dorm_room\",\n   \"properties\": {\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"sticky\": {\n     \"value\": 4,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"door\",\n    \"property\": \"stays_closed\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+     "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 11686
+     },
+     "error": null
+    }
+   ]
+  }
+ ]
+}

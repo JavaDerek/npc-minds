@@ -1,0 +1,207 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-916",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "916",
+  "problemText": "The rain has caused a power cut and you can't see anything in your room. The only illuminating tool you have is a small candle. A small candle, a lunchbox, knitting needles, a disposable foam cup, a toy car, aluminum foil, a paper fan, a pair of glasses, and a bottle of water are your available tools during a power cut caused by rain. The glasses have a curved surface and cannot sit flat on the aluminum foil. How can you boost the candle's light with these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:15:17.051Z"
+ },
+ "scene": {
+  "id": "room",
+  "name": "the room",
+  "description": "A room in a home during rainy weather.",
+  "properties": {
+   "illumination": {
+    "value": 1,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 2
+      },
+      {
+       "key": "moderate",
+       "cap": 5
+      },
+      {
+       "key": "major",
+       "cap": 8,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person in a room with access to a collection of everyday objects."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "candle",
+   "name": "the small candle",
+   "description": "A small wax candle providing a limited amount of light.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "lunchbox",
+   "name": "the lunchbox",
+   "description": "A portable container for carrying food.",
+   "at": "room",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "knitting_needles",
+   "name": "the knitting needles",
+   "description": "A pair of long, slender knitting needles treated as one set.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "foam_cup",
+   "name": "the disposable foam cup",
+   "description": "A lightweight cup made from disposable foam.",
+   "at": "room",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "toy_car",
+   "name": "the toy car",
+   "description": "A small wheeled toy vehicle.",
+   "at": "room",
+   "properties": {}
+  },
+  {
+   "id": "aluminum_foil",
+   "name": "the aluminum foil",
+   "description": "A thin, flexible sheet of reflective aluminum.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paper_fan",
+   "name": "the paper fan",
+   "description": "A lightweight hand fan made from folded paper.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "glasses",
+   "name": "the glasses",
+   "description": "A pair of eyeglasses with curved surfaces that cannot rest flat against a flat sheet.",
+   "at": "room",
+   "properties": {
+    "curvature": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "water_bottle",
+   "name": "the water bottle",
+   "description": "A portable bottle for containing drinking water.",
+   "at": "room",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "water",
+   "name": "the water",
+   "description": "A quantity of drinking water held in its container.",
+   "at": "room",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "room",
+    "property": "illumination",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

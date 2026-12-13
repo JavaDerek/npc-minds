@@ -1,0 +1,197 @@
+{
+  "schema": "open-world-npc/world@1",
+  "id": "macgyver-1627",
+  "source": {
+    "dataset": "MacGyver",
+    "problemId": "1627",
+    "problemText": "To start a fire, all you have is an ancient battery that barely holds a charge, some dry grass that's barely enough to form a small pile, a watch with a plastic band, a hardback encyclopedia, a MINI-size chocolate wrapper made out of thin aluminum tin foil, and a soap bar that's quite moist. However, you realize that your lighter isn\u2019t working and the closest thing resembling tinder is your book. How are you going to start the fire now?"
+  },
+  "author": {
+    "kind": "model",
+    "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+    "promptVersion": "draft-2 (2026-10-16)",
+    "at": "2026-10-17T02:27:15.875Z"
+  },
+  "scene": {
+    "id": "fire_setting",
+    "name": "the fire-starting setting",
+    "description": "The surrounding location is unspecified."
+  },
+  "person": {
+    "id": "you",
+    "name": "you",
+    "description": "You have only the stated supplies."
+  },
+  "places": [],
+  "items": [
+    {
+      "id": "battery",
+      "name": "the ancient battery",
+      "description": "The ancient battery barely holds a charge.",
+      "at": "you",
+      "properties": {
+        "length": {
+          "value": 5,
+          "min": 0,
+          "max": 5,
+          "unit": "cm"
+        },
+        "charge": {
+          "value": 1,
+          "min": 0,
+          "max": 10,
+          "unit": "points"
+        }
+      }
+    },
+    {
+      "id": "grass_pile",
+      "name": "the small pile of dry grass",
+      "description": "The dry grass is modeled as one aggregate quantity barely sufficient to form a small pile.",
+      "at": "you",
+      "properties": {
+        "bendable": {
+          "value": 1,
+          "min": 0,
+          "max": 1,
+          "unit": "flag"
+        },
+        "wetness": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points"
+        }
+      }
+    },
+    {
+      "id": "watch",
+      "name": "the watch",
+      "description": "The watch has a plastic band.",
+      "at": "you",
+      "properties": {
+        "length": {
+          "value": 24,
+          "min": 0,
+          "max": 24,
+          "unit": "cm"
+        }
+      }
+    },
+    {
+      "id": "encyclopedia",
+      "name": "the hardback encyclopedia",
+      "description": "The encyclopedia is hardback.",
+      "at": "you",
+      "properties": {
+        "length": {
+          "value": 28,
+          "min": 0,
+          "max": 28,
+          "unit": "cm"
+        }
+      }
+    },
+    {
+      "id": "chocolate_wrapper",
+      "name": "the mini chocolate wrapper",
+      "description": "The mini-size chocolate wrapper is made of thin aluminum foil.",
+      "at": "you",
+      "properties": {
+        "length": {
+          "value": 5,
+          "min": 0,
+          "max": 5,
+          "unit": "cm"
+        },
+        "bendable": {
+          "value": 1,
+          "min": 0,
+          "max": 1,
+          "unit": "flag"
+        }
+      }
+    },
+    {
+      "id": "soap_bar",
+      "name": "the moist soap bar",
+      "description": "The soap bar is quite moist.",
+      "at": "you",
+      "properties": {
+        "length": {
+          "value": 8,
+          "min": 0,
+          "max": 8,
+          "unit": "cm"
+        },
+        "wetness": {
+          "value": 8,
+          "min": 0,
+          "max": 10,
+          "unit": "points"
+        }
+      }
+    },
+    {
+      "id": "lighter",
+      "name": "the nonworking lighter",
+      "description": "The lighter is not working.",
+      "at": "you",
+      "properties": {
+        "length": {
+          "value": 8,
+          "min": 0,
+          "max": 8,
+          "unit": "cm"
+        },
+        "function": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points"
+        }
+      }
+    },
+    {
+      "id": "fire",
+      "name": "the intended fire",
+      "description": "The fire has not yet been started.",
+      "at": "fire_setting",
+      "properties": {
+        "burning": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {
+                "key": "minor",
+                "cap": 2
+              },
+              {
+                "key": "moderate",
+                "cap": 5
+              },
+              {
+                "key": "major",
+                "cap": 10,
+                "requiresConfirmation": true
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "goal": {
+    "all": [
+      {
+        "entity": "fire",
+        "property": "burning",
+        "op": ">",
+        "value": 0
+      }
+    ]
+  }
+}

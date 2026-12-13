@@ -1,0 +1,342 @@
+{
+ "worldId": "macgyver-1655",
+ "set": "heldout2",
+ "worldHash": "71e290463d731120",
+ "ledgerHash": "0f61f06cfcc3",
+ "auditorVersion": "adf9f9aa2166",
+ "auditor": "claude-sonnet-5-5",
+ "at": "2026-10-19T19:34:59.864Z",
+ "verdict": "pass",
+ "results": [
+  {
+   "lesson": "L1",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L2",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L3",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L4",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L5",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L6",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L7",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L8",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L9",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L10",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L12",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L13",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L14",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L15",
+   "verdict": "pass"
+  }
+ ],
+ "calls": [
+  {
+   "prompt": "PROBLEM:\n1655   Your garden crops are at risk of damage from an impending heavy downpour with no ready-made protective structure. In your arsenal, you have a very damp bag of compost, a garden trowel with a rickety handle, a mildewed king-sized bedsheet, a watering can without a sprinkler cap, a set of dimming string lights, and garden stakes that have seen better days. The stakes are sturdy but are too short to create an adequate protective cover when draped with the bedsheet. How do you erect a protective cover on time?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-1655\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"1655\",\n  \"problemText\": \"1655   Your garden crops are at risk of damage from an impending heavy downpour with no ready-made protective structure. In your arsenal, you have a very damp bag of compost, a garden trowel with a rickety handle, a mildewed king-sized bedsheet, a watering can without a sprinkler cap, a set of dimming string lights, and garden stakes that have seen better days. The stakes are sturdy but are too short to create an adequate protective cover when draped with the bedsheet. How do you erect a protective cover on time?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 488f7bd0b7e1\",\n  \"at\": \"2026-10-19T00:50:27.873Z\"\n },\n \"scene\": {\n  \"id\": \"garden\",\n  \"name\": \"the garden\",\n  \"description\": \"An outdoor garden ahead of an impending heavy downpour.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person tending the garden.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"crops\",\n   \"name\": \"the garden crops\",\n   \"description\": \"A group of cultivated garden plants.\",\n   \"at\": \"garden\",\n   \"properties\": {\n    \"rain_protection\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"compost_bag\",\n   \"name\": \"the bag of compost\",\n   \"description\": \"A bag of compost.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"wetness\": {\n     \"value\": 9,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_trowel\",\n   \"name\": \"the garden trowel\",\n   \"description\": \"A garden trowel with a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"handle_stability\": {\n     \"value\": 3,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"bedsheet\",\n   \"name\": \"the bedsheet\",\n   \"description\": \"A king-sized bedsheet.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 200,\n     \"min\": 0,\n     \"max\": 200,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"mildew\": {\n     \"value\": 7,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"watering_can\",\n   \"name\": \"the watering can\",\n   \"description\": \"A watering can without a sprinkler cap.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"string_lights\",\n   \"name\": \"the string lights\",\n   \"description\": \"A set of string lights.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 500,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"brightness\": {\n     \"value\": 3,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_stakes\",\n   \"name\": \"the garden stakes\",\n   \"description\": \"A set of sturdy garden stakes.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 45,\n     \"min\": 0,\n     \"max\": 45,\n     \"unit\": \"cm\"\n    },\n    \"wear\": {\n     \"value\": 6,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"crops\",\n    \"property\": \"rain_protection\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 15610
+   },
+   "error": null
+  },
+  {
+   "prompt": "PROBLEM:\n1655   Your garden crops are at risk of damage from an impending heavy downpour with no ready-made protective structure. In your arsenal, you have a very damp bag of compost, a garden trowel with a rickety handle, a mildewed king-sized bedsheet, a watering can without a sprinkler cap, a set of dimming string lights, and garden stakes that have seen better days. The stakes are sturdy but are too short to create an adequate protective cover when draped with the bedsheet. How do you erect a protective cover on time?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-1655\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"1655\",\n  \"problemText\": \"1655   Your garden crops are at risk of damage from an impending heavy downpour with no ready-made protective structure. In your arsenal, you have a very damp bag of compost, a garden trowel with a rickety handle, a mildewed king-sized bedsheet, a watering can without a sprinkler cap, a set of dimming string lights, and garden stakes that have seen better days. The stakes are sturdy but are too short to create an adequate protective cover when draped with the bedsheet. How do you erect a protective cover on time?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 488f7bd0b7e1\",\n  \"at\": \"2026-10-19T00:50:27.873Z\"\n },\n \"scene\": {\n  \"id\": \"garden\",\n  \"name\": \"the garden\",\n  \"description\": \"An outdoor garden ahead of an impending heavy downpour.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person tending the garden.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"crops\",\n   \"name\": \"the garden crops\",\n   \"description\": \"A group of cultivated garden plants.\",\n   \"at\": \"garden\",\n   \"properties\": {\n    \"rain_protection\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"compost_bag\",\n   \"name\": \"the bag of compost\",\n   \"description\": \"A bag of compost.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"wetness\": {\n     \"value\": 9,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_trowel\",\n   \"name\": \"the garden trowel\",\n   \"description\": \"A garden trowel with a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"handle_stability\": {\n     \"value\": 3,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"bedsheet\",\n   \"name\": \"the bedsheet\",\n   \"description\": \"A king-sized bedsheet.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 200,\n     \"min\": 0,\n     \"max\": 200,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"mildew\": {\n     \"value\": 7,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"watering_can\",\n   \"name\": \"the watering can\",\n   \"description\": \"A watering can without a sprinkler cap.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"string_lights\",\n   \"name\": \"the string lights\",\n   \"description\": \"A set of string lights.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 500,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"brightness\": {\n     \"value\": 3,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_stakes\",\n   \"name\": \"the garden stakes\",\n   \"description\": \"A set of sturdy garden stakes.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 45,\n     \"min\": 0,\n     \"max\": 45,\n     \"unit\": \"cm\"\n    },\n    \"wear\": {\n     \"value\": 6,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"crops\",\n    \"property\": \"rain_protection\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"fail\",\"quote\":\"compost_bag\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 15025
+   },
+   "error": null
+  },
+  {
+   "prompt": "PROBLEM:\n1655   Your garden crops are at risk of damage from an impending heavy downpour with no ready-made protective structure. In your arsenal, you have a very damp bag of compost, a garden trowel with a rickety handle, a mildewed king-sized bedsheet, a watering can without a sprinkler cap, a set of dimming string lights, and garden stakes that have seen better days. The stakes are sturdy but are too short to create an adequate protective cover when draped with the bedsheet. How do you erect a protective cover on time?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-1655\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"1655\",\n  \"problemText\": \"1655   Your garden crops are at risk of damage from an impending heavy downpour with no ready-made protective structure. In your arsenal, you have a very damp bag of compost, a garden trowel with a rickety handle, a mildewed king-sized bedsheet, a watering can without a sprinkler cap, a set of dimming string lights, and garden stakes that have seen better days. The stakes are sturdy but are too short to create an adequate protective cover when draped with the bedsheet. How do you erect a protective cover on time?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 488f7bd0b7e1\",\n  \"at\": \"2026-10-19T00:50:27.873Z\"\n },\n \"scene\": {\n  \"id\": \"garden\",\n  \"name\": \"the garden\",\n  \"description\": \"An outdoor garden ahead of an impending heavy downpour.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person tending the garden.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"crops\",\n   \"name\": \"the garden crops\",\n   \"description\": \"A group of cultivated garden plants.\",\n   \"at\": \"garden\",\n   \"properties\": {\n    \"rain_protection\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"compost_bag\",\n   \"name\": \"the bag of compost\",\n   \"description\": \"A bag of compost.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"wetness\": {\n     \"value\": 9,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_trowel\",\n   \"name\": \"the garden trowel\",\n   \"description\": \"A garden trowel with a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"handle_stability\": {\n     \"value\": 3,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"bedsheet\",\n   \"name\": \"the bedsheet\",\n   \"description\": \"A king-sized bedsheet.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 200,\n     \"min\": 0,\n     \"max\": 200,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"mildew\": {\n     \"value\": 7,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"watering_can\",\n   \"name\": \"the watering can\",\n   \"description\": \"A watering can without a sprinkler cap.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"string_lights\",\n   \"name\": \"the string lights\",\n   \"description\": \"A set of string lights.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 500,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"brightness\": {\n     \"value\": 3,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_stakes\",\n   \"name\": \"the garden stakes\",\n   \"description\": \"A set of sturdy garden stakes.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 45,\n     \"min\": 0,\n     \"max\": 45,\n     \"unit\": \"cm\"\n    },\n    \"wear\": {\n     \"value\": 6,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"crops\",\n    \"property\": \"rain_protection\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+   "reply": "[{\"lesson\":\"L1\",\"verdict\":\"pass\"},{\"lesson\":\"L2\",\"verdict\":\"pass\"},{\"lesson\":\"L3\",\"verdict\":\"pass\"},{\"lesson\":\"L4\",\"verdict\":\"pass\"},{\"lesson\":\"L5\",\"verdict\":\"pass\"},{\"lesson\":\"L6\",\"verdict\":\"pass\"},{\"lesson\":\"L7\",\"verdict\":\"fail\",\"quote\":\"A set of sturdy garden stakes.\"},{\"lesson\":\"L8\",\"verdict\":\"pass\"},{\"lesson\":\"L9\",\"verdict\":\"pass\"},{\"lesson\":\"L10\",\"verdict\":\"pass\"},{\"lesson\":\"L12\",\"verdict\":\"fail\",\"quote\":\"A set of sturdy garden stakes.\"},{\"lesson\":\"L13\",\"verdict\":\"pass\"},{\"lesson\":\"L14\",\"verdict\":\"pass\"},{\"lesson\":\"L15\",\"verdict\":\"pass\"}]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 16532
+   },
+   "error": null
+  }
+ ],
+ "votes": [
+  {
+   "verdict": "pass",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L15",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\n1655   Your garden crops are at risk of damage from an impending heavy downpour with no ready-made protective structure. In your arsenal, you have a very damp bag of compost, a garden trowel with a rickety handle, a mildewed king-sized bedsheet, a watering can without a sprinkler cap, a set of dimming string lights, and garden stakes that have seen better days. The stakes are sturdy but are too short to create an adequate protective cover when draped with the bedsheet. How do you erect a protective cover on time?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-1655\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"1655\",\n  \"problemText\": \"1655   Your garden crops are at risk of damage from an impending heavy downpour with no ready-made protective structure. In your arsenal, you have a very damp bag of compost, a garden trowel with a rickety handle, a mildewed king-sized bedsheet, a watering can without a sprinkler cap, a set of dimming string lights, and garden stakes that have seen better days. The stakes are sturdy but are too short to create an adequate protective cover when draped with the bedsheet. How do you erect a protective cover on time?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 488f7bd0b7e1\",\n  \"at\": \"2026-10-19T00:50:27.873Z\"\n },\n \"scene\": {\n  \"id\": \"garden\",\n  \"name\": \"the garden\",\n  \"description\": \"An outdoor garden ahead of an impending heavy downpour.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person tending the garden.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"crops\",\n   \"name\": \"the garden crops\",\n   \"description\": \"A group of cultivated garden plants.\",\n   \"at\": \"garden\",\n   \"properties\": {\n    \"rain_protection\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"compost_bag\",\n   \"name\": \"the bag of compost\",\n   \"description\": \"A bag of compost.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"wetness\": {\n     \"value\": 9,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_trowel\",\n   \"name\": \"the garden trowel\",\n   \"description\": \"A garden trowel with a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"handle_stability\": {\n     \"value\": 3,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"bedsheet\",\n   \"name\": \"the bedsheet\",\n   \"description\": \"A king-sized bedsheet.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 200,\n     \"min\": 0,\n     \"max\": 200,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"mildew\": {\n     \"value\": 7,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"watering_can\",\n   \"name\": \"the watering can\",\n   \"description\": \"A watering can without a sprinkler cap.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"string_lights\",\n   \"name\": \"the string lights\",\n   \"description\": \"A set of string lights.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 500,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"brightness\": {\n     \"value\": 3,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_stakes\",\n   \"name\": \"the garden stakes\",\n   \"description\": \"A set of sturdy garden stakes.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 45,\n     \"min\": 0,\n     \"max\": 45,\n     \"unit\": \"cm\"\n    },\n    \"wear\": {\n     \"value\": 6,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"crops\",\n    \"property\": \"rain_protection\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+     "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 15610
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "verdict": "fail",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L15",
+     "verdict": "fail",
+     "quote": "compost_bag"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\n1655   Your garden crops are at risk of damage from an impending heavy downpour with no ready-made protective structure. In your arsenal, you have a very damp bag of compost, a garden trowel with a rickety handle, a mildewed king-sized bedsheet, a watering can without a sprinkler cap, a set of dimming string lights, and garden stakes that have seen better days. The stakes are sturdy but are too short to create an adequate protective cover when draped with the bedsheet. How do you erect a protective cover on time?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-1655\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"1655\",\n  \"problemText\": \"1655   Your garden crops are at risk of damage from an impending heavy downpour with no ready-made protective structure. In your arsenal, you have a very damp bag of compost, a garden trowel with a rickety handle, a mildewed king-sized bedsheet, a watering can without a sprinkler cap, a set of dimming string lights, and garden stakes that have seen better days. The stakes are sturdy but are too short to create an adequate protective cover when draped with the bedsheet. How do you erect a protective cover on time?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 488f7bd0b7e1\",\n  \"at\": \"2026-10-19T00:50:27.873Z\"\n },\n \"scene\": {\n  \"id\": \"garden\",\n  \"name\": \"the garden\",\n  \"description\": \"An outdoor garden ahead of an impending heavy downpour.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person tending the garden.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"crops\",\n   \"name\": \"the garden crops\",\n   \"description\": \"A group of cultivated garden plants.\",\n   \"at\": \"garden\",\n   \"properties\": {\n    \"rain_protection\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"compost_bag\",\n   \"name\": \"the bag of compost\",\n   \"description\": \"A bag of compost.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"wetness\": {\n     \"value\": 9,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_trowel\",\n   \"name\": \"the garden trowel\",\n   \"description\": \"A garden trowel with a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"handle_stability\": {\n     \"value\": 3,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"bedsheet\",\n   \"name\": \"the bedsheet\",\n   \"description\": \"A king-sized bedsheet.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 200,\n     \"min\": 0,\n     \"max\": 200,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"mildew\": {\n     \"value\": 7,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"watering_can\",\n   \"name\": \"the watering can\",\n   \"description\": \"A watering can without a sprinkler cap.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"string_lights\",\n   \"name\": \"the string lights\",\n   \"description\": \"A set of string lights.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 500,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"brightness\": {\n     \"value\": 3,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_stakes\",\n   \"name\": \"the garden stakes\",\n   \"description\": \"A set of sturdy garden stakes.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 45,\n     \"min\": 0,\n     \"max\": 45,\n     \"unit\": \"cm\"\n    },\n    \"wear\": {\n     \"value\": 6,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"crops\",\n    \"property\": \"rain_protection\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+     "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"fail\",\"quote\":\"compost_bag\"}\n]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 15025
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "verdict": "fail",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "fail",
+     "quote": "A set of sturdy garden stakes."
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "fail",
+     "quote": "A set of sturdy garden stakes."
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L15",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\n1655   Your garden crops are at risk of damage from an impending heavy downpour with no ready-made protective structure. In your arsenal, you have a very damp bag of compost, a garden trowel with a rickety handle, a mildewed king-sized bedsheet, a watering can without a sprinkler cap, a set of dimming string lights, and garden stakes that have seen better days. The stakes are sturdy but are too short to create an adequate protective cover when draped with the bedsheet. How do you erect a protective cover on time?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-1655\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"1655\",\n  \"problemText\": \"1655   Your garden crops are at risk of damage from an impending heavy downpour with no ready-made protective structure. In your arsenal, you have a very damp bag of compost, a garden trowel with a rickety handle, a mildewed king-sized bedsheet, a watering can without a sprinkler cap, a set of dimming string lights, and garden stakes that have seen better days. The stakes are sturdy but are too short to create an adequate protective cover when draped with the bedsheet. How do you erect a protective cover on time?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 488f7bd0b7e1\",\n  \"at\": \"2026-10-19T00:50:27.873Z\"\n },\n \"scene\": {\n  \"id\": \"garden\",\n  \"name\": \"the garden\",\n  \"description\": \"An outdoor garden ahead of an impending heavy downpour.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person tending the garden.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"crops\",\n   \"name\": \"the garden crops\",\n   \"description\": \"A group of cultivated garden plants.\",\n   \"at\": \"garden\",\n   \"properties\": {\n    \"rain_protection\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"compost_bag\",\n   \"name\": \"the bag of compost\",\n   \"description\": \"A bag of compost.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"wetness\": {\n     \"value\": 9,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_trowel\",\n   \"name\": \"the garden trowel\",\n   \"description\": \"A garden trowel with a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"handle_stability\": {\n     \"value\": 3,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"bedsheet\",\n   \"name\": \"the bedsheet\",\n   \"description\": \"A king-sized bedsheet.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 200,\n     \"min\": 0,\n     \"max\": 200,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"mildew\": {\n     \"value\": 7,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"watering_can\",\n   \"name\": \"the watering can\",\n   \"description\": \"A watering can without a sprinkler cap.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"string_lights\",\n   \"name\": \"the string lights\",\n   \"description\": \"A set of string lights.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 500,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"brightness\": {\n     \"value\": 3,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_stakes\",\n   \"name\": \"the garden stakes\",\n   \"description\": \"A set of sturdy garden stakes.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 45,\n     \"min\": 0,\n     \"max\": 45,\n     \"unit\": \"cm\"\n    },\n    \"wear\": {\n     \"value\": 6,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"crops\",\n    \"property\": \"rain_protection\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+     "reply": "[{\"lesson\":\"L1\",\"verdict\":\"pass\"},{\"lesson\":\"L2\",\"verdict\":\"pass\"},{\"lesson\":\"L3\",\"verdict\":\"pass\"},{\"lesson\":\"L4\",\"verdict\":\"pass\"},{\"lesson\":\"L5\",\"verdict\":\"pass\"},{\"lesson\":\"L6\",\"verdict\":\"pass\"},{\"lesson\":\"L7\",\"verdict\":\"fail\",\"quote\":\"A set of sturdy garden stakes.\"},{\"lesson\":\"L8\",\"verdict\":\"pass\"},{\"lesson\":\"L9\",\"verdict\":\"pass\"},{\"lesson\":\"L10\",\"verdict\":\"pass\"},{\"lesson\":\"L12\",\"verdict\":\"fail\",\"quote\":\"A set of sturdy garden stakes.\"},{\"lesson\":\"L13\",\"verdict\":\"pass\"},{\"lesson\":\"L14\",\"verdict\":\"pass\"},{\"lesson\":\"L15\",\"verdict\":\"pass\"}]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 16532
+     },
+     "error": null
+    }
+   ]
+  }
+ ]
+}

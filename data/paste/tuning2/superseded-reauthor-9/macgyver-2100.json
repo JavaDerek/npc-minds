@@ -1,0 +1,240 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-2100",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "2100",
+  "problemText": "To boost the growth of your sensitive seedlings, you need to create a mini-greenhouse effect but don't have a glass dome. However, you do have a large, plain wooden serving tray, a snaking garden hose, a clear and thick plastic sheet, a filled watering can, a pile of unused absorbent sponges, and several clear plastic cups (with extra holes). How do you manage it?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:21:08.749Z"
+ },
+ "scene": {
+  "id": "growing_area",
+  "name": "the growing area",
+  "description": "A place where you are cultivating young plants."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are a gardener tending sensitive seedlings."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "seedlings",
+   "name": "the seedlings",
+   "description": "A group of young, environmentally sensitive plants.",
+   "at": "growing_area",
+   "properties": {
+    "greenhouse_effect": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wooden_tray",
+   "name": "the wooden tray",
+   "description": "A large, plain wooden serving tray with a flat surface.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 65,
+     "min": 0,
+     "max": 65,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "garden_hose",
+   "name": "the garden hose",
+   "description": "A long, flexible garden hose with a tubular interior.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_sheet",
+   "name": "the plastic sheet",
+   "description": "A large sheet of clear, thick plastic.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 160,
+     "min": 0,
+     "max": 160,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "watering_can",
+   "name": "the watering can",
+   "description": "A garden watering can with a hollow reservoir.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "water_volume": {
+     "value": 4,
+     "min": 0,
+     "max": 4,
+     "unit": "L",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 2
+       },
+       {
+        "key": "major",
+        "cap": 4,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "sponges",
+   "name": "the sponges",
+   "description": "A pile of absorbent sponges.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "wetness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "plastic_cups",
+   "name": "the plastic cups",
+   "description": "Several transparent plastic cups with additional holes in their surfaces.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "unsealed_holes": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "seedlings",
+    "property": "greenhouse_effect",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

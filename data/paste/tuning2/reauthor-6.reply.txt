@@ -1,0 +1,626 @@
+```
+
+{
+  "351": {
+    "scene": {
+      "id": "tree_ground",
+      "name": "the ground outdoors",
+      "description": "An outdoor area at ground level."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are a person outdoors without a ladder."
+    },
+    "places": [
+      {
+        "id": "high_tree",
+        "name": "the high part of the tree",
+        "description": "A high part of a tree beyond ordinary arm's reach.",
+        "properties": {
+          "distance": {
+            "value": 350,
+            "min": 0,
+            "max": 350,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "cat",
+        "name": "the cat",
+        "description": "A domestic cat.",
+        "at": "high_tree",
+        "properties": {
+          "willingness_to_descend": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 8},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "interest_in_yarn": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "air_horn",
+        "name": "the air horn",
+        "description": "A handheld air horn that produces a loud sound.",
+        "at": "you",
+        "properties": {
+          "loudness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "ball_of_yarn",
+        "name": "the ball of yarn",
+        "description": "A ball of flexible yarn.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 10,
+            "min": 0,
+            "max": 900,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "football",
+        "name": "the football",
+        "description": "An inflated football.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 28,
+            "min": 0,
+            "max": 28,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "broomstick",
+        "name": "the broomstick",
+        "description": "A tall, fragile broomstick with limited weight-bearing capacity.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 180,
+            "min": 0,
+            "max": 180,
+            "unit": "cm"
+          },
+          "strength": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "blanket",
+        "name": "the thick blanket",
+        "description": "A thick, flexible blanket.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 190,
+            "min": 0,
+            "max": 190,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the flashlight",
+        "description": "A portable electric flashlight.",
+        "at": "you",
+        "properties": {
+          "brightness": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "item": "cat",
+          "at": "tree_ground"
+        }
+      ]
+    }
+  },
+  "819": {
+    "scene": {
+      "id": "park_picnic",
+      "name": "the park picnic area",
+      "description": "An outdoor picnic area in a public park."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You have arrived to meet friends for a picnic without a bottle opener."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "root_beer_bottles",
+        "name": "the root beer bottles",
+        "description": "Several bottles of root beer, modeled together as one item.",
+        "at": "park_picnic",
+        "properties": {
+          "openness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 8},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "spoon",
+        "name": "the spoon",
+        "description": "An ordinary eating spoon.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 17,
+            "min": 0,
+            "max": 17,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "cutting_edge": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "car_key",
+        "name": "the car key",
+        "description": "A metal car key.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 7,
+            "min": 0,
+            "max": 7,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "wooden_coaster",
+        "name": "the wooden coaster",
+        "description": "A flat wooden drink coaster.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "cutting_edge": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "belt",
+        "name": "the belt",
+        "description": "A flexible belt fitted with a round metal buckle lacking sharp or distinct edges.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 110,
+            "min": 0,
+            "max": 110,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "cutting_edge": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "root_beer_bottles",
+          "property": "openness",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "843": {
+    "scene": {
+      "id": "library_desk_area",
+      "name": "the library desk area",
+      "description": "A work area inside a library."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are a person working at a library."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "desk",
+        "name": "the desk",
+        "description": "A desk used for reading and work.",
+        "at": "library_desk_area",
+        "properties": {
+          "wobble": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "magazine_stack",
+        "name": "the stack of old magazines",
+        "description": "A stack of old paper magazines, modeled as one item.",
+        "at": "library_desk_area",
+        "properties": {
+          "length": {
+            "value": 28,
+            "min": 0,
+            "max": 28,
+            "unit": "cm"
+          },
+          "thickness": {
+            "value": 1.5,
+            "min": 0,
+            "max": 12,
+            "unit": "cm",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 12, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "yoga_mat",
+        "name": "the yoga mat",
+        "description": "An unused flexible yoga mat.",
+        "at": "library_desk_area",
+        "properties": {
+          "length": {
+            "value": 180,
+            "min": 0,
+            "max": 180,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "packing_tape",
+        "name": "the roll of packing tape",
+        "description": "A roll of adhesive packing tape.",
+        "at": "library_desk_area",
+        "properties": {
+          "length": {
+            "value": 12,
+            "min": 0,
+            "max": 5000,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "sticky": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "box_of_screws",
+        "name": "the small box of screws",
+        "description": "A small box containing multiple screws, modeled as one item.",
+        "at": "library_desk_area",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "desk",
+          "property": "wobble",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "846": {
+    "scene": {
+      "id": "cart_area",
+      "name": "the cart area",
+      "description": "An area with space to work."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are a person attempting a mechanical repair."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "book_cart",
+        "name": "the book cart",
+        "description": "A wheeled cart used for transporting books.",
+        "at": "cart_area",
+        "properties": {}
+      },
+      {
+        "id": "wheel",
+        "name": "the wheel",
+        "description": "A rotating wheel for a wheeled cart.",
+        "at": "cart_area",
+        "properties": {
+          "rotation": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 8},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "rust": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "nail_file",
+        "name": "the nail file",
+        "description": "A small handheld nail file with an abrasive surface.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 13,
+            "min": 0,
+            "max": 13,
+            "unit": "cm"
+          },
+          "abrasiveness": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "bag_of_marbles",
+        "name": "the bag of marbles",
+        "description": "A bag containing multiple small glass marbles, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "cooking_spray",
+        "name": "the tin of cooking spray",
+        "description": "A metal aerosol tin containing cooking spray.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "lubricity": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "rubber_bands",
+        "name": "the package of rubber bands",
+        "description": "A package containing multiple elastic rubber bands, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 8,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "wheel",
+          "property": "rotation",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+
+```

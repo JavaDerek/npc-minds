@@ -1,0 +1,189 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1902",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1902",
+  "problemText": "You need to crack an egg but you have to do it one handed, due to a temporary wrist injury. All you have are a spatula, a grater, a butter knife, a ladle, and a lemon squeezer. However, the ladle has a small handle difficult to grip, the butter knife is very dull and round-edged, making it unsuitable for cracking an egg, and the grater has small holes unsuitable for the egg. How do you go about it?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:15.875Z"
+ },
+ "scene": {
+  "id": "preparation_setting",
+  "name": "the preparation setting",
+  "description": "The surrounding location is unspecified."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You have a temporary wrist injury and can use only one hand."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "egg",
+   "name": "the egg",
+   "description": "The egg has not yet been cracked.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 6,
+     "min": 0,
+     "max": 6,
+     "unit": "cm"
+    },
+    "cracking": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "spatula",
+   "name": "the spatula",
+   "description": "A spatula is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "grater",
+   "name": "the grater",
+   "description": "The grater has small perforations.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "grater_holes",
+   "name": "the small grater holes",
+   "description": "The small holes are modeled as one aggregate set of openings with an unspecified count.",
+   "at": "preparation_setting",
+   "properties": {
+    "diameter": {
+     "value": 0.3,
+     "min": 0,
+     "max": 0.3,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "butter_knife",
+   "name": "the dull butter knife",
+   "description": "The butter knife is very dull, round-edged and unsuitable for cracking.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "ladle",
+   "name": "the ladle",
+   "description": "The ladle has a small handle that is difficult to grip.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "handle_length": {
+     "value": 7,
+     "min": 0,
+     "max": 7,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "lemon_squeezer",
+   "name": "the lemon squeezer",
+   "description": "A lemon squeezer is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "egg",
+    "property": "cracking",
+    "op": "==",
+    "value": 10
+   }
+  ]
+ }
+}

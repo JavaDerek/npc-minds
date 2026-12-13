@@ -1,0 +1,199 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1727",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1727",
+  "problemText": "You need to perform a tricep dip exercise but don't have parallel bars. You have a broomstick that is very thick across, two sturdy yet uneven tables, a soft skipping rope, a rusty but sturdy shower rod, and brittle yoga blocks. The difference in height between the tables is significant, making it difficult to perform tricep dips on them. How can you workout using these items given the constraints?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:30:18.924Z"
+ },
+ "scene": {
+  "id": "exercise_area",
+  "name": "the exercise area",
+  "description": "An area containing household objects available for an exercise session, without parallel bars.",
+  "properties": {
+   "tricep_dip_completion": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 3
+      },
+      {
+       "key": "moderate",
+       "cap": 6
+      },
+      {
+       "key": "major",
+       "cap": 10,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person intending to perform a tricep dip exercise."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "broomstick",
+   "name": "the broomstick",
+   "description": "A broomstick with a very thick shaft.",
+   "at": "exercise_area",
+   "properties": {
+    "length": {
+     "value": 140,
+     "min": 0,
+     "max": 140,
+     "unit": "cm"
+    },
+    "diameter": {
+     "value": 5,
+     "min": 0,
+     "max": 5,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "table_one",
+   "name": "the first table",
+   "description": "A sturdy table.",
+   "at": "exercise_area",
+   "properties": {
+    "height": {
+     "value": 70,
+     "min": 0,
+     "max": 70,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "table_two",
+   "name": "the second table",
+   "description": "A sturdy table.",
+   "at": "exercise_area",
+   "properties": {
+    "height": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "skipping_rope",
+   "name": "the skipping rope",
+   "description": "A soft skipping rope.",
+   "at": "exercise_area",
+   "properties": {
+    "length": {
+     "value": 250,
+     "min": 0,
+     "max": 250,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "shower_rod",
+   "name": "the shower rod",
+   "description": "A sturdy shower rod made of metal.",
+   "at": "exercise_area",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "rust": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "yoga_blocks",
+   "name": "the yoga blocks",
+   "description": "A set of yoga blocks made of brittle material.",
+   "at": "exercise_area",
+   "properties": {
+    "integrity": {
+     "value": 4,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "exercise_area",
+    "property": "tricep_dip_completion",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

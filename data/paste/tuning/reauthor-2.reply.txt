@@ -1,0 +1,454 @@
+{
+  "1641": {
+    "scene": {
+      "id": "snowy_road",
+      "name": "the snowy road",
+      "description": "The road is silent and snowy."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are alone."
+    },
+    "places": [
+      {
+        "id": "ditch_interior",
+        "name": "the interior of the ditch",
+        "description": "The recessed interior lies below the surrounding ground level.",
+        "properties": {
+          "distance": {
+            "value": 60,
+            "min": 0,
+            "max": 60,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "road_surface",
+        "name": "the road surface",
+        "description": "The road surface is snowy.",
+        "at": "snowy_road",
+        "properties": {}
+      },
+      {
+        "id": "ditch",
+        "name": "the ditch",
+        "description": "The ditch is a depression in the ground.",
+        "at": "snowy_road",
+        "properties": {}
+      },
+      {
+        "id": "snow",
+        "name": "the snow",
+        "description": "The snow is two feet deep and is modeled as one accumulation.",
+        "at": "ditch_interior",
+        "properties": {
+          "depth": {
+            "value": 60.96,
+            "min": 0,
+            "max": 60.96,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "car",
+        "name": "the car",
+        "description": "The car is stuck and stranded.",
+        "at": "ditch_interior",
+        "properties": {
+          "length": {
+            "value": 450,
+            "min": 0,
+            "max": 450,
+            "unit": "cm"
+          },
+          "stranded": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the flashlight",
+        "description": "The flashlight is dim and has dwindling battery power.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "gloves",
+        "name": "the pair of gloves",
+        "description": "The gloves are soaked and freezing and are modeled together as one pair.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 28,
+            "min": 0,
+            "max": 28,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "umbrella",
+        "name": "the torn umbrella",
+        "description": "The umbrella is torn.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 85,
+            "min": 0,
+            "max": 85,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "cat_litter_bag",
+        "name": "the bag of cat litter",
+        "description": "The bag of hardened clumping cat litter is modeled as one filled item.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 40,
+            "min": 0,
+            "max": 40,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "granola_box",
+        "name": "the box of granola bars",
+        "description": "The box of stale granola bars is modeled as one filled item.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 25,
+            "min": 0,
+            "max": 25,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "floor_mat",
+        "name": "the floor mat",
+        "description": "The floor mat is tattered.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 65,
+            "min": 0,
+            "max": 65,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "car",
+          "property": "stranded",
+          "op": "==",
+          "value": 0
+        }
+      ]
+    }
+  },
+  "1259": {
+    "scene": {
+      "id": "setting",
+      "name": "the setting",
+      "description": "The setting has no specified location."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are the person in this situation."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "coffee_table",
+        "name": "the broken coffee table",
+        "description": "The coffee table is broken.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 100,
+            "min": 0,
+            "max": 100,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "books",
+        "name": "the set of books",
+        "description": "The books are softcover, cannot maintain balance when stacked together, and are modeled as one set.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 25,
+            "min": 0,
+            "max": 25,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "lamp",
+        "name": "the lamp",
+        "description": "The lamp needs a stable place to be put.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 45,
+            "min": 0,
+            "max": 45,
+            "unit": "cm"
+          },
+          "stable_support": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "cards",
+        "name": "the deck of cards",
+        "description": "The cards are modeled together as one deck.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 9,
+            "min": 0,
+            "max": 9,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "chalk",
+        "name": "the chalk",
+        "description": "The chalk is one piece.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 8,
+            "min": 0,
+            "max": 8,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "blanket",
+        "name": "the blanket",
+        "description": "The blanket is available.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 180,
+            "min": 0,
+            "max": 180,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "placemat",
+        "name": "the placemat",
+        "description": "The placemat is available.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 45,
+            "min": 0,
+            "max": 45,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "stapler",
+        "name": "the stapler",
+        "description": "The stapler is available.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 16,
+            "min": 0,
+            "max": 16,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "feather_duster",
+        "name": "the feather duster",
+        "description": "The feather duster is available.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 50,
+            "min": 0,
+            "max": 50,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "lamp",
+          "property": "stable_support",
+          "op": "==",
+          "value": 10
+        }
+      ]
+    }
+  }
+}

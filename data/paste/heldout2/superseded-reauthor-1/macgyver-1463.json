@@ -1,0 +1,191 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1463",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1463",
+  "problemText": "A branch from a dead tree is threatening to fall onto your shed but you have no chainsaw. You have a roll of wire, a basketball, a thick woolen scarf, a metal coat hanger, a box of nails, and a stepladder. However, your basketball is deflated and your roll of wire is thin. How can you remove or secure the branch?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 82db53f08461",
+  "at": "2026-10-18T23:31:34.363Z"
+ },
+ "scene": {
+  "id": "yard",
+  "name": "the yard",
+  "description": "An outdoor area with a dead tree beside a shed. A branch threatens to fall onto the shed. No chainsaw is available. The basketball is deflated, and the available wire is thin."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are outside with several objects available for dealing with a dangerous tree branch."
+ },
+ "places": [
+  {
+   "id": "upper_tree",
+   "name": "the upper part of the tree",
+   "description": "An elevated part of a tree beyond ordinary hand reach.",
+   "properties": {
+    "distance": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "dead_tree",
+   "name": "the dead tree",
+   "description": "A dead tree standing in the yard.",
+   "at": "yard",
+   "properties": {}
+  },
+  {
+   "id": "tree_branch",
+   "name": "the tree branch",
+   "description": "A substantial tree branch.",
+   "at": "upper_tree",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "shed_impact_risk": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "shed",
+   "name": "the shed",
+   "description": "An outdoor storage shed.",
+   "at": "yard",
+   "properties": {}
+  },
+  {
+   "id": "wire",
+   "name": "the wire",
+   "description": "A roll of thin, flexible wire.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 800,
+     "min": 0,
+     "max": 800,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "basketball",
+   "name": "the basketball",
+   "description": "An inflatable basketball.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "woolen_scarf",
+   "name": "the woolen scarf",
+   "description": "A thick scarf made of wool.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "coat_hanger",
+   "name": "the coat hanger",
+   "description": "A metal coat hanger.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 42,
+     "min": 0,
+     "max": 42,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "nails",
+   "name": "the nails",
+   "description": "A box of metal nails, modeled as one item.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "stepladder",
+   "name": "the stepladder",
+   "description": "A portable folding stepladder.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 140,
+     "min": 0,
+     "max": 140,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "tree_branch",
+    "property": "shed_impact_risk",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1326",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1326",
+  "problemText": "You are stuck on a deserted island and desperately need to catch fish for survival. The available items are a few safety pins, a long stick, a plastic water bottle, a hammer, a thin and fragile piece of string, a roll of duct tape, a spoilt radio, and half of a swimsuit. The string is thin and fragile, and may snap under any significant weight. How can you fashion a makeshift fishing rod and bait to catch fish?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.479Z"
+ },
+ "scene": {
+  "id": "deserted_island",
+  "name": "the deserted island",
+  "description": "This island is deserted."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are stranded and urgently need to catch fish for survival."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "fish",
+   "name": "the fish",
+   "description": "This is the unspecified group of uncaught live fish sought for survival, modeled as one collection.",
+   "at": "deserted_island",
+   "properties": {
+    "catching_success": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "safety_pins",
+   "name": "the safety pins",
+   "description": "This is the available small group of safety pins, modeled as one collection.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "long_stick",
+   "name": "the long stick",
+   "description": "This is the available long stick.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "water_bottle",
+   "name": "the plastic water bottle",
+   "description": "This is the available plastic water bottle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hammer",
+   "name": "the hammer",
+   "description": "This is the available hammer.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "fragile_string",
+   "name": "the thin fragile string",
+   "description": "This thin piece of string is fragile and may snap under any significant weight.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the roll of duct tape",
+   "description": "This is the available roll of duct tape, modeled as one supply.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "spoilt_radio",
+   "name": "the spoilt radio",
+   "description": "This radio no longer works.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "half_swimsuit",
+   "name": "the half swimsuit",
+   "description": "This is the available half of a swimsuit.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "fish",
+    "property": "catching_success",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1351",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1351",
+  "problemText": "You are at the golf course, and the grip on your golf club becomes loose and unusable. However, you have a towel, a foam pipe insulation that is only enough for half of the club handle, a tennis grip, a bike handlebar grip, a teeing ground, a rubber band, a golf glove, and a golf ball. How can you repair the golf club grip using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:57:14.756Z"
+ },
+ "scene": {
+  "id": "golf_course",
+  "name": "the golf course",
+  "description": "An outdoor golf course with areas for playing golf."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A golfer handling equipment during a round of golf."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "golf_club",
+   "name": "the golf club",
+   "description": "A sporting implement with a long shaft, a handle and a striking head.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 105,
+     "min": 0,
+     "max": 105,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "golf_club_grip",
+   "name": "the golf club grip",
+   "description": "A flexible gripping sleeve fitted around the handle of a golf club.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 26,
+     "min": 0,
+     "max": 26,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "grip_security": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "towel",
+   "name": "the towel",
+   "description": "A soft, absorbent piece of cloth.",
+   "at": "golf_course",
+   "properties": {
+    "length": {
+     "value": 70,
+     "min": 0,
+     "max": 70,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "foam_insulation",
+   "name": "the foam pipe insulation",
+   "description": "A short tubular section of compressible foam insulation, sufficient to cover approximately half a golf club handle.",
+   "at": "golf_course",
+   "properties": {
+    "length": {
+     "value": 13,
+     "min": 0,
+     "max": 13,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "tennis_grip",
+   "name": "the tennis grip",
+   "description": "A flexible strip of gripping material intended for the handle of a tennis racket.",
+   "at": "golf_course",
+   "properties": {
+    "length": {
+     "value": 110,
+     "min": 0,
+     "max": 110,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bike_handlebar_grip",
+   "name": "the bike handlebar grip",
+   "description": "A hollow, textured gripping sleeve made for a bicycle handlebar.",
+   "at": "golf_course",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "teeing_ground",
+   "name": "the teeing ground",
+   "description": "A designated area of turf used for beginning play on a golf hole.",
+   "at": "golf_course",
+   "properties": {}
+  },
+  {
+   "id": "rubber_band",
+   "name": "the rubber band",
+   "description": "A small, flexible elastic loop.",
+   "at": "golf_course",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "golf_glove",
+   "name": "the golf glove",
+   "description": "A flexible glove designed to improve a golfer's hand grip.",
+   "at": "golf_course",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "golf_ball",
+   "name": "the golf ball",
+   "description": "A small, hard, dimpled ball used in golf.",
+   "at": "golf_course",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "golf_club_grip",
+    "property": "grip_security",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

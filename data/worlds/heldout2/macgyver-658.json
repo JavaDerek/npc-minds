@@ -1,0 +1,305 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-658",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "658",
+  "problemText": "8. Your new rug keeps slipping on your wooden floor. You have no anti-slip liner. Your tools include: a roll of double-sided tape, some newspaper, a few rubber bands, bottle corks, a yoga mat, a pair of old socks, a packet of paper clips, and a bag of rice. The floor is of a material that double-sided tape doesn't adhere to well. How will you prevent the rug from slipping?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:41:54.838Z"
+ },
+ "scene": {
+  "id": "room",
+  "name": "the room",
+  "description": "An indoor room with wooden flooring."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person responsible for keeping a rug in place."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "rug",
+   "name": "the rug",
+   "description": "A new, flexible floor rug.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "slippage": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wooden_floor",
+   "name": "the wooden floor",
+   "description": "A wooden flooring surface.",
+   "at": "room",
+   "properties": {
+    "tape_adhesion": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "double_sided_tape",
+   "name": "the double-sided tape",
+   "description": "A roll of adhesive tape with adhesive on both sides.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 5,
+     "min": 0,
+     "max": 1000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "newspaper",
+   "name": "the newspaper",
+   "description": "A quantity of printed newspaper sheets.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_bands",
+   "name": "the rubber bands",
+   "description": "A few elastic rubber bands.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bottle_corks",
+   "name": "the bottle corks",
+   "description": "A collection of bottle corks.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 4,
+     "min": 0,
+     "max": 4,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "yoga_mat",
+   "name": "the yoga mat",
+   "description": "A flexible mat intended for yoga exercises.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "socks",
+   "name": "the pair of socks",
+   "description": "A pair of old fabric socks.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paper_clips",
+   "name": "the paper clips",
+   "description": "A collection of small metal paper clips.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 3,
+     "min": 0,
+     "max": 3,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paper_clip_packet",
+   "name": "the paper clip packet",
+   "description": "A small packet for holding paper clips.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rice_bag",
+   "name": "the rice bag",
+   "description": "A flexible bag for holding rice.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rice",
+   "name": "the rice",
+   "description": "A quantity of uncooked rice contained in a bag.",
+   "at": "you",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "rug",
+    "property": "slippage",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

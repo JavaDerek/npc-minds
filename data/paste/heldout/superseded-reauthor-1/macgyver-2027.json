@@ -1,0 +1,208 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-2027",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "2027",
+  "problemText": "A determined squirrel keeps digging up your tulip bulbs and you don't have any chicken wire to protect them. You have a small glass container of cayenne pepper that your local squirrels seem completely indifferent to, a batch of old, discoloured plastic forks that are brittle, a bucket of multi-size pebbles, a long-handled garden hoe, a sturdy small plastic bucket, and a pair of thick protective gloves. How do you keep the squirrel from digging them up now?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.635Z"
+ },
+ "scene": {
+  "id": "bulb_planting",
+  "name": "the bulb planting",
+  "description": "The planting is experiencing repeated digging."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are trying to prevent repeated disturbance."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "tulip_bulbs",
+   "name": "the tulip bulbs",
+   "description": "The tulip bulbs are modeled as one aggregate planting being repeatedly dug up.",
+   "at": "bulb_planting",
+   "properties": {
+    "protection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "squirrel",
+   "name": "the determined squirrel",
+   "description": "The squirrel persistently digs.",
+   "at": "bulb_planting",
+   "properties": {}
+  },
+  {
+   "id": "cayenne_container",
+   "name": "the small glass container of cayenne pepper",
+   "description": "The small glass container holds cayenne pepper that has no local deterrent effect.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "deterrence": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "plastic_forks",
+   "name": "the old plastic forks",
+   "description": "The old, discolored, brittle plastic forks are modeled as one aggregate batch with an unspecified count.",
+   "at": "you",
+   "properties": {
+    "strength": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "pebble_bucket",
+   "name": "the bucket of mixed-size pebbles",
+   "description": "The mixed-size pebbles are modeled as one bucketed aggregate quantity.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "garden_hoe",
+   "name": "the long-handled garden hoe",
+   "description": "The garden hoe has a long handle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_bucket",
+   "name": "the sturdy small plastic bucket",
+   "description": "The plastic bucket is small and sturdy.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "strength": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "protective_gloves",
+   "name": "the thick protective gloves",
+   "description": "The thick protective gloves are modeled as one pair.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "tulip_bulbs",
+    "property": "protection",
+    "op": "==",
+    "value": 10
+   }
+  ]
+ }
+}

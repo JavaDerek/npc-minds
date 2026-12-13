@@ -1,0 +1,237 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-2098",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "2098",
+  "problemText": "Your indoor monstera plant's potting soil needs aerating, a task that's usually handled quite comfortably by your gardening fork but unfortunately that's lost. As your available tools, you have a stainless-steel butter knife, a compact garden trowel, a large-capacity plastic watering can, an old but clean toothbrush, a fully-functional garden spade, and a toothpick that's too short to effectively reach into the depth of the pot. How can you achieve that?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2e01e7fe081918cfe622aa6b24aaa, the 'continue' reply)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:52:43.576Z"
+ },
+ "scene": {
+  "id": "indoor_setting",
+  "name": "the indoor planting setting",
+  "description": "The setting is indoors."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are caring for an indoor planting."
+ },
+ "places": [
+  {
+   "id": "deep_pot_interior",
+   "name": "the deep pot interior",
+   "description": "The deep interior lies below the readily accessible surface.",
+   "properties": {
+    "distance": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "monstera",
+   "name": "the indoor monstera",
+   "description": "The monstera is an indoor potted plant.",
+   "at": "indoor_setting",
+   "properties": {
+    "length": {
+     "value": 80,
+     "min": 0,
+     "max": 80,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "plant_pot",
+   "name": "the plant pot",
+   "description": "The pot has a substantial depth.",
+   "at": "indoor_setting",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "depth": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "potting_soil",
+   "name": "the potting soil",
+   "description": "The potting soil is modeled as one aggregate quantity requiring aeration.",
+   "at": "deep_pot_interior",
+   "properties": {
+    "aeration": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "butter_knife",
+   "name": "the stainless-steel butter knife",
+   "description": "The butter knife is stainless steel.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "garden_trowel",
+   "name": "the compact garden trowel",
+   "description": "The garden trowel is compact.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "watering_can",
+   "name": "the large-capacity plastic watering can",
+   "description": "The plastic watering can has a large capacity.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "capacity": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "L"
+    }
+   }
+  },
+  {
+   "id": "toothbrush",
+   "name": "the old clean toothbrush",
+   "description": "The toothbrush is old but clean.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "garden_spade",
+   "name": "the fully functional garden spade",
+   "description": "The garden spade is fully functional.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "toothpick",
+   "name": "the short toothpick",
+   "description": "The toothpick is too short for effective deep access.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 6.5,
+     "min": 0,
+     "max": 6.5,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "potting_soil",
+    "property": "aeration",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

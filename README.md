@@ -1,0 +1,61 @@
+# npc-minds
+
+**A game-independent TypeScript project for designing and measuring NPC minds.** It explores how language models can propose actions and interpret the open world while code and a referee enforce the rules and read outcomes from persistent world state. It belongs to no particular game and consumes the published [`run-dmcp`](https://www.npmjs.com/package/run-dmcp) package at an exact version pin.
+
+The central implemented pattern is an open-world puzzle loop: an NPC plans in prose and commits one concrete step; a referee judges that step against the declared world; `run-dmcp` resolves it; then the next observation and goal check come from engine state. This keeps a model's interpretation at the boundary of the rules instead of letting it authoritatively change the scoreboard.
+
+## What it contains
+
+- **World authoring and checks.** Creates structured puzzle worlds from problem text, records authoring provenance, applies reusable authoring lessons, validates world structure, and supports human/model audits before a world is played.
+- **NPC and referee loop.** Runs the NPC against authored worlds, has a referee return bounded rulings in closed keys, resolves changes through the engine, and checks goals from state. Scripted model adapters support deterministic tests; live model adapters support experiments.
+- **Interactive lab.** `npm run lab` serves a local page for authoring or selecting a world, checking and auditing it, then stepping through a run. Together mode lets a person join the NPC in the same world. Lab and together sessions are exploratory, not benchmark measurements.
+- **Evaluation tools.** Draws held-out problem sets, builds and scores referee sets, records run results, and audits worlds and reports. Tuning and held-out data are kept distinct so a run can be evaluated against its intended set.
+- **Broader mind designs.** The architecture and design notes cover open, closed, and mixed worlds; bounded improvised rulings and precedent; and the planned pattern where a referee rules candidate actions in a rolled-back probe before code chooses among them. The mixed-world rival design is not yet a completed, measured capability.
+
+## Start here
+
+- [Architecture](docs/ARCHITECTURE.md) — scope, findings, evaluation method, and how the mind patterns fit together.
+- [Rulings](docs/RULINGS.md) — the boundary between fiction, model interpretation, and code-enforced state.
+- [Open-world design](docs/DESIGN.md) — the puzzle loop, its decisions, and its measurement plan.
+- [Mixed-world rival design](docs/DESIGN-2026-11-05-MIXED-RIVAL.md) — current design for candidate actions, referee probes, and code choice.
+- [Working rules](CLAUDE.md) — data handling, model chairs, database safeguards, and development constraints.
+
+## Setup and commands
+
+Requires Node.js and npm. Install the exact dependencies from the lockfile:
+
+```bash
+npm ci
+```
+
+Common commands:
+
+```bash
+npm run lab                         # local interactive lab at 127.0.0.1:8766
+npm run check-worlds                # validate every stored world set
+npm run audit-worlds -- tuning      # audit worlds before a measured run
+npm run author -- tuning            # author a world set (requires the configured author model)
+npm run play -- tuning              # run selected worlds with the configured model chairs
+npm run score -- <run-directory>    # score a run
+npm run test:run                    # run the unit suite
+```
+
+The CLIs print their accepted arguments; `package.json` lists all available commands. Authoring needs an OpenAI API key. The recorded NPC chair uses Ollama, and the referee chair uses the keyless Claude CLI; provider and model settings are described in [CLAUDE.md](CLAUDE.md). The lab binds to localhost. A measured play run can load Gemma onto a shared GPU, so follow the run procedure in `CLAUDE.md` before starting one. All runs are restricted to an in-memory or temporary SQLite database. The set-drawing commands write new dataset files and refuse to overwrite an existing set; inspect their usage before running them.
+
+## Development
+
+```bash
+npm run lint
+npm run typecheck
+npm run test:run
+npm run build
+```
+
+The codebase is TypeScript and imports the published `run-dmcp` package. Do not link it to a neighboring checkout or replace the exact dependency pin with a workspace or local path.
+
+
+## History and licence
+
+This repository was published on 2026-12-12 with a fresh history. The reports under `docs/reports/` were written during earlier development and cite commit ids (`code 3d81bcf`) and issue numbers from that history, which is not public; read them as provenance, not as links. Paths written `$OWN_RAW/...` are raw run material kept outside the repository (see [CLAUDE.md](CLAUDE.md), "Data").
+
+The code is under the [MIT licence](LICENSE). The problem text under `data/macgyver/`, and wherever it is quoted in worlds, prompts and audit pages, comes from the MacGyver dataset under the Apache License 2.0; see [data/macgyver/ATTRIBUTION.md](data/macgyver/ATTRIBUTION.md).

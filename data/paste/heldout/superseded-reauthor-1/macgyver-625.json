@@ -1,0 +1,263 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-625",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "625",
+  "problemText": "You have a corked wine bottle but no corkscrew. Tools available include: a too short pair of paperclips, a hammer with a broken head, a screw that is too short to reach the cork, a plastic bag, a pen, a frying pan, and a hair straightener. With these conditions, how will you open the bottle?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2e01e7fe081918cfe622aa6b24aaa, the 'continue' reply)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:52:43.081Z"
+ },
+ "scene": {
+  "id": "bottle_setting",
+  "name": "the bottle-opening setting",
+  "description": "The surrounding location is unspecified."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You have only the stated equipment available."
+ },
+ "places": [
+  {
+   "id": "bottle_interior",
+   "name": "the recessed bottle interior",
+   "description": "The interior is accessible through a narrow entrance.",
+   "properties": {
+    "distance": {
+     "value": 5,
+     "min": 0,
+     "max": 5,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "wine_bottle",
+   "name": "the corked wine bottle",
+   "description": "The wine bottle is corked.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "opening": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "cork",
+   "name": "the cork",
+   "description": "The cork remains seated.",
+   "at": "bottle_interior",
+   "properties": {
+    "length": {
+     "value": 4,
+     "min": 0,
+     "max": 4,
+     "unit": "cm"
+    },
+    "diameter": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "paperclip_one",
+   "name": "the first short paperclip",
+   "description": "The first paperclip is too short for deep access.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 2,
+     "min": 0,
+     "max": 4,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paperclip_two",
+   "name": "the second short paperclip",
+   "description": "The second paperclip is too short for deep access.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 2,
+     "min": 0,
+     "max": 4,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hammer",
+   "name": "the broken-head hammer",
+   "description": "The hammer has a broken head.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "integrity": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "screw",
+   "name": "the short screw",
+   "description": "The screw is too short for deep access.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "plastic_bag",
+   "name": "the plastic bag",
+   "description": "A plastic bag is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pen",
+   "name": "the pen",
+   "description": "A pen is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "frying_pan",
+   "name": "the frying pan",
+   "description": "A frying pan is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hair_straightener",
+   "name": "the hair straightener",
+   "description": "A hair straightener is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "wine_bottle",
+    "property": "opening",
+    "op": "==",
+    "value": 10
+   }
+  ]
+ }
+}

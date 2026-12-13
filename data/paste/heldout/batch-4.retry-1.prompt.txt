@@ -1,0 +1,8 @@
+Some of those worlds did not pass the engine's validator. For each problem below, here is the validator's message. Reply with ONE JSON object and nothing else, keyed by these problem ids only, each value the corrected world object for that problem. Change only what the message requires.
+
+PROBLEM 457: author: problem 457 is missing from the reply
+PROBLEM 616: author: problem 616 is missing from the reply
+PROBLEM 1613: author: problem 1613 is missing from the reply
+PROBLEM 1644: author: problem 1644 is missing from the reply
+PROBLEM 1836: author: problem 1836 is missing from the reply
+PROBLEM 2098: author: problem 2098 is missing from the reply

@@ -1,0 +1,24 @@
+[
+ {
+  "worldId": "macgyver-469",
+  "worldHash": "5dbd30b19315320f",
+  "lessons": [
+   "L5",
+   "L7",
+   "L12"
+  ],
+  "by": "Derek Ferguson",
+  "date": "2026-10-18",
+  "reason": "Pass with a note (Derek's choice in session): 'the wet cloth' echoes the problem's own words and its wetness is tracked as a value; the shards' fragment_size is a fact the problem gives, not an obstacle to work on (L5 split 2 of 3)."
+ },
+ {
+  "worldId": "macgyver-399",
+  "worldHash": "46a337235dd3652b",
+  "lessons": [
+   "L9"
+  ],
+  "by": "Derek Ferguson",
+  "date": "2026-10-18",
+  "reason": "Pass with a note (Derek's choice in session): the headphones are not the problem's obstacle and other items carry lengths; if the NPC reaches with the cord and the reach mechanic refuses it, the report counts that as a world-file miss."
+ }
+]

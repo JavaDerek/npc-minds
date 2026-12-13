@@ -1,0 +1,251 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1917",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1917",
+  "problemText": "In the middle of a reading marathon, the small screw on your eyeglasses loosens off and needs tightening, but you lack an appropriately sized screwdriver. On your table lie a pair of tweezers with some stickiness on the tip, a potato peeler with a thick roundish blade, a full set of round handle kitchen knives, an old bronze coin, a key with embellishments, and a ballpoint pen. The kitchen knife has a too thick and blunt blade to fit into the minuscule screw head and the tweezers are too rusted coupled with stickiness to close at the tip. How could you manage to fix your glasses?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:21:30.459Z"
+ },
+ "scene": {
+  "id": "reading_area",
+  "name": "the reading area",
+  "description": "A reading space with a table for everyday objects."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are engaged in a lengthy reading session and need to maintain your eyeglasses."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "eyeglasses",
+   "name": "the eyeglasses",
+   "description": "A pair of eyeglasses with a small screw fastening.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "eyeglass_screw",
+   "name": "the eyeglass screw",
+   "description": "A tiny screw with a narrow screw head.",
+   "at": "you",
+   "properties": {
+    "tightness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "table",
+   "name": "the table",
+   "description": "A table with a flat top surface.",
+   "at": "reading_area",
+   "properties": {}
+  },
+  {
+   "id": "tweezers",
+   "name": "the tweezers",
+   "description": "A pair of metal tweezers with narrow gripping tips.",
+   "at": "reading_area",
+   "properties": {
+    "length": {
+     "value": 11,
+     "min": 0,
+     "max": 11,
+     "unit": "cm"
+    },
+    "rust": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "tip_stickiness": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "tip_closure": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "potato_peeler",
+   "name": "the potato peeler",
+   "description": "A potato peeler with a thick, rounded blade.",
+   "at": "reading_area",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "kitchen_knives",
+   "name": "the kitchen knives",
+   "description": "A full set of kitchen knives with round handles and broad blades.",
+   "at": "reading_area",
+   "properties": {
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "blade_sharpness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "bronze_coin",
+   "name": "the bronze coin",
+   "description": "An old coin made of bronze.",
+   "at": "reading_area",
+   "properties": {}
+  },
+  {
+   "id": "key",
+   "name": "the key",
+   "description": "A metal key with decorative embellishments.",
+   "at": "reading_area",
+   "properties": {}
+  },
+  {
+   "id": "ballpoint_pen",
+   "name": "the ballpoint pen",
+   "description": "An ordinary ballpoint writing pen.",
+   "at": "reading_area",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "eyeglass_screw",
+    "property": "tightness",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

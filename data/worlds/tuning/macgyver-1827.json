@@ -1,0 +1,215 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1827",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1827",
+  "problemText": "A hockey match is about to take place near your house, but the heavy snowfall last night has entirely enveloped the street hockey net in a thick layer of snow. At your disposal is a rusty wheelbarrow, several medium-sized cardboard boxes with a large company logo, a moth-eaten old woolen blanket, a roll of weather-resistant string, a broom with a cracked handle and half the bristles missing, and a battery-operated leaf blower with a flat battery. How can you clear the net using these materials?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.382Z"
+ },
+ "scene": {
+  "id": "street",
+  "name": "the street near home",
+  "description": "The street has experienced heavy overnight snowfall."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are preparing for an upcoming hockey match."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "street_surface",
+   "name": "the street surface",
+   "description": "The street surface is snowy.",
+   "at": "street",
+   "properties": {}
+  },
+  {
+   "id": "hockey_net",
+   "name": "the street hockey net",
+   "description": "The street hockey net is completely enveloped by a thick covering.",
+   "at": "street",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "snow_coverage": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "snow",
+   "name": "the accumulated snow",
+   "description": "The thick accumulated snow is modeled as one aggregate quantity.",
+   "at": "street",
+   "properties": {}
+  },
+  {
+   "id": "wheelbarrow",
+   "name": "the rusty wheelbarrow",
+   "description": "The wheelbarrow is rusty.",
+   "at": "street",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cardboard_boxes",
+   "name": "the cardboard boxes",
+   "description": "The medium-sized cardboard boxes carry a large company logo and are modeled as one aggregate group of unspecified count.",
+   "at": "street",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "woolen_blanket",
+   "name": "the old woolen blanket",
+   "description": "The old woolen blanket is moth-eaten.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "string_roll",
+   "name": "the weather-resistant string roll",
+   "description": "The weather-resistant string is modeled as one roll.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 1000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "broom",
+   "name": "the damaged broom",
+   "description": "The broom has a cracked handle and half its bristles missing.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "strength": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "bristles_remaining": {
+     "value": 50,
+     "min": 0,
+     "max": 100,
+     "unit": "%"
+    }
+   }
+  },
+  {
+   "id": "leaf_blower",
+   "name": "the battery-operated leaf blower",
+   "description": "The battery-operated leaf blower has a flat battery.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 80,
+     "min": 0,
+     "max": 80,
+     "unit": "cm"
+    },
+    "charge": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "hockey_net",
+    "property": "snow_coverage",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1940",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1940",
+  "problemText": "1940 In your luxury hotel suite, the air conditioner unit is chillingly too cold and there appears to be no way to adjust or temper the temperature. The room is quite large and the AC unit is mounted very high, making it unreachable.  You have a hard-shelled suitcase, a broadsheet newspaper, a compact hair dryer that only emits warm air, a small hand towel, a basic sewing kit, and a thin plastic wrapper from the in-room snacks. To add to your predicament, the AC remote is mysteriously missing. How can you comfortably adjust the temperature in your room?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.479Z"
+ },
+ "scene": {
+  "id": "hotel_suite",
+  "name": "the luxury hotel suite",
+  "description": "This luxury hotel suite is large and uncomfortably cold.",
+  "properties": {
+   "thermal_comfort": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 2
+      },
+      {
+       "key": "moderate",
+       "cap": 4
+      },
+      {
+       "key": "major",
+       "cap": 8,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are uncomfortably cold and cannot find the AC remote."
+ },
+ "places": [
+  {
+   "id": "high_air_conditioner",
+   "name": "the high-mounted air conditioner",
+   "description": "This air-conditioning unit is mounted very high, is unreachable by hand, and appears to offer no way to adjust or temper its cooling.",
+   "properties": {
+    "distance": {
+     "value": 80,
+     "min": 0,
+     "max": 80,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "suitcase",
+   "name": "the hard-shelled suitcase",
+   "description": "This suitcase has a hard shell.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 70,
+     "min": 0,
+     "max": 70,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "broadsheet_newspaper",
+   "name": "the broadsheet newspaper",
+   "description": "This is the available broadsheet newspaper.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 70,
+     "min": 0,
+     "max": 70,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hair_dryer",
+   "name": "the compact hair dryer",
+   "description": "This compact hair dryer emits only warm air.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "hand_towel",
+   "name": "the small hand towel",
+   "description": "This is the available small hand towel.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sewing_kit",
+   "name": "the basic sewing kit",
+   "description": "This is the basic sewing kit, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "snack_wrapper",
+   "name": "the thin plastic snack wrapper",
+   "description": "This is a thin plastic wrapper left from an in-room snack.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "hotel_suite",
+    "property": "thermal_comfort",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

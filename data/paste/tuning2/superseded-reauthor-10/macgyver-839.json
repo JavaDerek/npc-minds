@@ -1,0 +1,164 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-839",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "839",
+  "problemText": "Writing on the thousands of book pages in the library has now become a daunting task as you don't have a pen. You are left with eyeliner, a watercolor set, a cut-up soda can, and a piece of coal. Unfortunately, the piece of coal is too large and clumsily shaped for precision, and the eyeliner has dried out. What is your strategy to number the pages?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:57:14.756Z"
+ },
+ "scene": {
+  "id": "library",
+  "name": "the library",
+  "description": "A library containing a large collection of books."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person tasked with numbering a large collection of book pages."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "book_pages",
+   "name": "the book pages",
+   "description": "A collection of thousands of paper pages belonging to books in a library.",
+   "at": "library",
+   "properties": {
+    "numbering_completion": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "eyeliner",
+   "name": "the eyeliner",
+   "description": "A cosmetic marking implement designed to produce narrow lines.",
+   "at": "library",
+   "properties": {
+    "moisture": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "watercolor_set",
+   "name": "the watercolor set",
+   "description": "A collection of watercolor pigments used for painting.",
+   "at": "library",
+   "properties": {}
+  },
+  {
+   "id": "soda_can_pieces",
+   "name": "the soda can pieces",
+   "description": "A collection of thin metal fragments from a soda can.",
+   "at": "library",
+   "properties": {
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "coal",
+   "name": "the piece of coal",
+   "description": "A large, irregularly shaped lump of solid coal.",
+   "at": "library",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "marking_precision": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "book_pages",
+    "property": "numbering_completion",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

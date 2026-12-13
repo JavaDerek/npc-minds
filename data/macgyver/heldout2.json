@@ -1,0 +1,104 @@
+{
+ "description": "HELD-OUT 2 (2026-10-18): 24 solvable unconventional problems drawn with a new seed from those never used -- not the screen's, not tuning, not held-out 1. Not read while building; used only for the report.",
+ "seed": 20261018,
+ "sourceSha256": "sha256:e201bd3c7057582b7a0330c65551c9387ef224e440a1579029478aea37782f24",
+ "excluded": 136,
+ "problems": [
+  {
+   "id": "1825",
+   "problem": "You tasked yourself with creating an intricate snow maze, aiming to only leave your footprints as a navigational instruction. You have a heavy-duty sled with a warped edge on the right side, a high-pitched whistle made of metal, a single aluminium ski pole that's bent near the bottom, a large patterned umbrella with a wooden handle, a slightly torn geographical map of the local mountain range, and a dented but reflective tin can. How can you devise a strategy to efficiently plan and create this maze with these supplies?"
+  },
+  {
+   "id": "685",
+   "problem": "You accidentally spilled wine on the hotel's white carpet. Available tools: a disposable coffee filter, white vinegar, a hairdryer, a spoon, a dish soap bottle, toothpaste, a cotton towel, and a coffee pot. Unfortunately, the vinegar is too diluted, and the material of the carpet doesn't absorb liquids well. How can you clean the wine stain using only these tools?"
+  },
+  {
+   "id": "1152",
+   "problem": "Your soup is too hot but you don't have a fan. You have a paper plate, a cotton swab, a sponge, a napkin, a straw, a serving spoon, a fork, and ice cubes made from fruit juice. How can you cool down the soup without altering the taste?"
+  },
+  {
+   "id": "1821",
+   "problem": "Your boat is drifting dangerously close to sharp rocks and the engine has failed. On board you have a large, thin plastic bag, a broken glass bottle with sharp edges, a surfboard with a long crack along its middle, a 10ft piece of medium-thickness rope that's worn out at ends, a wooden paddle with a loose handle that wobbles when moved, and a large, deflated inflatable ring with a slow leak. There's a persistent wind pushing you towards the rocks. How can you steer clear of the rocks?"
+  },
+  {
+   "id": "399",
+   "problem": " Your bedroom door is locked, and you can't find the key to unlock it from inside. Tools available: a newspaper, a drinking straw, a coat hanger, a piece of chewing gum, a roll of tape, a compass, a bottle of nail polish, a pair of headphones, an old magazine, and few plastic-coated paper clips. How can you unlock the door and get out?"
+  },
+  {
+   "id": "1037",
+   "problem": "You want to fill up a kiddie pool with snow to create a snow playground for your dogs, but you don't have a shovel or bucket. You have a large blanket, a pool float, a grill spatula, a dustpan, a garden hose, a barbecue grill, and gardening gloves. The grill spatula and dustpan are small and have many holes, and the snow sifts right through them when you try to scoop. How do you fill up the pool with snow using only these items?"
+  },
+  {
+   "id": "2084",
+   "problem": "You are looking to interior decorate and decide to hook a Moroccan carpet onto high wall hooks to form an artistic statement piece. However, you don't have a ladder to reach the wall hooks. Your available items include a red toolbox housing a couple of chisels, screwdrivers and a hammer, a 3-meter long dressing gown rope, a plastic mop bucket, a heavy, leather-bound encyclopedia, a roll of silver-grey duct tape, and a synthetic broom with a fiberglass handle. However, the fiberglass surface of the broom is unusually slick and is thwarting your efforts by not letting the rope hold onto it securely. How would you manage to hang the Cambridge blue carpet onto those wall hooks?"
+  },
+  {
+   "id": "1937",
+   "problem": "1937 You have an art project coming up for which you have to prepare a detailed clay model. Unfortunately, you have misplaced your carving knife. You have a smooth broken ruler, a pair of sharp scissors, a large rubber eraser, a fine-toothed hair comb, a soft-bristle paintbrush, and a small ball of cotton yarn. The clay is hard, thoroughly air-dried and the teeth of the comb are thin and easily bent which makes it ineffective for shaping the clay. How can you creatively use your tools to shape your clay model?"
+  },
+  {
+   "id": "1840",
+   "problem": "You need to give your stubborn dog his vital medication, but he refuses to take it orally. Sadly, you don't have pill pockets. You do have a bristly hairbrush, a loaf of multigrain bread, a plastic cup with a tight lid, a jar of creamy peanut butter, a dog leash, and a sharp kitchen knife. However, your dog, unfortunately, has a severe allergy to peanut butter. How can you tactfully administer the pill to your dog using these items?"
+  },
+  {
+   "id": "379",
+   "problem": " You want to display a bouquet of flowers in your living room but don't have a vase. Tools available: a spaghetti jar, a roll of ribbon, a plastic container, a pitcher, tissue paper, a large glass, a pair of scissors, and a wine bottle (which is too narrow at the neck to host the bouquet)."
+  },
+  {
+   "id": "708",
+   "problem": "A poster needing to hang in the library but no ladder is available. Tools available: a broomstick, a mop, sticky tape, a long scarf, and table. The ceiling where the poster needs to hang is too high even when standing on the table with the broomstick. How can you hang up the poster?"
+  },
+  {
+   "id": "469",
+   "problem": " You accidentally dropped a glass in your kitchen, and small shards are scattered on the floor. Your vacuum cleaner is out of order. Tools available to you include a lint roller, a wet cloth, a pair of tongs, a sticky tape, and a broom with broken bristles. However, the glass was shattered into extremely fine pieces that are too small to be picked up by the sticky tape. How do you clean up the glass shards using only these items?"
+  },
+  {
+   "id": "1655",
+   "problem": "1655   Your garden crops are at risk of damage from an impending heavy downpour with no ready-made protective structure. In your arsenal, you have a very damp bag of compost, a garden trowel with a rickety handle, a mildewed king-sized bedsheet, a watering can without a sprinkler cap, a set of dimming string lights, and garden stakes that have seen better days. The stakes are sturdy but are too short to create an adequate protective cover when draped with the bedsheet. How do you erect a protective cover on time?"
+  },
+  {
+   "id": "832",
+   "problem": "You need to reheat your takeaway, but there's no microwave on your camping trip. Available tools: a camping gas stove with a potent flame, aluminum foil, a water bottle, and liquid-based dishes. How can you heat your food?"
+  },
+  {
+   "id": "1312",
+   "problem": "You're having a picnic in the dining room and accidentally knock over a bottle of mustard, causing a large sticky mess on the floor. The only items available are a napkin, a spatula, a plastic fork, a piece of bread, a stack of paper plates, and a sponge that is soaked in a soapy solution. How can you effectively clean up the mustard spill without leaving any residue behind using only these items?"
+  },
+  {
+   "id": "1463",
+   "problem": "A branch from a dead tree is threatening to fall onto your shed but you have no chainsaw. You have a roll of wire, a basketball, a thick woolen scarf, a metal coat hanger, a box of nails, and a stepladder. However, your basketball is deflated and your roll of wire is thin. How can you remove or secure the branch?"
+  },
+  {
+   "id": "658",
+   "problem": "8. Your new rug keeps slipping on your wooden floor. You have no anti-slip liner. Your tools include: a roll of double-sided tape, some newspaper, a few rubber bands, bottle corks, a yoga mat, a pair of old socks, a packet of paper clips, and a bag of rice. The floor is of a material that double-sided tape doesn't adhere to well. How will you prevent the rug from slipping?"
+  },
+  {
+   "id": "1727",
+   "problem": "You need to perform a tricep dip exercise but don't have parallel bars. You have a broomstick that is very thick across, two sturdy yet uneven tables, a soft skipping rope, a rusty but sturdy shower rod, and brittle yoga blocks. The difference in height between the tables is significant, making it difficult to perform tricep dips on them. How can you workout using these items given the constraints?"
+  },
+  {
+   "id": "1917",
+   "problem": "In the middle of a reading marathon, the small screw on your eyeglasses loosens off and needs tightening, but you lack an appropriately sized screwdriver. On your table lie a pair of tweezers with some stickiness on the tip, a potato peeler with a thick roundish blade, a full set of round handle kitchen knives, an old bronze coin, a key with embellishments, and a ballpoint pen. The kitchen knife has a too thick and blunt blade to fit into the minuscule screw head and the tweezers are too rusted coupled with stickiness to close at the tip. How could you manage to fix your glasses?"
+  },
+  {
+   "id": "1745",
+   "problem": "You need to move several bottles of an expensive, vintage wine, but you don't have a high-quality wine carrying case and they can't jostle or come into contact with each other. You have a mildew-resistant cooler box, thin rubber bands, terry cloth towels, a pair of stretchable jeans, a flimsy shower cap, and some coarse paper plates. However, the towels you own are thin beach towels that provide minimal shock absorption, and the cooler box does not contain any sturdy dividers. The tight-fitting jeans and shower cap are too constricting to wrap around the thick wine bottles, and the paper plates could easily tear. How can you pack the bottles to prevent them from touching and possibly breaking?"
+  },
+  {
+   "id": "506",
+   "problem": " Your apartment smells musty after being shut throughout winter. Available: an old pair of pantyhose, a crockpot, a bottle of essential oil, a box of dryer sheets, baking soda, and a bunch of fresh lemons. The crockpot is too small to create a noticeable change in the room. How do you use these items to freshen up your space?"
+  },
+  {
+   "id": "746",
+   "problem": "You're shopping and a product you really want is on the top shelf, far out of your reach. Tools available: a shopping cart, an umbrella, a broom from the cleaning aisle, and a stack of paper towels. The problem is, the broom has a short handle and would not reach the high shelf. How do you retrieve the item?"
+  },
+  {
+   "id": "1419",
+   "problem": "At a beach event, you find that the wind is blowing your feather-light signage away. You have a fringed beach towel, a paperback novel, a toy shovel made for toddlers, a smartphone without batteries, half-cracked plastic buckets with large holes in their bottoms, a basket of moist sand mixed with sea shells and beachballs, a roll of freezer-grade clingfilm, a plastic bag, a colour-faded frisbee. How can you keep your signage in place?"
+  },
+  {
+   "id": "554",
+   "problem": "You need to arrange your files but your file rack is not available. Tools available are stack of books, a shoebox (filled with miscellaneous items), metal paperclips, and rubber bands. How can you manage the filing given that the shoebox is out of limits?"
+  }
+ ]
+}

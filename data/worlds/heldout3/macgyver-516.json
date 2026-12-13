@@ -1,0 +1,277 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-516",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "516",
+  "problemText": " You need to present a history timeline, but have no poster board. Available tools: an array of broken crayons, a long stretch of butcher paper, a bag of cotton balls, scissors with dull blades, glue, a stack of aluminum foil, a box of paper clips, dried-out markers, old magazines, and empty water bottles. How can you create a timeline despite the condition of the markers and scissors?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:58:04.665Z"
+ },
+ "scene": {
+  "id": "workspace",
+  "name": "the workspace",
+  "description": "An indoor area for preparing and presenting a history timeline.",
+  "properties": {
+   "timeline_completion": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 3
+      },
+      {
+       "key": "moderate",
+       "cap": 6
+      },
+      {
+       "key": "major",
+       "cap": 10,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing a visual history presentation."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "crayons",
+   "name": "the crayons",
+   "description": "An array of coloring crayons modeled as one item.",
+   "at": "you",
+   "properties": {
+    "breakage": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "butcher_paper",
+   "name": "the butcher paper",
+   "description": "A long stretch of butcher paper.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 300,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cotton_balls",
+   "name": "the bag of cotton balls",
+   "description": "A bag containing a group of soft cotton balls, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "scissors",
+   "name": "the scissors",
+   "description": "A pair of scissors with cutting blades.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sharpness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "glue",
+   "name": "the glue",
+   "description": "An adhesive substance for joining materials.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "aluminum_foil",
+   "name": "the aluminum foil",
+   "description": "A stack of aluminum foil sheets modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paper_clips",
+   "name": "the box of paper clips",
+   "description": "A box containing a group of metal paper clips, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "markers",
+   "name": "the markers",
+   "description": "A group of felt-tip writing markers modeled as one item.",
+   "at": "you",
+   "properties": {
+    "ink_wetness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "magazines",
+   "name": "the old magazines",
+   "description": "A group of previously published magazines containing printed pages, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "water_bottles",
+   "name": "the water bottles",
+   "description": "A group of plastic water bottles modeled as one item.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "water_content": {
+     "value": 0,
+     "min": 0,
+     "max": 1000,
+     "unit": "mL"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "workspace",
+    "property": "timeline_completion",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

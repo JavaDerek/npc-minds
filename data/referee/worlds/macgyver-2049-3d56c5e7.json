@@ -1,0 +1,242 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-2049",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "2049",
+  "problemText": "The wooden door to your room doesn't stay closed due to loose brass hinges, and you don't have a screwdriver handy. At your disposal, you have a bottle of multi-purpose adhesive glue, a long, stretchy rubber band, a disposable plastic knife from a takeaway restaurant, a copper penny, a flattened popsicle stick, and a regular-sized white bar of soap. However, the knife is a plastic one which is incapable of wedging the loose screws tighter. How can you tighten the hinges to ensure the door stays closed?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:51:39.941Z"
+ },
+ "scene": {
+  "id": "room",
+  "name": "the room",
+  "description": "An indoor room with a wooden entrance door."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person attempting to repair the door hardware of a room."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "wooden_door",
+   "name": "the wooden door",
+   "description": "A hinged interior door made of wood.",
+   "at": "room",
+   "properties": {
+    "closure_reliability": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "brass_hinges",
+   "name": "the brass hinges",
+   "description": "A set of metal door hinges made of brass.",
+   "at": "room",
+   "properties": {
+    "tightness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hinge_screws",
+   "name": "the hinge screws",
+   "description": "A collection of metal fastening screws for door hardware.",
+   "at": "room",
+   "properties": {
+    "tightness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "glue_bottle",
+   "name": "the bottle of adhesive glue",
+   "description": "A bottle containing multi-purpose adhesive glue.",
+   "at": "room",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_band",
+   "name": "the long rubber band",
+   "description": "A long, stretchable loop made of elastic rubber.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_knife",
+   "name": "the disposable plastic knife",
+   "description": "A lightweight, disposable eating knife made of plastic.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 16,
+     "min": 0,
+     "max": 16,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "wedging_ability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "copper_penny",
+   "name": "the copper penny",
+   "description": "A small, round, flat copper-colored coin.",
+   "at": "room",
+   "properties": {}
+  },
+  {
+   "id": "popsicle_stick",
+   "name": "the flattened popsicle stick",
+   "description": "A thin, flat wooden craft stick.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 11,
+     "min": 0,
+     "max": 11,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "soap_bar",
+   "name": "the white bar of soap",
+   "description": "A regular-sized solid bar of white soap.",
+   "at": "room",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "wooden_door",
+    "property": "closure_reliability",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

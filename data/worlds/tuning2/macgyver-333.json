@@ -1,0 +1,239 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-333",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "333",
+  "problemText": " Your curtain rod is not fully locked in place and is hanging dangerously from the wall. Despite having a cell phone case, a decorative bowl, a pillow, a battery charger, a deck of cards, a hand fan, a computer mouse, a feather duster, a pocket dictionary, a corkscrew, and an ethernet cable, the ethernet cable is quite short and cannot reach any item sturdy enough to act as a brace. How do you secure the curtain rod without any screws or actual tools?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:41:38.947Z"
+ },
+ "scene": {
+  "id": "room",
+  "name": "the room",
+  "description": "An interior room with a wall-mounted curtain rod."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are in the room with the available household objects."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "wall",
+   "name": "the wall",
+   "description": "An interior wall.",
+   "at": "room",
+   "properties": {}
+  },
+  {
+   "id": "curtain_rod",
+   "name": "the curtain rod",
+   "description": "A curtain rod.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "security": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "cell_phone_case",
+   "name": "the cell phone case",
+   "description": "A protective case for a cell phone.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "decorative_bowl",
+   "name": "the decorative bowl",
+   "description": "A decorative household bowl.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pillow",
+   "name": "the pillow",
+   "description": "A soft household pillow.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "battery_charger",
+   "name": "the battery charger",
+   "description": "A device for charging batteries.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "deck_of_cards",
+   "name": "the deck of cards",
+   "description": "A deck of playing cards.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 9,
+     "min": 0,
+     "max": 9,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hand_fan",
+   "name": "the hand fan",
+   "description": "A handheld fan.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "computer_mouse",
+   "name": "the computer mouse",
+   "description": "A computer pointing device.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "feather_duster",
+   "name": "the feather duster",
+   "description": "A handheld feather duster.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "pocket_dictionary",
+   "name": "the pocket dictionary",
+   "description": "A small dictionary in book form.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "corkscrew",
+   "name": "the corkscrew",
+   "description": "A handheld corkscrew.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "ethernet_cable",
+   "name": "the ethernet cable",
+   "description": "An ethernet networking cable.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "curtain_rod",
+    "property": "security",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

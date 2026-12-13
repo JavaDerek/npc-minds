@@ -1,0 +1,192 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-526",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "526",
+  "problemText": "  You need to record a vocal presentation for your language class, but you live in a noisy neighborhood. You only have an old carpet, a set of dice, sewing kit, a baseball, some pillows, a small wardrobe, a smartphone, an ice pack, and a quiet-time window very early in the morning. The quiet-time window is extremely short, the smartphone’s microphone is damaged, and the wardrobe is already filled with clothes. How can you manage to record a clear and audible presentation?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.479Z"
+ },
+ "scene": {
+  "id": "noisy_home",
+  "name": "the home in a noisy neighborhood",
+  "description": "This home is in a noisy neighborhood, with an extremely short quiet period very early in the morning."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to record a clear, audible vocal presentation for your language class."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "old_carpet",
+   "name": "the old carpet",
+   "description": "This is the available old carpet.",
+   "at": "noisy_home",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "dice_set",
+   "name": "the set of dice",
+   "description": "This is the available set of dice, modeled as one collection.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "sewing_kit",
+   "name": "the sewing kit",
+   "description": "This is the available sewing kit, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "baseball",
+   "name": "the baseball",
+   "description": "This is the available baseball.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 7.5,
+     "min": 0,
+     "max": 7.5,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "pillow_group",
+   "name": "the pillows",
+   "description": "This is the available group of pillows, modeled as one collection.",
+   "at": "noisy_home",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "small_wardrobe",
+   "name": "the small wardrobe",
+   "description": "This small wardrobe is already full of clothing.",
+   "at": "noisy_home",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "stored_clothes",
+   "name": "the stored clothes",
+   "description": "This is the collection of stored clothes, modeled as one item.",
+   "at": "noisy_home",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "smartphone",
+   "name": "the smartphone",
+   "description": "This smartphone has a damaged microphone.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "presentation_recording_quality": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "ice_pack",
+   "name": "the ice pack",
+   "description": "This is the available ice pack.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "smartphone",
+    "property": "presentation_recording_quality",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

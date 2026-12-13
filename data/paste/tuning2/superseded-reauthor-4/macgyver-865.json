@@ -1,0 +1,223 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-865",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "865",
+  "problemText": "You need to tighten a loose screw in a hard-to-reach place in your garage. Your tools are a plastic zip tie, a rubber band, a short screwdriver with a flat head, chopsticks, a plastic drinking straw, string, and masking tape. But, the screw here has an Allen head which is incompatible with the flat head screwdriver. You need to tighten a loose screw in a hard-to-reach place in your garage. How can you tighten the screw?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:57:44.747Z"
+ },
+ "scene": {
+  "id": "garage",
+  "name": "the garage",
+  "description": "A garage containing a fastening that requires adjustment."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person performing a maintenance task in a garage."
+ },
+ "places": [
+  {
+   "id": "hard_to_reach_spot",
+   "name": "the hard-to-reach spot",
+   "description": "A location in the garage beyond ordinary hand reach.",
+   "properties": {
+    "distance": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "screw",
+   "name": "the screw",
+   "description": "A metal fastening screw with an Allen-style hexagonal socket head.",
+   "at": "hard_to_reach_spot",
+   "properties": {
+    "tightness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "zip_tie",
+   "name": "the zip tie",
+   "description": "A plastic cable tie with a locking end.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_band",
+   "name": "the rubber band",
+   "description": "An elastic rubber band.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 16,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "screwdriver",
+   "name": "the screwdriver",
+   "description": "A short screwdriver with a flat driving tip.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 13,
+     "min": 0,
+     "max": 13,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "chopsticks",
+   "name": "the chopsticks",
+   "description": "A pair of slender chopsticks, treated as one collection.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "drinking_straw",
+   "name": "the drinking straw",
+   "description": "A hollow plastic drinking straw.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "string",
+   "name": "the string",
+   "description": "A length of flexible string.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 75,
+     "min": 0,
+     "max": 75,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "masking_tape",
+   "name": "the masking tape",
+   "description": "A roll of adhesive masking tape.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sticky": {
+     "value": 6,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "screw",
+    "property": "tightness",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

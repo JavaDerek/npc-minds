@@ -1,0 +1,272 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-652",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "652",
+  "problemText": "2. The window in your bedroom has jammed and won't open, and it's getting stuffy. Your tools: a shoehorn, a sturdy hairbrush, a squirt bottle of water, a bottle of olive oil, a roll of duct tape, a butter knife, a bookmark, and a pair of rubber gloves. The window is a sliding type, and the hairbrush handle can't fit into the gap. What is the solution?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2d215836c819191db4c7b18bbc2fc)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T01:41:05.607Z"
+ },
+ "scene": {
+  "id": "bedroom",
+  "name": "the bedroom",
+  "description": "The bedroom is becoming stuffy."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You want some ventilation."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "window",
+   "name": "the window",
+   "description": "The sliding window is jammed shut.",
+   "at": "bedroom",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "opening": {
+     "value": 0,
+     "min": 0,
+     "max": 60,
+     "unit": "cm",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 5
+       },
+       {
+        "key": "moderate",
+        "cap": 20
+       },
+       {
+        "key": "major",
+        "cap": 60,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "jam": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "window_gap",
+   "name": "the window gap",
+   "description": "The gap is narrow.",
+   "at": "bedroom",
+   "properties": {
+    "width": {
+     "value": 0.5,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "shoehorn",
+   "name": "the shoehorn",
+   "description": "A shoehorn is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "hairbrush",
+   "name": "the hairbrush",
+   "description": "The hairbrush is sturdy and has a broad handle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "handle_width": {
+     "value": 2.5,
+     "min": 0,
+     "max": 2.5,
+     "unit": "cm"
+    },
+    "rigidity": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "water_bottle",
+   "name": "the squirt bottle of water",
+   "description": "The squirt bottle contains water.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "olive_oil_bottle",
+   "name": "the bottle of olive oil",
+   "description": "A bottle of olive oil is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "duct_tape_roll",
+   "name": "the roll of duct tape",
+   "description": "The duct tape is supplied as one roll.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 1000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "butter_knife",
+   "name": "the butter knife",
+   "description": "A butter knife is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bookmark",
+   "name": "the bookmark",
+   "description": "A bookmark is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "rubber_gloves",
+   "name": "the rubber gloves",
+   "description": "The rubber gloves are modeled as one pair.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "window",
+    "property": "opening",
+    "op": ">",
+    "value": 0
+   }
+  ]
+ }
+}

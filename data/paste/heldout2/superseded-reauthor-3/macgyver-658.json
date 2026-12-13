@@ -1,0 +1,211 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-658",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "658",
+  "problemText": "8. Your new rug keeps slipping on your wooden floor. You have no anti-slip liner. Your tools include: a roll of double-sided tape, some newspaper, a few rubber bands, bottle corks, a yoga mat, a pair of old socks, a packet of paper clips, and a bag of rice. The floor is of a material that double-sided tape doesn't adhere to well. How will you prevent the rug from slipping?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 82db53f08461",
+  "at": "2026-10-18T23:31:34.363Z"
+ },
+ "scene": {
+  "id": "room",
+  "name": "the room",
+  "description": "A room with a wooden floor on which a new rug repeatedly slips. No anti-slip liner is available, and double-sided tape adheres poorly to the flooring material."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are in a room with a slipping rug and several household items."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "wooden_floor",
+   "name": "the wooden floor",
+   "description": "A floor made of wood.",
+   "at": "room",
+   "properties": {}
+  },
+  {
+   "id": "rug",
+   "name": "the rug",
+   "description": "A new floor rug.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "slippage": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "double_sided_tape",
+   "name": "the double-sided tape",
+   "description": "A roll of adhesive tape with adhesive on both sides.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "newspaper",
+   "name": "the newspaper",
+   "description": "A supply of newspaper.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_bands",
+   "name": "the rubber bands",
+   "description": "A few elastic rubber bands, modeled as one group item.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bottle_corks",
+   "name": "the bottle corks",
+   "description": "A group of bottle corks, modeled as one item.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "yoga_mat",
+   "name": "the yoga mat",
+   "description": "A flexible exercise mat.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "old_socks",
+   "name": "the old socks",
+   "description": "A pair of old socks, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paper_clips",
+   "name": "the paper clips",
+   "description": "A packet of paper clips, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rice_bag",
+   "name": "the rice bag",
+   "description": "A bag containing rice.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "rug",
+    "property": "slippage",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

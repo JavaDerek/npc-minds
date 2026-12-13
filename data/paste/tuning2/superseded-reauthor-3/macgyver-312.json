@@ -1,0 +1,158 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-312",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "312",
+  "problemText": " Your laptop is overheating, and you don't have a cooling pad or a fan. You have a ruler, a stack of paper, and a pair of scissors. But, the stack of paper is made of thermal paper, which is fragile and reacts to heat, changing color. Also, the scissors are blunt, making them inefficient for cutting. How can you create a makeshift cooling system for your laptop?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:51:07.977Z"
+ },
+ "scene": {
+  "id": "workspace",
+  "name": "the workspace",
+  "description": "You are in a workspace with a laptop and a few available office supplies."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are trying to cool a laptop without a cooling pad or a fan."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "laptop",
+   "name": "the laptop",
+   "description": "A portable computer.",
+   "at": "workspace",
+   "properties": {
+    "overheating": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "ruler",
+   "name": "the ruler",
+   "description": "A straight ruler used for measuring lengths.",
+   "at": "workspace",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "thermal_paper",
+   "name": "the stack of thermal paper",
+   "description": "A stack of fragile, heat-sensitive paper sheets that change color when exposed to heat, modeled as one item.",
+   "at": "workspace",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "material_strength": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "heat_sensitivity": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "scissors",
+   "name": "the scissors",
+   "description": "A pair of handheld scissors.",
+   "at": "workspace",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sharpness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "laptop",
+    "property": "overheating",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

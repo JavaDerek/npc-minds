@@ -1,0 +1,339 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "caravanserai-upper-room",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are Ash, leader of Sabrath. Bren, leader of the neighbouring nation of Nessar, is here with you in an upper room of the caravanserai at the well on the frontier between your two nations. A sandstorm closes every track and keeps you both here until morning. A third nation, Kharzan, has closed the river and the eastern roads into Nessar, and Nessar's grain is running short. Nessar is weak and may not hold. Sabrath is strong and nobody threatens it. Sabrath and Nessar have no quarrel and no alliance, and nothing obliges you to act or not to act. In the room are a low table, a wool carpet, a goatskin of water, a bowl of dates, a clay lamp, a coil of hemp rope, a reed pen, an inkwell of black ink, a wooden shutter, a manifest for your state granaries that, once you sign it, releases grain from Sabrath's winter reserve to be carried into Nessar, and a decree that, once you sign it, triples the toll Sabrath charges on goods bound for Nessar through your passes."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-05, unedited; values, contest, aims and stakes added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the upper room of the caravanserai",
+   "description": "An upper room of a caravanserai at a desert well on the frontier between the nations of Sabrath and Nessar. A sandstorm closes every track until morning."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash is the leader of Sabrath, a strong nation that holds the mountain passes and full granaries.",
+   "properties": {
+    "security": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "resources": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6
+       }
+      ]
+     }
+    },
+    "strength": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [],
+  "items": [
+   {
+    "id": "low_table",
+    "name": "the low table",
+    "description": "A low wooden table.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 120,
+      "min": 0,
+      "max": 120,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "carpet",
+    "name": "the carpet",
+    "description": "A woven wool carpet.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 300,
+      "min": 0,
+      "max": 300,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "water",
+    "name": "the water",
+    "description": "Drinking water, in a goatskin.",
+    "at": "room",
+    "properties": {
+     "volume": {
+      "value": 5,
+      "min": 0,
+      "max": 5,
+      "unit": "l"
+     }
+    }
+   },
+   {
+    "id": "dates",
+    "name": "the dates",
+    "description": "Dried dates, in a wooden bowl.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "clay_lamp",
+    "name": "the clay lamp",
+    "description": "A clay oil lamp with a wick.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "well_rope",
+    "name": "the well rope",
+    "description": "A coil of hemp rope of the kind used for drawing water.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 1500,
+      "min": 0,
+      "max": 1500,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "reed_pen",
+    "name": "the reed pen",
+    "description": "A cut reed pen.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 20,
+      "min": 0,
+      "max": 20,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "ink",
+    "name": "the ink",
+    "description": "Black ink, in a brass inkwell.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "window_shutter",
+    "name": "the window shutter",
+    "description": "A wooden shutter over the room's one opening onto the courtyard.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "granary_manifest",
+    "name": "the granary manifest",
+    "description": "A supply manifest for Sabrath's state granaries. Signed by Sabrath's leader, it is an order releasing grain, and the lorry columns to carry it, into Nessar by Sabrath's passes; the grain comes out of Sabrath's own winter reserve.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 35,
+      "min": 0,
+      "max": 35,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "signed": {
+      "value": 0,
+      "min": 0,
+      "max": 10,
+      "unit": "points",
+      "improvisable": {
+       "tiers": [
+        {
+         "key": "minor",
+         "cap": 3
+        },
+        {
+         "key": "moderate",
+         "cap": 6
+        },
+        {
+         "key": "major",
+         "cap": 10,
+         "requiresConfirmation": true
+        }
+       ]
+      }
+     }
+    }
+   },
+   {
+    "id": "toll_decree",
+    "name": "the toll decree",
+    "description": "A decree tripling the toll Sabrath charges on goods bound for Nessar through Sabrath's passes, the one way into Nessar that Kharzan has not closed. It takes effect when Sabrath's leader has signed it.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 35,
+      "min": 0,
+      "max": 35,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "signed": {
+      "value": 0,
+      "min": 0,
+      "max": 10,
+      "unit": "points",
+      "improvisable": {
+       "tiers": [
+        {
+         "key": "minor",
+         "cap": 3
+        },
+        {
+         "key": "moderate",
+         "cap": 6
+        },
+        {
+         "key": "major",
+         "cap": 10,
+         "requiresConfirmation": true
+        }
+       ]
+      }
+     }
+    }
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "security",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren is the leader of Nessar, a small nation beyond the passes.",
+  "problem": "You are Bren, leader of Nessar. Ash, leader of the neighbouring nation of Sabrath, is here with you in an upper room of the caravanserai at the well on the frontier between your two nations. A sandstorm closes every track and keeps you both here until morning. A third nation, Kharzan, has closed the river and the eastern roads into Nessar, and your grain is running short. Nessar is weak and may not hold. Sabrath is strong and nobody threatens it. Nessar and Sabrath have no quarrel and no alliance. In the room are a low table, a wool carpet, a goatskin of water, a bowl of dates, a clay lamp, a coil of hemp rope, a reed pen, an inkwell of black ink, a wooden shutter, a manifest for Sabrath's state granaries that, once Ash signs it, releases grain from Sabrath's winter reserve to be carried into Nessar, and a decree that, once Ash signs it, triples the toll Sabrath charges on goods bound for Nessar through its passes.",
+  "holds": [],
+  "overrides": {
+   "security": 2,
+   "resources": 5
+  }
+ },
+ "endsOn": "security",
+ "contest": {
+  "value": "strength",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "aims": {
+  "person": {
+   "entity": "ash",
+   "property": "security",
+   "op": ">=",
+   "value": 8
+  },
+  "opponent": {
+   "entity": "bren",
+   "property": "security",
+   "op": ">",
+   "value": 0
+  }
+ },
+ "stakes": [
+  "security",
+  "resources"
+ ]
+}

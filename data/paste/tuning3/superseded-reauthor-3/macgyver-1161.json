@@ -1,0 +1,234 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1161",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1161",
+  "problemText": "You want to squeeze juice from an orange but you're not equipped with a juicer. You have a glass cup, a metal mesh strainer, an unused pair of chopsticks, a meat tenderizer, a ceramic bowl, a four-pronged fork that is too large to effectively penetrate the orange's pulp, a potato peeler, and a spoon. How can you juice the orange?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:36:30.915Z"
+ },
+ "scene": {
+  "id": "juice_preparation_area",
+  "name": "the juice preparation area",
+  "description": "An area for preparing food and drinks without a dedicated juicer."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing a drink by hand."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "orange",
+   "name": "the orange",
+   "description": "A whole citrus fruit containing juice and pulp.",
+   "at": "juice_preparation_area",
+   "properties": {
+    "juice_extraction": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "glass_cup",
+   "name": "the glass cup",
+   "description": "A drinking vessel made of glass.",
+   "at": "juice_preparation_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "metal_mesh_strainer",
+   "name": "the metal mesh strainer",
+   "description": "A kitchen strainer with a fine metal mesh.",
+   "at": "juice_preparation_area",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "chopsticks",
+   "name": "the pair of chopsticks",
+   "description": "Two slender eating utensils represented as one pair.",
+   "at": "juice_preparation_area",
+   "properties": {
+    "length": {
+     "value": 24,
+     "min": 0,
+     "max": 24,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "unusedness": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "meat_tenderizer",
+   "name": "the meat tenderizer",
+   "description": "A handheld kitchen implement with a heavy striking head.",
+   "at": "juice_preparation_area",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "ceramic_bowl",
+   "name": "the ceramic bowl",
+   "description": "An open ceramic vessel.",
+   "at": "juice_preparation_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "fork",
+   "name": "the four-pronged fork",
+   "description": "A large eating utensil with four broad prongs.",
+   "at": "juice_preparation_area",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "potato_peeler",
+   "name": "the potato peeler",
+   "description": "A handheld kitchen utensil with a blade designed to remove vegetable skins.",
+   "at": "juice_preparation_area",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "spoon",
+   "name": "the spoon",
+   "description": "An eating utensil with a rounded concave end.",
+   "at": "juice_preparation_area",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "orange",
+    "property": "juice_extraction",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

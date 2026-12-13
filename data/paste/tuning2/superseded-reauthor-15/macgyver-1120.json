@@ -1,0 +1,269 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1120",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1120",
+  "problemText": "You are in a room with a table, a rubber eraser, a protractor, a piece of string, a stack of sticky notes, a pencil, a glue stick, a paper clip, a cup, a ruler, a pen, a pair of scissors, and a paintbrush. Unfortunately, the glue stick is old and dry, therefore has lost its adhesive properties. How can you make the pencil stand upright on the table using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:57:14.756Z"
+ },
+ "scene": {
+  "id": "room",
+  "name": "the room",
+  "description": "An indoor room containing a table and assorted stationery."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person working with common household and stationery items."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "table",
+   "name": "the table",
+   "description": "A piece of furniture with a flat horizontal upper surface.",
+   "at": "room",
+   "properties": {}
+  },
+  {
+   "id": "eraser",
+   "name": "the rubber eraser",
+   "description": "A small block of rubber material used for removing pencil markings.",
+   "at": "room",
+   "properties": {}
+  },
+  {
+   "id": "protractor",
+   "name": "the protractor",
+   "description": "A flat measuring instrument used to determine angles.",
+   "at": "room",
+   "properties": {}
+  },
+  {
+   "id": "string",
+   "name": "the piece of string",
+   "description": "A flexible length of thin string.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sticky_notes",
+   "name": "the stack of sticky notes",
+   "description": "A stack of small paper notes with removable adhesive along one edge.",
+   "at": "room",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pencil",
+   "name": "the pencil",
+   "description": "A slender, rigid wooden writing instrument with a graphite core.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "upright_on_table": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "glue_stick",
+   "name": "the glue stick",
+   "description": "A solid adhesive compound housed in a handheld applicator.",
+   "at": "room",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "adhesion": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "paper_clip",
+   "name": "the paper clip",
+   "description": "A small looped piece of metal wire used for holding paper together.",
+   "at": "room",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cup",
+   "name": "the cup",
+   "description": "A small open-topped drinking vessel.",
+   "at": "room",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "ruler",
+   "name": "the ruler",
+   "description": "A straight measuring instrument with length markings.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pen",
+   "name": "the pen",
+   "description": "A handheld writing instrument that dispenses ink.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "scissors",
+   "name": "the pair of scissors",
+   "description": "A handheld cutting tool with two pivoting metal blades.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paintbrush",
+   "name": "the paintbrush",
+   "description": "A handheld brush with a slender handle and soft bristles.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "pencil",
+    "property": "upright_on_table",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

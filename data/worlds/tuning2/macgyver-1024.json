@@ -1,0 +1,248 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1024",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1024",
+  "problemText": "You are stranded in the desert and have to cross a thorny bush without injuring yourself. Available to you are sunglasses, a belt which is frayed and on the verge of breaking, a compass, sunglasses, an empty bottle, a hand fan, a map, a radio, and a thick blanket with holes. How would you protect your legs and cross the field using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:03:00.462Z"
+ },
+ "scene": {
+  "id": "desert_field",
+  "name": "the desert field",
+  "description": "An open desert area with thorny vegetation.",
+  "properties": {
+   "safe_crossing": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 3
+      },
+      {
+       "key": "moderate",
+       "cap": 6
+      },
+      {
+       "key": "major",
+       "cap": 10,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person stranded in a desert and attempting to cross an area of thorny vegetation."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "thorny_bush",
+   "name": "the thorny bush",
+   "description": "A dense desert bush with sharp, projecting thorns.",
+   "at": "desert_field",
+   "properties": {}
+  },
+  {
+   "id": "sunglasses",
+   "name": "the sunglasses",
+   "description": "A pair of tinted eyeglasses designed to shield the eyes from bright sunlight.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "belt",
+   "name": "the belt",
+   "description": "A long, flexible clothing accessory made of material that can fray.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 110,
+     "min": 0,
+     "max": 110,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "structural_integrity": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "compass",
+   "name": "the compass",
+   "description": "A handheld navigational instrument that indicates magnetic direction.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "bottle",
+   "name": "the bottle",
+   "description": "A portable container with an enclosed body and a narrow opening.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "contents": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hand_fan",
+   "name": "the hand fan",
+   "description": "A lightweight handheld implement used to move air.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "map",
+   "name": "the map",
+   "description": "A flexible printed sheet displaying geographical information.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "radio",
+   "name": "the radio",
+   "description": "A portable electronic device designed to receive radio transmissions.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "thick_blanket",
+   "name": "the thick blanket",
+   "description": "A large, thick, flexible fabric covering.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hole_extent": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "desert_field",
+    "property": "safe_crossing",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

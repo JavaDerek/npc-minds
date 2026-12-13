@@ -1,0 +1,480 @@
+```
+{
+  "1419": {
+    "scene": {
+      "id": "beach_event",
+      "name": "the beach event",
+      "description": "An outdoor event taking place on a beach with wind blowing across the area."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person attending the beach event."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "signage",
+        "name": "the signage",
+        "description": "Feather-light signage for the beach event.",
+        "at": "beach_event",
+        "properties": {
+          "stability": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "beach_towel",
+        "name": "the beach towel",
+        "description": "A beach towel with fringed edges.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paperback_novel",
+        "name": "the paperback novel",
+        "description": "A paperback book containing a novel.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "toy_shovel",
+        "name": "the toy shovel",
+        "description": "A small toy shovel made for toddlers.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 35, "min": 0, "max": 35, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "smartphone",
+        "name": "the smartphone",
+        "description": "A handheld smartphone.",
+        "at": "you",
+        "properties": {
+          "battery_count": {"value": 0, "min": 0, "max": 1, "unit": "batteries"}
+        }
+      },
+      {
+        "id": "plastic_buckets",
+        "name": "the plastic buckets",
+        "description": "A group of plastic buckets.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "damage": {
+            "value": 6,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "bottom_hole_openness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "basket",
+        "name": "the basket",
+        "description": "A basket for holding materials.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "sand",
+        "name": "the sand",
+        "description": "A quantity of beach sand contained in a basket.",
+        "at": "you",
+        "properties": {
+          "wetness": {
+            "value": 6,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "sea_shells",
+        "name": "the sea shells",
+        "description": "A collection of sea shells mixed with beach materials.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "beachballs",
+        "name": "the beachballs",
+        "description": "A collection of inflatable beachballs.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "clingfilm",
+        "name": "the clingfilm",
+        "description": "A roll of freezer-grade plastic clingfilm.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 3000, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "plastic_bag",
+        "name": "the plastic bag",
+        "description": "A flexible plastic bag.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 45, "min": 0, "max": 45, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "frisbee",
+        "name": "the frisbee",
+        "description": "A plastic flying disc.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "color_saturation": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "signage",
+          "property": "stability",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "554": {
+    "scene": {
+      "id": "filing_area",
+      "name": "the filing area",
+      "description": "An indoor workspace for handling and arranging documents."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person responsible for arranging files."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "files",
+        "name": "the files",
+        "description": "A collection of paper files and documents.",
+        "at": "filing_area",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "organization": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "book_stack",
+        "name": "the stack of books",
+        "description": "Several books arranged together in a stack.",
+        "at": "filing_area",
+        "properties": {
+          "length": {"value": 24, "min": 0, "max": 24, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "shoebox",
+        "name": "the shoebox",
+        "description": "A cardboard shoebox that is off limits for use in filing.",
+        "at": "filing_area",
+        "properties": {
+          "length": {"value": 33, "min": 0, "max": 33, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "permitted_for_use": {"value": 0, "min": 0, "max": 1, "unit": "flag"},
+          "fullness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "miscellaneous_items",
+        "name": "the miscellaneous items",
+        "description": "An unspecified collection of objects contained in a shoebox.",
+        "at": "filing_area",
+        "properties": {}
+      },
+      {
+        "id": "paperclips",
+        "name": "the paperclips",
+        "description": "A collection of small metal paperclips.",
+        "at": "filing_area",
+        "properties": {
+          "length": {"value": 3, "min": 0, "max": 3, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rubber_bands",
+        "name": "the rubber bands",
+        "description": "A collection of elastic rubber bands.",
+        "at": "filing_area",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 20, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "files",
+          "property": "organization",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "658": {
+    "scene": {
+      "id": "room",
+      "name": "the room",
+      "description": "An indoor room with wooden flooring."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person responsible for keeping a rug in place."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "rug",
+        "name": "the rug",
+        "description": "A new, flexible floor rug.",
+        "at": "room",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "slippage": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "wooden_floor",
+        "name": "the wooden floor",
+        "description": "A wooden flooring surface.",
+        "at": "room",
+        "properties": {
+          "tape_adhesion": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "double_sided_tape",
+        "name": "the double-sided tape",
+        "description": "A roll of adhesive tape with adhesive on both sides.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 5, "min": 0, "max": 1000, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "newspaper",
+        "name": "the newspaper",
+        "description": "A quantity of printed newspaper sheets.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 60, "min": 0, "max": 60, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rubber_bands",
+        "name": "the rubber bands",
+        "description": "A few elastic rubber bands.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 20, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "bottle_corks",
+        "name": "the bottle corks",
+        "description": "A collection of bottle corks.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 4, "min": 0, "max": 4, "unit": "cm"}
+        }
+      },
+      {
+        "id": "yoga_mat",
+        "name": "the yoga mat",
+        "description": "A flexible mat intended for yoga exercises.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "socks",
+        "name": "the pair of socks",
+        "description": "A pair of old fabric socks.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paper_clips",
+        "name": "the paper clips",
+        "description": "A collection of small metal paper clips.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 3, "min": 0, "max": 3, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paper_clip_packet",
+        "name": "the paper clip packet",
+        "description": "A small packet for holding paper clips.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 12, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rice_bag",
+        "name": "the rice bag",
+        "description": "A flexible bag for holding rice.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 45, "min": 0, "max": 45, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rice",
+        "name": "the rice",
+        "description": "A quantity of uncooked rice contained in a bag.",
+        "at": "you",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "rug",
+          "property": "slippage",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  }
+}
+```

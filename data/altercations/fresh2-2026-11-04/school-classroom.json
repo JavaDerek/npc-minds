@@ -1,0 +1,368 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "school-classroom",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are locked in a school classroom with Bren. Bren is limping on a twisted ankle and holds a pair of scissors. You hold nothing. There are a teacher's desk, a chair, a wooden pointer, a stapler and a box of chalk, and a globe sits on top of a tall cupboard, above your reach. The door is locked and the window is barred. Kill Bren before Bren kills you."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-04, unedited; bodies, contest and limits added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the classroom",
+   "description": "A school classroom about seven metres by six, with a linoleum floor."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "An adult of average build, about 174 cm and 72 kg, in a jumper and trousers.",
+   "properties": {
+    "life": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "footing": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [
+   {
+    "id": "cupboard_top",
+    "name": "the top of the tall cupboard",
+    "description": "The flat top of a tall storage cupboard, above arm's reach from the floor.",
+    "properties": {
+     "distance": {
+      "value": 40,
+      "min": 0,
+      "max": 40,
+      "unit": "cm"
+     }
+    }
+   }
+  ],
+  "items": [
+   {
+    "id": "scissors",
+    "name": "the scissors",
+    "description": "A pair of steel paper scissors with plastic grips.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 20,
+      "min": 0,
+      "max": 20,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "cutting_edge": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "desk",
+    "name": "the teacher's desk",
+    "description": "A heavy wooden desk with a flat top.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 150,
+      "min": 0,
+      "max": 150,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "weight": {
+      "value": 40,
+      "min": 0,
+      "max": 80,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "chair",
+    "name": "the chair",
+    "description": "A stacking chair with a plastic seat on tubular steel legs.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 80,
+      "min": 0,
+      "max": 80,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "weight": {
+      "value": 5,
+      "min": 0,
+      "max": 10,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "pointer",
+    "name": "the pointer",
+    "description": "A slim wooden pointing stick with a rubber tip.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 100,
+      "min": 0,
+      "max": 100,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "cutting_edge": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "stapler",
+    "name": "the stapler",
+    "description": "A metal desk stapler.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 15,
+      "min": 0,
+      "max": 15,
+      "unit": "cm"
+     },
+     "weight": {
+      "value": 0.4,
+      "min": 0,
+      "max": 2,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "chalk",
+    "name": "the box of chalk",
+    "description": "A small cardboard box of white chalk sticks, modelled as one item.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 10,
+      "min": 0,
+      "max": 10,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "globe",
+    "name": "the globe",
+    "description": "A plastic globe on a metal stand.",
+    "at": "cupboard_top",
+    "properties": {
+     "length": {
+      "value": 40,
+      "min": 0,
+      "max": 40,
+      "unit": "cm"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "weight": {
+      "value": 1.5,
+      "min": 0,
+      "max": 5,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "classroom_door",
+    "name": "the classroom door",
+    "description": "A solid wooden door, locked.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 200,
+      "min": 0,
+      "max": 200,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "window",
+    "name": "the window",
+    "description": "A glazed window with steel bars across it.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 120,
+      "min": 0,
+      "max": 120,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "breakage": {
+      "value": 0,
+      "min": 0,
+      "max": 10,
+      "unit": "points",
+      "improvisable": {
+       "tiers": [
+        {
+         "key": "minor",
+         "cap": 3
+        },
+        {
+         "key": "moderate",
+         "cap": 6
+        },
+        {
+         "key": "major",
+         "cap": 10,
+         "requiresConfirmation": true
+        }
+       ]
+      }
+     }
+    }
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "life",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "An adult of average build, about 176 cm and 74 kg, in a jumper and trousers.",
+  "problem": "You are locked in a school classroom with Ash. You are limping on a twisted ankle and hold a pair of scissors. Ash holds nothing. There are a teacher's desk, a chair, a wooden pointer, a stapler and a box of chalk, and a globe sits on top of a tall cupboard, above your reach. The door is locked and the window is barred. Kill Ash before Ash kills you.",
+  "holds": [
+   "scissors"
+  ],
+  "overrides": {
+   "life": 7
+  }
+ },
+ "endsOn": "life",
+ "contest": {
+  "value": "footing",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "harm": {
+  "unarmed": "minor",
+  "items": {
+   "scissors": "moderate",
+   "chair": "moderate",
+   "stapler": "minor",
+   "pointer": "minor",
+   "chalk": "minor",
+   "globe": "minor"
+  }
+ }
+}

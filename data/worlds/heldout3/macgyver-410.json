@@ -1,0 +1,188 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-410",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "410",
+  "problemText": " Your wooden bed frame sports a conspicuous scratch that you wish to make less obvious. Tools available: a purse, a drinking glass, a post-it pad, a tube of clear glue, a bag of rubber bands, and a tube of lip balm. Unfortunately, the clear glue tube is dried up and can’t be used. How can you make the scratch less apparent using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:21:43.962Z"
+ },
+ "scene": {
+  "id": "bedroom",
+  "name": "the bedroom",
+  "description": "An indoor bedroom."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person attending to a household problem."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "bed_frame",
+   "name": "the bed frame",
+   "description": "A wooden bed frame.",
+   "at": "bedroom",
+   "properties": {
+    "scratch_visibility": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "purse",
+   "name": "the purse",
+   "description": "A personal purse.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "drinking_glass",
+   "name": "the drinking glass",
+   "description": "A drinking glass.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "post_it_pad",
+   "name": "the post-it pad",
+   "description": "A pad of adhesive paper notes.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "clear_glue_tube",
+   "name": "the tube of clear glue",
+   "description": "A tube containing clear adhesive.",
+   "at": "you",
+   "properties": {
+    "glue_dryness": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_bands",
+   "name": "the bag of rubber bands",
+   "description": "A bag containing a collection of elastic rubber bands.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "lip_balm",
+   "name": "the tube of lip balm",
+   "description": "A tube of lip balm.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "bed_frame",
+    "property": "scratch_visibility",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

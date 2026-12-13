@@ -1,0 +1,263 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1745",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1745",
+  "problemText": "You need to move several bottles of an expensive, vintage wine, but you don't have a high-quality wine carrying case and they can't jostle or come into contact with each other. You have a mildew-resistant cooler box, thin rubber bands, terry cloth towels, a pair of stretchable jeans, a flimsy shower cap, and some coarse paper plates. However, the towels you own are thin beach towels that provide minimal shock absorption, and the cooler box does not contain any sturdy dividers. The tight-fitting jeans and shower cap are too constricting to wrap around the thick wine bottles, and the paper plates could easily tear. How can you pack the bottles to prevent them from touching and possibly breaking?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:21:30.459Z"
+ },
+ "scene": {
+  "id": "packing_area",
+  "name": "the packing area",
+  "description": "An area where belongings can be arranged and prepared for transport."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are preparing to transport several valuable bottles of vintage wine without damage."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "first_wine_bottle",
+   "name": "the first wine bottle",
+   "description": "A thick glass bottle containing expensive vintage wine.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "second_wine_bottle",
+   "name": "the second wine bottle",
+   "description": "A thick glass bottle containing expensive vintage wine.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "third_wine_bottle",
+   "name": "the third wine bottle",
+   "description": "A thick glass bottle containing expensive vintage wine.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "cooler_box",
+   "name": "the cooler box",
+   "description": "A mildew-resistant cooler box without internal rigid dividers.",
+   "at": "packing_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "packing_safety": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "rubber_bands",
+   "name": "the rubber bands",
+   "description": "A collection of thin, elastic rubber bands.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "terry_cloth_towels",
+   "name": "the terry cloth towels",
+   "description": "A collection of thin terry cloth beach towels that offer minimal shock absorption in a single layer.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "jeans",
+   "name": "the jeans",
+   "description": "A pair of tight-fitting stretchable jeans with narrow openings.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 110,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "shower_cap",
+   "name": "the shower cap",
+   "description": "A flimsy, constricting shower cap with an elastic opening.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fragility": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "paper_plates",
+   "name": "the paper plates",
+   "description": "A stack of coarse, easily torn paper plates.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "tear_damage": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "cooler_box",
+    "property": "packing_safety",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

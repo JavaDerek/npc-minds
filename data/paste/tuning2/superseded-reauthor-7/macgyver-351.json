@@ -1,0 +1,212 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-351",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "351",
+  "problemText": "Your cat has climbed up a high tree and refuses to come down, and you don't have a ladder. Tools available include an air horn, a ball of yarn, a football, a tall, fragile broomstick, a thick blanket, and a flashlight. Your cat isn't easily amused by yarn and the broomstick can't withstand much weight or reach your cat. How will you help your cat come down using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T04:00:06.123Z"
+ },
+ "scene": {
+  "id": "tree_ground",
+  "name": "the ground outdoors",
+  "description": "An outdoor area at ground level."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are a person outdoors without a ladder."
+ },
+ "places": [
+  {
+   "id": "high_tree",
+   "name": "the high part of the tree",
+   "description": "A high part of a tree beyond ordinary arm's reach.",
+   "properties": {
+    "distance": {
+     "value": 350,
+     "min": 0,
+     "max": 350,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "cat",
+   "name": "the cat",
+   "description": "A domestic cat.",
+   "at": "high_tree",
+   "properties": {
+    "willingness_to_descend": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 8
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "interest_in_yarn": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "air_horn",
+   "name": "the air horn",
+   "description": "A handheld air horn that produces a loud sound.",
+   "at": "you",
+   "properties": {
+    "loudness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "ball_of_yarn",
+   "name": "the ball of yarn",
+   "description": "A ball of flexible yarn.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 900,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "football",
+   "name": "the football",
+   "description": "An inflated football.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "broomstick",
+   "name": "the broomstick",
+   "description": "A tall, fragile broomstick with limited weight-bearing capacity.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "strength": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "blanket",
+   "name": "the thick blanket",
+   "description": "A thick, flexible blanket.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 190,
+     "min": 0,
+     "max": 190,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A portable electric flashlight.",
+   "at": "you",
+   "properties": {
+    "brightness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "item": "cat",
+    "at": "tree_ground"
+   }
+  ]
+ }
+}

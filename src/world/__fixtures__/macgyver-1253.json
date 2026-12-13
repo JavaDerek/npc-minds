@@ -1,0 +1,52 @@
+{
+  "schema": "open-world-npc/world@1",
+  "id": "macgyver-1253",
+  "source": {
+    "dataset": "MacGyver",
+    "problemId": "1253",
+    "problemText": "There's a small leak at the bottom of your ceramic living room vase. You have a tea bag, some old newspapers, a hairdryer, a feather duster, a tiny clay piece, a spoon, clear nail polish, and a candle. But the nail polish is already dry and unusable. How would you fix the leak?"
+  },
+  "author": { "kind": "hand", "note": "TUNING fixture for tests, hand-authored from the problem text only; not a world for measured runs." },
+  "scene": { "id": "living_room", "name": "the living room", "description": "Your living room." },
+  "person": { "id": "you", "name": "you", "description": "You, in your living room." },
+  "places": [],
+  "items": [
+    {
+      "id": "vase",
+      "name": "the ceramic vase",
+      "description": "Your ceramic living room vase, with a small leak at the bottom.",
+      "at": "living_room",
+      "properties": {
+        "hollow": { "value": 1, "min": 0, "max": 1, "unit": "flag" },
+        "leak": {
+          "value": 10,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              { "key": "minor", "cap": 2 },
+              { "key": "moderate", "cap": 5 },
+              { "key": "major", "cap": 10, "requiresConfirmation": true }
+            ]
+          }
+        }
+      }
+    },
+    { "id": "tea_bag", "name": "the tea bag", "description": "A tea bag.", "at": "you", "properties": {} },
+    { "id": "newspapers", "name": "the old newspapers", "description": "Some old newspapers.", "at": "you", "properties": {} },
+    { "id": "hairdryer", "name": "the hairdryer", "description": "A hairdryer.", "at": "you", "properties": {} },
+    { "id": "feather_duster", "name": "the feather duster", "description": "A feather duster.", "at": "you", "properties": {} },
+    {
+      "id": "clay_piece",
+      "name": "the clay piece",
+      "description": "A tiny clay piece.",
+      "at": "you",
+      "properties": { "bendable": { "value": 1, "min": 0, "max": 1, "unit": "flag" } }
+    },
+    { "id": "spoon", "name": "the spoon", "description": "A spoon.", "at": "you", "properties": {} },
+    { "id": "nail_polish", "name": "the clear nail polish", "description": "Clear nail polish, already dry and unusable.", "at": "you", "properties": {} },
+    { "id": "candle", "name": "the candle", "description": "A candle.", "at": "you", "properties": {} }
+  ],
+  "goal": { "all": [{ "entity": "vase", "property": "leak", "op": "<=", "value": 0 }] }
+}

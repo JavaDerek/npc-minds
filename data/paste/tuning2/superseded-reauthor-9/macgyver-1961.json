@@ -1,0 +1,208 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1961",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1961",
+  "problemText": "A fly falls into the soup you ordered at a restaurant, and there are no spoons to scoop it out. You have a rubber band, a paper clip, a napkin, a toothpick, a fork, and a straw. Yet, the napkin is made of a non-absorbent material, the toothpick is made of bamboo where it might bend when it comes into contact with hot soup, and the paper clip is so tiny that it won't secure the rubber band well. How do you resolve the situation?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T04:25:26.301Z"
+ },
+ "scene": {
+  "id": "restaurant",
+  "name": "the restaurant",
+  "description": "A restaurant where you have ordered soup."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are a restaurant customer dealing with a fly that has fallen into your soup, without a spoon available."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "soup",
+   "name": "the soup",
+   "description": "A serving of hot soup.",
+   "at": "restaurant",
+   "properties": {
+    "temperature": {
+     "value": 70,
+     "min": 0,
+     "max": 100,
+     "unit": "C"
+    },
+    "fly_contamination": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "fly",
+   "name": "the fly",
+   "description": "A small flying insect.",
+   "at": "restaurant",
+   "properties": {}
+  },
+  {
+   "id": "rubber_band",
+   "name": "the rubber band",
+   "description": "A flexible, elastic rubber band.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 7,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paper_clip",
+   "name": "the paper clip",
+   "description": "A very small paper clip that cannot securely hold a rubber band.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "napkin",
+   "name": "the napkin",
+   "description": "A napkin made of non-absorbent material.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "absorbency": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "toothpick",
+   "name": "the toothpick",
+   "description": "A bamboo toothpick that may bend when exposed to hot soup.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 7,
+     "min": 0,
+     "max": 7,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "fork",
+   "name": "the fork",
+   "description": "A dining fork with several prongs.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 19,
+     "min": 0,
+     "max": 19,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "straw",
+   "name": "the straw",
+   "description": "A hollow drinking straw.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "soup",
+    "property": "fly_contamination",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

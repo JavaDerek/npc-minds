@@ -1,0 +1,1098 @@
+```
+
+{
+  "1860": {
+    "scene": {
+      "id": "zoo",
+      "name": "the zoo",
+      "description": "An outdoor zoological park with an area for viewing and feeding animals."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person exploring a zoo and responsible for feeding an animal."
+    },
+    "places": [
+      {
+        "id": "giraffe_mouth",
+        "name": "the giraffe's mouth",
+        "description": "The mouth of a tall giraffe, elevated above ordinary hand reach.",
+        "properties": {
+          "distance": {
+            "value": 250,
+            "min": 0,
+            "max": 250,
+            "unit": "cm"
+          },
+          "comfortable_feeding": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "ladder",
+        "name": "the ladder",
+        "description": "A sturdy climbing ladder designed to provide access to elevated positions.",
+        "at": "zoo",
+        "properties": {
+          "length": {
+            "value": 300,
+            "min": 0,
+            "max": 300,
+            "unit": "cm"
+          },
+          "structural_integrity": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hemp_rope",
+        "name": "the coil of hemp rope",
+        "description": "A long, strong rope made from braided hemp fibers.",
+        "at": "zoo",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 600,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "metal_bucket",
+        "name": "the metallic bucket",
+        "description": "A sturdy metal container with an open top.",
+        "at": "zoo",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "wooden_plank",
+        "name": "the wooden plank",
+        "description": "A long, polished, rigid piece of wood.",
+        "at": "zoo",
+        "properties": {
+          "length": {
+            "value": 250,
+            "min": 0,
+            "max": 250,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "neon_hoop",
+        "name": "the neon hoop",
+        "description": "A circular hoop with bright neon coloring.",
+        "at": "zoo",
+        "properties": {}
+      },
+      {
+        "id": "bamboo_stick",
+        "name": "the bamboo stick",
+        "description": "An exceptionally lightweight, long stick made of bamboo, with little resistance to bending under a heavy load.",
+        "at": "zoo",
+        "properties": {
+          "length": {
+            "value": 240,
+            "min": 0,
+            "max": 240,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "soccer_ball",
+        "name": "the soccer ball",
+        "description": "An inflatable ball used for soccer.",
+        "at": "zoo",
+        "properties": {
+          "inflation": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "vegetable_basket",
+        "name": "the vegetable basket",
+        "description": "A basket containing a collection of fresh vegetables.",
+        "at": "zoo",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "giraffe_mouth",
+          "property": "comfortable_feeding",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1351": {
+    "scene": {
+      "id": "golf_course",
+      "name": "the golf course",
+      "description": "An outdoor golf course with areas for playing golf."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A golfer handling equipment during a round of golf."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "golf_club",
+        "name": "the golf club",
+        "description": "A sporting implement with a long shaft, a handle and a striking head.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 105,
+            "min": 0,
+            "max": 105,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "golf_club_grip",
+        "name": "the golf club grip",
+        "description": "A flexible gripping sleeve fitted around the handle of a golf club.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 26,
+            "min": 0,
+            "max": 26,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "grip_security": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "towel",
+        "name": "the towel",
+        "description": "A soft, absorbent piece of cloth.",
+        "at": "golf_course",
+        "properties": {
+          "length": {
+            "value": 70,
+            "min": 0,
+            "max": 70,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "foam_insulation",
+        "name": "the foam pipe insulation",
+        "description": "A short tubular section of compressible foam insulation, sufficient to cover approximately half a golf club handle.",
+        "at": "golf_course",
+        "properties": {
+          "length": {
+            "value": 13,
+            "min": 0,
+            "max": 13,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "tennis_grip",
+        "name": "the tennis grip",
+        "description": "A flexible strip of gripping material intended for the handle of a tennis racket.",
+        "at": "golf_course",
+        "properties": {
+          "length": {
+            "value": 110,
+            "min": 0,
+            "max": 110,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "bike_handlebar_grip",
+        "name": "the bike handlebar grip",
+        "description": "A hollow, textured gripping sleeve made for a bicycle handlebar.",
+        "at": "golf_course",
+        "properties": {
+          "length": {
+            "value": 12,
+            "min": 0,
+            "max": 12,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "teeing_ground",
+        "name": "the teeing ground",
+        "description": "A designated area of turf used for beginning play on a golf hole.",
+        "at": "golf_course",
+        "properties": {}
+      },
+      {
+        "id": "rubber_band",
+        "name": "the rubber band",
+        "description": "A small, flexible elastic loop.",
+        "at": "golf_course",
+        "properties": {
+          "length": {
+            "value": 15,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "golf_glove",
+        "name": "the golf glove",
+        "description": "A flexible glove designed to improve a golfer's hand grip.",
+        "at": "golf_course",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "golf_ball",
+        "name": "the golf ball",
+        "description": "A small, hard, dimpled ball used in golf.",
+        "at": "golf_course",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "golf_club_grip",
+          "property": "grip_security",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "839": {
+    "scene": {
+      "id": "library",
+      "name": "the library",
+      "description": "A library containing a large collection of books."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person tasked with numbering a large collection of book pages."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "book_pages",
+        "name": "the book pages",
+        "description": "A collection of thousands of paper pages belonging to books in a library.",
+        "at": "library",
+        "properties": {
+          "numbering_completion": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "eyeliner",
+        "name": "the eyeliner",
+        "description": "A cosmetic marking implement designed to produce narrow lines.",
+        "at": "library",
+        "properties": {
+          "moisture": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "watercolor_set",
+        "name": "the watercolor set",
+        "description": "A collection of watercolor pigments used for painting.",
+        "at": "library",
+        "properties": {}
+      },
+      {
+        "id": "soda_can_pieces",
+        "name": "the soda can pieces",
+        "description": "A collection of thin metal fragments from a soda can.",
+        "at": "library",
+        "properties": {
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "coal",
+        "name": "the piece of coal",
+        "description": "A large, irregularly shaped lump of solid coal.",
+        "at": "library",
+        "properties": {
+          "length": {
+            "value": 12,
+            "min": 0,
+            "max": 12,
+            "unit": "cm"
+          },
+          "marking_precision": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "book_pages",
+          "property": "numbering_completion",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1737": {
+    "scene": {
+      "id": "auditorium",
+      "name": "the auditorium",
+      "description": "An old indoor auditorium with an area for public speaking and seating for an audience.",
+      "properties": {
+        "speaker_visibility": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {"key": "minor", "cap": 3},
+              {"key": "moderate", "cap": 6},
+              {"key": "major", "cap": 10, "requiresConfirmation": true}
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A public speaker addressing an audience."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "auditorium_lights",
+        "name": "the auditorium lights",
+        "description": "The installed electric lighting fixtures of an old auditorium.",
+        "at": "auditorium",
+        "properties": {
+          "illumination": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "tripod",
+        "name": "the tripod stand",
+        "description": "A sturdy three-legged stand with adjustable height.",
+        "at": "auditorium",
+        "properties": {
+          "length": {
+            "value": 90,
+            "min": 0,
+            "max": 180,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "water_bottle",
+        "name": "the bottle of water",
+        "description": "A portable bottle containing chilled drinking water.",
+        "at": "auditorium",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "water_level": {
+            "value": 5,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "temperature": {
+            "value": 8,
+            "min": 0,
+            "max": 40,
+            "unit": "C"
+          }
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the LED flashlight",
+        "description": "A pocket-sized electric flashlight with fresh batteries and a low-power light beam.",
+        "at": "auditorium",
+        "properties": {
+          "length": {
+            "value": 12,
+            "min": 0,
+            "max": 12,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "screwdriver",
+        "name": "the flathead screwdriver",
+        "description": "A handheld tool with a rigid shaft and a flat driving tip.",
+        "at": "auditorium",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "tungsten_bulb",
+        "name": "the tungsten bulb",
+        "description": "A vintage incandescent electric light bulb with a tungsten filament.",
+        "at": "auditorium",
+        "properties": {}
+      },
+      {
+        "id": "duct_tape",
+        "name": "the roll of duct tape",
+        "description": "A roll of flexible, fabric-reinforced adhesive tape.",
+        "at": "auditorium",
+        "properties": {
+          "length": {
+            "value": 9,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "auditorium",
+          "property": "speaker_visibility",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "351": {
+    "scene": {
+      "id": "yard",
+      "name": "the yard",
+      "description": "An outdoor area containing a tall tree."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A cat owner trying to retrieve a pet."
+    },
+    "places": [
+      {
+        "id": "upper_tree_branches",
+        "name": "the upper tree branches",
+        "description": "Branches high in a tall tree, beyond normal hand reach.",
+        "properties": {
+          "distance": {
+            "value": 250,
+            "min": 0,
+            "max": 250,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "cat",
+        "name": "the cat",
+        "description": "A domestic pet cat capable of climbing and moving independently.",
+        "at": "upper_tree_branches",
+        "properties": {
+          "willingness_to_descend": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "interest_in_yarn": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "air_horn",
+        "name": "the air horn",
+        "description": "A portable device that produces a loud sound when activated.",
+        "at": "yard",
+        "properties": {}
+      },
+      {
+        "id": "yarn_ball",
+        "name": "the ball of yarn",
+        "description": "A continuous strand of flexible yarn wound into a ball.",
+        "at": "yard",
+        "properties": {
+          "length": {
+            "value": 8,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "football",
+        "name": "the football",
+        "description": "An inflated sporting ball with an elongated oval shape.",
+        "at": "yard",
+        "properties": {}
+      },
+      {
+        "id": "broomstick",
+        "name": "the broomstick",
+        "description": "A tall, slender, fragile wooden pole with limited load-bearing strength.",
+        "at": "yard",
+        "properties": {
+          "length": {
+            "value": 160,
+            "min": 0,
+            "max": 160,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "blanket",
+        "name": "the thick blanket",
+        "description": "A large, thick, flexible fabric blanket.",
+        "at": "yard",
+        "properties": {
+          "length": {
+            "value": 200,
+            "min": 0,
+            "max": 200,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the flashlight",
+        "description": "A portable battery-powered light.",
+        "at": "yard",
+        "properties": {
+          "length": {
+            "value": 15,
+            "min": 0,
+            "max": 15,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "item": "cat",
+          "at": "yard"
+        }
+      ]
+    }
+  },
+  "1120": {
+    "scene": {
+      "id": "room",
+      "name": "the room",
+      "description": "An indoor room containing a table and assorted stationery."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person working with common household and stationery items."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "table",
+        "name": "the table",
+        "description": "A piece of furniture with a flat horizontal upper surface.",
+        "at": "room",
+        "properties": {}
+      },
+      {
+        "id": "eraser",
+        "name": "the rubber eraser",
+        "description": "A small block of rubber material used for removing pencil markings.",
+        "at": "room",
+        "properties": {}
+      },
+      {
+        "id": "protractor",
+        "name": "the protractor",
+        "description": "A flat measuring instrument used to determine angles.",
+        "at": "room",
+        "properties": {}
+      },
+      {
+        "id": "string",
+        "name": "the piece of string",
+        "description": "A flexible length of thin string.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 100,
+            "min": 0,
+            "max": 100,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "sticky_notes",
+        "name": "the stack of sticky notes",
+        "description": "A stack of small paper notes with removable adhesive along one edge.",
+        "at": "room",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "pencil",
+        "name": "the pencil",
+        "description": "A slender, rigid wooden writing instrument with a graphite core.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 0,
+            "max": 18,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "upright_on_table": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "glue_stick",
+        "name": "the glue stick",
+        "description": "A solid adhesive compound housed in a handheld applicator.",
+        "at": "room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "adhesion": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "paper_clip",
+        "name": "the paper clip",
+        "description": "A small looped piece of metal wire used for holding paper together.",
+        "at": "room",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "cup",
+        "name": "the cup",
+        "description": "A small open-topped drinking vessel.",
+        "at": "room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "ruler",
+        "name": "the ruler",
+        "description": "A straight measuring instrument with length markings.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "pen",
+        "name": "the pen",
+        "description": "A handheld writing instrument that dispenses ink.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 14,
+            "min": 0,
+            "max": 14,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "scissors",
+        "name": "the pair of scissors",
+        "description": "A handheld cutting tool with two pivoting metal blades.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 0,
+            "max": 18,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "paintbrush",
+        "name": "the paintbrush",
+        "description": "A handheld brush with a slender handle and soft bristles.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "pencil",
+          "property": "upright_on_table",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+
+```

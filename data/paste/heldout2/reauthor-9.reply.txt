@@ -1,0 +1,296 @@
+```
+
+{
+  "1312": {
+    "scene": {
+      "id": "dining_room",
+      "name": "the dining room",
+      "description": "A dining room being used for a picnic."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are having a picnic."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "floor",
+        "name": "the floor",
+        "description": "The dining room floor.",
+        "at": "dining_room",
+        "properties": {
+          "mustard_residue": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "mustard_bottle",
+        "name": "the mustard bottle",
+        "description": "A bottle that holds mustard.",
+        "at": "dining_room",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "uprightness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "napkin",
+        "name": "the napkin",
+        "description": "A single napkin.",
+        "at": "dining_room",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "spatula",
+        "name": "the spatula",
+        "description": "A handheld kitchen spatula.",
+        "at": "dining_room",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "plastic_fork",
+        "name": "the plastic fork",
+        "description": "A fork made of plastic.",
+        "at": "dining_room",
+        "properties": {
+          "length": {"value": 17, "min": 0, "max": 17, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "bread",
+        "name": "the piece of bread",
+        "description": "A single piece of bread.",
+        "at": "dining_room",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 12, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paper_plates",
+        "name": "the stack of paper plates",
+        "description": "A stack of paper plates modeled as one item.",
+        "at": "dining_room",
+        "properties": {
+          "length": {"value": 23, "min": 0, "max": 23, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "sponge",
+        "name": "the sponge",
+        "description": "A soft, porous sponge.",
+        "at": "dining_room",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 12, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "wetness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "soapy_solution",
+        "name": "the soapy solution",
+        "description": "A liquid soap solution contained within the sponge.",
+        "at": "dining_room",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "floor",
+          "property": "mustard_residue",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "685": {
+    "scene": {
+      "id": "hotel_room",
+      "name": "the hotel room",
+      "description": "A room in a hotel."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are staying at a hotel."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "carpet",
+        "name": "the hotel carpet",
+        "description": "A white carpet made of material that does not absorb liquids well.",
+        "at": "hotel_room",
+        "properties": {
+          "wine_stain": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "coffee_filter",
+        "name": "the disposable coffee filter",
+        "description": "A disposable paper coffee filter.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 12, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "white_vinegar",
+        "name": "the white vinegar",
+        "description": "A quantity of white vinegar available for use.",
+        "at": "hotel_room",
+        "properties": {
+          "concentration": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hairdryer",
+        "name": "the hairdryer",
+        "description": "A handheld electric hairdryer.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 23, "min": 0, "max": 23, "unit": "cm"}
+        }
+      },
+      {
+        "id": "spoon",
+        "name": "the spoon",
+        "description": "A handheld eating spoon.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 16, "min": 0, "max": 16, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "dish_soap_bottle",
+        "name": "the dish soap bottle",
+        "description": "A bottle designed to hold liquid dish soap.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "dish_soap",
+        "name": "the dish soap",
+        "description": "Liquid dish soap contained in its bottle.",
+        "at": "hotel_room",
+        "properties": {}
+      },
+      {
+        "id": "toothpaste",
+        "name": "the toothpaste",
+        "description": "A quantity of toothpaste available for use.",
+        "at": "hotel_room",
+        "properties": {}
+      },
+      {
+        "id": "cotton_towel",
+        "name": "the cotton towel",
+        "description": "A towel made of cotton fabric.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 60, "min": 0, "max": 60, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "coffee_pot",
+        "name": "the coffee pot",
+        "description": "A vessel for holding and pouring coffee.",
+        "at": "hotel_room",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "carpet",
+          "property": "wine_stain",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  }
+}
+
+```

@@ -1,0 +1,266 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1665",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1665",
+  "problemText": "You want to protect your polished hardwood floors while moving your antique, ornate furniture, but you don't have any felt pads. You have a roll of duct tape with limited stickiness, double-sided tape, a blunt pair of scissors, a pile of thin newspapers, old t-shirts, and slippery rubber gloves. The furniture is overly heavy which causes the cut pieces of t-shirt to scrunch and slide off when pulling the furniture. How could you protect your floors?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:14:41.114Z"
+ },
+ "scene": {
+  "id": "home_room",
+  "name": "the home room",
+  "description": "An indoor room where household belongings are being moved."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person moving heavy household objects by hand."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "hardwood_floor",
+   "name": "the hardwood flooring",
+   "description": "A polished hardwood floor surface, modeled as one continuous area.",
+   "at": "home_room",
+   "properties": {
+    "protection": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "antique_furniture",
+   "name": "the antique furniture",
+   "description": "A collection of ornate, unusually heavy furniture treated as one group.",
+   "at": "home_room",
+   "properties": {
+    "mass": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "kg"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "A roll of adhesive-backed fabric tape.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sticky": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "double_sided_tape",
+   "name": "the double-sided tape",
+   "description": "Adhesive tape with sticky surfaces on both sides.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 300,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "scissors",
+   "name": "the scissors",
+   "description": "A pair of blunt household scissors.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "newspapers",
+   "name": "the newspaper pile",
+   "description": "A pile of thin newspaper sheets, modeled as one collection.",
+   "at": "home_room",
+   "properties": {
+    "length": {
+     "value": 55,
+     "min": 0,
+     "max": 55,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "old_t_shirts",
+   "name": "the old T-shirts",
+   "description": "A group of used cotton shirts and cut fabric pieces, modeled as one collection.",
+   "at": "home_room",
+   "properties": {
+    "length": {
+     "value": 70,
+     "min": 0,
+     "max": 70,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "padding_stability": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "rubber_gloves",
+   "name": "the rubber gloves",
+   "description": "A pair of rubber gloves with smooth, slippery surfaces.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "grip": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "hardwood_floor",
+    "property": "protection",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

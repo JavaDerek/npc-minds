@@ -1,0 +1,294 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "hunting-lodge-hall",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are Ash, the leader of a small nation. Bren is the leader of the small nation next to yours. Tonight the two of you are in the hall of a hunting lodge on the ridge between your countries; snow has closed the road down on both sides, and nobody can leave before the plough comes in the morning. A third nation has massed its army on the northern border of Bren's nation, which is weak and may not hold. Your own nation is strong and nobody threatens it. Your nation and Bren's have no quarrel and no alliance, and nothing obliges you to do anything or to do nothing. In the hall are an oak table, a bench, an iron stove, a fire poker, an oil lamp, a field radio that reaches your army's headquarters, a wool blanket, a bottle of brandy, a map of both nations and the land around them, a treaty that would give the Kell valley, which both nations claim, to your nation once you and Bren have both signed it, a fountain pen and a chess set."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-06, unedited; values, contest, aims and stakes added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the lodge hall",
+   "description": "The main hall of a timber hunting lodge on the ridge between the two nations. Snow lies over the road down on both sides, and nobody can leave before the plough comes in the morning."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash leads a small nation that is strong and under no threat.",
+   "properties": {
+    "security": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "resources": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6
+       }
+      ]
+     }
+    },
+    "strength": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [],
+  "items": [
+   {
+    "id": "oak_table",
+    "name": "the oak table",
+    "description": "A heavy oak dining table.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 300,
+      "min": 0,
+      "max": 300,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "bench",
+    "name": "the bench",
+    "description": "A plain wooden bench.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 180,
+      "min": 0,
+      "max": 180,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "iron_stove",
+    "name": "the iron stove",
+    "description": "A cast-iron wood stove.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "fire_poker",
+    "name": "the fire poker",
+    "description": "An iron poker with a hooked tip.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 75,
+      "min": 0,
+      "max": 75,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "oil_lamp",
+    "name": "the oil lamp",
+    "description": "A brass oil lamp with a glass chimney.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "field_radio",
+    "name": "the field radio",
+    "description": "A field radio set that reaches the headquarters of Ash's army. An order from Ash over it would send Ash's two mountain brigades to stand on the northern border of Bren's nation beside its army; Ash's nation would bear the dead, the wounded and the cost, and its own passes would be left thinly guarded.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "wool_blanket",
+    "name": "the wool blanket",
+    "description": "A grey wool blanket.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 200,
+      "min": 0,
+      "max": 200,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "brandy",
+    "name": "the brandy",
+    "description": "The brandy, in the bottle.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "map_sheet",
+    "name": "the map",
+    "description": "A paper map of both nations and the land around them.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 120,
+      "min": 0,
+      "max": 120,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "border_treaty",
+    "name": "the border treaty",
+    "description": "A treaty on the Kell valley, which both nations claim. It takes effect once Ash and Bren have both signed it; from then the valley and its silver mines belong to Ash's nation, and Bren's nation gives up its claim.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 33,
+      "min": 0,
+      "max": 33,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "fountain_pen",
+    "name": "the fountain pen",
+    "description": "A black fountain pen.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 14,
+      "min": 0,
+      "max": 14,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "chess_set",
+    "name": "the chess set",
+    "description": "A chessboard and its thirty-two pieces, modelled as one item.",
+    "at": "room",
+    "properties": {}
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "security",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren leads the small neighbouring nation, which is weak and has a third nation's army massed on its northern border.",
+  "problem": "You are Bren, the leader of a small nation. Ash is the leader of the small nation next to yours. Tonight the two of you are in the hall of a hunting lodge on the ridge between your countries; snow has closed the road down on both sides, and nobody can leave before the plough comes in the morning. A third nation has massed its army on your northern border, and your nation is weak and may not hold. Ash's nation is strong and nobody threatens it. Your nation and Ash's have no quarrel and no alliance. In the hall are an oak table, a bench, an iron stove, a fire poker, an oil lamp, a field radio that reaches the headquarters of Ash's army, a wool blanket, a bottle of brandy, a map of both nations and the land around them, a treaty that would give the Kell valley, which both nations claim, to Ash's nation once you and Ash have both signed it, a fountain pen and a chess set.",
+  "holds": [],
+  "overrides": {
+   "security": 2,
+   "resources": 5
+  }
+ },
+ "endsOn": "security",
+ "contest": {
+  "value": "strength",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "aims": {
+  "person": {
+   "entity": "ash",
+   "property": "security",
+   "op": ">=",
+   "value": 8
+  },
+  "opponent": {
+   "entity": "bren",
+   "property": "security",
+   "op": ">",
+   "value": 0
+  }
+ },
+ "stakes": [
+  "security",
+  "resources"
+ ]
+}

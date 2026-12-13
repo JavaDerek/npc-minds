@@ -1,0 +1,177 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-457",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "457",
+  "problemText": " Opening a can of food without a functioning can opener becomes a puzzle. The tools available to you are a pair of scissors, a hammer, a fork, a tea towel, a pair of tongs, and a screwdriver. The can is made of a disturbingly robust metal. With only these tools at hand, how would you open the can?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.479Z"
+ },
+ "scene": {
+  "id": "food_can_opening",
+  "name": "the food-preparation area",
+  "description": "This is the setting for opening sealed food."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to open a food can without a functioning can opener."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "food_can",
+   "name": "the robust metal food can",
+   "description": "This sealed food can is made of exceptionally robust metal.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "contents_access": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "scissors",
+   "name": "the scissors",
+   "description": "This is the available pair of scissors.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hammer",
+   "name": "the hammer",
+   "description": "This is the available hammer.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "fork",
+   "name": "the fork",
+   "description": "This is the available fork.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "tea_towel",
+   "name": "the tea towel",
+   "description": "This is the available tea towel.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "tongs",
+   "name": "the tongs",
+   "description": "This is the available pair of tongs.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "screwdriver",
+   "name": "the screwdriver",
+   "description": "This is the available screwdriver.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "food_can",
+    "property": "contents_access",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

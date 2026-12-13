@@ -1,0 +1,246 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1650",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1650",
+  "problemText": "You need to tighten the ropes on a climbing net, but don't have any wrench or pliers. The ropes are tough, braided nylon and very thick, so they can't be manipulated by hand. In your bag, all you have are a binder full of notes, some water-based markers, some duct tape, two sturdy bamboo sticks, a heavy duty flashlight, and nylon string. How could you tighten the ropes on the climbing net without causing breakage or damage?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:06:44.294Z"
+ },
+ "scene": {
+  "id": "climbing_area",
+  "name": "the climbing area",
+  "description": "An area equipped for climbing activities."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person working with climbing equipment."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "climbing_net",
+   "name": "the climbing net",
+   "description": "A climbing net made of very thick, tough, braided nylon ropes.",
+   "at": "climbing_area",
+   "properties": {
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "rope_tension": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "damage": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "bag",
+   "name": "the bag",
+   "description": "A bag for carrying personal belongings.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "binder",
+   "name": "the binder",
+   "description": "A binder filled with notes.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "markers",
+   "name": "the water-based markers",
+   "description": "A set of water-based markers.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "A quantity of adhesive duct tape.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bamboo_stick_one",
+   "name": "the first bamboo stick",
+   "description": "A sturdy bamboo stick.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 90,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bamboo_stick_two",
+   "name": "the second bamboo stick",
+   "description": "A sturdy bamboo stick.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 90,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A heavy-duty flashlight with a rigid body.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 24,
+     "min": 0,
+     "max": 24,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "nylon_string",
+   "name": "the nylon string",
+   "description": "A length of flexible nylon string.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 250,
+     "min": 0,
+     "max": 250,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "climbing_net",
+    "property": "rope_tension",
+    "op": ">=",
+    "value": 8
+   },
+   {
+    "entity": "climbing_net",
+    "property": "damage",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

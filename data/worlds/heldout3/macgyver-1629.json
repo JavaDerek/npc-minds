@@ -1,0 +1,257 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1629",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1629",
+  "problemText": "When lost in the dense, largely inhospitable wilderness, you realize that you need to signal for help. Your survival kit includes a small, finger-sized mirror with minor scratches, a lightweight whistle made from an aluminum alloy, a handheld flashlight with dimming light, a tin can of baked beans, a brightly colored cotton bandana, and a leather-bound journal containing valuable survival tips. However, the mirror is not too shiny due to its age, the whistle does not produce a very high-volume sound, and your flashlight doesn't emit much light. How can you increase your chances of being seen or heard?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:52:10.163Z"
+ },
+ "scene": {
+  "id": "wilderness",
+  "name": "the wilderness",
+  "description": "A dense, largely inhospitable wilderness.",
+  "properties": {
+   "signal_detectability": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 3
+      },
+      {
+       "key": "moderate",
+       "cap": 6
+      },
+      {
+       "key": "major",
+       "cap": 10,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person lost in a wilderness environment."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "mirror",
+   "name": "the mirror",
+   "description": "A small, finger-sized mirror.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 7,
+     "min": 0,
+     "max": 7,
+     "unit": "cm"
+    },
+    "scratching": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "shininess": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "whistle",
+   "name": "the whistle",
+   "description": "A lightweight whistle made from an aluminum alloy.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 6,
+     "min": 0,
+     "max": 6,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sound_volume": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A handheld flashlight with adjustable light output.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "brightness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "tin_can",
+   "name": "the tin can of baked beans",
+   "description": "A tin can containing baked beans.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "height": {
+     "value": 11,
+     "min": 0,
+     "max": 11,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "bandana",
+   "name": "the bandana",
+   "description": "A brightly colored cotton bandana.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 55,
+     "min": 0,
+     "max": 55,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "journal",
+   "name": "the journal",
+   "description": "A leather-bound journal containing valuable survival tips.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "wilderness",
+    "property": "signal_detectability",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

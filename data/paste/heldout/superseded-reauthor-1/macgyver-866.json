@@ -1,0 +1,210 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-866",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "866",
+  "problemText": "You notice that your garage remote is not working, and you suspect the problem might be from the battery. However, you don't have a battery tester. You have a container of car wash detergent, a small LED flashlight built for high-voltage lithium batteries, a couple of wires, a set of wrenches, a bicycle pump, and some tape. But, the existing low-voltage battery from your remote might be insufficient to light up the LED. You notice that your garage remote is not working, and you suspect the problem might be from the battery. However, you don't have a battery tester. How can you check the battery?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.895Z"
+ },
+ "scene": {
+  "id": "remote_setting",
+  "name": "the remote-testing setting",
+  "description": "The surrounding location is unspecified."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You suspect an electrical supply problem but have no dedicated tester."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "garage_remote",
+   "name": "the garage remote",
+   "description": "The garage remote is not working.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "function": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "remote_battery",
+   "name": "the low-voltage remote battery",
+   "description": "The battery is low-voltage and its condition is uncertain.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 3,
+     "min": 0,
+     "max": 3,
+     "unit": "cm"
+    },
+    "assessment": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "detergent_container",
+   "name": "the container of car wash detergent",
+   "description": "A container of car wash detergent is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "led_flashlight",
+   "name": "the small LED flashlight",
+   "description": "The small LED flashlight is designed for high-voltage lithium power and may not illuminate on a low-voltage supply.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "wire_one",
+   "name": "the first wire",
+   "description": "The first wire is one of exactly two available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "wire_two",
+   "name": "the second wire",
+   "description": "The second wire is one of exactly two available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "wrench_set",
+   "name": "the set of wrenches",
+   "description": "The wrenches are modeled as one aggregate set with an unspecified count.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "bicycle_pump",
+   "name": "the bicycle pump",
+   "description": "A bicycle pump is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 70,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "tape",
+   "name": "the tape",
+   "description": "The tape is modeled as one unspecified available quantity.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "remote_battery",
+    "property": "assessment",
+    "op": "==",
+    "value": 10
+   }
+  ]
+ }
+}

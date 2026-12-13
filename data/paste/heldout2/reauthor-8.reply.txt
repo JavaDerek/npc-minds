@@ -1,0 +1,354 @@
+```
+{
+  "399": {
+    "scene": {
+      "id": "bedroom",
+      "name": "the bedroom",
+      "description": "Your bedroom, where you are trying to leave through the door."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "The person inside the bedroom."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "bedroom_door",
+        "name": "the bedroom door",
+        "description": "A bedroom door fitted with a keyed lock.",
+        "at": "bedroom",
+        "properties": {
+          "exit_access": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "newspaper",
+        "name": "the newspaper",
+        "description": "A newspaper made of thin, flexible sheets of paper.",
+        "at": "bedroom",
+        "properties": {
+          "length": {
+            "value": 55,
+            "min": 0,
+            "max": 55,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "drinking_straw",
+        "name": "the drinking straw",
+        "description": "A narrow, hollow drinking straw.",
+        "at": "bedroom",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "coat_hanger",
+        "name": "the coat hanger",
+        "description": "A coat hanger used to hold clothing.",
+        "at": "bedroom",
+        "properties": {
+          "length": {
+            "value": 43,
+            "min": 0,
+            "max": 43,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "chewing_gum",
+        "name": "the chewing gum",
+        "description": "A piece of chewing gum.",
+        "at": "bedroom",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "tape",
+        "name": "the roll of tape",
+        "description": "A roll of flexible adhesive tape.",
+        "at": "bedroom",
+        "properties": {
+          "length": {
+            "value": 8,
+            "min": 0,
+            "max": 1000,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "compass",
+        "name": "the compass",
+        "description": "A compass.",
+        "at": "bedroom",
+        "properties": {}
+      },
+      {
+        "id": "nail_polish",
+        "name": "the bottle of nail polish",
+        "description": "A small bottle containing nail polish.",
+        "at": "bedroom",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "headphones",
+        "name": "the headphones",
+        "description": "A pair of headphones for listening to audio.",
+        "at": "bedroom",
+        "properties": {}
+      },
+      {
+        "id": "magazine",
+        "name": "the old magazine",
+        "description": "An old magazine made of bound paper pages.",
+        "at": "bedroom",
+        "properties": {
+          "length": {
+            "value": 28,
+            "min": 0,
+            "max": 28,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "paper_clips",
+        "name": "the paper clips",
+        "description": "A few plastic-coated paper clips, modeled together as one item.",
+        "at": "bedroom",
+        "properties": {
+          "length": {
+            "value": 3.5,
+            "min": 0,
+            "max": 3.5,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "bedroom_door",
+          "property": "exit_access",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "506": {
+    "scene": {
+      "id": "apartment",
+      "name": "the apartment",
+      "description": "Your apartment, which has been shut throughout winter.",
+      "properties": {
+        "mustiness": {
+          "value": 9,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {
+                "key": "minor",
+                "cap": 3
+              },
+              {
+                "key": "moderate",
+                "cap": 6
+              },
+              {
+                "key": "major",
+                "cap": 9,
+                "requiresConfirmation": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "The person inside the apartment."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "pantyhose",
+        "name": "the pantyhose",
+        "description": "An old pair of pantyhose made of flexible, stretchy fabric, modeled as one item.",
+        "at": "apartment",
+        "properties": {
+          "length": {
+            "value": 85,
+            "min": 0,
+            "max": 110,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "crockpot",
+        "name": "the crockpot",
+        "description": "A small crockpot whose capacity is insufficient to produce a noticeable change throughout an entire room.",
+        "at": "apartment",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "essential_oil",
+        "name": "the bottle of essential oil",
+        "description": "A bottle containing aromatic essential oil.",
+        "at": "apartment",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "dryer_sheets",
+        "name": "the box of dryer sheets",
+        "description": "A box containing flexible, scented dryer sheets, modeled together as one item.",
+        "at": "apartment",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "baking_soda",
+        "name": "the baking soda",
+        "description": "A quantity of baking soda, a fine white powder.",
+        "at": "apartment",
+        "properties": {}
+      },
+      {
+        "id": "lemons",
+        "name": "the lemons",
+        "description": "A bunch of fresh lemons, modeled together as one item.",
+        "at": "apartment",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "apartment",
+          "property": "mustiness",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  }
+}
+```

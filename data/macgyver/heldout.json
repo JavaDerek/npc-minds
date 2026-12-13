@@ -1,0 +1,103 @@
+{
+ "description": "HELD-OUT set (DESIGN §6): 24 solvable unconventional problems drawn with a new seed from those the screen never touched. Not read while building; used only for the report.",
+ "seed": 20261016,
+ "sourceSha256": "sha256:e201bd3c7057582b7a0330c65551c9387ef224e440a1579029478aea37782f24",
+ "problems": [
+  {
+   "id": "779",
+   "problem": "A soccer ball has rolled into a thorny bush. All you have is a sketchbook, some markers, a hat, a kite, and a picnic basket. The kite string is too short to reach the soccer ball, and lacks the tensile strength to retrieve the soccer ball without breaking. How do you get the ball back without injuring yourself?"
+  },
+  {
+   "id": "1614",
+   "problem": "A crushed soda can has rolled underneath a deep park bench firmly bolted to the concrete and you can't reach it with your hand due to the narrow gap. You possess a crumpled thin aluminum sheet, chewing gum which isn't sticky enough due to its age, a flexible 24-inch ruler made of soft plastic, a tiny water bottle cap, a teaspoon, and a roll of plastic wrap which tears easily. How do you retrieve your soda can?"
+  },
+  {
+   "id": "1940",
+   "problem": "1940 In your luxury hotel suite, the air conditioner unit is chillingly too cold and there appears to be no way to adjust or temper the temperature. The room is quite large and the AC unit is mounted very high, making it unreachable.  You have a hard-shelled suitcase, a broadsheet newspaper, a compact hair dryer that only emits warm air, a small hand towel, a basic sewing kit, and a thin plastic wrapper from the in-room snacks. To add to your predicament, the AC remote is mysteriously missing. How can you comfortably adjust the temperature in your room?"
+  },
+  {
+   "id": "2094",
+   "problem": "Given that your native garden plants require fertilization and you don't have any commercial plant food in stock. You have few tools at your disposal including a rusty wheelbarrow with one wheel, rainwater collected over days, an average-sized orange can full of decaffeinated coffee grounds, a dull spade shovel, a hot pink plastic flower pot, eggshells from this morning's breakfast of scrambled eggs, and a big brand name blender that's broken and unable to blend. How can you prepare and apply a homemade plant food?"
+  },
+  {
+   "id": "2027",
+   "problem": "A determined squirrel keeps digging up your tulip bulbs and you don't have any chicken wire to protect them. You have a small glass container of cayenne pepper that your local squirrels seem completely indifferent to, a batch of old, discoloured plastic forks that are brittle, a bucket of multi-size pebbles, a long-handled garden hoe, a sturdy small plastic bucket, and a pair of thick protective gloves. How do you keep the squirrel from digging them up now?"
+  },
+  {
+   "id": "1495",
+   "problem": "You need to color a small section of hair for costume purposes but have no temporary hair color. All you have is a comb (whose teeth are not fine enough), a hairbrush, a hair straightener, powdered eyeshadow (which is in a dark purple shade), and hairspray. The thing is, the eyeshadow is waterproof and tends to lump when compressed and the hair straightener won’t help in getting the hair color. How can you temporarily color your hair?"
+  },
+  {
+   "id": "866",
+   "problem": "You notice that your garage remote is not working, and you suspect the problem might be from the battery. However, you don't have a battery tester. You have a container of car wash detergent, a small LED flashlight built for high-voltage lithium batteries, a couple of wires, a set of wrenches, a bicycle pump, and some tape. But, the existing low-voltage battery from your remote might be insufficient to light up the LED. You notice that your garage remote is not working, and you suspect the problem might be from the battery. However, you don't have a battery tester. How can you check the battery?"
+  },
+  {
+   "id": "1901",
+   "problem": "You spotted a snake in your garden but you're out of snake repellent. You have a squirt bottle, garlic, an umbrella, mothballs, a loud whistle, and a broom. However, the snake in question prefers a more urban habitat and is used to noise pollution, making the sound of the whistle less effective and it is a snake species that is not repelled by the smell of garlic. The broom bristles are soft and the umbrella has a torn fabric. How do you attempt to repel the snake?"
+  },
+  {
+   "id": "987",
+   "problem": "You have to protect an antique wooden chair from rainwater leaks in your garage. Items available are a tarpaulin, a roll of aluminum foil, duct tape, a plastic bucket, a torn raincoat, a can of waterproof spray but without a nozzle, shower curtain, and an umbrella with a broken handle. The problem is that the broken umbrella can't support any weight. How do you protect the chair?"
+  },
+  {
+   "id": "973",
+   "problem": "Your laser pointer's battery has died during your presentation. You need something to highlight specific items on your slides. Available tools: a long wooden ruler, a ribbon, a pencil, a broomstick, a long piece of string, a selfie stick, a roll of packing tape, a highlighter. Unfortunately, the ribbon is too slippery and can't securely bind the wooden ruler to the broomstick. Besides, the string is too weak to hold these two items together. How can you create a makeshift pointer using these items?"
+  },
+  {
+   "id": "625",
+   "problem": "You have a corked wine bottle but no corkscrew. Tools available include: a too short pair of paperclips, a hammer with a broken head, a screw that is too short to reach the cork, a plastic bag, a pen, a frying pan, and a hair straightener. With these conditions, how will you open the bottle?"
+  },
+  {
+   "id": "526",
+   "problem": "  You need to record a vocal presentation for your language class, but you live in a noisy neighborhood. You only have an old carpet, a set of dice, sewing kit, a baseball, some pillows, a small wardrobe, a smartphone, an ice pack, and a quiet-time window very early in the morning. The quiet-time window is extremely short, the smartphone’s microphone is damaged, and the wardrobe is already filled with clothes. How can you manage to record a clear and audible presentation?"
+  },
+  {
+   "id": "1576",
+   "problem": "You need to change the channel on your analog TV but the knob has gone missing. The channel selector mechanism is deeply recessed into the TV and has small protrusions that require a precise object to manipulate. You have a flimsy toothpick, a small magnet with limited strength, a pencil with no eraser at the end, a metallic paperclip that has been straightened out, a heavy metal spoon, and a highly elastic rubber band. How can you change the channel?"
+  },
+  {
+   "id": "1891",
+   "problem": "You need to transplant a delicate fern from a tall, slim planter to a shorter, wide one, but you don't have a hand spade or digging tool. You have a blunt safety pin, a broom with rough bristles, a roll of thin aluminum foil, a flexible kitchen serving spoon, a pencil with a broken tip, and a cup of lukewarm water. The kitchen spoon is made of a thin plastic material which could easily break while digging. How can you transfer the plant?"
+  },
+  {
+   "id": "1756",
+   "problem": "Your old, rusty garage shelf, heavily loaded with greased, heavy engine parts, is dangerously close to crashing. Unfortunately, you don't have sturdy clamps to secure it. However, you do have access to a lightweight, inflatable volleyball, a spare tire that cannot withstand the weight of the shelf, a wooden garden hoe with a porous and splintered handle, an old threadbare rug, a thin rope insufficient to support the shelf's weight, and a sizeable but warped piece of plywood. Can you prevent the looming disaster using only these items?"
+  },
+  {
+   "id": "720",
+   "problem": "You want to grill some sausages at the park but forgot the grilling tools. Available: a metal hanger, aluminum foil, plastic forks, a plastic bottle, and a pair of glasses. But your metal hanger is actually a wire hanger covered in plastic, not suitable for use with heat. How could you cook the sausages?"
+  },
+  {
+   "id": "1766",
+   "problem": "While sorting through various items in your garage, you locate a gaping leak in your corrugated metal garage roof. You lack any industrial-grade patching material. Instead, you possess a metal file, a long pair of tweezers, a powerful hairdryer, a large, pale old cloth, a large, rubber inflatable pool float, and a blue epoxy resin. The resin, while sticky and durable, cures extremely slowly, and the leak is torrential, causing the soaked cloth to continually lose its grip and fall off. How, using these items at hand, can you patch the leak effectively?"
+  },
+  {
+   "id": "1326",
+   "problem": "You are stuck on a deserted island and desperately need to catch fish for survival. The available items are a few safety pins, a long stick, a plastic water bottle, a hammer, a thin and fragile piece of string, a roll of duct tape, a spoilt radio, and half of a swimsuit. The string is thin and fragile, and may snap under any significant weight. How can you fashion a makeshift fishing rod and bait to catch fish?"
+  },
+  {
+   "id": "457",
+   "problem": " Opening a can of food without a functioning can opener becomes a puzzle. The tools available to you are a pair of scissors, a hammer, a fork, a tea towel, a pair of tongs, and a screwdriver. The can is made of a disturbingly robust metal. With only these tools at hand, how would you open the can?"
+  },
+  {
+   "id": "616",
+   "problem": "You have a vase of flowers you want to keep fresh, but no flower food. Items available: Sugar, concentrated bleach, aspirin in tablet form, and a teaspoon. How will you keep the flowers fresh using these items?"
+  },
+  {
+   "id": "1613",
+   "problem": "You need to display a sign on a high lamp post on a city street, but you don't have a ladder or any suitable adhesive. You do have a broken pencil with no eraser left, a non-sticky Post-it note which can't hold weight by itself, a flimsy broom with uneven bristles, a piece of chewing gum that hardens quickly, a hook-shaped coat hanger made of thin wire, and duct tape that's not sticky due to the scorching heat. How would you manage to place the sign?"
+  },
+  {
+   "id": "2098",
+   "problem": "Your indoor monstera plant's potting soil needs aerating, a task that's usually handled quite comfortably by your gardening fork but unfortunately that's lost. As your available tools, you have a stainless-steel butter knife, a compact garden trowel, a large-capacity plastic watering can, an old but clean toothbrush, a fully-functional garden spade, and a toothpick that's too short to effectively reach into the depth of the pot. How can you achieve that?"
+  },
+  {
+   "id": "1836",
+   "problem": "You are trying to create realistic animal footprints in the snow for a game, but your own footprints are creating a mess on the path. You have a tub of paint which is thick and drying up, a toy of the animal which is too small and lacks detail, a cardboard box which is slightly wet, a metal ladder which is too short, a pair of ski poles, and several crumpled pages of newspaper. How can you create the convincing footprints without spoiling the path?"
+  },
+  {
+   "id": "1644",
+   "problem": "Your car's exhaust pipe came loose. You have a silk tie, a metal clothes hanger that is already snapped and too short, a pair of rusted pliers, a bucket with a cracked bottom, a set of jumper cables and duct tape that has lost much of its adhesive. The exhaust pipe is suspended quite high from the ground. How will you temporarily fix the exhaust pipe?"
+  }
+ ]
+}

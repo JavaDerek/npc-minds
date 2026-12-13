@@ -1,0 +1,211 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-927",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "927",
+  "problemText": "You want to hang a picture frame wire across a wall but do not have any nails. Tools available: a pair of earbuds, thumbtacks, a lunch box, a clothes hanger, sticky tape, a ruler, a ping pong ball, a pencil. The wall is made of a hard metal material, not allowing thumbtacks to be pinned directly into it. How would you hang the wire using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:39:00.907Z"
+ },
+ "scene": {
+  "id": "wall_area",
+  "name": "the wall area",
+  "description": "An area beside a wall where a picture frame wire is to be hung."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You want to hang a picture frame wire across a wall without nails."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "wall",
+   "name": "the wall",
+   "description": "A wall made of hard metal that resists direct insertion of thumbtacks.",
+   "at": "wall_area",
+   "properties": {}
+  },
+  {
+   "id": "picture_frame_wire",
+   "name": "the picture frame wire",
+   "description": "A length of flexible wire intended for hanging a picture frame.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hanging_security": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "earbuds",
+   "name": "the earbuds",
+   "description": "A pair of personal audio earbuds.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "thumbtacks",
+   "name": "the thumbtacks",
+   "description": "Several small pointed fastening tacks, represented together as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 1.5,
+     "min": 0,
+     "max": 1.5,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "lunch_box",
+   "name": "the lunch box",
+   "description": "A portable container for carrying lunch.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "clothes_hanger",
+   "name": "the clothes hanger",
+   "description": "A hanger used to support clothing.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 42,
+     "min": 0,
+     "max": 42,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "sticky_tape",
+   "name": "the sticky tape",
+   "description": "A length of flexible adhesive tape.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sticky": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "ruler",
+   "name": "the ruler",
+   "description": "A straight measuring ruler.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "ping_pong_ball",
+   "name": "the ping pong ball",
+   "description": "A small lightweight hollow ball used for table tennis.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pencil",
+   "name": "the pencil",
+   "description": "A handheld writing pencil.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "picture_frame_wire",
+    "property": "hanging_security",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

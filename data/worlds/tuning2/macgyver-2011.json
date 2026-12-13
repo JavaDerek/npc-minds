@@ -1,0 +1,185 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-2011",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "2011",
+  "problemText": "You need to hang a painting but don't have a level ruler or a measuring tape. Your painting is a remarkable piece of art, 3ft high and 2ft wide, with a substantial frame close to 4 inches in depth. The wall that you desire to hang it on is a plain white wall with no markers or scales. You have a calculator, a common ruler that is 12 inches in length, a metallic teaspoon, a box cutter with a sharp blade, a weight of 5lb with a circular shape, and a piece of string which is about 2 ft long and made of a stretchy, elastic material. How can you ensure your painting will be level?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:57:44.747Z"
+ },
+ "scene": {
+  "id": "room",
+  "name": "the room",
+  "description": "An indoor space where a painting is to be hung."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing to hang a painting."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "painting",
+   "name": "the painting",
+   "description": "A rectangular piece of artwork three feet high and two feet wide.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 91.44,
+     "min": 0,
+     "max": 91.44,
+     "unit": "cm"
+    },
+    "level_hanging": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "painting_frame",
+   "name": "the painting frame",
+   "description": "A substantial rectangular frame approximately four inches deep.",
+   "at": "room",
+   "properties": {
+    "depth": {
+     "value": 10.16,
+     "min": 0,
+     "max": 10.16,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "wall",
+   "name": "the wall",
+   "description": "A plain white wall without markers or measurement scales.",
+   "at": "room",
+   "properties": {}
+  },
+  {
+   "id": "calculator",
+   "name": "the calculator",
+   "description": "A handheld device for performing arithmetic calculations.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "ruler",
+   "name": "the ruler",
+   "description": "A common ruler twelve inches long.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30.48,
+     "min": 0,
+     "max": 30.48,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "teaspoon",
+   "name": "the teaspoon",
+   "description": "A small metallic teaspoon.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "box_cutter",
+   "name": "the box cutter",
+   "description": "A handheld cutting tool with a sharp blade.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "circular_weight",
+   "name": "the circular weight",
+   "description": "A circular weight weighing five pounds.",
+   "at": "you",
+   "properties": {
+    "mass": {
+     "value": 2.268,
+     "min": 0,
+     "max": 2.268,
+     "unit": "kg"
+    }
+   }
+  },
+  {
+   "id": "elastic_string",
+   "name": "the elastic string",
+   "description": "A piece of stretchy elastic string approximately two feet long.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60.96,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "painting",
+    "property": "level_hanging",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

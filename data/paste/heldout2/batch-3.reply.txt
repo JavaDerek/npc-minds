@@ -1,0 +1,655 @@
+```
+{
+  "1655": {
+    "scene": {
+      "id": "garden",
+      "name": "the garden",
+      "description": "A garden containing crops threatened by an impending heavy downpour. No ready-made protective structure is available. The compost is very damp, the trowel handle is rickety, the bedsheet is mildewed, the string lights are dimming, and the sturdy garden stakes are too short to support an adequate cover when draped with the bedsheet."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are in the garden with several gardening and household supplies."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "garden_crops",
+        "name": "the garden crops",
+        "description": "A group of growing garden crops, modeled as one item.",
+        "at": "garden",
+        "properties": {
+          "rain_protection": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "compost_bag",
+        "name": "the compost bag",
+        "description": "A bag containing garden compost.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "garden_trowel",
+        "name": "the garden trowel",
+        "description": "A handheld garden trowel.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      },
+      {
+        "id": "bedsheet",
+        "name": "the bedsheet",
+        "description": "A king-sized fabric bedsheet.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 260, "min": 0, "max": 260, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "watering_can",
+        "name": "the watering can",
+        "description": "A garden watering can without a sprinkler cap.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "string_lights",
+        "name": "the string lights",
+        "description": "A set of electric string lights, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 500, "min": 0, "max": 500, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "garden_stakes",
+        "name": "the garden stakes",
+        "description": "A group of sturdy garden stakes, modeled as one item with length representing an individual stake.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 55, "min": 0, "max": 55, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "garden_crops",
+          "property": "rain_protection",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "832": {
+    "scene": {
+      "id": "campsite",
+      "name": "the campsite",
+      "description": "A campsite where you need to reheat takeaway food without a microwave. A camping gas stove with a potent flame is available."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are on a camping trip with takeaway food and a few cooking supplies."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "takeaway_food",
+        "name": "the takeaway food",
+        "description": "A serving of takeaway food that needs reheating.",
+        "at": "campsite",
+        "properties": {
+          "temperature": {
+            "value": 20,
+            "min": 0,
+            "max": 100,
+            "unit": "C",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 8},
+                {"key": "moderate", "cap": 20},
+                {"key": "major", "cap": 40, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "gas_stove",
+        "name": "the gas stove",
+        "description": "A camping gas stove capable of producing a strong flame.",
+        "at": "campsite",
+        "properties": {}
+      },
+      {
+        "id": "aluminum_foil",
+        "name": "the aluminum foil",
+        "description": "A flexible sheet of aluminum foil.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 40, "min": 0, "max": 40, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "water_bottle",
+        "name": "the water bottle",
+        "description": "A portable water bottle.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "liquid_dishes",
+        "name": "the liquid-based dishes",
+        "description": "A group of liquid-based food dishes, modeled as one item because their number is unspecified.",
+        "at": "you",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "takeaway_food",
+          "property": "temperature",
+          "op": ">=",
+          "value": 55
+        }
+      ]
+    }
+  },
+  "1312": {
+    "scene": {
+      "id": "dining_room",
+      "name": "the dining room",
+      "description": "A dining room where you are having an indoor picnic. A bottle of mustard has been accidentally knocked over, leaving a large sticky spill on the floor."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are in the dining room with several everyday items available for handling the spill."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "dining_room_floor",
+        "name": "the dining room floor",
+        "description": "The floor of the dining room.",
+        "at": "dining_room",
+        "properties": {
+          "mustard_residue": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "mustard_bottle",
+        "name": "the mustard bottle",
+        "description": "A bottle used to contain mustard.",
+        "at": "dining_room",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "mustard_spill",
+        "name": "the mustard spill",
+        "description": "A large quantity of sticky mustard, modeled as one item.",
+        "at": "dining_room",
+        "properties": {}
+      },
+      {
+        "id": "napkin",
+        "name": "the napkin",
+        "description": "An ordinary napkin.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "spatula",
+        "name": "the spatula",
+        "description": "A handheld spatula.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "plastic_fork",
+        "name": "the plastic fork",
+        "description": "A disposable fork made of plastic.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 17, "min": 0, "max": 17, "unit": "cm"}
+        }
+      },
+      {
+        "id": "bread",
+        "name": "the bread",
+        "description": "A piece of bread.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "paper_plates",
+        "name": "the paper plates",
+        "description": "A stack of disposable paper plates, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "sponge",
+        "name": "the sponge",
+        "description": "An absorbent sponge soaked in a soapy solution.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "dining_room_floor",
+          "property": "mustard_residue",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "1463": {
+    "scene": {
+      "id": "yard",
+      "name": "the yard",
+      "description": "An outdoor area with a dead tree beside a shed. A branch threatens to fall onto the shed. No chainsaw is available. The basketball is deflated, and the available wire is thin."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are outside with several objects available for dealing with a dangerous tree branch."
+    },
+    "places": [
+      {
+        "id": "upper_tree",
+        "name": "the upper part of the tree",
+        "description": "An elevated part of a tree beyond ordinary hand reach.",
+        "properties": {
+          "distance": {
+            "value": 120,
+            "min": 0,
+            "max": 120,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "dead_tree",
+        "name": "the dead tree",
+        "description": "A dead tree standing in the yard.",
+        "at": "yard",
+        "properties": {}
+      },
+      {
+        "id": "tree_branch",
+        "name": "the tree branch",
+        "description": "A substantial tree branch.",
+        "at": "upper_tree",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "shed_impact_risk": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "shed",
+        "name": "the shed",
+        "description": "An outdoor storage shed.",
+        "at": "yard",
+        "properties": {}
+      },
+      {
+        "id": "wire",
+        "name": "the wire",
+        "description": "A roll of thin, flexible wire.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 800, "min": 0, "max": 800, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "basketball",
+        "name": "the basketball",
+        "description": "An inflatable basketball.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "woolen_scarf",
+        "name": "the woolen scarf",
+        "description": "A thick scarf made of wool.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "coat_hanger",
+        "name": "the coat hanger",
+        "description": "A metal coat hanger.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 42, "min": 0, "max": 42, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "nails",
+        "name": "the nails",
+        "description": "A box of metal nails, modeled as one item.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "stepladder",
+        "name": "the stepladder",
+        "description": "A portable folding stepladder.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 140, "min": 0, "max": 140, "unit": "cm"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "tree_branch",
+          "property": "shed_impact_risk",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "658": {
+    "scene": {
+      "id": "room",
+      "name": "the room",
+      "description": "A room with a wooden floor on which a new rug repeatedly slips. No anti-slip liner is available, and double-sided tape adheres poorly to the flooring material."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are in a room with a slipping rug and several household items."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "wooden_floor",
+        "name": "the wooden floor",
+        "description": "A floor made of wood.",
+        "at": "room",
+        "properties": {}
+      },
+      {
+        "id": "rug",
+        "name": "the rug",
+        "description": "A new floor rug.",
+        "at": "room",
+        "properties": {
+          "length": {"value": 200, "min": 0, "max": 200, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "slippage": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "double_sided_tape",
+        "name": "the double-sided tape",
+        "description": "A roll of adhesive tape with adhesive on both sides.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 500, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "newspaper",
+        "name": "the newspaper",
+        "description": "A supply of newspaper.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 60, "min": 0, "max": 60, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rubber_bands",
+        "name": "the rubber bands",
+        "description": "A few elastic rubber bands, modeled as one group item.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "bottle_corks",
+        "name": "the bottle corks",
+        "description": "A group of bottle corks, modeled as one item.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "yoga_mat",
+        "name": "the yoga mat",
+        "description": "A flexible exercise mat.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "old_socks",
+        "name": "the old socks",
+        "description": "A pair of old socks, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paper_clips",
+        "name": "the paper clips",
+        "description": "A packet of paper clips, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rice_bag",
+        "name": "the rice bag",
+        "description": "A bag containing rice.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "rug",
+          "property": "slippage",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "1727": {
+    "scene": {
+      "id": "exercise_area",
+      "name": "the exercise area",
+      "description": "An area where you want to perform tricep dip exercises without parallel bars. Two available tables are sturdy but differ significantly in height. The broomstick is unusually thick, the skipping rope is soft, the shower rod is rusty but sturdy, and the yoga blocks are brittle.",
+      "properties": {
+        "tricep_dip_completion": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {"key": "minor", "cap": 2},
+              {"key": "moderate", "cap": 5},
+              {"key": "major", "cap": 8, "requiresConfirmation": true}
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are preparing to perform tricep dip exercises using available equipment."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "broomstick",
+        "name": "the broomstick",
+        "description": "A wooden broomstick with an unusually thick diameter.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 140, "min": 0, "max": 140, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "table_one",
+        "name": "the first table",
+        "description": "A sturdy table.",
+        "at": "exercise_area",
+        "properties": {
+          "height": {"value": 75, "min": 0, "max": 75, "unit": "cm"}
+        }
+      },
+      {
+        "id": "table_two",
+        "name": "the second table",
+        "description": "A sturdy table.",
+        "at": "exercise_area",
+        "properties": {
+          "height": {"value": 105, "min": 0, "max": 105, "unit": "cm"}
+        }
+      },
+      {
+        "id": "skipping_rope",
+        "name": "the skipping rope",
+        "description": "A soft, flexible skipping rope.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 250, "min": 0, "max": 250, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "shower_rod",
+        "name": "the shower rod",
+        "description": "A sturdy metal shower rod.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "yoga_blocks",
+        "name": "the yoga blocks",
+        "description": "A group of brittle exercise blocks, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 23, "min": 0, "max": 23, "unit": "cm"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "exercise_area",
+          "property": "tricep_dip_completion",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+```

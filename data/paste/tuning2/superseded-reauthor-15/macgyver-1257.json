@@ -1,0 +1,171 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1257",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1257",
+  "problemText": "In your bedroom, the power is out but you only have a mirror, a picture frame, matches, a solar panel, a radio, some post-its, a pencil, a flashlight with no batteries, and a glass. Unfortunately, it’s nighttime with no access to direct sunlight. How can you illuminate the room without electricity?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:19:35.261Z"
+ },
+ "scene": {
+  "id": "bedroom",
+  "name": "the bedroom",
+  "description": "A bedroom at nighttime without available electrical power or direct sunlight.",
+  "properties": {
+   "illumination": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 3
+      },
+      {
+       "key": "moderate",
+       "cap": 6
+      },
+      {
+       "key": "major",
+       "cap": 9,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person in a bedroom."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "mirror",
+   "name": "the mirror",
+   "description": "A mirror with a reflective surface.",
+   "at": "bedroom",
+   "properties": {}
+  },
+  {
+   "id": "picture_frame",
+   "name": "the picture frame",
+   "description": "A frame intended to hold a picture.",
+   "at": "bedroom",
+   "properties": {}
+  },
+  {
+   "id": "matches",
+   "name": "the matches",
+   "description": "A collection of ordinary matches.",
+   "at": "bedroom",
+   "properties": {}
+  },
+  {
+   "id": "solar_panel",
+   "name": "the solar panel",
+   "description": "A panel designed to convert sunlight into electrical energy.",
+   "at": "bedroom",
+   "properties": {}
+  },
+  {
+   "id": "radio",
+   "name": "the radio",
+   "description": "A radio receiver.",
+   "at": "bedroom",
+   "properties": {}
+  },
+  {
+   "id": "post_its",
+   "name": "the Post-it notes",
+   "description": "A collection of small adhesive paper notes.",
+   "at": "bedroom",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pencil",
+   "name": "the pencil",
+   "description": "A wooden writing pencil.",
+   "at": "bedroom",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A handheld flashlight designed to operate using batteries.",
+   "at": "bedroom",
+   "properties": {
+    "battery_availability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "glass",
+   "name": "the glass",
+   "description": "A drinking glass.",
+   "at": "bedroom",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "bedroom",
+    "property": "illumination",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

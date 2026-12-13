@@ -1,0 +1,157 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1363",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1363",
+  "problemText": "In an electronics lab, you are tasked with building a circuit using specific components, but you realize that you don't have the required wires or connectors. The available items are a magnifying glass, a capacitor, a soldering iron, paper clips, a multimeter, aluminum foil, and electrical tape. Yet, the circuit requires a certain level of resistance that your makeshift materials cannot provide. How now can you create the necessary connections in the circuit using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:19:35.261Z"
+ },
+ "scene": {
+  "id": "electronics_lab",
+  "name": "the electronics lab",
+  "description": "An electronics laboratory workspace."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person tasked with building an electrical circuit."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "circuit",
+   "name": "the circuit",
+   "description": "An electrical circuit assembly requiring functional connections and a specified resistance.",
+   "at": "electronics_lab",
+   "properties": {
+    "electrical_suitability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "magnifying_glass",
+   "name": "the magnifying glass",
+   "description": "A handheld optical magnifying glass.",
+   "at": "electronics_lab",
+   "properties": {}
+  },
+  {
+   "id": "capacitor",
+   "name": "the capacitor",
+   "description": "An electronic component that stores electrical charge.",
+   "at": "electronics_lab",
+   "properties": {}
+  },
+  {
+   "id": "soldering_iron",
+   "name": "the soldering iron",
+   "description": "A handheld electrical soldering tool.",
+   "at": "electronics_lab",
+   "properties": {}
+  },
+  {
+   "id": "paper_clips",
+   "name": "the paper clips",
+   "description": "A collection of small bendable metal paper clips.",
+   "at": "electronics_lab",
+   "properties": {
+    "length": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "multimeter",
+   "name": "the multimeter",
+   "description": "An electrical measuring instrument.",
+   "at": "electronics_lab",
+   "properties": {}
+  },
+  {
+   "id": "aluminum_foil",
+   "name": "the aluminum foil",
+   "description": "A thin flexible sheet of aluminum foil.",
+   "at": "electronics_lab",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "electrical_tape",
+   "name": "the electrical tape",
+   "description": "A roll of flexible insulating electrical tape.",
+   "at": "electronics_lab",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "circuit",
+    "property": "electrical_suitability",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

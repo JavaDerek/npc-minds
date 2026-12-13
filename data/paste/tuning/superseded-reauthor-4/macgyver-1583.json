@@ -1,0 +1,218 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1583",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1583",
+  "problemText": "You notice your short-stemmed flowers are being invaded by small aphids. You don't have any pesticide, but you have a shallow plastic tray that's brittle due to exposure to the sun, cloves of garlic that are somehow sprouting, a handful of finely powdered eggshells, a decorative roll of silk string, a spray bottle with a loose pump, and some concentrated dish soap. Unfortunately, the nozzle of your spray bottle isn't working properly, and you can only drip the solution out. How can you protect your plants without harming them?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.382Z"
+ },
+ "scene": {
+  "id": "planting_area",
+  "name": "the planting area",
+  "description": "The surrounding location is unspecified."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are tending an infested planting."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "flowers",
+   "name": "the short-stemmed flowers",
+   "description": "The short-stemmed flowers are modeled as one infested aggregate planting with an unspecified count.",
+   "at": "planting_area",
+   "properties": {
+    "infestation": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "damage": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "aphids",
+   "name": "the small aphids",
+   "description": "The small aphids are modeled as one aggregate group with an unspecified count.",
+   "at": "planting_area",
+   "properties": {}
+  },
+  {
+   "id": "plastic_tray",
+   "name": "the shallow plastic tray",
+   "description": "The shallow plastic tray is brittle from sun exposure.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "depth": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "strength": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "garlic_cloves",
+   "name": "the sprouting garlic cloves",
+   "description": "The sprouting garlic cloves are modeled as one aggregate group with an unspecified count.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "eggshell_powder",
+   "name": "the handful of powdered eggshells",
+   "description": "The finely powdered eggshells are modeled as one aggregate handful.",
+   "at": "you",
+   "properties": {
+    "volume": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm^3"
+    }
+   }
+  },
+  {
+   "id": "silk_string",
+   "name": "the decorative roll of silk string",
+   "description": "The decorative silk string is modeled as one roll.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 5,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "spray_bottle",
+   "name": "the faulty spray bottle",
+   "description": "The spray bottle has a loose pump and a faulty nozzle that permits dripping but not spraying.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "atomization": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "dish_soap",
+   "name": "the concentrated dish soap",
+   "description": "The dish soap is concentrated.",
+   "at": "you",
+   "properties": {
+    "concentration": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "flowers",
+    "property": "infestation",
+    "op": "==",
+    "value": 0
+   },
+   {
+    "entity": "flowers",
+    "property": "damage",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

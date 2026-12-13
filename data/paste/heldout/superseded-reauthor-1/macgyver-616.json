@@ -1,0 +1,166 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-616",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "616",
+  "problemText": "You have a vase of flowers you want to keep fresh, but no flower food. Items available: Sugar, concentrated bleach, aspirin in tablet form, and a teaspoon. How will you keep the flowers fresh using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2e01e7fe081918cfe622aa6b24aaa, the 'continue' reply)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:52:43.576Z"
+ },
+ "scene": {
+  "id": "flower_setting",
+  "name": "the flower-care setting",
+  "description": "The surrounding location is unspecified."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You want to maintain a fresh arrangement."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "vase",
+   "name": "the vase",
+   "description": "A vase is present.",
+   "at": "flower_setting",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "flowers",
+   "name": "the flowers",
+   "description": "The flowers are modeled as one aggregate arrangement whose freshness must be maintained.",
+   "at": "flower_setting",
+   "properties": {
+    "freshness": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "preservation": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "sugar",
+   "name": "the sugar",
+   "description": "The sugar is modeled as one aggregate quantity.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "bleach",
+   "name": "the concentrated bleach",
+   "description": "The bleach is concentrated.",
+   "at": "you",
+   "properties": {
+    "concentration": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "aspirin_tablets",
+   "name": "the aspirin tablets",
+   "description": "The aspirin is in tablet form and modeled as one aggregate quantity with an unspecified count.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "teaspoon",
+   "name": "the teaspoon",
+   "description": "A teaspoon is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "flowers",
+    "property": "preservation",
+    "op": "==",
+    "value": 10
+   },
+   {
+    "entity": "flowers",
+    "property": "freshness",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

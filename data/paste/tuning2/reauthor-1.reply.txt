@@ -1,0 +1,791 @@
+```
+{
+  "1052": {
+    "scene": {
+      "id": "science_fair_area",
+      "name": "the science fair area",
+      "description": "A space for presenting a science fair project."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person preparing to present a science fair project on sound waves."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "science_fair_project",
+        "name": "the science fair project",
+        "description": "A science fair project concerning sound waves.",
+        "at": "science_fair_area",
+        "properties": {
+          "demonstrated_amplification": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "cardboard_tube",
+        "name": "the cardboard tube",
+        "description": "A hollow cylindrical tube made of cardboard.",
+        "at": "science_fair_area",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paper_plate",
+        "name": "the paper plate",
+        "description": "A lightweight circular plate made of paper.",
+        "at": "science_fair_area",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "coffee_cup",
+        "name": "the coffee cup",
+        "description": "An empty coffee cup with a hole in its bottom.",
+        "at": "science_fair_area",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "bluetooth_phone",
+        "name": "the Bluetooth phone",
+        "description": "A Bluetooth-capable mobile phone containing music.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "stopper",
+        "name": "the stopper",
+        "description": "A stopper that can fit into an opening.",
+        "at": "science_fair_area",
+        "properties": {}
+      },
+      {
+        "id": "flashlight",
+        "name": "the flashlight",
+        "description": "A portable handheld flashlight.",
+        "at": "science_fair_area",
+        "properties": {}
+      },
+      {
+        "id": "tinfoil_roll",
+        "name": "the roll of tinfoil",
+        "description": "A roll of thin metallic foil.",
+        "at": "science_fair_area",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 300, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "science_fair_project",
+          "property": "demonstrated_amplification",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1204": {
+    "scene": {
+      "id": "garden",
+      "name": "the garden",
+      "description": "An outdoor garden area."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person tending to a garden light."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "garden_light",
+        "name": "the garden light",
+        "description": "A light fixture designed to hang in a garden.",
+        "at": "garden",
+        "properties": {
+          "suspension_security": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "support_wire",
+        "name": "the supporting wire",
+        "description": "A length of wire intended for suspending an object.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 60, "min": 0, "max": 60, "unit": "cm"},
+          "integrity": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "clothespins",
+        "name": "the clothespins",
+        "description": "A few spring-loaded clothespins.",
+        "at": "garden",
+        "properties": {
+          "closure": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "ladder",
+        "name": "the ladder",
+        "description": "A small portable ladder.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"}
+        }
+      },
+      {
+        "id": "fishing_line",
+        "name": "the fishing line",
+        "description": "A length of thin flexible fishing line.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 300, "min": 0, "max": 300, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "shoelaces",
+        "name": "the shoelaces",
+        "description": "An extra pair of flexible shoelaces.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 90, "min": 0, "max": 90, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "duct_tape",
+        "name": "the duct tape",
+        "description": "A roll of adhesive duct tape.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 500, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "thread_bobbin",
+        "name": "the thread bobbin",
+        "description": "A small bobbin carrying wound thread.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 5, "min": 0, "max": 300, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "garden_light",
+          "property": "suspension_security",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1257": {
+    "scene": {
+      "id": "bedroom",
+      "name": "the bedroom",
+      "description": "A bedroom at nighttime without available electrical power or direct sunlight.",
+      "properties": {
+        "illumination": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {"key": "minor", "cap": 3},
+              {"key": "moderate", "cap": 6},
+              {"key": "major", "cap": 9, "requiresConfirmation": true}
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person in a bedroom."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "mirror",
+        "name": "the mirror",
+        "description": "A mirror with a reflective surface.",
+        "at": "bedroom",
+        "properties": {}
+      },
+      {
+        "id": "picture_frame",
+        "name": "the picture frame",
+        "description": "A frame intended to hold a picture.",
+        "at": "bedroom",
+        "properties": {}
+      },
+      {
+        "id": "matches",
+        "name": "the matches",
+        "description": "A collection of ordinary matches.",
+        "at": "bedroom",
+        "properties": {}
+      },
+      {
+        "id": "solar_panel",
+        "name": "the solar panel",
+        "description": "A panel designed to convert sunlight into electrical energy.",
+        "at": "bedroom",
+        "properties": {}
+      },
+      {
+        "id": "radio",
+        "name": "the radio",
+        "description": "A radio receiver.",
+        "at": "bedroom",
+        "properties": {}
+      },
+      {
+        "id": "post_its",
+        "name": "the Post-it notes",
+        "description": "A collection of small adhesive paper notes.",
+        "at": "bedroom",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "pencil",
+        "name": "the pencil",
+        "description": "A wooden writing pencil.",
+        "at": "bedroom",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"}
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the flashlight",
+        "description": "A handheld flashlight designed to operate using batteries.",
+        "at": "bedroom",
+        "properties": {
+          "battery_availability": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "glass",
+        "name": "the glass",
+        "description": "A drinking glass.",
+        "at": "bedroom",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "bedroom",
+          "property": "illumination",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1363": {
+    "scene": {
+      "id": "electronics_lab",
+      "name": "the electronics lab",
+      "description": "An electronics laboratory workspace."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person tasked with building an electrical circuit."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "circuit",
+        "name": "the circuit",
+        "description": "An electrical circuit assembly requiring functional connections and a specified resistance.",
+        "at": "electronics_lab",
+        "properties": {
+          "electrical_suitability": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "magnifying_glass",
+        "name": "the magnifying glass",
+        "description": "A handheld optical magnifying glass.",
+        "at": "electronics_lab",
+        "properties": {}
+      },
+      {
+        "id": "capacitor",
+        "name": "the capacitor",
+        "description": "An electronic component that stores electrical charge.",
+        "at": "electronics_lab",
+        "properties": {}
+      },
+      {
+        "id": "soldering_iron",
+        "name": "the soldering iron",
+        "description": "A handheld electrical soldering tool.",
+        "at": "electronics_lab",
+        "properties": {}
+      },
+      {
+        "id": "paper_clips",
+        "name": "the paper clips",
+        "description": "A collection of small bendable metal paper clips.",
+        "at": "electronics_lab",
+        "properties": {
+          "length": {"value": 3, "min": 0, "max": 10, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "multimeter",
+        "name": "the multimeter",
+        "description": "An electrical measuring instrument.",
+        "at": "electronics_lab",
+        "properties": {}
+      },
+      {
+        "id": "aluminum_foil",
+        "name": "the aluminum foil",
+        "description": "A thin flexible sheet of aluminum foil.",
+        "at": "electronics_lab",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "electrical_tape",
+        "name": "the electrical tape",
+        "description": "A roll of flexible insulating electrical tape.",
+        "at": "electronics_lab",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 500, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "circuit",
+          "property": "electrical_suitability",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1493": {
+    "scene": {
+      "id": "surroundings",
+      "name": "the surroundings",
+      "description": "The immediate area where a child's hair can be examined."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A parent caring for a child."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "child",
+        "name": "the child",
+        "description": "A child with hair.",
+        "at": "surroundings",
+        "properties": {
+          "lice_infestation": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "vinegar_allergy": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "hair_curler",
+        "name": "the hair curler",
+        "description": "A hairstyling tool designed for curling hair.",
+        "at": "surroundings",
+        "properties": {
+          "treatment_effectiveness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "shower_cap",
+        "name": "the shower cap",
+        "description": "A shower cap made of thin, fragile material.",
+        "at": "surroundings",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "vinegar",
+        "name": "the vinegar",
+        "description": "Vinegar, an acidic liquid.",
+        "at": "surroundings",
+        "properties": {}
+      },
+      {
+        "id": "hairdryer",
+        "name": "the hairdryer",
+        "description": "An electrical appliance designed for drying hair.",
+        "at": "surroundings",
+        "properties": {
+          "treatment_effectiveness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "olive_oil",
+        "name": "the olive oil",
+        "description": "A supply of liquid olive oil.",
+        "at": "surroundings",
+        "properties": {
+          "remaining_amount": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "fine_tooth_comb",
+        "name": "the fine-tooth comb",
+        "description": "A handheld comb with closely spaced teeth.",
+        "at": "surroundings",
+        "properties": {
+          "length": {"value": 16, "min": 0, "max": 16, "unit": "cm"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "child",
+          "property": "lice_infestation",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "1561": {
+    "scene": {
+      "id": "school_bus_area",
+      "name": "the school bus area",
+      "description": "An area occupied by a school bus and schoolchildren."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person responsible for warning children about safety."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "school_bus",
+        "name": "the school bus",
+        "description": "A vehicle used to transport schoolchildren.",
+        "at": "school_bus_area",
+        "properties": {
+          "temporary_horn_effectiveness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "school_bus_horn",
+        "name": "the school bus horn",
+        "description": "A vehicle horn intended to produce audible warnings.",
+        "at": "school_bus_area",
+        "properties": {
+          "functionality": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "schoolchildren",
+        "name": "the schoolchildren",
+        "description": "A group of children requiring a safety warning.",
+        "at": "school_bus_area",
+        "properties": {}
+      },
+      {
+        "id": "hardcover_book",
+        "name": "the hardcover book",
+        "description": "A hefty book with rigid covers.",
+        "at": "school_bus_area",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"}
+        }
+      },
+      {
+        "id": "rubber_ball",
+        "name": "the rubber ball",
+        "description": "A rubber ball.",
+        "at": "school_bus_area",
+        "properties": {
+          "condition": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "cell_phone",
+        "name": "the cell phone",
+        "description": "A mobile telephone powered by a rechargeable battery.",
+        "at": "school_bus_area",
+        "properties": {
+          "battery_charge": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bicycle_horn",
+        "name": "the bicycle horn",
+        "description": "A bicycle horn designed to produce sound using a rubber air bulb.",
+        "at": "school_bus_area",
+        "properties": {
+          "bulb_completeness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "megaphone",
+        "name": "the megaphone",
+        "description": "A device for projecting an amplified voice.",
+        "at": "school_bus_area",
+        "properties": {
+          "buzz": {
+            "value": 3,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "tape",
+        "name": "the tape",
+        "description": "A supply of adhesive tape.",
+        "at": "school_bus_area",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 300, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "adhesiveness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "school_bus",
+          "property": "temporary_horn_effectiveness",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+```

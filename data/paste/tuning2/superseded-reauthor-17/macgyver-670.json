@@ -1,0 +1,174 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-670",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "670",
+  "problemText": "You need to write on a whiteboard but have no whiteboard markers. Available items: a permanent marker, a bottle of nail polish remover, a cloth that is not absorbant, and a pencil. How would you write on and erase the board?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:57:26.108Z"
+ },
+ "scene": {
+  "id": "whiteboard_area",
+  "name": "the whiteboard area",
+  "description": "An indoor area used for writing and presenting information."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person capable of handling writing implements and other small objects."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "whiteboard",
+   "name": "the whiteboard",
+   "description": "A whiteboard with a smooth writing surface.",
+   "at": "whiteboard_area",
+   "properties": {
+    "write_erase_completion": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "permanent_marker",
+   "name": "the permanent marker",
+   "description": "A writing marker containing permanent ink.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "ink_permanence": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "remover_bottle",
+   "name": "the remover bottle",
+   "description": "A bottle designed to contain a liquid.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "nail_polish_remover",
+   "name": "the nail polish remover",
+   "description": "A liquid nail polish remover contained in its bottle.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "cloth",
+   "name": "the cloth",
+   "description": "A piece of nonabsorbent fabric.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "absorbency": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "pencil",
+   "name": "the pencil",
+   "description": "A conventional pencil with a graphite writing core.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "whiteboard",
+    "property": "write_erase_completion",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

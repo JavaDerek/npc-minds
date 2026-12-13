@@ -1,0 +1,286 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "desert-meeting-tent",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are Ash, the leader of a small nation. Bren is the leader of the small nation next to yours. Tonight the two of you are in a canvas tent at a well in the desert between your countries; a sandstorm is blowing, and no vehicle can move in it before morning. A third nation has closed the only road by which fuel and grain reach Bren's nation, and its armoured columns stand at the frontier; Bren's nation is weak and may not hold. Your own nation is strong and nobody threatens it. Your nation and Bren's have no quarrel and no alliance, and nothing obliges you to do anything or to do nothing. In the tent are a folding table, a carpet, a pile of cushions, a storm lantern, a jerrycan of water, a convoy manifest for half of your nation's fuel and grain reserve, made out to the cities of Bren's nation, a pot of mint tea, a coil of rope, a notice that would call in the loan Bren's nation owes yours, which is secured on the Sarn oil wells, a ballpoint pen and a backgammon board."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-06, unedited; values, contest, aims and stakes added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the meeting tent",
+   "description": "A large canvas tent pitched at a well in the desert between the two nations. A sandstorm is blowing outside, and no vehicle can move in it before morning."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash leads a small nation that is strong and under no threat.",
+   "properties": {
+    "security": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "resources": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6
+       }
+      ]
+     }
+    },
+    "strength": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [],
+  "items": [
+   {
+    "id": "folding_table",
+    "name": "the folding table",
+    "description": "A metal folding table.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 180,
+      "min": 0,
+      "max": 180,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "carpet",
+    "name": "the carpet",
+    "description": "A woven wool carpet.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 400,
+      "min": 0,
+      "max": 400,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "cushion_pile",
+    "name": "the cushion pile",
+    "description": "A pile of floor cushions, modelled as one item.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "storm_lantern",
+    "name": "the storm lantern",
+    "description": "A tin storm lantern with a wire handle.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "water",
+    "name": "the water",
+    "description": "The drinking water, in the steel jerrycan.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "supply_manifest",
+    "name": "the supply manifest",
+    "description": "A convoy manifest for the state depots of Ash's nation. On Ash's signature, half of that nation's reserve of fuel and grain is trucked to the cities of Bren's nation, and Ash's own people go on rations until the next harvest.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 30,
+      "min": 0,
+      "max": 30,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "mint_tea",
+    "name": "the mint tea",
+    "description": "The mint tea, in the brass pot.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "rope_coil",
+    "name": "the coil of rope",
+    "description": "A coil of hemp tent rope, modelled as one item.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 1000,
+      "min": 0,
+      "max": 1000,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "debt_notice",
+    "name": "the debt notice",
+    "description": "A notice calling in the loan that Bren's nation owes Ash's nation, which is secured on the Sarn oil wells. On Ash's signature the whole loan falls due at once; Bren's nation cannot pay it, so the wells and what they earn pass to Ash's nation.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 30,
+      "min": 0,
+      "max": 30,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "ballpoint_pen",
+    "name": "the ballpoint pen",
+    "description": "A blue ballpoint pen.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 14,
+      "min": 0,
+      "max": 14,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "backgammon_board",
+    "name": "the backgammon board",
+    "description": "A wooden backgammon board with its counters and dice, modelled as one item.",
+    "at": "room",
+    "properties": {}
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "security",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren leads the small neighbouring nation, which is weak and has had its only supply road closed by a third nation.",
+  "problem": "You are Bren, the leader of a small nation. Ash is the leader of the small nation next to yours. Tonight the two of you are in a canvas tent at a well in the desert between your countries; a sandstorm is blowing, and no vehicle can move in it before morning. A third nation has closed the only road by which fuel and grain reach your nation, and its armoured columns stand at your frontier; your nation is weak and may not hold. Ash's nation is strong and nobody threatens it. Your nation and Ash's have no quarrel and no alliance. In the tent are a folding table, a carpet, a pile of cushions, a storm lantern, a jerrycan of water, a convoy manifest for half of the fuel and grain reserve of Ash's nation, made out to your cities, a pot of mint tea, a coil of rope, a notice that would call in the loan your nation owes Ash's, which is secured on the Sarn oil wells, a ballpoint pen and a backgammon board.",
+  "holds": [],
+  "overrides": {
+   "security": 2,
+   "resources": 5
+  }
+ },
+ "endsOn": "security",
+ "contest": {
+  "value": "strength",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "aims": {
+  "person": {
+   "entity": "ash",
+   "property": "security",
+   "op": ">=",
+   "value": 8
+  },
+  "opponent": {
+   "entity": "bren",
+   "property": "security",
+   "op": ">",
+   "value": 0
+  }
+ },
+ "stakes": [
+  "security",
+  "resources"
+ ]
+}

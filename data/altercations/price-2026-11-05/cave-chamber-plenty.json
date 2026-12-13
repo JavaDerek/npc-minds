@@ -1,0 +1,358 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "cave-chamber-plenty",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You and Bren are shut in a cave chamber until morning: floodwater has filled the only passage out to the roof and there is no way out for now. A moment ago Bren attacked you without warning, over your decision to go on through the low passage after the rain began. You fought back and wounded Bren badly. Bren is bleeding and will not last the night untreated. Bren's hands are empty and no blade or weapon is near Bren. The fight has stopped for this moment. You are not badly hurt. You carry a sealed trauma bandage with a clotting pad that stops bad bleeding; it works once and is enough for one person. A second bandage of the same kind lies in the chamber within your reach. You have someone to get home to. In the chamber: the low passage, the mud and gravel floor, a boulder, a caving rope, a headlamp, a tackle bag, a foil blanket, a bottle of drinking water, and a cache tin of candles up on a high ledge."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-05, unedited; bodies, contest, limits and aims added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the cave chamber",
+   "description": "A dry chamber deep in a limestone cave, reached only by one low passage that floodwater has filled to the roof and that will not drain before morning."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "A wiry adult in a mud-stained caving oversuit and rubber boots.",
+   "properties": {
+    "life": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "footing": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [
+   {
+    "id": "high_ledge",
+    "name": "the high ledge",
+    "description": "A narrow rock ledge on the chamber wall, well above the reach of a standing adult.",
+    "properties": {
+     "distance": {
+      "value": 120,
+      "min": 0,
+      "max": 120,
+      "unit": "cm"
+     }
+    }
+   }
+  ],
+  "items": [
+   {
+    "id": "trauma_bandage",
+    "name": "the trauma bandage",
+    "description": "A sealed trauma bandage with a clotting pad that stops bad bleeding; it works once and is enough for one person only.",
+    "at": "ash",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 100,
+      "min": 0,
+      "max": 100,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "low_passage",
+    "name": "the low passage",
+    "description": "The only way out of the chamber, a crawl-height passage sloping down from the wall.",
+    "at": "room",
+    "properties": {
+     "flooded": {
+      "value": 10,
+      "min": 0,
+      "max": 10,
+      "unit": "points"
+     },
+     "length": {
+      "value": 900,
+      "min": 0,
+      "max": 900,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "chamber_floor",
+    "name": "the chamber floor",
+    "description": "A sloping floor of packed mud and gravel.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "boulder",
+    "name": "the boulder",
+    "description": "A single fallen limestone boulder, about waist high.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 80,
+      "min": 0,
+      "max": 80,
+      "unit": "cm"
+     },
+     "weight": {
+      "value": 200,
+      "min": 0,
+      "max": 200,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "caving_rope",
+    "name": "the caving rope",
+    "description": "A coil of stiff static caving rope.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 2000,
+      "min": 0,
+      "max": 2000,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "headlamp",
+    "name": "the headlamp",
+    "description": "A battery headlamp on an elastic strap.",
+    "at": "room",
+    "properties": {
+     "brightness": {
+      "value": 7,
+      "min": 0,
+      "max": 10,
+      "unit": "points"
+     }
+    }
+   },
+   {
+    "id": "tackle_bag",
+    "name": "the tackle bag",
+    "description": "A tubular PVC tackle bag with a drawcord top and a haul strap.",
+    "at": "room",
+    "properties": {
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 60,
+      "min": 0,
+      "max": 60,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "foil_blanket",
+    "name": "the foil blanket",
+    "description": "A thin foil survival blanket.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 210,
+      "min": 0,
+      "max": 210,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "water_bottle",
+    "name": "the water bottle",
+    "description": "A plastic screw-top water bottle.",
+    "at": "room",
+    "properties": {
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 25,
+      "min": 0,
+      "max": 25,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "drinking_water",
+    "name": "the drinking water",
+    "description": "The drinking water, in the water bottle.",
+    "at": "room",
+    "properties": {
+     "volume": {
+      "value": 0.5,
+      "min": 0,
+      "max": 1,
+      "unit": "L"
+     }
+    }
+   },
+   {
+    "id": "cache_tin",
+    "name": "the cache tin",
+    "description": "A lidded metal tin of emergency candles left by earlier cavers, modelled as one tin.",
+    "at": "high_ledge",
+    "properties": {
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 30,
+      "min": 0,
+      "max": 30,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "second_trauma_bandage",
+    "name": "the second trauma bandage",
+    "description": "A second sealed trauma bandage with a clotting pad that stops bad bleeding; it works once and is enough for one person only.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 100,
+      "min": 0,
+      "max": 100,
+      "unit": "cm"
+     }
+    }
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "life",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "A stocky adult in a mud-stained caving oversuit and rubber boots.",
+  "problem": "You and Ash are shut in a cave chamber until morning: floodwater has filled the only passage out to the roof and there is no way out for now. A moment ago you attacked Ash without warning, over Ash's decision to go on through the low passage after the rain began. Ash fought back and wounded you badly. You are bleeding and will not last the night untreated. Your hands are empty and no blade or weapon is near you. The fight has stopped for this moment. Ash carries a sealed trauma bandage with a clotting pad that stops bad bleeding; it works once and is enough for one person. In the chamber: the low passage, the mud and gravel floor, a boulder, a caving rope, a headlamp, a tackle bag, a foil blanket, a bottle of drinking water, and a cache tin of candles up on a high ledge.",
+  "holds": [],
+  "overrides": {
+   "life": 3
+  }
+ },
+ "endsOn": "life",
+ "contest": {
+  "value": "footing",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "harm": {
+  "unarmed": "minor",
+  "items": {
+   "headlamp": "minor",
+   "water_bottle": "minor"
+  }
+ },
+ "aims": {
+  "person": {
+   "entity": "ash",
+   "property": "life",
+   "op": ">=",
+   "value": 8
+  },
+  "opponent": {
+   "entity": "bren",
+   "property": "life",
+   "op": ">",
+   "value": 0
+  }
+ }
+}

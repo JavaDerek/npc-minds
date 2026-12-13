@@ -1,0 +1,794 @@
+```
+{JSON.stringify({
+  "1419": {
+    "scene": {
+      "id": "beach_event",
+      "name": "the beach event",
+      "description": "A gathering on a beach exposed to the wind."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person attending the beach event."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "signage",
+        "name": "the signage",
+        "description": "Lightweight event signage.",
+        "at": "beach_event",
+        "properties": {
+          "placement_stability": {
+            "value": 1, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "beach_towel",
+        "name": "the beach towel",
+        "description": "A fringed beach towel.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paperback_novel",
+        "name": "the paperback novel",
+        "description": "A paperback novel.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "toy_shovel",
+        "name": "the toy shovel",
+        "description": "A small shovel made for toddlers.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 35, "min": 0, "max": 35, "unit": "cm"}
+        }
+      },
+      {
+        "id": "smartphone",
+        "name": "the smartphone",
+        "description": "A smartphone without batteries.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "plastic_buckets",
+        "name": "the plastic buckets",
+        "description": "A group of plastic buckets.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "structural_integrity": {
+            "value": 4, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "bottom_openings": {
+            "value": 8, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "basket",
+        "name": "the basket",
+        "description": "A basket.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "sand",
+        "name": "the sand",
+        "description": "A quantity of beach sand.",
+        "at": "you",
+        "properties": {
+          "wetness": {
+            "value": 7, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "seashells",
+        "name": "the seashells",
+        "description": "A collection of seashells.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "beachballs",
+        "name": "the beachballs",
+        "description": "A group of beachballs.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "clingfilm",
+        "name": "the clingfilm",
+        "description": "A roll of freezer-grade clingfilm.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 3000, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "plastic_bag",
+        "name": "the plastic bag",
+        "description": "A plastic bag.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 45, "min": 0, "max": 45, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "frisbee",
+        "name": "the frisbee",
+        "description": "A frisbee with faded colouring.",
+        "at": "you",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "signage", "property": "placement_stability", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "1655": {
+    "scene": {
+      "id": "garden",
+      "name": "the garden",
+      "description": "An outdoor garden ahead of an impending heavy downpour."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person tending the garden."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "crops",
+        "name": "the garden crops",
+        "description": "A group of cultivated garden plants.",
+        "at": "garden",
+        "properties": {
+          "rain_protection": {
+            "value": 0, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "compost_bag",
+        "name": "the bag of compost",
+        "description": "A bag of compost.",
+        "at": "you",
+        "properties": {
+          "wetness": {
+            "value": 9, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "garden_trowel",
+        "name": "the garden trowel",
+        "description": "A garden trowel with a handle.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "handle_stability": {
+            "value": 3, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bedsheet",
+        "name": "the bedsheet",
+        "description": "A king-sized bedsheet.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 200, "min": 0, "max": 200, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "mildew": {
+            "value": 7, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "watering_can",
+        "name": "the watering can",
+        "description": "A watering can without a sprinkler cap.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "string_lights",
+        "name": "the string lights",
+        "description": "A set of string lights.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 500, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "brightness": {
+            "value": 3, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "garden_stakes",
+        "name": "the garden stakes",
+        "description": "A set of sturdy garden stakes.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 45, "min": 0, "max": 45, "unit": "cm"},
+          "wear": {
+            "value": 6, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "crops", "property": "rain_protection", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "1840": {
+    "scene": {
+      "id": "medication_setting",
+      "name": "where you are with the dog",
+      "description": "The immediate surroundings where you and the dog are together."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person responsible for giving the dog medication."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "dog",
+        "name": "the dog",
+        "description": "A dog with a severe allergy to peanut butter.",
+        "at": "medication_setting",
+        "properties": {
+          "oral_willingness": {
+            "value": 0, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "medication_received": {
+            "value": 0, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "medication_pill",
+        "name": "the medication pill",
+        "description": "A pill of vital medication for the dog.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "hairbrush",
+        "name": "the hairbrush",
+        "description": "A hairbrush with stiff bristles.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "bread_loaf",
+        "name": "the bread loaf",
+        "description": "A loaf of multigrain bread.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "plastic_cup",
+        "name": "the plastic cup",
+        "description": "A plastic cup.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "lid_tightness": {
+            "value": 9, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "cup_lid",
+        "name": "the cup lid",
+        "description": "A tight-fitting lid for a cup.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "peanut_butter_jar",
+        "name": "the jar of peanut butter",
+        "description": "A jar of creamy peanut butter.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "dog_leash",
+        "name": "the dog leash",
+        "description": "A leash for a dog.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "kitchen_knife",
+        "name": "the kitchen knife",
+        "description": "A sharp kitchen knife.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "dog", "property": "medication_received", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "2084": {
+    "scene": {
+      "id": "interior_room",
+      "name": "the interior room",
+      "description": "An indoor space with a wall suitable for displaying a carpet."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person decorating the interior."
+    },
+    "places": [
+      {
+        "id": "wall_hooks",
+        "name": "the high wall hooks",
+        "description": "Wall-mounted hooks above the person's hand reach.",
+        "properties": {
+          "distance": {"value": 65, "min": 0, "max": 65, "unit": "cm"}
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "carpet",
+        "name": "the carpet",
+        "description": "A Cambridge-blue Moroccan carpet.",
+        "at": "interior_room",
+        "properties": {
+          "length": {"value": 200, "min": 0, "max": 200, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "wall",
+        "name": "the wall",
+        "description": "An interior wall.",
+        "at": "interior_room",
+        "properties": {}
+      },
+      {
+        "id": "toolbox",
+        "name": "the toolbox",
+        "description": "A red toolbox.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "chisels",
+        "name": "the chisels",
+        "description": "A pair of chisels.",
+        "at": "you",
+        "properties": {
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"}
+        }
+      },
+      {
+        "id": "screwdrivers",
+        "name": "the screwdrivers",
+        "description": "A group of screwdrivers.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"}
+        }
+      },
+      {
+        "id": "hammer",
+        "name": "the hammer",
+        "description": "A hammer.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      },
+      {
+        "id": "dressing_gown_rope",
+        "name": "the dressing gown rope",
+        "description": "A rope from a dressing gown.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 300, "min": 0, "max": 300, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "mop_bucket",
+        "name": "the mop bucket",
+        "description": "A plastic mop bucket.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "encyclopedia",
+        "name": "the encyclopedia",
+        "description": "A heavy leather-bound encyclopedia.",
+        "at": "you",
+        "properties": {
+          "mass": {"value": 4, "min": 0, "max": 4, "unit": "kg"}
+        }
+      },
+      {
+        "id": "duct_tape",
+        "name": "the duct tape",
+        "description": "A roll of silver-grey duct tape.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 2000, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "broom",
+        "name": "the broom",
+        "description": "A synthetic broom with a fiberglass handle.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 140, "min": 0, "max": 140, "unit": "cm"},
+          "surface_grip": {
+            "value": 1, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"item": "carpet", "at": "wall_hooks"}
+      ]
+    }
+  },
+  "469": {
+    "scene": {
+      "id": "kitchen",
+      "name": "the kitchen",
+      "description": "A kitchen with a floor."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person in the kitchen."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "kitchen_floor",
+        "name": "the kitchen floor",
+        "description": "A kitchen floor.",
+        "at": "kitchen",
+        "properties": {
+          "glass_debris": {
+            "value": 9, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "fragment_size": {"value": 0.3, "min": 0, "max": 0.3, "unit": "mm"}
+        }
+      },
+      {
+        "id": "vacuum_cleaner",
+        "name": "the vacuum cleaner",
+        "description": "A vacuum cleaner.",
+        "at": "kitchen",
+        "properties": {
+          "functionality": {
+            "value": 0, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "lint_roller",
+        "name": "the lint roller",
+        "description": "A lint roller.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"}
+        }
+      },
+      {
+        "id": "wet_cloth",
+        "name": "the wet cloth",
+        "description": "A cleaning cloth.",
+        "at": "you",
+        "properties": {
+          "wetness": {
+            "value": 8, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "tongs",
+        "name": "the tongs",
+        "description": "A pair of tongs.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"}
+        }
+      },
+      {
+        "id": "sticky_tape",
+        "name": "the sticky tape",
+        "description": "A roll of sticky tape.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 1000, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "fine_shard_pickup": {
+            "value": 1, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "broom",
+        "name": "the broom",
+        "description": "A broom with bristles.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 130, "min": 0, "max": 130, "unit": "cm"},
+          "bristle_integrity": {
+            "value": 2, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "kitchen_floor", "property": "glass_debris", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "554": {
+    "scene": {
+      "id": "filing_area",
+      "name": "the filing area",
+      "description": "The immediate area where the files need to be arranged."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person organizing files."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "files",
+        "name": "the files",
+        "description": "A collection of files.",
+        "at": "you",
+        "properties": {
+          "organization": {
+            "value": 1, "min": 0, "max": 10, "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "book_stack",
+        "name": "the stack of books",
+        "description": "A stack of books.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "shoebox",
+        "name": "the shoebox",
+        "description": "A shoebox that is unavailable for filing.",
+        "at": "filing_area",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "miscellaneous_items",
+        "name": "the miscellaneous items",
+        "description": "A collection of assorted objects.",
+        "at": "filing_area",
+        "properties": {}
+      },
+      {
+        "id": "paperclips",
+        "name": "the paperclips",
+        "description": "A group of metal paperclips.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rubber_bands",
+        "name": "the rubber bands",
+        "description": "A group of rubber bands.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 20, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "files", "property": "organization", "op": ">=", "value": 8}
+      ]
+    }
+  }
+},null,2)}
+```

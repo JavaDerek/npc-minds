@@ -1,0 +1,285 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-486",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "486",
+  "problemText": " You find yourself in the middle of a rainstorm while on a hike, and you need to protect your backpack that doesn't have a rain cover. Tools available: an air mattress, a map, a poncho, a small towel, a large trash bag, a hiking pole, an umbrella, several rubber bands, a flashlight, and waterproof tape. There's a big hole in the trash bag, so it no longer provides protection against rain. How do you protect your backpack from the rain using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:57:44.747Z"
+ },
+ "scene": {
+  "id": "hiking_trail",
+  "name": "the hiking trail",
+  "description": "An outdoor hiking location during a rainstorm."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A hiker caught outdoors during rainfall."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "backpack",
+   "name": "the backpack",
+   "description": "A hiking backpack without a dedicated rain cover.",
+   "at": "you",
+   "properties": {
+    "rain_protection": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "air_mattress",
+   "name": "the air mattress",
+   "description": "An inflatable mattress.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 190,
+     "min": 0,
+     "max": 190,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "map",
+   "name": "the map",
+   "description": "A portable hiking map.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "poncho",
+   "name": "the poncho",
+   "description": "A loose-fitting waterproof garment.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 110,
+     "min": 0,
+     "max": 110,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "towel",
+   "name": "the towel",
+   "description": "A small absorbent towel.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "trash_bag",
+   "name": "the trash bag",
+   "description": "A large flexible trash bag.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hole_severity": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hiking_pole",
+   "name": "the hiking pole",
+   "description": "A handheld pole used during hiking.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "umbrella",
+   "name": "the umbrella",
+   "description": "A portable umbrella with a folding canopy.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 85,
+     "min": 0,
+     "max": 85,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "rubber_bands",
+   "name": "the rubber bands",
+   "description": "Several elastic rubber bands, treated as one collection.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A portable electric light.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "waterproof_tape",
+   "name": "the waterproof tape",
+   "description": "A roll of adhesive tape resistant to water.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sticky": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "backpack",
+    "property": "rain_protection",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

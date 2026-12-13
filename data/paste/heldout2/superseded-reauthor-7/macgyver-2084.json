@@ -1,0 +1,296 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-2084",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "2084",
+  "problemText": "You are looking to interior decorate and decide to hook a Moroccan carpet onto high wall hooks to form an artistic statement piece. However, you don't have a ladder to reach the wall hooks. Your available items include a red toolbox housing a couple of chisels, screwdrivers and a hammer, a 3-meter long dressing gown rope, a plastic mop bucket, a heavy, leather-bound encyclopedia, a roll of silver-grey duct tape, and a synthetic broom with a fiberglass handle. However, the fiberglass surface of the broom is unusually slick and is thwarting your efforts by not letting the rope hold onto it securely. How would you manage to hang the Cambridge blue carpet onto those wall hooks?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:28:25.034Z"
+ },
+ "scene": {
+  "id": "interior_room",
+  "name": "the interior room",
+  "description": "An interior room being decorated with a wall-mounted textile."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person arranging a Moroccan carpet as an artistic wall decoration."
+ },
+ "places": [
+  {
+   "id": "wall_hooks",
+   "name": "the wall hooks",
+   "description": "A set of high hooks intended to support a hanging carpet.",
+   "properties": {
+    "distance": {
+     "value": 90,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "wall",
+   "name": "the wall",
+   "description": "An interior wall used for decorative display.",
+   "at": "interior_room",
+   "properties": {}
+  },
+  {
+   "id": "carpet",
+   "name": "the carpet",
+   "description": "A Cambridge blue Moroccan carpet made from flexible woven textile.",
+   "at": "interior_room",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "toolbox",
+   "name": "the toolbox",
+   "description": "A red toolbox with a compartment for hand tools.",
+   "at": "interior_room",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "chisel_one",
+   "name": "the first chisel",
+   "description": "A hand chisel with a rigid metal cutting edge.",
+   "at": "interior_room",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "chisel_two",
+   "name": "the second chisel",
+   "description": "A hand chisel with a rigid metal cutting edge.",
+   "at": "interior_room",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "screwdriver_one",
+   "name": "the first screwdriver",
+   "description": "A handheld screwdriver with a rigid shaft.",
+   "at": "interior_room",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "screwdriver_two",
+   "name": "the second screwdriver",
+   "description": "A handheld screwdriver with a rigid shaft.",
+   "at": "interior_room",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "hammer",
+   "name": "the hammer",
+   "description": "A hand hammer with a handle and a heavy striking head.",
+   "at": "interior_room",
+   "properties": {
+    "length": {
+     "value": 32,
+     "min": 0,
+     "max": 32,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "dressing_gown_rope",
+   "name": "the dressing gown rope",
+   "description": "A flexible rope from a dressing gown.",
+   "at": "interior_room",
+   "properties": {
+    "length": {
+     "value": 300,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "mop_bucket",
+   "name": "the mop bucket",
+   "description": "A plastic bucket normally used for mopping.",
+   "at": "interior_room",
+   "properties": {
+    "height": {
+     "value": 32,
+     "min": 0,
+     "max": 32,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "encyclopedia",
+   "name": "the encyclopedia",
+   "description": "A heavy, leather-bound encyclopedia volume.",
+   "at": "interior_room",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "A roll of silver-grey adhesive duct tape.",
+   "at": "interior_room",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "broom",
+   "name": "the broom",
+   "description": "A synthetic broom with a fiberglass handle.",
+   "at": "interior_room",
+   "properties": {
+    "length": {
+     "value": 145,
+     "min": 0,
+     "max": 145,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "grip": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "item": "carpet",
+    "at": "wall_hooks"
+   }
+  ]
+ }
+}

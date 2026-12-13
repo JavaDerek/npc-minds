@@ -1,0 +1,198 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1114",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1114",
+  "problemText": "You have at your disposal a leaf, a coffee mug, a shoe, a table with a smooth surface, a piece of string, and a pencil. Unfortunately, the string is of a slippery material and knots easily come undone. The shoe, leaf, and mug are not instrumental in stopping the pencil from rolling. How can you prevent the pencil from rolling off the table using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:58:04.665Z"
+ },
+ "scene": {
+  "id": "room",
+  "name": "the room",
+  "description": "An indoor space containing a table and everyday objects."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person working with everyday objects."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "table",
+   "name": "the table",
+   "description": "A table with a flat surface.",
+   "at": "room",
+   "properties": {
+    "smoothness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "pencil",
+   "name": "the pencil",
+   "description": "A cylindrical writing pencil.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "rolling_risk": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "leaf",
+   "name": "the leaf",
+   "description": "A leaf from a plant.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "coffee_mug",
+   "name": "the coffee mug",
+   "description": "A drinking mug with a handle and open interior.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "height": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "shoe",
+   "name": "the shoe",
+   "description": "A shoe worn on a foot.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "string",
+   "name": "the string",
+   "description": "A length of string made from a slippery material.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "slipperiness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "knot_security": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "pencil",
+    "property": "rolling_risk",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,540 @@
+```
+
+{
+  "1161": {
+    "scene": {
+      "id": "juice_preparation_area",
+      "name": "the juice preparation area",
+      "description": "An area where you can handle an orange and kitchen utensils."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person who can handle and manipulate nearby objects."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "orange",
+        "name": "the orange",
+        "description": "An orange containing pulp and juice.",
+        "at": "you",
+        "properties": {
+          "juice_extraction": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "glass_cup",
+        "name": "the glass cup",
+        "description": "A cup made of glass.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "metal_mesh_strainer",
+        "name": "the metal mesh strainer",
+        "description": "A strainer made with metal mesh.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "chopsticks",
+        "name": "the pair of chopsticks",
+        "description": "A pair of chopsticks modeled as one item.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 23,
+            "min": 0,
+            "max": 23,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "usage": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "meat_tenderizer",
+        "name": "the meat tenderizer",
+        "description": "A handheld meat tenderizer.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 28,
+            "min": 0,
+            "max": 28,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "ceramic_bowl",
+        "name": "the ceramic bowl",
+        "description": "A bowl made of ceramic.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "fork",
+        "name": "the four-pronged fork",
+        "description": "A four-pronged fork with tines too large for effective pulp penetration.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "potato_peeler",
+        "name": "the potato peeler",
+        "description": "A handheld potato peeler with a cutting blade.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 17,
+            "min": 0,
+            "max": 17,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "spoon",
+        "name": "the spoon",
+        "description": "A handheld spoon.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 17,
+            "min": 0,
+            "max": 17,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "orange",
+          "property": "juice_extraction",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "334": {
+    "scene": {
+      "id": "mattress_area",
+      "name": "the mattress area",
+      "description": "An area beside your mattress where you can examine and handle objects."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person who can examine and manipulate nearby objects."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "mattress",
+        "name": "the mattress",
+        "description": "A mattress of an extra-firm type.",
+        "at": "mattress_area",
+        "properties": {
+          "firmness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          },
+          "visible_deformation": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "glass_shard",
+        "name": "the glass shard",
+        "description": "A fragment of glass with a potentially sharp edge.",
+        "at": "mattress_area",
+        "properties": {
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "embeddedness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          },
+          "safe_retrieval": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "credit_card",
+        "name": "the credit card",
+        "description": "A flat plastic credit card.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 8.6,
+            "min": 0,
+            "max": 8.6,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "bicycle_helmet",
+        "name": "the bicycle helmet",
+        "description": "A protective bicycle helmet.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "toothpaste_tube",
+        "name": "the toothpaste tube",
+        "description": "A squeezable tube for toothpaste.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 15,
+            "min": 0,
+            "max": 15,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "toothpaste",
+        "name": "the toothpaste",
+        "description": "Toothpaste contained in its tube.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "small_notebook",
+        "name": "the small notebook",
+        "description": "A small notebook with paper pages.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 15,
+            "min": 0,
+            "max": 15,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "toy_car",
+        "name": "the toy car",
+        "description": "A small toy car with wheels.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 9,
+            "min": 0,
+            "max": 9,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "eyeglass_repair_kit",
+        "name": "the eyeglass repair kit",
+        "description": "A small kit for repairing eyeglasses, modeled as one item.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "clothes_hanger",
+        "name": "the clothes hanger",
+        "description": "A hanger for clothing.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 42,
+            "min": 0,
+            "max": 42,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "sewing_needle",
+        "name": "the sewing needle",
+        "description": "A thin, pointed sewing needle.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 4,
+            "min": 0,
+            "max": 4,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "socks",
+        "name": "the pair of socks",
+        "description": "A pair of socks modeled as one item.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 25,
+            "min": 0,
+            "max": 25,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "lotion_bottle",
+        "name": "the lotion bottle",
+        "description": "A bottle for holding lotion.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "lotion",
+        "name": "the lotion",
+        "description": "Lotion contained in its bottle.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "band_aid",
+        "name": "the band-aid",
+        "description": "A small adhesive bandage.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 7.5,
+            "min": 0,
+            "max": 7.5,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "sticky": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "glass_shard",
+          "property": "safe_retrieval",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+
+```

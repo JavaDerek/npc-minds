@@ -1,0 +1,151 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1583",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1583",
+  "problemText": "You notice your short-stemmed flowers are being invaded by small aphids. You don't have any pesticide, but you have a shallow plastic tray that's brittle due to exposure to the sun, cloves of garlic that are somehow sprouting, a handful of finely powdered eggshells, a decorative roll of silk string, a spray bottle with a loose pump, and some concentrated dish soap. Unfortunately, the nozzle of your spray bottle isn't working properly, and you can only drip the solution out. How can you protect your plants without harming them?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.182Z"
+ },
+ "scene": {
+  "id": "flower_growing_area",
+  "name": "the growing area",
+  "description": "This is the setting for a pest-control problem."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to protect vulnerable growth without harming it and have no pesticide."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "short_stemmed_flowers",
+   "name": "the short-stemmed flowers",
+   "description": "This is the group of short-stemmed flowers under pest attack, modeled as one collection.",
+   "at": "flower_growing_area",
+   "properties": {
+    "safe_aphid_control": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "aphid_group",
+   "name": "the small aphids",
+   "description": "This is the invading group of small aphids, modeled as one collection.",
+   "at": "flower_growing_area",
+   "properties": {}
+  },
+  {
+   "id": "plastic_tray",
+   "name": "the shallow plastic tray",
+   "description": "This shallow plastic tray has become brittle through sun exposure.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "garlic_cloves",
+   "name": "the sprouting garlic cloves",
+   "description": "This is the available group of sprouting garlic cloves, modeled as one collection.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "powdered_eggshells",
+   "name": "the powdered eggshells",
+   "description": "This is the available handful of finely powdered eggshells, modeled as one quantity.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "silk_string",
+   "name": "the roll of silk string",
+   "description": "This is the decorative roll of silk string, modeled as one supply.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "spray_bottle",
+   "name": "the faulty spray bottle",
+   "description": "This spray bottle has a loose pump and a faulty nozzle that releases liquid only as drips.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "dish_soap",
+   "name": "the concentrated dish soap",
+   "description": "This is the available concentrated dish soap.",
+   "at": "you",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "short_stemmed_flowers",
+    "property": "safe_aphid_control",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

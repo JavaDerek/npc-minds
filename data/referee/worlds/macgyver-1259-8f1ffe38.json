@@ -1,0 +1,205 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1259",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1259",
+  "problemText": "You have a broken coffee table, a set of books, a lamp, a deck of cards, a chalk, a blanket, a placemat, a stapler, and a feather duster. The only problem is, the books are softcover and thus cannot maintain balance when stacked together. How can you still set up a place to put your lamp?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.182Z"
+ },
+ "scene": {
+  "id": "lamp_setup",
+  "name": "the setup area",
+  "description": "This is the setting for arranging a supported placement."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to establish a suitable place for a lamp."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "coffee_table",
+   "name": "the broken coffee table",
+   "description": "This coffee table is broken.",
+   "at": "lamp_setup",
+   "properties": {
+    "length": {
+     "value": 110,
+     "min": 0,
+     "max": 110,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "book_set",
+   "name": "the set of softcover books",
+   "description": "This is the available set of softcover books, modeled as one collection; it cannot maintain balance when stacked.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "lamp",
+   "name": "the lamp",
+   "description": "This lamp needs a suitable supported placement.",
+   "at": "lamp_setup",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    },
+    "placement_support": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "card_deck",
+   "name": "the deck of cards",
+   "description": "This is the available deck of cards, modeled as one collection.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 9,
+     "min": 0,
+     "max": 9,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "chalk",
+   "name": "the chalk",
+   "description": "This is the available piece of chalk.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "blanket",
+   "name": "the blanket",
+   "description": "This is the available blanket.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "placemat",
+   "name": "the placemat",
+   "description": "This is the available placemat.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "stapler",
+   "name": "the stapler",
+   "description": "This is the available stapler.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "feather_duster",
+   "name": "the feather duster",
+   "description": "This is the available feather duster.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "lamp",
+    "property": "placement_support",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

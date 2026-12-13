@@ -1,0 +1,189 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-739",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "739",
+  "problemText": "Your diving goggles are fogging up and you don't have any defogging spray. You have hand soap, a beach towel, a shower cap, and a squirt water gun. The hand soap bottle is empty and the goggles are scratched. How can you prevent your goggles from fogging up?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:55:47.583Z"
+ },
+ "scene": {
+  "id": "diving_area",
+  "name": "the diving area",
+  "description": "You are in an area where you are preparing to use diving equipment."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are trying to prevent your diving goggles from fogging."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "diving_goggles",
+   "name": "the diving goggles",
+   "description": "A pair of goggles intended for underwater use.",
+   "at": "you",
+   "properties": {
+    "fogging": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "scratches": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hand_soap_bottle",
+   "name": "the hand soap bottle",
+   "description": "A container ordinarily used to dispense liquid hand soap.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fill_level": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "beach_towel",
+   "name": "the beach towel",
+   "description": "A large, flexible fabric towel.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 140,
+     "min": 0,
+     "max": 140,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "shower_cap",
+   "name": "the shower cap",
+   "description": "A flexible cap intended to cover hair during a shower.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "water_gun",
+   "name": "the squirt water gun",
+   "description": "A handheld toy designed to squirt water.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "diving_goggles",
+    "property": "fogging",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

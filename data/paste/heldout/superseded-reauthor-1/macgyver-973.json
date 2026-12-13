@@ -1,0 +1,238 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-973",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "973",
+  "problemText": "Your laser pointer's battery has died during your presentation. You need something to highlight specific items on your slides. Available tools: a long wooden ruler, a ribbon, a pencil, a broomstick, a long piece of string, a selfie stick, a roll of packing tape, a highlighter. Unfortunately, the ribbon is too slippery and can't securely bind the wooden ruler to the broomstick. Besides, the string is too weak to hold these two items together. How can you create a makeshift pointer using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.895Z"
+ },
+ "scene": {
+  "id": "presentation_setting",
+  "name": "the presentation setting",
+  "description": "A presentation is in progress."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are giving a presentation."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "laser_pointer",
+   "name": "the laser pointer",
+   "description": "The laser pointer has a dead battery.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "charge": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "slides",
+   "name": "the presentation slides",
+   "description": "The presentation slides are modeled as one aggregate visual display of unspecified count.",
+   "at": "presentation_setting",
+   "properties": {}
+  },
+  {
+   "id": "wooden_ruler",
+   "name": "the long wooden ruler",
+   "description": "The ruler is long and wooden.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "ribbon",
+   "name": "the slippery ribbon",
+   "description": "The ribbon is too slippery to provide a secure binding.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "grip": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "pencil",
+   "name": "the pencil",
+   "description": "A pencil is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "broomstick",
+   "name": "the broomstick",
+   "description": "A broomstick is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "string",
+   "name": "the long weak string",
+   "description": "The long string is too weak for a secure structural binding.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "strength": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "selfie_stick",
+   "name": "the selfie stick",
+   "description": "A selfie stick is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "packing_tape",
+   "name": "the roll of packing tape",
+   "description": "The packing tape is modeled as one roll.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 2000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "highlighter",
+   "name": "the highlighter",
+   "description": "A highlighter is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "makeshift_pointer",
+   "name": "the makeshift pointer",
+   "description": "The makeshift pointer has not yet been created.",
+   "at": "presentation_setting",
+   "properties": {
+    "readiness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "makeshift_pointer",
+    "property": "readiness",
+    "op": "==",
+    "value": 10
+   }
+  ]
+ }
+}

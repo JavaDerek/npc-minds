@@ -1,0 +1,183 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1703",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1703",
+  "problemText": "You've discovered an interesting rock formation that has a delicate crystalline structure but it's covered with a substantial dust layer that seems to be a result of volcanic ash from the nearby dormant volcano. You don't have a brush or blower. Tools available are a honey-almond snack bar that crumbles easily, a pair of gloves made of rough leather, a thin plastic bag that gets ripped at any sharp corners, a silk bandana, a hand-cranked flash light, and a water bottle filled with mineral water. The rock formation is fragile and highly reactive to any form of acids, including the trace amount in the mineral water from the water bottle, so using the bandana soaked with water might lead to erosion and potential damage. How can you clean the rock for a better view?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:15:01.208Z"
+ },
+ "scene": {
+  "id": "volcanic_rock_site",
+  "name": "the volcanic rock site",
+  "description": "An outdoor site containing a crystalline rock formation near a dormant volcano."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person examining a natural crystalline rock formation."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "rock_formation",
+   "name": "the crystalline rock formation",
+   "description": "A natural rock formation with a delicate crystalline structure that is fragile and highly reactive to acids.",
+   "at": "volcanic_rock_site",
+   "properties": {
+    "ash_coverage": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "acid_reactivity": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "snack_bar",
+   "name": "the honey-almond snack bar",
+   "description": "A honey-and-almond snack bar that crumbles easily.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    },
+    "crumbliness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "leather_gloves",
+   "name": "the leather gloves",
+   "description": "A pair of gloves made from rough leather.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_bag",
+   "name": "the plastic bag",
+   "description": "A thin plastic bag that tears readily on sharp corners.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "silk_bandana",
+   "name": "the silk bandana",
+   "description": "A soft, flexible bandana made from silk fabric.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 55,
+     "min": 0,
+     "max": 55,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the hand-cranked flashlight",
+   "description": "A portable flashlight powered by a manually operated crank.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "water_bottle",
+   "name": "the water bottle",
+   "description": "A portable bottle containing mineral water.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "mineral_water",
+   "name": "the mineral water",
+   "description": "Mineral water contained in its bottle, with trace acidity.",
+   "at": "you",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "rock_formation",
+    "property": "ash_coverage",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

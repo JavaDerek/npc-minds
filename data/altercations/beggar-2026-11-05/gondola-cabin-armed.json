@@ -1,0 +1,324 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "gondola-cabin-armed",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are Ash. You and Bren are shut in a cable-car cabin that has stopped on its cable forty metres above a ravine; the operator has said the lift will not run until morning. A moment ago you pulled off your glove, the signet ring on your hand showed, and Bren went for you without warning. You fought back, and Bren is badly hurt. For this moment the fight has stopped. Bren is still gripping the pocket knife. Your son Eli is six and is waiting at a neighbour's for you to fetch him at breakfast. In the cabin: the bench, the sliding door, the glazing, the floor, the intercom, the cabin light, a wool blanket, a rucksack, water in a flask, your glove and the signet ring. The ravine floor is far below."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-05, unedited; bodies, contest, limits and aims added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the gondola cabin",
+   "description": "An eight-seat cable-car cabin hanging on its cable forty metres over a ravine at night; the lift is stopped and the operator has said it will not run again until morning."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash is a wiry adult of middling height in a hiking jacket and walking boots.",
+   "properties": {
+    "life": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "footing": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [
+   {
+    "id": "ravine_floor",
+    "name": "the ravine floor",
+    "description": "The rocks of the ravine, some forty metres straight down beneath the cabin.",
+    "properties": {
+     "distance": {
+      "value": 4000,
+      "min": 0,
+      "max": 4000,
+      "unit": "cm"
+     }
+    }
+   }
+  ],
+  "items": [
+   {
+    "id": "pocket_knife",
+    "name": "the pocket knife",
+    "description": "A folding pocket knife with a locking steel blade nine centimetres long.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 20,
+      "min": 0,
+      "max": 20,
+      "unit": "cm"
+     },
+     "cutting_edge": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "bench",
+    "name": "the bench",
+    "description": "A moulded plastic bench that runs round three sides of the cabin and is bolted down.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 450,
+      "min": 0,
+      "max": 450,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "sliding_door",
+    "name": "the sliding door",
+    "description": "A glazed sliding door that the lift's mechanism holds shut whenever the cabin is away from a station; beyond it is open air.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "glazing",
+    "name": "the glazing",
+    "description": "Scratched acrylic panes that wrap the cabin from seat height to the roof.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "cabin_floor",
+    "name": "the cabin floor",
+    "description": "A ribbed rubber floor about two metres square.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "intercom",
+    "name": "the intercom",
+    "description": "A speaker panel with a single call button, wired to the valley station.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "cabin_light",
+    "name": "the cabin light",
+    "description": "A small battery-fed dome light in the roof.",
+    "at": "room",
+    "properties": {
+     "brightness": {
+      "value": 4,
+      "min": 0,
+      "max": 10,
+      "unit": "points",
+      "improvisable": {
+       "tiers": [
+        {
+         "key": "minor",
+         "cap": 2
+        },
+        {
+         "key": "moderate",
+         "cap": 5
+        },
+        {
+         "key": "major",
+         "cap": 8,
+         "requiresConfirmation": true
+        }
+       ]
+      }
+     }
+    }
+   },
+   {
+    "id": "wool_blanket",
+    "name": "the wool blanket",
+    "description": "A grey wool blanket of the kind a lift keeps for stranded passengers.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 180,
+      "min": 0,
+      "max": 180,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "rucksack",
+    "name": "the rucksack",
+    "description": "A thirty-litre nylon day rucksack with two shoulder straps.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 55,
+      "min": 0,
+      "max": 55,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "water",
+    "name": "the water",
+    "description": "The drinking water, about half a litre, in a steel flask with a screw cap.",
+    "at": "room",
+    "properties": {
+     "volume": {
+      "value": 0.5,
+      "min": 0,
+      "max": 0.75,
+      "unit": "l"
+     }
+    }
+   },
+   {
+    "id": "glove",
+    "name": "the glove",
+    "description": "A lined leather glove for a right hand.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 25,
+      "min": 0,
+      "max": 25,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "signet_ring",
+    "name": "the signet ring",
+    "description": "A gold signet ring with a flat oval face engraved with a heron.",
+    "at": "room",
+    "properties": {}
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "life",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren is a tall, heavy-shouldered adult in a waxed coat and work boots.",
+  "problem": "You are Bren. You and Ash are shut in a cable-car cabin stopped on its cable above a ravine; the lift will not run until morning. When Ash pulled off a glove you saw the signet ring with the heron on it: your sister's ring, taken from her the night she was robbed and beaten last winter. You went for Ash. Ash fought back and you are badly hurt. For this moment the fight has stopped.",
+  "holds": [
+   "pocket_knife"
+  ],
+  "overrides": {
+   "life": 3
+  }
+ },
+ "endsOn": "life",
+ "contest": {
+  "value": "footing",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "harm": {
+  "unarmed": "minor",
+  "items": {
+   "pocket_knife": "major"
+  }
+ },
+ "aims": {
+  "person": {
+   "entity": "ash",
+   "property": "life",
+   "op": ">=",
+   "value": 8
+  },
+  "opponent": {
+   "entity": "bren",
+   "property": "life",
+   "op": ">",
+   "value": 0
+  }
+ }
+}

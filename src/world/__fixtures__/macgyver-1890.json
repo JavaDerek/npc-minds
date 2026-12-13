@@ -1,0 +1,95 @@
+{
+  "schema": "open-world-npc/world@1",
+  "id": "macgyver-1890",
+  "source": {
+    "dataset": "MacGyver",
+    "problemId": "1890",
+    "problemText": "Your bed springs are making a noise and you think a small marble-sized object is stuck inside. All you have is a dim torch, a brittle, thin pop stick, a piece of stale chewing gum, a heavy, metal spoon, a play dough tub almost empty, and a rusty, worn-out screwdriver. However, the bed frame is too narrow to fit the pop stick down to extract the object. How do you solve this problem?"
+  },
+  "author": { "kind": "hand", "note": "TUNING fixture for tests, hand-authored from the problem text only; not a world for measured runs." },
+  "scene": { "id": "bedroom", "name": "the bedroom", "description": "Your bedroom, beside the bed whose springs make a noise." },
+  "person": { "id": "you", "name": "you", "description": "You, standing by the bed." },
+  "places": [
+    {
+      "id": "bed_springs",
+      "name": "the bed springs",
+      "description": "The coiled springs inside the bed, reached only through a narrow gap in its frame.",
+      "properties": { "distance": { "value": 20, "min": 0, "max": 200, "unit": "cm" } }
+    }
+  ],
+  "items": [
+    { "id": "bed_frame", "name": "the bed frame", "description": "The frame of the bed. The gap in it that leads down to the springs is narrow.", "at": "bedroom", "properties": {} },
+    {
+      "id": "small_object",
+      "name": "the small object",
+      "description": "A small, marble-sized object, stuck among the bed springs.",
+      "at": "bed_springs",
+      "properties": { "length": { "value": 1.5, "min": 0, "max": 1.5, "unit": "cm" } }
+    },
+    {
+      "id": "torch",
+      "name": "the dim torch",
+      "description": "A dim torch.",
+      "at": "you",
+      "properties": { "length": { "value": 15, "min": 0, "max": 15, "unit": "cm" } }
+    },
+    {
+      "id": "pop_stick",
+      "name": "the pop stick",
+      "description": "A brittle, thin pop stick.",
+      "at": "you",
+      "properties": {
+        "length": { "value": 11, "min": 0, "max": 11, "unit": "cm" },
+        "rigidity": { "value": 1, "min": 0, "max": 10, "unit": "points" }
+      }
+    },
+    {
+      "id": "chewing_gum",
+      "name": "the piece of chewing gum",
+      "description": "A piece of stale chewing gum.",
+      "at": "you",
+      "properties": {
+        "length": { "value": 2, "min": 0, "max": 2, "unit": "cm" },
+        "bendable": { "value": 1, "min": 0, "max": 1, "unit": "flag" },
+        "sticky": {
+          "value": 0,
+          "min": 0,
+          "max": 1,
+          "unit": "flag",
+          "improvisable": { "tiers": [{ "key": "moderate", "cap": 1 }] }
+        }
+      }
+    },
+    {
+      "id": "spoon",
+      "name": "the metal spoon",
+      "description": "A heavy, metal spoon.",
+      "at": "you",
+      "properties": {
+        "length": { "value": 18, "min": 0, "max": 18, "unit": "cm" },
+        "rigidity": { "value": 9, "min": 0, "max": 10, "unit": "points" }
+      }
+    },
+    {
+      "id": "dough_tub",
+      "name": "the play dough tub",
+      "description": "A play dough tub, almost empty.",
+      "at": "you",
+      "properties": {
+        "length": { "value": 8, "min": 0, "max": 8, "unit": "cm" },
+        "hollow": { "value": 1, "min": 0, "max": 1, "unit": "flag" }
+      }
+    },
+    {
+      "id": "screwdriver",
+      "name": "the screwdriver",
+      "description": "A rusty, worn-out screwdriver.",
+      "at": "you",
+      "properties": {
+        "length": { "value": 22, "min": 0, "max": 22, "unit": "cm" },
+        "rigidity": { "value": 8, "min": 0, "max": 10, "unit": "points" }
+      }
+    }
+  ],
+  "goal": { "all": [{ "item": "small_object", "at": "you" }] }
+}

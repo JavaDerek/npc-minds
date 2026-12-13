@@ -1,0 +1,275 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-392",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "392",
+  "problemText": " A screw has fallen out of your living room wall clock, and it's now loose and wobbling. You have a disposable plastic knife, a pair of chopsticks, tweezers, a broken pen, a banana, a credit card, a door stopper, a toothpick, a paper clip, and a stripped screw head. How do you secure the wall clock back in place?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:15:17.051Z"
+ },
+ "scene": {
+  "id": "living_room",
+  "name": "the living room",
+  "description": "A domestic living room containing a wall-mounted clock."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person in a living room with access to ordinary household objects."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "wall",
+   "name": "the living room wall",
+   "description": "A vertical interior wall.",
+   "at": "living_room",
+   "properties": {}
+  },
+  {
+   "id": "wall_clock",
+   "name": "the wall clock",
+   "description": "A clock designed to be mounted on a vertical surface.",
+   "at": "living_room",
+   "properties": {
+    "stability": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "fallen_screw",
+   "name": "the fallen screw",
+   "description": "A small threaded metal fastener originally used for mounting.",
+   "at": "living_room",
+   "properties": {}
+  },
+  {
+   "id": "plastic_knife",
+   "name": "the disposable plastic knife",
+   "description": "A lightweight disposable knife made from plastic.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "chopsticks",
+   "name": "the pair of chopsticks",
+   "description": "Two slender eating utensils treated as one pair.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "tweezers",
+   "name": "the tweezers",
+   "description": "A small handheld implement with two narrow gripping tips.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "pen",
+   "name": "the pen",
+   "description": "A handheld writing instrument with a plastic body.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    },
+    "integrity": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "banana",
+   "name": "the banana",
+   "description": "A ripe banana with a soft interior and natural peel.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "credit_card",
+   "name": "the credit card",
+   "description": "A thin, rectangular plastic payment card.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 8.6,
+     "min": 0,
+     "max": 8.6,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "door_stopper",
+   "name": "the door stopper",
+   "description": "A small wedge-shaped object used to hold a door in position.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 11,
+     "min": 0,
+     "max": 11,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "toothpick",
+   "name": "the toothpick",
+   "description": "A narrow, pointed stick used for cleaning between teeth.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 6.5,
+     "min": 0,
+     "max": 6.5,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "paper_clip",
+   "name": "the paper clip",
+   "description": "A small looped piece of bendable wire used for holding papers together.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 3.3,
+     "min": 0,
+     "max": 9,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "stripped_screw_head",
+   "name": "the screw head",
+   "description": "A metal screw head with a tool-engagement recess.",
+   "at": "living_room",
+   "properties": {
+    "drive_grip": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "wall_clock",
+    "property": "stability",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

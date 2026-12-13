@@ -1,0 +1,247 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1260",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1260",
+  "problemText": "You have a shredded pillow, a hanger, a safety pin, old T-shirts, a paintbrush, a needle, no thread, a measuring spoon, shoelaces, and a pillowcase. But the shoelaces are too thick to fit through the eye of the needle. How can you mend the pillow?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:52:10.163Z"
+ },
+ "scene": {
+  "id": "room",
+  "name": "the room",
+  "description": "An indoor area where household items are available."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person working with household items."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "pillow",
+   "name": "the pillow",
+   "description": "A pillow made from fabric with interior stuffing.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 65,
+     "min": 0,
+     "max": 65,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "damage": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hanger",
+   "name": "the hanger",
+   "description": "A hanger for clothing.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 42,
+     "min": 0,
+     "max": 42,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "safety_pin",
+   "name": "the safety pin",
+   "description": "A small safety pin with a pointed fastening end.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 4,
+     "min": 0,
+     "max": 4,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "old_t_shirts",
+   "name": "the old T-shirts",
+   "description": "A group of old fabric T-shirts modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 70,
+     "min": 0,
+     "max": 70,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paintbrush",
+   "name": "the paintbrush",
+   "description": "A paintbrush with a handle and bristles.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "needle",
+   "name": "the needle",
+   "description": "A sewing needle with a pointed end and a small eye.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 4,
+     "min": 0,
+     "max": 4,
+     "unit": "cm"
+    },
+    "eye_width": {
+     "value": 0.15,
+     "min": 0,
+     "max": 0.15,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "measuring_spoon",
+   "name": "the measuring spoon",
+   "description": "A small measuring spoon.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "shoelaces",
+   "name": "the shoelaces",
+   "description": "A group of thick, flexible shoelaces modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 90,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    },
+    "thickness": {
+     "value": 0.5,
+     "min": 0,
+     "max": 0.5,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pillowcase",
+   "name": "the pillowcase",
+   "description": "A fabric pillowcase with an opening.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 70,
+     "min": 0,
+     "max": 70,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "pillow",
+    "property": "damage",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

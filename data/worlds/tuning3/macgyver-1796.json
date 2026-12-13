@@ -1,0 +1,312 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1796",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1796",
+  "problemText": "You need to quickly cool a six-pack of soda, but your cooler is damaged and cannot hold ice. You have a heavy-duty metal grilling spatula, small-sized ice cubes, a large thick towel, an inflated beach ball, a large plastic bag with numerous small holes across its surface, and a metal bottle opener. The plastic bag has holes that the ice cubes slip out of, not holding the ice securely. How can you keep the sodas cool?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:36:30.915Z"
+ },
+ "scene": {
+  "id": "drink_cooling_area",
+  "name": "the drink cooling area",
+  "description": "A place for handling beverages and portable cooling equipment."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing drinks for consumption."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "soda_six_pack",
+   "name": "the six-pack of soda",
+   "description": "Six packaged servings of soda represented together as one item.",
+   "at": "drink_cooling_area",
+   "properties": {
+    "temperature": {
+     "value": 22,
+     "min": 0,
+     "max": 40,
+     "unit": "°C",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 6
+       },
+       {
+        "key": "moderate",
+        "cap": 12
+       },
+       {
+        "key": "major",
+        "cap": 18,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "cooler",
+   "name": "the cooler",
+   "description": "A portable insulated container intended for keeping contents cold.",
+   "at": "drink_cooling_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "damage": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "ice_containment": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "grilling_spatula",
+   "name": "the grilling spatula",
+   "description": "A heavy-duty metal grilling utensil with a flat working end and a handle.",
+   "at": "drink_cooling_area",
+   "properties": {
+    "length": {
+     "value": 42,
+     "min": 0,
+     "max": 42,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "ice_cubes",
+   "name": "the ice cubes",
+   "description": "A collection of small ice cubes represented as one item because their number is unspecified.",
+   "at": "drink_cooling_area",
+   "properties": {
+    "cube_size": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "thick_towel",
+   "name": "the thick towel",
+   "description": "A large towel made of thick absorbent fabric.",
+   "at": "drink_cooling_area",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "beach_ball",
+   "name": "the beach ball",
+   "description": "A lightweight inflatable recreational ball.",
+   "at": "drink_cooling_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "inflation": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "plastic_bag",
+   "name": "the plastic bag",
+   "description": "A large flexible plastic carrying bag.",
+   "at": "drink_cooling_area",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "perforation": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "ice_containment": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "bottle_opener",
+   "name": "the metal bottle opener",
+   "description": "A metal handheld implement intended for removing bottle caps.",
+   "at": "drink_cooling_area",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "soda_six_pack",
+    "property": "temperature",
+    "op": "<=",
+    "value": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,1155 @@
+```
+
+{
+  "800": {
+    "scene": {
+      "id": "poolside",
+      "name": "the poolside area",
+      "description": "An area beside a swimming pool."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person attempting to repair an inflatable pool accessory."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "pool_float",
+        "name": "the inflatable pool float",
+        "description": "An inflatable recreational float made of flexible, air-holding material.",
+        "at": "poolside",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "leak": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "duct_tape",
+        "name": "the piece of duct tape",
+        "description": "A piece of flexible, fabric-reinforced adhesive tape.",
+        "at": "poolside",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "plastic_bag_piece",
+        "name": "the piece of plastic bag",
+        "description": "A thin, flexible piece of plastic bag material.",
+        "at": "poolside",
+        "properties": {
+          "length": {
+            "value": 35,
+            "min": 0,
+            "max": 35,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "blow_dryer",
+        "name": "the hair blow dryer",
+        "description": "A handheld electrical appliance designed to blow heated air.",
+        "at": "poolside",
+        "properties": {
+          "heat_output": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "super_glue",
+        "name": "the super glue",
+        "description": "A strong, fast-setting liquid adhesive.",
+        "at": "poolside",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "pool_float",
+          "property": "leak",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "422": {
+    "scene": {
+      "id": "shed_yard",
+      "name": "the garden shed yard",
+      "description": "An outdoor garden area beside a reinforced garden shed."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person attempting to gain access to a garden shed."
+    },
+    "places": [
+      {
+        "id": "shed_interior",
+        "name": "the shed interior",
+        "description": "The enclosed storage space inside a garden shed.",
+        "properties": {
+          "distance": {
+            "value": 60,
+            "min": 0,
+            "max": 60,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "shed_door",
+        "name": "the garden shed door",
+        "description": "A reinforced exterior door made for a garden shed.",
+        "at": "shed_yard",
+        "properties": {
+          "opening": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "shed_lock",
+        "name": "the shed door lock",
+        "description": "A locking mechanism with internal moving components.",
+        "at": "shed_yard",
+        "properties": {
+          "operability": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "garden_tools",
+        "name": "the garden tools",
+        "description": "A collection of tools used for gardening and outdoor maintenance.",
+        "at": "shed_interior",
+        "properties": {}
+      },
+      {
+        "id": "frying_pan",
+        "name": "the frying pan",
+        "description": "A metal cooking pan with a broad base and a long handle.",
+        "at": "shed_yard",
+        "properties": {
+          "length": {
+            "value": 45,
+            "min": 0,
+            "max": 45,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "high_heels",
+        "name": "the pair of high heels",
+        "description": "A pair of shoes with narrow, elevated heels.",
+        "at": "shed_yard",
+        "properties": {}
+      },
+      {
+        "id": "skateboard",
+        "name": "the skateboard",
+        "description": "A rigid riding board mounted on four small wheels.",
+        "at": "shed_yard",
+        "properties": {
+          "length": {
+            "value": 80,
+            "min": 0,
+            "max": 80,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "lasso",
+        "name": "the old lasso",
+        "description": "A long rope with a loop used for catching or securing objects.",
+        "at": "shed_yard",
+        "properties": {
+          "length": {
+            "value": 450,
+            "min": 0,
+            "max": 450,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "wrapping_paper",
+        "name": "the roll of wrapping paper",
+        "description": "A long sheet of flexible decorative paper wound into a roll.",
+        "at": "shed_yard",
+        "properties": {
+          "length": {
+            "value": 10,
+            "min": 0,
+            "max": 300,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "table_leg",
+        "name": "the wooden table leg",
+        "description": "A rigid wooden furniture support of elongated shape.",
+        "at": "shed_yard",
+        "properties": {
+          "length": {
+            "value": 75,
+            "min": 0,
+            "max": 75,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "basketball",
+        "name": "the basketball",
+        "description": "A spherical inflatable ball used for basketball.",
+        "at": "shed_yard",
+        "properties": {}
+      },
+      {
+        "id": "plastic_bucket",
+        "name": "the plastic bucket",
+        "description": "A portable, open-topped plastic container.",
+        "at": "shed_yard",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "shed_door",
+          "property": "opening",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "2104": {
+    "scene": {
+      "id": "garden",
+      "name": "the garden",
+      "description": "An outdoor garden containing a diverse collection of cultivated plants."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A gardener responsible for watering plants."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "plants",
+        "name": "the collection of plants",
+        "description": "A diverse collection of living garden plants.",
+        "at": "garden",
+        "properties": {
+          "watering": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "crowbar",
+        "name": "the black crowbar",
+        "description": "A heavy-duty, rigid metal lever with a black finish.",
+        "at": "garden",
+        "properties": {
+          "length": {
+            "value": 75,
+            "min": 0,
+            "max": 75,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "foam_sponges",
+        "name": "the four foam sponges",
+        "description": "A collection of four large, soft, absorbent foam sponges.",
+        "at": "garden",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "metal_bucket",
+        "name": "the metal bucket",
+        "description": "A sturdy metal container with an open top and a small hole through its base.",
+        "at": "garden",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "leak": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bucket_base_hole",
+        "name": "the bucket base hole",
+        "description": "A small opening through a metal container's base.",
+        "at": "garden",
+        "properties": {
+          "opening": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "garden_hose",
+        "name": "the piece of garden hose",
+        "description": "A short, flexible section of garden hose made of frayable material.",
+        "at": "garden",
+        "properties": {
+          "length": {
+            "value": 25.4,
+            "min": 0,
+            "max": 25.4,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "structural_integrity": {
+            "value": 4,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "soda_bottle",
+        "name": "the plastic soda bottle",
+        "description": "A tiny, transparent plastic bottle made for a carbonated drink.",
+        "at": "garden",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "wheelbarrow",
+        "name": "the wheelbarrow",
+        "description": "An old, manually operated garden transport cart with one wheel.",
+        "at": "garden",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "squeaking": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "plants",
+          "property": "watering",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1870": {
+    "scene": {
+      "id": "room",
+      "name": "the room",
+      "description": "An indoor room containing a television and elevated storage cabinetry."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person attempting to retrieve spare batteries."
+    },
+    "places": [
+      {
+        "id": "high_cabinet",
+        "name": "the high cabinet",
+        "description": "An elevated enclosed storage cabinet positioned beyond normal hand reach.",
+        "properties": {
+          "distance": {
+            "value": 90,
+            "min": 0,
+            "max": 90,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "tv_remote",
+        "name": "the TV remote",
+        "description": "A handheld electronic device used to control a television.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "remote_battery",
+        "name": "the remote battery",
+        "description": "An electrochemical battery intended to power a small electronic device.",
+        "at": "room",
+        "properties": {
+          "charge": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "spare_batteries",
+        "name": "the spare batteries",
+        "description": "A collection of replacement electrochemical batteries.",
+        "at": "high_cabinet",
+        "properties": {}
+      },
+      {
+        "id": "cabinet_door",
+        "name": "the oak cabinet door",
+        "description": "A thick, rigid cabinet door constructed from solid oak wood.",
+        "at": "high_cabinet",
+        "properties": {}
+      },
+      {
+        "id": "brass_knob",
+        "name": "the brass knob",
+        "description": "A round metal cabinet knob made of brass.",
+        "at": "high_cabinet",
+        "properties": {
+          "attachment_security": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "tennis_racket",
+        "name": "the vintage tennis racket",
+        "description": "An older-style tennis racket with a rigid frame and tightly strung wires.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 68,
+            "min": 0,
+            "max": 68,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "broom",
+        "name": "the broom",
+        "description": "A household sweeping implement with a wooden handle of slender construction.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 130,
+            "min": 0,
+            "max": 130,
+            "unit": "cm"
+          },
+          "handle_rigidity": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "silk_bow_tie",
+        "name": "the silk bow tie",
+        "description": "A small decorative neckwear accessory made of silk.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 40,
+            "min": 0,
+            "max": 40,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "decorative_string",
+        "name": "the decorative string",
+        "description": "A flexible length of decorative cord with limited load-bearing strength.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 180,
+            "min": 0,
+            "max": 180,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "load_capacity": {
+            "value": 0.5,
+            "min": 0,
+            "max": 0.5,
+            "unit": "kg"
+          }
+        }
+      },
+      {
+        "id": "gardening_shovel",
+        "name": "the gardening shovel",
+        "description": "A gardening implement with a narrow metal blade and a handle.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 75,
+            "min": 0,
+            "max": 75,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "matches",
+        "name": "the pack of matches",
+        "description": "A collection of friction-ignition matches in packaging without a striking strip.",
+        "at": "room",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "item": "spare_batteries",
+          "at": "you"
+        }
+      ]
+    }
+  },
+  "883": {
+    "scene": {
+      "id": "beach",
+      "name": "the beach",
+      "description": "A coastal beach with sand and seashells."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A beach visitor collecting seashells."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "seashells",
+        "name": "the seashells",
+        "description": "A collection of small, hard shells from marine animals.",
+        "at": "beach",
+        "properties": {
+          "collection": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "rain_poncho",
+        "name": "the rain poncho",
+        "description": "A lightweight, flexible waterproof garment worn over clothing.",
+        "at": "beach",
+        "properties": {
+          "length": {
+            "value": 120,
+            "min": 0,
+            "max": 120,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "tear_extent": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "beach_hat",
+        "name": "the beach hat",
+        "description": "A lightweight hat with a brim and a shaped crown.",
+        "at": "beach",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "sunscreen_spray",
+        "name": "the sunscreen spray",
+        "description": "A portable spray container designed to dispense sunscreen.",
+        "at": "beach",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "contents": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "plastic_wrap",
+        "name": "the roll of plastic wrap",
+        "description": "A long, thin, flexible sheet of transparent plastic wound into a roll.",
+        "at": "beach",
+        "properties": {
+          "length": {
+            "value": 10,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "sunglasses",
+        "name": "the pair of sunglasses",
+        "description": "A pair of tinted eyeglasses designed to reduce sunlight exposure.",
+        "at": "beach",
+        "properties": {}
+      },
+      {
+        "id": "water_bottle",
+        "name": "the water bottle",
+        "description": "A portable container designed for carrying drinking water.",
+        "at": "beach",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "contents": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "suntan_lotion",
+        "name": "the tube of suntan lotion",
+        "description": "A squeezable tube containing a lotion intended for application to skin.",
+        "at": "beach",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "plastic_shovel",
+        "name": "the plastic shovel",
+        "description": "A lightweight digging implement made of plastic.",
+        "at": "beach",
+        "properties": {
+          "length": {
+            "value": 45,
+            "min": 0,
+            "max": 45,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "seashells",
+          "property": "collection",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1024": {
+    "scene": {
+      "id": "desert_field",
+      "name": "the desert field",
+      "description": "An open desert area with thorny vegetation.",
+      "properties": {
+        "safe_crossing": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {"key": "minor", "cap": 3},
+              {"key": "moderate", "cap": 6},
+              {"key": "major", "cap": 10, "requiresConfirmation": true}
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person stranded in a desert and attempting to cross an area of thorny vegetation."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "thorny_bush",
+        "name": "the thorny bush",
+        "description": "A dense desert bush with sharp, projecting thorns.",
+        "at": "desert_field",
+        "properties": {}
+      },
+      {
+        "id": "sunglasses",
+        "name": "the sunglasses",
+        "description": "A pair of tinted eyeglasses designed to shield the eyes from bright sunlight.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "belt",
+        "name": "the belt",
+        "description": "A long, flexible clothing accessory made of material that can fray.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 110,
+            "min": 0,
+            "max": 110,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "structural_integrity": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "compass",
+        "name": "the compass",
+        "description": "A handheld navigational instrument that indicates magnetic direction.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "bottle",
+        "name": "the bottle",
+        "description": "A portable container with an enclosed body and a narrow opening.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "contents": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hand_fan",
+        "name": "the hand fan",
+        "description": "A lightweight handheld implement used to move air.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 25,
+            "min": 0,
+            "max": 25,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "map",
+        "name": "the map",
+        "description": "A flexible printed sheet displaying geographical information.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 60,
+            "min": 0,
+            "max": 60,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "radio",
+        "name": "the radio",
+        "description": "A portable electronic device designed to receive radio transmissions.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "thick_blanket",
+        "name": "the thick blanket",
+        "description": "A large, thick, flexible fabric covering.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 200,
+            "min": 0,
+            "max": 200,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hole_extent": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "desert_field",
+          "property": "safe_crossing",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+
+```

@@ -1,0 +1,268 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1890",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1890",
+  "problemText": "Your bed springs are making a noise and you think a small marble-sized object is stuck inside. All you have is a dim torch, a brittle, thin pop stick, a piece of stale chewing gum, a heavy, metal spoon, a play dough tub almost empty, and a rusty, worn-out screwdriver. However, the bed frame is too narrow to fit the pop stick down to extract the object. How do you solve this problem?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.382Z"
+ },
+ "scene": {
+  "id": "bed_setting",
+  "name": "the bed setting",
+  "description": "The surrounding location is unspecified."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You suspect an obstruction is causing a noise."
+ },
+ "places": [
+  {
+   "id": "frame_interior",
+   "name": "the narrow frame interior",
+   "description": "The interior is accessible only through a narrow entrance.",
+   "properties": {
+    "distance": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "bed_frame",
+   "name": "the bed frame",
+   "description": "The bed frame has a narrow entrance into its interior.",
+   "at": "bed_setting",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "frame_gap",
+   "name": "the narrow frame gap",
+   "description": "The gap is narrow.",
+   "at": "bed_setting",
+   "properties": {
+    "width": {
+     "value": 1.2,
+     "min": 0,
+     "max": 1.2,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "bed_springs",
+   "name": "the bed springs",
+   "description": "The noisy bed springs are modeled as one aggregate set with an unspecified count.",
+   "at": "bed_setting",
+   "properties": {
+    "noise": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "small_object",
+   "name": "the marble-sized object",
+   "description": "The unidentified object is marble-sized and suspected to be trapped.",
+   "at": "frame_interior",
+   "properties": {
+    "length": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "torch",
+   "name": "the dim torch",
+   "description": "The torch is dim.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "brightness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "pop_stick",
+   "name": "the brittle pop stick",
+   "description": "The pop stick is thin and brittle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 11.5,
+     "min": 0,
+     "max": 11.5,
+     "unit": "cm"
+    },
+    "width": {
+     "value": 1.5,
+     "min": 0,
+     "max": 1.5,
+     "unit": "cm"
+    },
+    "strength": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "chewing_gum",
+   "name": "the stale chewing gum",
+   "description": "The chewing gum is stale.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    },
+    "sticky": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "metal_spoon",
+   "name": "the heavy metal spoon",
+   "description": "The spoon is heavy and made of metal.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "play_dough_tub",
+   "name": "the almost-empty play dough tub",
+   "description": "The play dough tub is almost empty.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 7,
+     "min": 0,
+     "max": 7,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "contents_volume": {
+     "value": 5,
+     "min": 0,
+     "max": 100,
+     "unit": "cm^3"
+    }
+   }
+  },
+  {
+   "id": "screwdriver",
+   "name": "the rusty worn screwdriver",
+   "description": "The screwdriver is rusty and worn out.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "rust": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "bed_springs",
+    "property": "noise",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

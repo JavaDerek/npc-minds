@@ -1,0 +1,164 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1052",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1052",
+  "problemText": "You have to present a science fair project on sound waves but don't have a speaker. You have a cardboard tube, a paper plate, an empty coffee cup with a hole in the bottom, a Bluetooth phone with music, a stopper, a flashlight, and a roll of tinfoil. How can you demonstrate sound amplification using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:19:35.261Z"
+ },
+ "scene": {
+  "id": "science_fair_area",
+  "name": "the science fair area",
+  "description": "A space for presenting a science fair project."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing to present a science fair project on sound waves."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "science_fair_project",
+   "name": "the science fair project",
+   "description": "A science fair project concerning sound waves.",
+   "at": "science_fair_area",
+   "properties": {
+    "demonstrated_amplification": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "cardboard_tube",
+   "name": "the cardboard tube",
+   "description": "A hollow cylindrical tube made of cardboard.",
+   "at": "science_fair_area",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paper_plate",
+   "name": "the paper plate",
+   "description": "A lightweight circular plate made of paper.",
+   "at": "science_fair_area",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "coffee_cup",
+   "name": "the coffee cup",
+   "description": "An empty coffee cup with a hole in its bottom.",
+   "at": "science_fair_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bluetooth_phone",
+   "name": "the Bluetooth phone",
+   "description": "A Bluetooth-capable mobile phone containing music.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "stopper",
+   "name": "the stopper",
+   "description": "A stopper that can fit into an opening.",
+   "at": "science_fair_area",
+   "properties": {}
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A portable handheld flashlight.",
+   "at": "science_fair_area",
+   "properties": {}
+  },
+  {
+   "id": "tinfoil_roll",
+   "name": "the roll of tinfoil",
+   "description": "A roll of thin metallic foil.",
+   "at": "science_fair_area",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "science_fair_project",
+    "property": "demonstrated_amplification",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

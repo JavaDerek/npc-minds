@@ -1,0 +1,156 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-720",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "720",
+  "problemText": "You want to grill some sausages at the park but forgot the grilling tools. Available: a metal hanger, aluminum foil, plastic forks, a plastic bottle, and a pair of glasses. But your metal hanger is actually a wire hanger covered in plastic, not suitable for use with heat. How could you cook the sausages?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2e01e7fe081918cfe622aa6b24aaa, the 'continue' reply)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:52:43.326Z"
+ },
+ "scene": {
+  "id": "park",
+  "name": "the park",
+  "description": "The park is the current setting."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are preparing food without the usual cooking tools."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "sausages",
+   "name": "the sausages",
+   "description": "The sausages are modeled as one aggregate quantity awaiting cooking.",
+   "at": "you",
+   "properties": {
+    "cooking": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wire_hanger",
+   "name": "the plastic-coated wire hanger",
+   "description": "The wire hanger has a plastic coating and is unsuitable for use with heat.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 42,
+     "min": 0,
+     "max": 110,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "heat_suitability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "aluminum_foil",
+   "name": "the aluminum foil",
+   "description": "The aluminum foil is modeled as one available quantity.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_forks",
+   "name": "the plastic forks",
+   "description": "The plastic forks are modeled as one aggregate group with an unspecified count.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "plastic_bottle",
+   "name": "the plastic bottle",
+   "description": "The bottle is plastic.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "glasses",
+   "name": "the glasses",
+   "description": "The glasses are modeled as one pair.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "sausages",
+    "property": "cooking",
+    "op": "==",
+    "value": 10
+   }
+  ]
+ }
+}

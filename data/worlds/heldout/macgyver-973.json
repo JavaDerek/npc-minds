@@ -1,0 +1,207 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-973",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "973",
+  "problemText": "Your laser pointer's battery has died during your presentation. You need something to highlight specific items on your slides. Available tools: a long wooden ruler, a ribbon, a pencil, a broomstick, a long piece of string, a selfie stick, a roll of packing tape, a highlighter. Unfortunately, the ribbon is too slippery and can't securely bind the wooden ruler to the broomstick. Besides, the string is too weak to hold these two items together. How can you create a makeshift pointer using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.479Z"
+ },
+ "scene": {
+  "id": "presentation",
+  "name": "the presentation setting",
+  "description": "This is the setting for an ongoing presentation."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to indicate specific items during your presentation."
+ },
+ "places": [
+  {
+   "id": "slide_display",
+   "name": "the slide display",
+   "description": "This is the displayed slide area where specific features need to be indicated.",
+   "properties": {
+    "distance": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "pointing_effectiveness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "laser_pointer",
+   "name": "the unpowered laser pointer",
+   "description": "This laser pointer has a dead battery.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "wooden_ruler",
+   "name": "the long wooden ruler",
+   "description": "This is the available long wooden ruler.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "ribbon",
+   "name": "the slippery ribbon",
+   "description": "This ribbon is too slippery to maintain the stated secure binding.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pencil",
+   "name": "the pencil",
+   "description": "This is the available pencil.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "broomstick",
+   "name": "the broomstick",
+   "description": "This is the available broomstick.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "weak_string",
+   "name": "the long weak string",
+   "description": "This long piece of string is too weak to maintain the stated binding.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "selfie_stick",
+   "name": "the selfie stick",
+   "description": "This is the available selfie stick.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "packing_tape",
+   "name": "the roll of packing tape",
+   "description": "This is the available roll of packing tape, modeled as one supply.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "highlighter",
+   "name": "the highlighter",
+   "description": "This is the available highlighter.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "slide_display",
+    "property": "pointing_effectiveness",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-732",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "732",
+  "problemText": "You need to attach a new swimming lane marker, but you don't have any clips. You have available plastic pool toys, a snorkel, a pool skimmer net, duck tape, weighted diving rings, and a pool umbrella. However, the duct tape has lost its stickiness due to being stored in damp conditions. How can you attach the marker?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:52:10.163Z"
+ },
+ "scene": {
+  "id": "pool_area",
+  "name": "the swimming pool area",
+  "description": "An area around a swimming pool where swimming lanes are marked."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person working with swimming pool equipment."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "lane_marker",
+   "name": "the swimming lane marker",
+   "description": "A new swimming lane marker.",
+   "at": "pool_area",
+   "properties": {
+    "attachment_security": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "pool_toys",
+   "name": "the plastic pool toys",
+   "description": "A group of plastic pool toys modeled as one item.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "snorkel",
+   "name": "the snorkel",
+   "description": "A tubular snorkel for breathing at the water surface.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pool_skimmer_net",
+   "name": "the pool skimmer net",
+   "description": "A pool skimmer with a handle and mesh net.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "A length of flexible duct tape with an adhesive side.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "stickiness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "diving_rings",
+   "name": "the weighted diving rings",
+   "description": "A group of weighted diving rings modeled as one item.",
+   "at": "you",
+   "properties": {
+    "diameter": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "pool_umbrella",
+   "name": "the pool umbrella",
+   "description": "A poolside umbrella with a long supporting pole and canopy.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "lane_marker",
+    "property": "attachment_security",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

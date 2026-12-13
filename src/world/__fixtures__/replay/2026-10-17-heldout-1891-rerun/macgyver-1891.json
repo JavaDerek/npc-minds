@@ -1,0 +1,284 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1891",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1891",
+  "problemText": "You need to transplant a delicate fern from a tall, slim planter to a shorter, wide one, but you don't have a hand spade or digging tool. You have a blunt safety pin, a broom with rough bristles, a roll of thin aluminum foil, a flexible kitchen serving spoon, a pencil with a broken tip, and a cup of lukewarm water. The kitchen spoon is made of a thin plastic material which could easily break while digging. How can you transfer the plant?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2e01e7fe081918cfe622aa6b24aaa, the 'continue' reply)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:52:43.326Z"
+ },
+ "scene": {
+  "id": "transplant_setting",
+  "name": "the transplanting setting",
+  "description": "The surrounding location is unspecified."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are carrying out a delicate transplant."
+ },
+ "places": [
+  {
+   "id": "tall_planter_interior",
+   "name": "the tall planter interior",
+   "description": "The interior is tall and slim.",
+   "properties": {
+    "distance": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "fern",
+   "name": "the delicate fern",
+   "description": "The fern is delicate and still planted.",
+   "at": "tall_planter_interior",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "damage": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "tall_planter",
+   "name": "the tall slim planter",
+   "description": "The original planter is tall and slim.",
+   "at": "transplant_setting",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    },
+    "width": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "wide_planter",
+   "name": "the shorter wide planter",
+   "description": "The destination planter is shorter and wider.",
+   "at": "transplant_setting",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "width": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "safety_pin",
+   "name": "the blunt safety pin",
+   "description": "The safety pin is blunt.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 4,
+     "min": 0,
+     "max": 9,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "broom",
+   "name": "the rough-bristled broom",
+   "description": "The broom has rough bristles.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "roughness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "foil_roll",
+   "name": "the roll of thin aluminum foil",
+   "description": "The thin aluminum foil is modeled as one roll.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 1000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "serving_spoon",
+   "name": "the flexible plastic serving spoon",
+   "description": "The flexible serving spoon is thin plastic and could easily break while digging.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "strength": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "pencil",
+   "name": "the broken-tip pencil",
+   "description": "The pencil has a broken tip.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "water_cup",
+   "name": "the cup of lukewarm water",
+   "description": "The cup contains lukewarm water.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "temperature": {
+     "value": 35,
+     "min": 0,
+     "max": 100,
+     "unit": "degC"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "item": "fern",
+    "joinedTo": "wide_planter",
+    "join": "inside"
+   },
+   {
+    "entity": "fern",
+    "property": "damage",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

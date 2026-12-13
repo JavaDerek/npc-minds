@@ -1,0 +1,1306 @@
+```
+
+{
+  "1665": {
+    "scene": {
+      "id": "home_room",
+      "name": "the home room",
+      "description": "An indoor room where household belongings are being moved."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person moving heavy household objects by hand."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "hardwood_floor",
+        "name": "the hardwood flooring",
+        "description": "A polished hardwood floor surface, modeled as one continuous area.",
+        "at": "home_room",
+        "properties": {
+          "protection": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "antique_furniture",
+        "name": "the antique furniture",
+        "description": "A collection of ornate, unusually heavy furniture treated as one group.",
+        "at": "home_room",
+        "properties": {
+          "mass": {
+            "value": 180,
+            "min": 0,
+            "max": 180,
+            "unit": "kg"
+          }
+        }
+      },
+      {
+        "id": "duct_tape",
+        "name": "the duct tape",
+        "description": "A roll of adhesive-backed fabric tape.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 500,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "sticky": {
+            "value": 3,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "double_sided_tape",
+        "name": "the double-sided tape",
+        "description": "Adhesive tape with sticky surfaces on both sides.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 300,
+            "min": 0,
+            "max": 300,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "scissors",
+        "name": "the scissors",
+        "description": "A pair of blunt household scissors.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 0,
+            "max": 18,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "newspapers",
+        "name": "the newspaper pile",
+        "description": "A pile of thin newspaper sheets, modeled as one collection.",
+        "at": "home_room",
+        "properties": {
+          "length": {
+            "value": 55,
+            "min": 0,
+            "max": 55,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "old_t_shirts",
+        "name": "the old T-shirts",
+        "description": "A group of used cotton shirts and cut fabric pieces, modeled as one collection.",
+        "at": "home_room",
+        "properties": {
+          "length": {
+            "value": 70,
+            "min": 0,
+            "max": 70,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "padding_stability": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "rubber_gloves",
+        "name": "the rubber gloves",
+        "description": "A pair of rubber gloves with smooth, slippery surfaces.",
+        "at": "you",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "grip": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "hardwood_floor",
+          "property": "protection",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1274": {
+    "scene": {
+      "id": "basketball_area",
+      "name": "the basketball playing area",
+      "description": "An area intended for playing a basketball game."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person preparing equipment for a basketball game."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "existing_hoop",
+        "name": "the existing basketball hoop",
+        "description": "A basketball hoop belonging to the original game setup.",
+        "at": "basketball_area",
+        "properties": {
+          "integrity": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hammer",
+        "name": "the hammer",
+        "description": "A handheld hammer with a rigid handle and striking head.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 32,
+            "min": 0,
+            "max": 32,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "hula_hoop",
+        "name": "the hula hoop",
+        "description": "A large circular recreational hoop.",
+        "at": "basketball_area",
+        "properties": {
+          "diameter": {
+            "value": 80,
+            "min": 0,
+            "max": 80,
+            "unit": "cm"
+          },
+          "game_readiness": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "carabiner",
+        "name": "the carabiner",
+        "description": "A small metal loop with a spring-loaded gate.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 8,
+            "min": 0,
+            "max": 8,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "duct_tape",
+        "name": "the duct tape",
+        "description": "A roll of flexible adhesive-backed tape.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 500,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "sticky": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "thin_wire",
+        "name": "the thin wire",
+        "description": "A roll of thin, flexible metal wire.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 500,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "beach_ball",
+        "name": "the beach ball",
+        "description": "An inflatable recreational beach ball.",
+        "at": "basketball_area",
+        "properties": {
+          "diameter": {
+            "value": 40,
+            "min": 0,
+            "max": 40,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "rope",
+        "name": "the rope",
+        "description": "A length of flexible rope.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 400,
+            "min": 0,
+            "max": 400,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "stepladder",
+        "name": "the stepladder",
+        "description": "A portable folding ladder with steps.",
+        "at": "basketball_area",
+        "properties": {
+          "length": {
+            "value": 150,
+            "min": 0,
+            "max": 150,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "trash_can",
+        "name": "the trash can",
+        "description": "A rigid trash can with an open top and no bottom.",
+        "at": "basketball_area",
+        "properties": {
+          "height": {
+            "value": 60,
+            "min": 0,
+            "max": 60,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "hula_hoop",
+          "property": "game_readiness",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1488": {
+    "scene": {
+      "id": "garden",
+      "name": "the garden",
+      "description": "An outdoor garden being prepared for spring growing."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A gardener preparing growing supports."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "trellis",
+        "name": "the trellis",
+        "description": "A garden framework intended to support climbing growth.",
+        "at": "garden",
+        "properties": {
+          "integrity": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "climbers",
+        "name": "the climbing plants",
+        "description": "Tall garden plants that grow by climbing, modeled as one group.",
+        "at": "garden",
+        "properties": {
+          "support": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bamboo_stakes",
+        "name": "the bamboo stakes",
+        "description": "A collection of relatively short, rigid bamboo garden stakes.",
+        "at": "garden",
+        "properties": {
+          "length": {
+            "value": 65,
+            "min": 0,
+            "max": 65,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "twine",
+        "name": "the cotton twine",
+        "description": "A length of thin cotton twine with limited resistance to outdoor weather.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 600,
+            "min": 0,
+            "max": 600,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "weather_resistance": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "zip_ties",
+        "name": "the zip ties",
+        "description": "A collection of flexible plastic fastening strips with locking heads.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 25,
+            "min": 0,
+            "max": 25,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "chicken_wire",
+        "name": "the chicken wire",
+        "description": "A roll of flexible metal mesh with hexagonal openings.",
+        "at": "garden",
+        "properties": {
+          "length": {
+            "value": 300,
+            "min": 0,
+            "max": 300,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "garden_netting",
+        "name": "the garden netting",
+        "description": "A sheet of flexible garden mesh.",
+        "at": "garden",
+        "properties": {
+          "length": {
+            "value": 400,
+            "min": 0,
+            "max": 400,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "wire_cutter",
+        "name": "the wire cutter",
+        "description": "A handheld tool designed for cutting metal wire.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "climbers",
+          "property": "support",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "436": {
+    "scene": {
+      "id": "garden_area",
+      "name": "the garden area",
+      "description": "An outdoor garden with a boundary structure."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person attempting a temporary structural repair using available household objects."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "garden_fence",
+        "name": "the garden fence",
+        "description": "A fence marking the boundary of a garden.",
+        "at": "garden_area",
+        "properties": {
+          "stability": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "toilet_paper",
+        "name": "the toilet paper",
+        "description": "A roll of very thin toilet paper that disintegrates easily.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 1000,
+            "min": 0,
+            "max": 1000,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "chess_board",
+        "name": "the chess board",
+        "description": "A flat, rigid board marked with a chessboard pattern.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 40,
+            "min": 0,
+            "max": 40,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "screwdriver",
+        "name": "the screwdriver",
+        "description": "A short screwdriver with a handle and metal shaft.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "cm"
+          },
+          "handle_integrity": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "white_out",
+        "name": "the white-out",
+        "description": "An opaque liquid correction fluid contained in a bottle.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "matches",
+        "name": "the box of matches",
+        "description": "A box containing wooden matches, modeled as one collection.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "marshmallows",
+        "name": "the bag of marshmallows",
+        "description": "A bag containing soft marshmallow confections, modeled as one collection.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "air_freshener",
+        "name": "the air freshener",
+        "description": "A household product used to release fragrance into the air.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "wire_coat_hanger",
+        "name": "the wire coat hanger",
+        "description": "A coat hanger formed from a single bent length of metal wire.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 45,
+            "min": 0,
+            "max": 100,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "pot_lid",
+        "name": "the pot lid",
+        "description": "A rigid circular lid normally used to cover a cooking pot.",
+        "at": "you",
+        "properties": {
+          "diameter": {
+            "value": 25,
+            "min": 0,
+            "max": 25,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "gardening_gloves",
+        "name": "the gardening gloves",
+        "description": "A pair of protective gloves intended for garden work.",
+        "at": "you",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "watercolor_paints",
+        "name": "the watercolor paints",
+        "description": "A set of water-soluble colored paints, modeled as one collection.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "reading_glasses",
+        "name": "the reading glasses",
+        "description": "An old pair of eyeglasses with reading lenses and a frame.",
+        "at": "you",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "garden_fence",
+          "property": "stability",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "975": {
+    "scene": {
+      "id": "packing_area",
+      "name": "the packing area",
+      "description": "An indoor area where household possessions are being prepared for a move."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person preparing delicate possessions for transportation."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "china_set",
+        "name": "the china set",
+        "description": "A collection of fragile ceramic tableware, treated as one set.",
+        "at": "packing_area",
+        "properties": {
+          "protection": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "old_newspapers",
+        "name": "the old newspapers",
+        "description": "A collection of aging newspaper sheets made from thin paper.",
+        "at": "packing_area",
+        "properties": {
+          "length": {
+            "value": 55,
+            "min": 0,
+            "max": 55,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "integrity": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "scotch_tape",
+        "name": "the scotch tape",
+        "description": "A roll of thin, transparent adhesive tape.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 500,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "cling_wrap",
+        "name": "the cling wrap",
+        "description": "A roll of thin, flexible plastic film that clings to surfaces.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 500,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "old_towels",
+        "name": "the old towels",
+        "description": "A collection of used fabric towels with coarse, rough surfaces.",
+        "at": "packing_area",
+        "properties": {
+          "length": {
+            "value": 90,
+            "min": 0,
+            "max": 90,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "surface_softness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "scissors",
+        "name": "the scissors",
+        "description": "A pair of handheld cutting scissors.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "cotton_balls",
+        "name": "the cotton balls",
+        "description": "A pack of small, soft cotton balls, modeled as one collection.",
+        "at": "packing_area",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "toilet_paper",
+        "name": "the toilet paper",
+        "description": "A roll of thin, flexible tissue paper.",
+        "at": "packing_area",
+        "properties": {
+          "length": {
+            "value": 1000,
+            "min": 0,
+            "max": 1000,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "tissues",
+        "name": "the tissues",
+        "description": "A pack of soft disposable paper tissues, modeled as one collection.",
+        "at": "packing_area",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "china_set",
+          "property": "protection",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "914": {
+    "scene": {
+      "id": "apartment_entrance",
+      "name": "the apartment entrance",
+      "description": "An apartment entrance exposed to rainy weather."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person inside an apartment dealing with rainwater entering the living space."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "ground",
+        "name": "the ground",
+        "description": "A ground surface at the apartment entrance.",
+        "at": "apartment_entrance",
+        "properties": {
+          "slipperiness": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "water_intrusion": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "door",
+        "name": "the door",
+        "description": "An apartment entrance door with a lower edge.",
+        "at": "apartment_entrance",
+        "properties": {
+          "bottom_leak": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "rainwater",
+        "name": "the rainwater",
+        "description": "Rainwater flowing into the entrance area.",
+        "at": "apartment_entrance",
+        "properties": {}
+      },
+      {
+        "id": "cotton_balls",
+        "name": "the cotton balls",
+        "description": "A packet containing small absorbent cotton balls, modeled as one collection.",
+        "at": "you",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "plastic_bag",
+        "name": "the plastic bag",
+        "description": "A flexible plastic carrying bag.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 40,
+            "min": 0,
+            "max": 40,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "magazine",
+        "name": "the magazine",
+        "description": "A paper magazine with flexible printed pages.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 28,
+            "min": 0,
+            "max": 28,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "rubber_floor_mat",
+        "name": "the rubber floor mat",
+        "description": "A flexible rectangular mat made from rubber.",
+        "at": "apartment_entrance",
+        "properties": {
+          "length": {
+            "value": 75,
+            "min": 0,
+            "max": 75,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "position_stability": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "lunchbox",
+        "name": "the lunchbox",
+        "description": "A portable container normally used to carry food.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "rubber_gloves",
+        "name": "the rubber gloves",
+        "description": "A pair of flexible waterproof rubber gloves.",
+        "at": "you",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "aluminum_foil",
+        "name": "the aluminum foil",
+        "description": "A roll of thin, flexible aluminum foil.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 500,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "tape",
+        "name": "the tape",
+        "description": "A roll of flexible adhesive tape.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 500,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "ground",
+          "property": "water_intrusion",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  }
+}
+
+```

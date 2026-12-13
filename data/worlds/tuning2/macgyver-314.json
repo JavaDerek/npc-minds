@@ -1,0 +1,140 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-314",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "314",
+  "problemText": " The office door keeps slamming shut on its own, and you don't have a door stopper. You have a roll of adhesive tape, a book, and a stapler. But, the book is a priceless antique and cannot be used as a door stopper. Also, the stapler is a mini size and the adhesive tape is not strong enough to hold the door. How can you keep the door from slamming?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:38:21.187Z"
+ },
+ "scene": {
+  "id": "office",
+  "name": "the office",
+  "description": "An indoor office with an entrance."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person in an office without a dedicated door stopper."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "door",
+   "name": "the office door",
+   "description": "A hinged office door.",
+   "at": "office",
+   "properties": {
+    "slamming": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "adhesive_tape",
+   "name": "the adhesive tape",
+   "description": "A roll of adhesive tape.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "holding_strength": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "book",
+   "name": "the book",
+   "description": "An irreplaceable antique book of great value.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "stapler",
+   "name": "the stapler",
+   "description": "A miniature handheld stapler.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 9,
+     "min": 0,
+     "max": 9,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "door",
+    "property": "slamming",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

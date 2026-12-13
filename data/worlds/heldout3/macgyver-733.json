@@ -1,0 +1,164 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-733",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "733",
+  "problemText": "You want to play a game of water polo but don't have a proper water polo goalpost. You have pool noodles, duct tape, flip flops, and a floating lounger. Unfortunately, the duct tape is used up and the pool noodles are too short. How can you make a makeshift goalpost?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:06:44.294Z"
+ },
+ "scene": {
+  "id": "water_polo_area",
+  "name": "the water polo area",
+  "description": "A swimming area suitable for playing water polo.",
+  "properties": {
+   "goalpost_functionality": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 2
+      },
+      {
+       "key": "moderate",
+       "cap": 5
+      },
+      {
+       "key": "major",
+       "cap": 10,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing to play water polo."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "pool_noodle_one",
+   "name": "the first pool noodle",
+   "description": "A short cylindrical foam pool noodle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pool_noodle_two",
+   "name": "the second pool noodle",
+   "description": "A short cylindrical foam pool noodle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "A supply of duct tape with none remaining for use.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "flip_flop_one",
+   "name": "the first flip-flop",
+   "description": "A lightweight rubber flip-flop sandal.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "flip_flop_two",
+   "name": "the second flip-flop",
+   "description": "A lightweight rubber flip-flop sandal.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "floating_lounger",
+   "name": "the floating lounger",
+   "description": "A buoyant recreational lounger designed to float on water.",
+   "at": "water_polo_area",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "water_polo_area",
+    "property": "goalpost_functionality",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

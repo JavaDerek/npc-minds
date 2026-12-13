@@ -1,0 +1,656 @@
+```
+{
+  "1917": {
+    "scene": {
+      "id": "reading_area",
+      "name": "the reading area",
+      "description": "You are in the middle of a reading marathon when a small screw in your eyeglasses comes loose. You lack an appropriately sized screwdriver. The kitchen knives have blades too thick and blunt to fit the tiny screw head, while the tweezers are rusted and sticky enough that their tips cannot close properly."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are reading and have several household tools available."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "table",
+        "name": "the table",
+        "description": "A table with a level surface.",
+        "at": "reading_area",
+        "properties": {}
+      },
+      {
+        "id": "eyeglasses",
+        "name": "the eyeglasses",
+        "description": "A pair of eyeglasses, modeled as one item.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "glasses_screw",
+        "name": "the glasses screw",
+        "description": "A very small metal screw with a minuscule screw head.",
+        "at": "you",
+        "properties": {
+          "tightness": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "tweezers",
+        "name": "the tweezers",
+        "description": "A pair of metal tweezers with narrow tips.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 11, "min": 0, "max": 11, "unit": "cm"}
+        }
+      },
+      {
+        "id": "potato_peeler",
+        "name": "the potato peeler",
+        "description": "A potato peeler with a thick, rounded blade.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 17, "min": 0, "max": 17, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "kitchen_knives",
+        "name": "the kitchen knives",
+        "description": "A full set of kitchen knives with round handles, modeled as one group item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "bronze_coin",
+        "name": "the bronze coin",
+        "description": "An old coin made of bronze.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "key",
+        "name": "the key",
+        "description": "A metal key with decorative embellishments.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 7, "min": 0, "max": 7, "unit": "cm"}
+        }
+      },
+      {
+        "id": "ballpoint_pen",
+        "name": "the ballpoint pen",
+        "description": "An ordinary ballpoint writing pen.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 14, "min": 0, "max": 14, "unit": "cm"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "glasses_screw",
+          "property": "tightness",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1745": {
+    "scene": {
+      "id": "packing_area",
+      "name": "the packing area",
+      "description": "An area where several expensive vintage wine bottles must be prepared for transport without jostling, touching, or breaking. No high-quality wine carrying case is available. The cooler has no sturdy dividers, the towels are thin and offer little shock absorption, the jeans and shower cap fit too tightly around thick bottles, and the paper plates tear easily."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are preparing expensive wine bottles for careful transport using available household items."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "wine_bottle_one",
+        "name": "the first wine bottle",
+        "description": "A thick glass bottle containing expensive vintage wine.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "wine_bottle_two",
+        "name": "the second wine bottle",
+        "description": "A thick glass bottle containing expensive vintage wine.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "wine_bottle_three",
+        "name": "the third wine bottle",
+        "description": "A thick glass bottle containing expensive vintage wine.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "cooler_box",
+        "name": "the cooler box",
+        "description": "A mildew-resistant cooler box.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "bottle_transport_protection": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "rubber_bands",
+        "name": "the rubber bands",
+        "description": "A group of thin elastic rubber bands, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "terry_cloth_towels",
+        "name": "the terry cloth towels",
+        "description": "A group of thin terry cloth beach towels, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "jeans",
+        "name": "the jeans",
+        "description": "A pair of tight-fitting, stretchable denim jeans, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 100, "min": 0, "max": 100, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "shower_cap",
+        "name": "the shower cap",
+        "description": "A flimsy elastic shower cap.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paper_plates",
+        "name": "the paper plates",
+        "description": "A group of coarse paper plates, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "cooler_box",
+          "property": "bottle_transport_protection",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "506": {
+    "scene": {
+      "id": "apartment",
+      "name": "the apartment",
+      "description": "An apartment that has remained shut throughout winter and developed a musty smell. The available crockpot is too small to produce a noticeable change in the entire room by itself.",
+      "properties": {
+        "musty_odor": {
+          "value": 9,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {"key": "minor", "cap": 2},
+              {"key": "moderate", "cap": 5},
+              {"key": "major", "cap": 8, "requiresConfirmation": true}
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are inside your apartment with several household items available."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "pantyhose",
+        "name": "the pantyhose",
+        "description": "An old pair of pantyhose, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 90, "min": 0, "max": 90, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "crockpot",
+        "name": "the crockpot",
+        "description": "A small electric slow cooker.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "essential_oil_bottle",
+        "name": "the essential oil bottle",
+        "description": "A bottle containing aromatic essential oil.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "dryer_sheets",
+        "name": "the dryer sheets",
+        "description": "A box of scented dryer sheets, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "baking_soda",
+        "name": "the baking soda",
+        "description": "A quantity of powdered baking soda, modeled as one item.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "lemons",
+        "name": "the lemons",
+        "description": "A bunch of fresh lemons, modeled as one item.",
+        "at": "you",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "apartment",
+          "property": "musty_odor",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "746": {
+    "scene": {
+      "id": "store",
+      "name": "the store",
+      "description": "A retail store where a desired product is on a top shelf far beyond ordinary hand reach. A shopping cart, an umbrella, a short-handled broom from the cleaning aisle, and paper towels are available. The broom cannot reach the high shelf by itself."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are shopping in the store and want to retrieve a product from a high shelf."
+    },
+    "places": [
+      {
+        "id": "top_shelf",
+        "name": "the top shelf",
+        "description": "An elevated retail shelf beyond ordinary hand reach.",
+        "properties": {
+          "distance": {
+            "value": 120,
+            "min": 0,
+            "max": 120,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "desired_product",
+        "name": "the desired product",
+        "description": "A retail product that you want to retrieve.",
+        "at": "top_shelf",
+        "properties": {}
+      },
+      {
+        "id": "shopping_cart",
+        "name": "the shopping cart",
+        "description": "A wheeled retail shopping cart with an open basket.",
+        "at": "store",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "umbrella",
+        "name": "the umbrella",
+        "description": "A handheld umbrella with a folding canopy.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 85, "min": 0, "max": 85, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "broom",
+        "name": "the broom",
+        "description": "A cleaning broom with a short handle.",
+        "at": "store",
+        "properties": {
+          "length": {"value": 65, "min": 0, "max": 65, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paper_towels",
+        "name": "the paper towels",
+        "description": "A stack of disposable paper towels, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "item": "desired_product",
+          "at": "you"
+        }
+      ]
+    }
+  },
+  "1419": {
+    "scene": {
+      "id": "beach_event",
+      "name": "the beach event",
+      "description": "An outdoor event on a sandy beach where persistent wind is blowing very lightweight signage away. The plastic buckets have cracks and large holes through their bottoms, the smartphone has no batteries, and the frisbee is faded."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are attending a beach event with lightweight signage and several beach supplies."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "signage",
+        "name": "the signage",
+        "description": "A feather-light event sign, modeled as one item.",
+        "at": "beach_event",
+        "properties": {
+          "wind_displacement": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "beach_towel",
+        "name": "the beach towel",
+        "description": "A large fabric beach towel with fringed edges.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paperback_novel",
+        "name": "the paperback novel",
+        "description": "A paperback novel.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"}
+        }
+      },
+      {
+        "id": "toy_shovel",
+        "name": "the toy shovel",
+        "description": "A small plastic toy shovel designed for toddlers.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      },
+      {
+        "id": "smartphone",
+        "name": "the smartphone",
+        "description": "A smartphone without batteries.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "plastic_buckets",
+        "name": "the plastic buckets",
+        "description": "A group of plastic beach buckets, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "basket",
+        "name": "the basket",
+        "description": "A carrying basket.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "moist_sand",
+        "name": "the sand",
+        "description": "A quantity of moist beach sand, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "wetness": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "sea_shells",
+        "name": "the sea shells",
+        "description": "A collection of sea shells, modeled as one item.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "beachballs",
+        "name": "the beachballs",
+        "description": "A group of inflatable beachballs, modeled as one item.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "clingfilm",
+        "name": "the clingfilm",
+        "description": "A roll of flexible freezer-grade plastic clingfilm.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 500, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "plastic_bag",
+        "name": "the plastic bag",
+        "description": "A flexible plastic bag.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 45, "min": 0, "max": 45, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "frisbee",
+        "name": "the frisbee",
+        "description": "A colour-faded plastic flying disc.",
+        "at": "you",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "signage",
+          "property": "wind_displacement",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "554": {
+    "scene": {
+      "id": "filing_area",
+      "name": "the filing area",
+      "description": "An area where you need to arrange your files without an available file rack. A shoebox is filled with miscellaneous items and is off limits for use."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are organizing your files with a small collection of available items."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "files",
+        "name": "the files",
+        "description": "A collection of files requiring organization, modeled as one group item.",
+        "at": "filing_area",
+        "properties": {
+          "organization": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "books",
+        "name": "the books",
+        "description": "A stack of books, modeled as one item.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "shoebox",
+        "name": "the shoebox",
+        "description": "A cardboard shoebox.",
+        "at": "filing_area",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "miscellaneous_items",
+        "name": "the miscellaneous items",
+        "description": "An unspecified collection of miscellaneous objects, modeled as one group item.",
+        "at": "filing_area",
+        "properties": {}
+      },
+      {
+        "id": "paperclips",
+        "name": "the paperclips",
+        "description": "A group of metal paperclips, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rubber_bands",
+        "name": "the rubber bands",
+        "description": "A group of elastic rubber bands, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "files",
+          "property": "organization",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+```

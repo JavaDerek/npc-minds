@@ -1,0 +1,895 @@
+{
+  "1402": {
+    "scene": {
+      "id": "dining_setting",
+      "name": "the dining setting",
+      "description": "The setting is being prepared for Thanksgiving."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are preparing for Thanksgiving."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "dining_table",
+        "name": "the dining table",
+        "description": "The dining table is mahogany with a sleek finish.",
+        "at": "dining_setting",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "smoothness": {"value": 9, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "vinegar_bottle",
+        "name": "the bottle of red wine vinegar",
+        "description": "A bottle of red wine vinegar is available.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "chalkboard_eraser",
+        "name": "the chalkboard eraser",
+        "description": "A chalkboard eraser is available.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 12, "unit": "cm"}
+        }
+      },
+      {
+        "id": "chopstick_pile",
+        "name": "the pile of bamboo chopsticks",
+        "description": "The bamboo chopsticks are modeled as one aggregate pile with an unspecified count.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 23, "min": 0, "max": 23, "unit": "cm"}
+        }
+      },
+      {
+        "id": "pizza_box",
+        "name": "the pizza box",
+        "description": "The leftover pepperoni pizza box is greasy.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 35, "min": 0, "max": 70, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "greasiness": {"value": 8, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "silk_napkin",
+        "name": "the silk napkin",
+        "description": "The napkin is silk.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 40, "min": 0, "max": 40, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "vegetable_peeler",
+        "name": "the vegetable peeler",
+        "description": "The vegetable peeler is worn out.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 16, "min": 0, "max": 16, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "sharpness": {"value": 2, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "toothpick",
+        "name": "the toothpick",
+        "description": "Exactly one toothpick is available.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 6.5, "min": 0, "max": 6.5, "unit": "cm"}
+        }
+      },
+      {
+        "id": "aluminum_grater",
+        "name": "the aluminum grater",
+        "description": "The grater is aluminum.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "overcooked_potato",
+        "name": "the overcooked potato",
+        "description": "The overcooked potato crumbles easily, is nearly liquefied and cannot hold its shape.",
+        "at": "you",
+        "properties": {
+          "rigidity": {"value": 0, "min": 0, "max": 10, "unit": "points"},
+          "shape_retention": {"value": 0, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "candle",
+        "name": "the candle",
+        "description": "The candle is thick, made of wax and cinnamon-scented.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"},
+          "diameter": {"value": 5, "min": 0, "max": 5, "unit": "cm"},
+          "standing": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"item": "candle", "at": "dining_setting"},
+        {"entity": "candle", "property": "standing", "op": "==", "value": 10}
+      ]
+    }
+  },
+  "652": {
+    "scene": {
+      "id": "bedroom",
+      "name": "the bedroom",
+      "description": "The bedroom is becoming stuffy."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You want some ventilation."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "window",
+        "name": "the window",
+        "description": "The sliding window is jammed shut.",
+        "at": "bedroom",
+        "properties": {
+          "length": {"value": 100, "min": 0, "max": 100, "unit": "cm"},
+          "opening": {
+            "value": 0,
+            "min": 0,
+            "max": 60,
+            "unit": "cm",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 5},
+                {"key": "moderate", "cap": 20},
+                {"key": "major", "cap": 60, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "jam": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "window_gap",
+        "name": "the window gap",
+        "description": "The gap is narrow.",
+        "at": "bedroom",
+        "properties": {
+          "width": {"value": 0.5, "min": 0, "max": 10, "unit": "cm"}
+        }
+      },
+      {
+        "id": "shoehorn",
+        "name": "the shoehorn",
+        "description": "A shoehorn is available.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"}
+        }
+      },
+      {
+        "id": "hairbrush",
+        "name": "the hairbrush",
+        "description": "The hairbrush is sturdy and has a broad handle.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"},
+          "handle_width": {"value": 2.5, "min": 0, "max": 2.5, "unit": "cm"},
+          "rigidity": {"value": 8, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "water_bottle",
+        "name": "the squirt bottle of water",
+        "description": "The squirt bottle contains water.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "olive_oil_bottle",
+        "name": "the bottle of olive oil",
+        "description": "A bottle of olive oil is available.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "duct_tape_roll",
+        "name": "the roll of duct tape",
+        "description": "The duct tape is supplied as one roll.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 1000, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "butter_knife",
+        "name": "the butter knife",
+        "description": "A butter knife is available.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "bookmark",
+        "name": "the bookmark",
+        "description": "A bookmark is available.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"}
+        }
+      },
+      {
+        "id": "rubber_gloves",
+        "name": "the rubber gloves",
+        "description": "The rubber gloves are modeled as one pair.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "window", "property": "opening", "op": ">", "value": 0}
+      ]
+    }
+  },
+  "630": {
+    "scene": {
+      "id": "preparation_setting",
+      "name": "the preparation setting",
+      "description": "A food preparation task is taking place at an otherwise unspecified location."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You need to perform a coring task."
+    },
+    "places": [
+      {
+        "id": "apple_interior",
+        "name": "the apple interior",
+        "description": "The interior is initially enclosed.",
+        "properties": {
+          "distance": {"value": 3, "min": 0, "max": 3, "unit": "cm"}
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "apple",
+        "name": "the apple",
+        "description": "The apple has not been cored.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 8, "unit": "cm"}
+        }
+      },
+      {
+        "id": "apple_core",
+        "name": "the apple core",
+        "description": "The core has not been removed.",
+        "at": "apple_interior",
+        "properties": {
+          "length": {"value": 6, "min": 0, "max": 6, "unit": "cm"},
+          "diameter": {"value": 2, "min": 0, "max": 2, "unit": "cm"}
+        }
+      },
+      {
+        "id": "cupcake_corer",
+        "name": "the cupcake corer",
+        "description": "A cupcake corer is available.",
+        "at": "preparation_setting",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 8, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "screwdriver",
+        "name": "the screwdriver",
+        "description": "The screwdriver has an oversized head.",
+        "at": "preparation_setting",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "head_width": {"value": 3, "min": 0, "max": 3, "unit": "cm"}
+        }
+      },
+      {
+        "id": "straw",
+        "name": "the straw",
+        "description": "The straw is thin and strong.",
+        "at": "preparation_setting",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "diameter": {"value": 0.5, "min": 0, "max": 0.5, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "strength": {"value": 8, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "old_key",
+        "name": "the old key",
+        "description": "The key is old.",
+        "at": "preparation_setting",
+        "properties": {
+          "length": {"value": 6, "min": 0, "max": 6, "unit": "cm"}
+        }
+      },
+      {
+        "id": "small_funnel",
+        "name": "the small funnel",
+        "description": "The funnel is small.",
+        "at": "preparation_setting",
+        "properties": {
+          "length": {"value": 6, "min": 0, "max": 6, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "melon_baller",
+        "name": "the melon baller",
+        "description": "The melon baller is too shallow.",
+        "at": "preparation_setting",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"},
+          "bowl_depth": {"value": 0.5, "min": 0, "max": 0.5, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "any": [
+        {"item": "apple_core", "at": "you"},
+        {"item": "apple_core", "at": "preparation_setting"}
+      ]
+    }
+  },
+  "1376": {
+    "scene": {
+      "id": "beach",
+      "name": "the beach",
+      "description": "The beach is being cleaned up."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are participating in a cleanup."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "sandcastle",
+        "name": "the sandcastle",
+        "description": "The sandcastle is damaged and needs repair.",
+        "at": "beach",
+        "properties": {
+          "length": {"value": 50, "min": 0, "max": 50, "unit": "cm"},
+          "damage": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "sunglasses",
+        "name": "the sunglasses",
+        "description": "The sunglasses are modeled as one pair.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"}
+        }
+      },
+      {
+        "id": "plastic_cup",
+        "name": "the plastic cup",
+        "description": "The plastic cup is currently unfit for molding.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 10, "unit": "cm"},
+          "diameter": {"value": 7, "min": 0, "max": 7, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "cup_bottom",
+        "name": "the cup bottom",
+        "description": "The bottom surface is perforated.",
+        "at": "beach",
+        "properties": {
+          "length": {"value": 7, "min": 0, "max": 7, "unit": "cm"},
+          "perforation_area": {"value": 0.79, "min": 0, "max": 0.79, "unit": "cm^2"}
+        }
+      },
+      {
+        "id": "cup_hole",
+        "name": "the cup hole",
+        "description": "The hole passes completely through.",
+        "at": "beach",
+        "properties": {
+          "length": {"value": 1, "min": 0, "max": 1, "unit": "cm"}
+        }
+      },
+      {
+        "id": "frisbee",
+        "name": "the frisbee",
+        "description": "A frisbee is available.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 27, "min": 0, "max": 27, "unit": "cm"}
+        }
+      },
+      {
+        "id": "inflatable_toy",
+        "name": "the small inflatable toy",
+        "description": "The inflatable toy is small.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "beach_towel",
+        "name": "the beach towel",
+        "description": "A beach towel is available.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "seashell",
+        "name": "the seashell",
+        "description": "A seashell is available.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 7, "min": 0, "max": 7, "unit": "cm"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "sandcastle", "property": "damage", "op": "==", "value": 0}
+      ]
+    }
+  },
+  "1226": {
+    "scene": {
+      "id": "maintenance_setting",
+      "name": "the maintenance setting",
+      "description": "Maintenance is taking place at an otherwise unspecified location."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You need to remove widespread rust and prevent its return."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "garden_gloves",
+        "name": "the garden gloves",
+        "description": "The garden gloves are modeled as one pair.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "scrub_brush",
+        "name": "the scrub brush",
+        "description": "A scrub brush is available.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 16, "min": 0, "max": 16, "unit": "cm"}
+        }
+      },
+      {
+        "id": "clear_nail_polish",
+        "name": "the clear nail polish",
+        "description": "The nail polish is clear.",
+        "at": "you",
+        "properties": {
+          "volume": {"value": 10, "min": 0, "max": 10, "unit": "mL"}
+        }
+      },
+      {
+        "id": "lubricant_can",
+        "name": "the WD-40 can",
+        "description": "The WD-40 can is nearly empty.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "contents_volume": {"value": 3, "min": 0, "max": 300, "unit": "mL"}
+        }
+      },
+      {
+        "id": "pruning_shears",
+        "name": "the pruning shears",
+        "description": "The pruning shears are modeled as one paired tool with rust over a large area.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "rust_coverage": {
+            "value": 80,
+            "min": 0,
+            "max": 100,
+            "unit": "%",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 10},
+                {"key": "moderate", "cap": 35},
+                {"key": "major", "cap": 100, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "protection": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "rake",
+        "name": "the rake",
+        "description": "The rake has rust over a large area.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "rust_coverage": {
+            "value": 80,
+            "min": 0,
+            "max": 100,
+            "unit": "%",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 10},
+                {"key": "moderate", "cap": 35},
+                {"key": "major", "cap": 100, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "protection": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "steel_wool",
+        "name": "the steel wool",
+        "description": "The steel wool is modeled as one clump.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 10, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "pruning_shears", "property": "rust_coverage", "op": "==", "value": 0},
+        {"entity": "pruning_shears", "property": "protection", "op": "==", "value": 10},
+        {"entity": "rake", "property": "rust_coverage", "op": "==", "value": 0},
+        {"entity": "rake", "property": "protection", "op": "==", "value": 10}
+      ]
+    }
+  },
+  "429": {
+    "scene": {
+      "id": "garden",
+      "name": "the garden",
+      "description": "The garden is the current setting."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You need to create an easier route."
+    },
+    "places": [
+      {
+        "id": "flower_beds",
+        "name": "the flower beds",
+        "description": "The flower beds are modeled as one destination area with an unspecified count.",
+        "properties": {
+          "distance": {"value": 200, "min": 0, "max": 200, "unit": "cm"}
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "garden_ground",
+        "name": "the garden ground",
+        "description": "The ground is very wet.",
+        "at": "garden",
+        "properties": {
+          "wetness": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "newspaper_pile",
+        "name": "the pile of old newspapers",
+        "description": "The old newspapers are modeled as one aggregate pile whose contents become soggy instantly when wetted and then cannot stay in place.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 60, "min": 0, "max": 60, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "wetting_time": {"value": 0, "min": 0, "max": 0, "unit": "s"},
+          "wet_stability": {"value": 0, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "masking_tape_roll",
+        "name": "the roll of masking tape",
+        "description": "The masking tape is supplied as one roll.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 2000, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "hair_dryer",
+        "name": "the hair dryer",
+        "description": "A hair dryer is available.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 23, "min": 0, "max": 23, "unit": "cm"}
+        }
+      },
+      {
+        "id": "stapler",
+        "name": "the stapler",
+        "description": "A stapler is available.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"}
+        }
+      },
+      {
+        "id": "clothespin_bag",
+        "name": "the bag of clothespins",
+        "description": "The bag of clothespins is modeled as one aggregate item with an unspecified count.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paint_can",
+        "name": "the empty paint can",
+        "description": "The paint can is empty.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "contents_volume": {"value": 0, "min": 0, "max": 4000, "unit": "mL"}
+        }
+      },
+      {
+        "id": "shaving_cream_can",
+        "name": "the can of shaving cream",
+        "description": "A can of shaving cream is available.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "fishing_net",
+        "name": "the fishing net",
+        "description": "A fishing net is available.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 100, "min": 0, "max": 100, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "old_toothbrush",
+        "name": "the old toothbrush",
+        "description": "The toothbrush is old.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"}
+        }
+      },
+      {
+        "id": "tomato_sauce_jar",
+        "name": "the jar of tomato sauce",
+        "description": "A jar of tomato sauce is available.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 14, "min": 0, "max": 14, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "aluminum_foil_roll",
+        "name": "the roll of aluminum foil",
+        "description": "The aluminum foil is supplied as one roll.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 1000, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "bubble_wrap",
+        "name": "the handful of bubble wrap",
+        "description": "The bubble wrap is modeled as one aggregate handful.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "pathway",
+        "name": "the new pathway",
+        "description": "The new pathway has yet to be created.",
+        "at": "garden",
+        "properties": {
+          "completion": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "stability": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "bed_access": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "pathway", "property": "completion", "op": "==", "value": 10},
+        {"entity": "pathway", "property": "stability", "op": ">=", "value": 8},
+        {"entity": "pathway", "property": "bed_access", "op": "==", "value": 10}
+      ]
+    }
+  }
+}
+
+---
+
+If you want, I can:
+
+- Suggest next step to core the apple
+- Advise on tools best for coring the apple
+- Help remove the apple core with available items

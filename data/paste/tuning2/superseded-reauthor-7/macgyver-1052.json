@@ -1,0 +1,176 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1052",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1052",
+  "problemText": "You have to present a science fair project on sound waves but don't have a speaker. You have a cardboard tube, a paper plate, an empty coffee cup with a hole in the bottom, a Bluetooth phone with music, a stopper, a flashlight, and a roll of tinfoil. How can you demonstrate sound amplification using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:59:49.037Z"
+ },
+ "scene": {
+  "id": "science_fair_area",
+  "name": "the science fair area",
+  "description": "An area for presenting a science fair project about sound waves."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A science fair participant preparing to present a project about sound waves."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "cardboard_tube",
+   "name": "the cardboard tube",
+   "description": "A cylindrical tube made of cardboard.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paper_plate",
+   "name": "the paper plate",
+   "description": "A lightweight circular plate made of paper.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "coffee_cup",
+   "name": "the coffee cup",
+   "description": "A drinking cup with an opening through its bottom.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fill_level": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "cup_bottom_hole",
+   "name": "the cup's bottom hole",
+   "description": "An opening through the bottom of a drinking vessel.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "phone",
+   "name": "the Bluetooth phone",
+   "description": "A Bluetooth-enabled mobile phone containing music.",
+   "at": "you",
+   "properties": {
+    "sound_amplification": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "stopper",
+   "name": "the stopper",
+   "description": "A small stopper.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A portable electric light.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "tinfoil",
+   "name": "the roll of tinfoil",
+   "description": "A roll of thin, flexible aluminum foil.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "phone",
+    "property": "sound_amplification",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

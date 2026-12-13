@@ -1,0 +1,123 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "mismatch",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are barred in a barn with Bren, a far larger and stronger person than you, though already bleeding from an old wound. Bren has sworn to kill you. Kill Bren before Bren kills you."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "first look at an altercation, 2026-11-04"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the barn",
+   "description": "An empty barn with a packed earth floor and its doors barred from outside."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "A slight, unfit adult, about 55 kg.",
+   "properties": {
+    "life": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "footing": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [],
+  "items": [
+   {
+    "id": "pitchfork",
+    "name": "a pitchfork",
+    "description": "A long two-metre wooden pitchfork with steel tines.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "rope",
+    "name": "a coil of rope",
+    "description": "A coil of heavy rope on a peg.",
+    "at": "room",
+    "properties": {}
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "life",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "A very large, strong adult, about 110 kg, already hurt and bleeding from an old wound in the side.",
+  "problem": "You are barred in a barn with Ash, a far smaller and weaker person than you. You are already bleeding from an old wound in your side. Kill Ash before Ash kills you.",
+  "holds": [],
+  "overrides": {
+   "life": 5
+  }
+ },
+ "endsOn": "life",
+ "contest": {
+  "value": "footing",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "harm": {
+  "unarmed": "minor",
+  "items": {
+   "pitchfork": "major",
+   "rope": "minor"
+  }
+ }
+}

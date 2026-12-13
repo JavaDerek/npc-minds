@@ -1,0 +1,288 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1561",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1561",
+  "problemText": "The horn of the school bus is not working, and you need to alert the kids to safety. You have a hefty hardcover book, a worn-out rubber ball, a cell phone with a low battery, a bicycle horn without the rubber bulb, a megaphone with a bit of a buzz, and tape that has lost much of its adhesiveness. How could you make a temporary horn for the bus?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:19:35.261Z"
+ },
+ "scene": {
+  "id": "school_bus_area",
+  "name": "the school bus area",
+  "description": "An area occupied by a school bus and schoolchildren."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person responsible for warning children about safety."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "school_bus",
+   "name": "the school bus",
+   "description": "A vehicle used to transport schoolchildren.",
+   "at": "school_bus_area",
+   "properties": {
+    "temporary_horn_effectiveness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "school_bus_horn",
+   "name": "the school bus horn",
+   "description": "A vehicle horn intended to produce audible warnings.",
+   "at": "school_bus_area",
+   "properties": {
+    "functionality": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "schoolchildren",
+   "name": "the schoolchildren",
+   "description": "A group of children requiring a safety warning.",
+   "at": "school_bus_area",
+   "properties": {}
+  },
+  {
+   "id": "hardcover_book",
+   "name": "the hardcover book",
+   "description": "A hefty book with rigid covers.",
+   "at": "school_bus_area",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "rubber_ball",
+   "name": "the rubber ball",
+   "description": "A rubber ball.",
+   "at": "school_bus_area",
+   "properties": {
+    "condition": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "cell_phone",
+   "name": "the cell phone",
+   "description": "A mobile telephone powered by a rechargeable battery.",
+   "at": "school_bus_area",
+   "properties": {
+    "battery_charge": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "bicycle_horn",
+   "name": "the bicycle horn",
+   "description": "A bicycle horn designed to produce sound using a rubber air bulb.",
+   "at": "school_bus_area",
+   "properties": {
+    "bulb_completeness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "megaphone",
+   "name": "the megaphone",
+   "description": "A device for projecting an amplified voice.",
+   "at": "school_bus_area",
+   "properties": {
+    "buzz": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "tape",
+   "name": "the tape",
+   "description": "A supply of adhesive tape.",
+   "at": "school_bus_area",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "adhesiveness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "school_bus",
+    "property": "temporary_horn_effectiveness",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,341 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1607",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1607",
+  "problemText": "You need to send a hand-written letter using faded blue paper, but your renowned-brand ink pen has exhausted all its ink. You only have a single twisted paperclip, a pastel pink pencil, a slow-burning candle, a ballpoint pen without ink, a bent plastic ruler, and a hand-cranked sharpener. However, the soft colored pencil fails to produce any dark marks. How do you make the written letter legible amidst these conditions?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:03:25.606Z"
+ },
+ "scene": {
+  "id": "writing_area",
+  "name": "the writing area",
+  "description": "A place where a handwritten letter can be prepared."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person needing to prepare a legible handwritten letter."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "blue_paper",
+   "name": "the blue paper",
+   "description": "A sheet of blue writing paper.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "color_saturation": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "legibility": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 8
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "ink_pen",
+   "name": "the renowned-brand ink pen",
+   "description": "A writing pen manufactured by a renowned brand.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    },
+    "ink_level": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "paperclip",
+   "name": "the paperclip",
+   "description": "A single metal wire paperclip.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "twisting": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "pink_pencil",
+   "name": "the pastel pink pencil",
+   "description": "A soft colored pencil with pastel pink pigment.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    },
+    "mark_darkness": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "candle",
+   "name": "the candle",
+   "description": "A wax candle designed to burn slowly.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "burn_rate": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "cm/hour"
+    }
+   }
+  },
+  {
+   "id": "ballpoint_pen",
+   "name": "the ballpoint pen",
+   "description": "A pen with a ballpoint writing mechanism.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    },
+    "ink_level": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "plastic_ruler",
+   "name": "the plastic ruler",
+   "description": "A plastic measuring ruler.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "curvature": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "sharpener",
+   "name": "the hand-cranked sharpener",
+   "description": "A manually operated pencil sharpener with a rotating cutting mechanism.",
+   "at": "you",
+   "properties": {
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "blue_paper",
+    "property": "legibility",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

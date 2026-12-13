@@ -1,0 +1,216 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1076",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1076",
+  "problemText": "During a camping trip in the rain, you realize that your tent has a leak. The tent is too high for you to reach the leaking spot. The available items are a pair of boots, a sketchpad, a pocket knife, a carabiner, a tin can, a pack of zip ties, a headlamp, and a plastic tarp. How can you fix the leak in your tent using only these items to keep yourself dry during the night?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:03:25.606Z"
+ },
+ "scene": {
+  "id": "campsite",
+  "name": "the campsite",
+  "description": "An outdoor camping area during rainfall."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person camping outdoors during rain."
+ },
+ "places": [
+  {
+   "id": "tent_roof",
+   "name": "the high section of the tent",
+   "description": "An overhead section of the tent that forms part of its weather barrier.",
+   "properties": {
+    "distance": {
+     "value": 75,
+     "min": 0,
+     "max": 75,
+     "unit": "cm"
+    },
+    "leak": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "boots",
+   "name": "the pair of boots",
+   "description": "A pair of footwear intended for outdoor use.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "sketchpad",
+   "name": "the sketchpad",
+   "description": "A pad containing sheets of drawing paper.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pocket_knife",
+   "name": "the pocket knife",
+   "description": "A compact knife designed to be carried in a pocket.",
+   "at": "you",
+   "properties": {
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "length": {
+     "value": 9,
+     "min": 0,
+     "max": 9,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "carabiner",
+   "name": "the carabiner",
+   "description": "A metal connector with a spring-operated gate.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "tin_can",
+   "name": "the tin can",
+   "description": "A cylindrical metal container.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "zip_ties",
+   "name": "the pack of zip ties",
+   "description": "A pack containing flexible plastic fastening strips.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "headlamp",
+   "name": "the headlamp",
+   "description": "A portable light designed to be worn on the head.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "plastic_tarp",
+   "name": "the plastic tarp",
+   "description": "A broad sheet of flexible plastic material.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 300,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "tent_roof",
+    "property": "leak",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

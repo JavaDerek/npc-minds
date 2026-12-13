@@ -1,0 +1,211 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1840",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1840",
+  "problemText": "You need to give your stubborn dog his vital medication, but he refuses to take it orally. Sadly, you don't have pill pockets. You do have a bristly hairbrush, a loaf of multigrain bread, a plastic cup with a tight lid, a jar of creamy peanut butter, a dog leash, and a sharp kitchen knife. However, your dog, unfortunately, has a severe allergy to peanut butter. How can you tactfully administer the pill to your dog using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 488f7bd0b7e1",
+  "at": "2026-10-19T00:50:27.873Z"
+ },
+ "scene": {
+  "id": "medication_setting",
+  "name": "where you are with the dog",
+  "description": "The immediate surroundings where you and the dog are together."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person responsible for giving the dog medication."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "dog",
+   "name": "the dog",
+   "description": "A dog with a severe allergy to peanut butter.",
+   "at": "medication_setting",
+   "properties": {
+    "oral_willingness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "medication_received": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "medication_pill",
+   "name": "the medication pill",
+   "description": "A pill of vital medication for the dog.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "hairbrush",
+   "name": "the hairbrush",
+   "description": "A hairbrush with stiff bristles.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "bread_loaf",
+   "name": "the bread loaf",
+   "description": "A loaf of multigrain bread.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "plastic_cup",
+   "name": "the plastic cup",
+   "description": "A plastic cup.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "lid_tightness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "cup_lid",
+   "name": "the cup lid",
+   "description": "A tight-fitting lid for a cup.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "peanut_butter_jar",
+   "name": "the jar of peanut butter",
+   "description": "A jar of creamy peanut butter.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "dog_leash",
+   "name": "the dog leash",
+   "description": "A leash for a dog.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "kitchen_knife",
+   "name": "the kitchen knife",
+   "description": "A sharp kitchen knife.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "dog",
+    "property": "medication_received",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

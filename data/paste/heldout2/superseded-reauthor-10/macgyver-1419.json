@@ -1,0 +1,289 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1419",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1419",
+  "problemText": "At a beach event, you find that the wind is blowing your feather-light signage away. You have a fringed beach towel, a paperback novel, a toy shovel made for toddlers, a smartphone without batteries, half-cracked plastic buckets with large holes in their bottoms, a basket of moist sand mixed with sea shells and beachballs, a roll of freezer-grade clingfilm, a plastic bag, a colour-faded frisbee. How can you keep your signage in place?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 488f7bd0b7e1",
+  "at": "2026-10-19T00:50:27.873Z"
+ },
+ "scene": {
+  "id": "beach_event",
+  "name": "the beach event",
+  "description": "A gathering on a beach exposed to the wind."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person attending the beach event."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "signage",
+   "name": "the signage",
+   "description": "Lightweight event signage.",
+   "at": "beach_event",
+   "properties": {
+    "placement_stability": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "beach_towel",
+   "name": "the beach towel",
+   "description": "A fringed beach towel.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paperback_novel",
+   "name": "the paperback novel",
+   "description": "A paperback novel.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "toy_shovel",
+   "name": "the toy shovel",
+   "description": "A small shovel made for toddlers.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "smartphone",
+   "name": "the smartphone",
+   "description": "A smartphone without batteries.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "plastic_buckets",
+   "name": "the plastic buckets",
+   "description": "A group of plastic buckets.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "structural_integrity": {
+     "value": 4,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "bottom_openings": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "basket",
+   "name": "the basket",
+   "description": "A basket.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sand",
+   "name": "the sand",
+   "description": "A quantity of beach sand.",
+   "at": "you",
+   "properties": {
+    "wetness": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "seashells",
+   "name": "the seashells",
+   "description": "A collection of seashells.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "beachballs",
+   "name": "the beachballs",
+   "description": "A group of beachballs.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "clingfilm",
+   "name": "the clingfilm",
+   "description": "A roll of freezer-grade clingfilm.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 3000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_bag",
+   "name": "the plastic bag",
+   "description": "A plastic bag.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "frisbee",
+   "name": "the frisbee",
+   "description": "A frisbee with faded colouring.",
+   "at": "you",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "signage",
+    "property": "placement_stability",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

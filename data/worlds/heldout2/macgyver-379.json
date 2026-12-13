@@ -1,0 +1,199 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-379",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "379",
+  "problemText": " You want to display a bouquet of flowers in your living room but don't have a vase. Tools available: a spaghetti jar, a roll of ribbon, a plastic container, a pitcher, tissue paper, a large glass, a pair of scissors, and a wine bottle (which is too narrow at the neck to host the bouquet)."
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 82db53f08461",
+  "at": "2026-10-18T23:27:32.781Z"
+ },
+ "scene": {
+  "id": "living_room",
+  "name": "the living room",
+  "description": "A living room where you want to display a bouquet of flowers. No vase is available, and the neck of the available wine bottle is too narrow to hold the bouquet."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are arranging flowers for display in your living room."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "bouquet",
+   "name": "the bouquet",
+   "description": "A bouquet of flowers.",
+   "at": "you",
+   "properties": {
+    "display_quality": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "spaghetti_jar",
+   "name": "the spaghetti jar",
+   "description": "A jar of the type used to hold spaghetti.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "ribbon",
+   "name": "the ribbon",
+   "description": "A roll of flexible ribbon.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 5,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_container",
+   "name": "the plastic container",
+   "description": "A plastic container.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pitcher",
+   "name": "the pitcher",
+   "description": "A pitcher for holding and pouring liquids.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "tissue_paper",
+   "name": "the tissue paper",
+   "description": "A supply of thin tissue paper.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "large_glass",
+   "name": "the large glass",
+   "description": "A large drinking glass.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "scissors",
+   "name": "the scissors",
+   "description": "A pair of scissors, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "wine_bottle",
+   "name": "the wine bottle",
+   "description": "A wine bottle with a narrow neck.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "bouquet",
+    "property": "display_quality",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

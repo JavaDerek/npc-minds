@@ -1,0 +1,221 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-333",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "333",
+  "problemText": " Your curtain rod is not fully locked in place and is hanging dangerously from the wall. Despite having a cell phone case, a decorative bowl, a pillow, a battery charger, a deck of cards, a hand fan, a computer mouse, a feather duster, a pocket dictionary, a corkscrew, and an ethernet cable, the ethernet cable is quite short and cannot reach any item sturdy enough to act as a brace. How do you secure the curtain rod without any screws or actual tools?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:01:00.628Z"
+ },
+ "scene": {
+  "id": "room",
+  "name": "the room",
+  "description": "You are in a room containing a wall-mounted curtain rod and various household belongings."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to secure a curtain rod without screws or conventional tools."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "curtain_rod",
+   "name": "the curtain rod",
+   "description": "A long rod used to support curtains.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "mount_security": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wall",
+   "name": "the wall",
+   "description": "An interior wall serving as a mounting surface.",
+   "at": "room",
+   "properties": {}
+  },
+  {
+   "id": "cell_phone_case",
+   "name": "the cell phone case",
+   "description": "A protective case designed to fit around a mobile phone.",
+   "at": "room",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "decorative_bowl",
+   "name": "the decorative bowl",
+   "description": "A bowl intended for decorative display.",
+   "at": "room",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pillow",
+   "name": "the pillow",
+   "description": "A soft household cushion.",
+   "at": "room",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "battery_charger",
+   "name": "the battery charger",
+   "description": "An electrical device designed to charge batteries.",
+   "at": "room",
+   "properties": {}
+  },
+  {
+   "id": "deck_of_cards",
+   "name": "the deck of cards",
+   "description": "A collection of playing cards, modeled as one item.",
+   "at": "room",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hand_fan",
+   "name": "the hand fan",
+   "description": "A handheld fan used to move air.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "computer_mouse",
+   "name": "the computer mouse",
+   "description": "A handheld pointing device used with computers.",
+   "at": "room",
+   "properties": {}
+  },
+  {
+   "id": "feather_duster",
+   "name": "the feather duster",
+   "description": "A lightweight dusting implement with a long handle and soft feathers.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "pocket_dictionary",
+   "name": "the pocket dictionary",
+   "description": "A small bound book containing word definitions.",
+   "at": "room",
+   "properties": {}
+  },
+  {
+   "id": "corkscrew",
+   "name": "the corkscrew",
+   "description": "A handheld implement with a pointed metal spiral.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "ethernet_cable",
+   "name": "the ethernet cable",
+   "description": "A short, flexible network cable.",
+   "at": "room",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "curtain_rod",
+    "property": "mount_security",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

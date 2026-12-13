@@ -1,0 +1,248 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1796",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1796",
+  "problemText": "You need to quickly cool a six-pack of soda, but your cooler is damaged and cannot hold ice. You have a heavy-duty metal grilling spatula, small-sized ice cubes, a large thick towel, an inflated beach ball, a large plastic bag with numerous small holes across its surface, and a metal bottle opener. The plastic bag has holes that the ice cubes slip out of, not holding the ice securely. How can you keep the sodas cool?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:15:17.051Z"
+ },
+ "scene": {
+  "id": "cooling_area",
+  "name": "the cooling area",
+  "description": "An area where beverages and portable cooling equipment are available."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person with access to beverages, ice, a cooler, and several miscellaneous objects."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "soda_six_pack",
+   "name": "the six-pack of soda",
+   "description": "A group of six sealed soda containers treated as one collection.",
+   "at": "cooling_area",
+   "properties": {
+    "temperature": {
+     "value": 23,
+     "min": 0,
+     "max": 40,
+     "unit": "C",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 5
+       },
+       {
+        "key": "moderate",
+        "cap": 10
+       },
+       {
+        "key": "major",
+        "cap": 18,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "cooler",
+   "name": "the cooler",
+   "description": "An insulated portable container designed for keeping food and drinks cold.",
+   "at": "cooling_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "ice_retention": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "grilling_spatula",
+   "name": "the metal grilling spatula",
+   "description": "A heavy-duty metal cooking implement with a long handle and a broad flat blade.",
+   "at": "cooling_area",
+   "properties": {
+    "length": {
+     "value": 42,
+     "min": 0,
+     "max": 42,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "ice_cubes",
+   "name": "the ice cubes",
+   "description": "A collection of small individual cubes of frozen water, treated as one item.",
+   "at": "cooling_area",
+   "properties": {
+    "temperature": {
+     "value": 0,
+     "min": -20,
+     "max": 30,
+     "unit": "C"
+    }
+   }
+  },
+  {
+   "id": "thick_towel",
+   "name": "the thick towel",
+   "description": "A large, thick piece of absorbent fabric.",
+   "at": "cooling_area",
+   "properties": {
+    "length": {
+     "value": 140,
+     "min": 0,
+     "max": 140,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "beach_ball",
+   "name": "the beach ball",
+   "description": "A lightweight inflatable plastic ball.",
+   "at": "cooling_area",
+   "properties": {
+    "inflation": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "plastic_bag",
+   "name": "the large plastic bag",
+   "description": "A large, thin, flexible plastic bag.",
+   "at": "cooling_area",
+   "properties": {
+    "length": {
+     "value": 65,
+     "min": 0,
+     "max": 65,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "perforation": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "bottle_opener",
+   "name": "the metal bottle opener",
+   "description": "A handheld metal implement for removing bottle caps.",
+   "at": "cooling_area",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "soda_six_pack",
+    "property": "temperature",
+    "op": "<=",
+    "value": 8
+   }
+  ]
+ }
+}

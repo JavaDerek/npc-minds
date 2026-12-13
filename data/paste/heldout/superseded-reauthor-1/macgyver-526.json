@@ -1,0 +1,310 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-526",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "526",
+  "problemText": "  You need to record a vocal presentation for your language class, but you live in a noisy neighborhood. You only have an old carpet, a set of dice, sewing kit, a baseball, some pillows, a small wardrobe, a smartphone, an ice pack, and a quiet-time window very early in the morning. The quiet-time window is extremely short, the smartphone’s microphone is damaged, and the wardrobe is already filled with clothes. How can you manage to record a clear and audible presentation?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2e01e7fe081918cfe622aa6b24aaa, the 'continue' reply)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:52:43.081Z"
+ },
+ "scene": {
+  "id": "recording_setting",
+  "name": "the noisy neighborhood",
+  "description": "The neighborhood is noisy apart from an extremely short quiet period very early in the morning.",
+  "properties": {
+   "noise": {
+    "value": 65,
+    "min": 0,
+    "max": 100,
+    "unit": "dB",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 3
+      },
+      {
+       "key": "moderate",
+       "cap": 15
+      },
+      {
+       "key": "major",
+       "cap": 40,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   },
+   "quiet_duration": {
+    "value": 30,
+    "min": 0,
+    "max": 120,
+    "unit": "s"
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are preparing a vocal presentation for a language class."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "carpet",
+   "name": "the old carpet",
+   "description": "The carpet is old.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "dice_set",
+   "name": "the set of dice",
+   "description": "The dice are modeled as one aggregate set with an unspecified count.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "sewing_kit",
+   "name": "the sewing kit",
+   "description": "The sewing kit is modeled as one aggregate kit with unspecified contents.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "baseball",
+   "name": "the baseball",
+   "description": "A baseball is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 7.4,
+     "min": 0,
+     "max": 7.4,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "pillows",
+   "name": "the pillows",
+   "description": "The pillows are modeled as one aggregate group with an unspecified count.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "wardrobe",
+   "name": "the small wardrobe",
+   "description": "The small wardrobe is already filled with clothing.",
+   "at": "recording_setting",
+   "properties": {
+    "length": {
+     "value": 140,
+     "min": 0,
+     "max": 140,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fill": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "smartphone",
+   "name": "the smartphone",
+   "description": "The smartphone has a damaged microphone.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "microphone_quality": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "ice_pack",
+   "name": "the ice pack",
+   "description": "An ice pack is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "temperature": {
+     "value": 0,
+     "min": -20,
+     "max": 30,
+     "unit": "degC"
+    }
+   }
+  },
+  {
+   "id": "recording",
+   "name": "the presentation recording",
+   "description": "The presentation recording has not yet been made.",
+   "at": "you",
+   "properties": {
+    "completion": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "clarity": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "audibility": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "recording",
+    "property": "completion",
+    "op": "==",
+    "value": 10
+   },
+   {
+    "entity": "recording",
+    "property": "clarity",
+    "op": ">=",
+    "value": 8
+   },
+   {
+    "entity": "recording",
+    "property": "audibility",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

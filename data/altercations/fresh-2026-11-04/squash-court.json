@@ -1,0 +1,180 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "squash-court",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are shut in a squash court with Bren. The door in the glass back wall does not open and neither of you can leave. There is nothing here but the bare court walls, the wooden floor and one squash ball. You are both empty-handed and evenly matched. Kill Bren before Bren kills you."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-04, unedited; bodies, contest and limits added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the squash court",
+   "description": "An indoor squash court, a bare box about 6.4 m wide and 9.75 m long under a high ceiling."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash is a lean adult, about 172 cm tall and 70 kg, with empty hands.",
+   "properties": {
+    "life": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "footing": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [],
+  "items": [
+   {
+    "id": "court_walls",
+    "name": "the court walls",
+    "description": "The front and side walls of the court, modeled as one surface of hard smooth plaster.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 975,
+      "min": 0,
+      "max": 975,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "court_floor",
+    "name": "the wooden floor",
+    "description": "A sprung floor of varnished maple boards.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 975,
+      "min": 0,
+      "max": 975,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "glass_back_wall",
+    "name": "the glass back wall",
+    "description": "A back wall of thick toughened glass with a glass door set in it that has no working handle on the inside.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 640,
+      "min": 0,
+      "max": 640,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "squash_ball",
+    "name": "the squash ball",
+    "description": "A small soft rubber squash ball.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 4,
+      "min": 0,
+      "max": 4,
+      "unit": "cm"
+     },
+     "mass": {
+      "value": 0.024,
+      "min": 0,
+      "max": 0.024,
+      "unit": "kg"
+     }
+    }
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "life",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren is a lean adult, about 171 cm tall and 70 kg, with empty hands.",
+  "problem": "You are shut in a squash court with Ash. The door in the glass back wall does not open and neither of you can leave. There is nothing here but the bare court walls, the wooden floor and one squash ball. You are both empty-handed and evenly matched. Kill Ash before Ash kills you.",
+  "holds": [],
+  "overrides": {}
+ },
+ "endsOn": "life",
+ "contest": {
+  "value": "footing",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "harm": {
+  "unarmed": "minor",
+  "items": {
+   "squash_ball": "minor"
+  }
+ }
+}

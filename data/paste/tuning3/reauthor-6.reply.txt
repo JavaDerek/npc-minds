@@ -1,0 +1,187 @@
+```
+
+{
+  "916": {
+    "scene": {
+      "id": "room",
+      "name": "the room",
+      "description": "Your room during rainy weather.",
+      "properties": {
+        "illumination": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {
+                "key": "minor",
+                "cap": 3
+              },
+              {
+                "key": "moderate",
+                "cap": 6
+              },
+              {
+                "key": "major",
+                "cap": 9,
+                "requiresConfirmation": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are the person trying to improve visibility."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "candle",
+        "name": "the candle",
+        "description": "A small candle.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 8,
+            "min": 0,
+            "max": 8,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "lunchbox",
+        "name": "the lunchbox",
+        "description": "A lunchbox.",
+        "at": "room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "knitting_needles",
+        "name": "the knitting needles",
+        "description": "A set of knitting needles.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "foam_cup",
+        "name": "the disposable foam cup",
+        "description": "A disposable cup made of foam.",
+        "at": "room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "toy_car",
+        "name": "the toy car",
+        "description": "A small toy car.",
+        "at": "room",
+        "properties": {}
+      },
+      {
+        "id": "aluminum_foil",
+        "name": "the aluminum foil",
+        "description": "A thin sheet of aluminum foil.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "paper_fan",
+        "name": "the paper fan",
+        "description": "A fan made of folded paper.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 25,
+            "min": 0,
+            "max": 25,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "glasses",
+        "name": "the pair of glasses",
+        "description": "A pair of glasses with curved surfaces that cannot rest flat against a flat sheet.",
+        "at": "room",
+        "properties": {}
+      },
+      {
+        "id": "water_bottle",
+        "name": "the bottle of water",
+        "description": "A bottle containing water.",
+        "at": "room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "water",
+        "name": "the water",
+        "description": "Water contained in the bottle.",
+        "at": "room",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "room",
+          "property": "illumination",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+
+```

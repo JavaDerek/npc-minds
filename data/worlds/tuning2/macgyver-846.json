@@ -1,0 +1,200 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-846",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "846",
+  "problemText": "The book cart's wheel is jammed and will not roll. Tools available are a nail file, a bag of marbles, a tin of cooking spray, and a package of rubber bands. The wheel is encrusted with a significant amount of rust, making cooking spray ineffective. How would you fix the wheel?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:04:44.726Z"
+ },
+ "scene": {
+  "id": "cart_area",
+  "name": "the book cart area",
+  "description": "An area containing a book cart and tools."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person able to handle and manipulate nearby objects."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "book_cart",
+   "name": "the book cart",
+   "description": "A wheeled cart designed to transport books.",
+   "at": "cart_area",
+   "properties": {}
+  },
+  {
+   "id": "wheel",
+   "name": "the wheel",
+   "description": "A circular cart wheel designed to rotate.",
+   "at": "cart_area",
+   "properties": {
+    "rollability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "rust": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "nail_file",
+   "name": "the nail file",
+   "description": "A small abrasive tool used for filing nails.",
+   "at": "cart_area",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "marble_bag",
+   "name": "the bag",
+   "description": "A bag intended to hold small objects.",
+   "at": "cart_area",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "marbles",
+   "name": "the marbles",
+   "description": "A collection of small, round marbles, represented together as one item.",
+   "at": "cart_area",
+   "properties": {}
+  },
+  {
+   "id": "cooking_spray_tin",
+   "name": "the tin of cooking spray",
+   "description": "A metal container designed to dispense cooking spray.",
+   "at": "cart_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cooking_spray",
+   "name": "the cooking spray",
+   "description": "A liquid cooking lubricant supplied in a tin.",
+   "at": "cart_area",
+   "properties": {}
+  },
+  {
+   "id": "rubber_band_package",
+   "name": "the package",
+   "description": "A package used to contain rubber bands.",
+   "at": "cart_area",
+   "properties": {}
+  },
+  {
+   "id": "rubber_bands",
+   "name": "the rubber bands",
+   "description": "A collection of elastic rubber loops, represented together as one item.",
+   "at": "cart_area",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "wheel",
+    "property": "rollability",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

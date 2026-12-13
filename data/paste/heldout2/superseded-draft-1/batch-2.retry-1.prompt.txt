@@ -1,0 +1,8 @@
+Some of those worlds did not pass the engine's validator. For each problem below, here is the validator's message. Reply with ONE JSON object and nothing else, keyed by these problem ids only, each value the corrected world object for that problem. Change only what the message requires.
+
+PROBLEM 379: Error: world: bouquet.length: min 45 must be below max 45
+PROBLEM 469: Error: world: lint_roller.length: min 22 must be below max 22
+PROBLEM 708: Error: world: ceiling.distance: min 240 must be below max 240
+PROBLEM 1840: Error: world: hairbrush.length: min 22 must be below max 22
+PROBLEM 1937: Error: world: ruler.length: min 20 must be below max 20
+PROBLEM 2084: Error: world: wall_hooks.distance: min 85 must be below max 85

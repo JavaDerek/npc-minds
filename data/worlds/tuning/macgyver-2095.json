@@ -1,0 +1,209 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-2095",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "2095",
+  "problemText": "A young cherry tomato plant in your vegetable garden is struggling in the summer heat. Your watering can has mysteriously gone missing, but you still have water access via a twenty-foot garden hose, a 3-gallon metal bucket with a wooden handle, a pile of wheat straw by the garden shed, a rectangular five-gallon jug of water, a carbon steel spade that's been handed down for generations, and a transparent thin non-waterproof plastic bag. How do you quench your tomato plant's thirst and keep it healthy?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.182Z"
+ },
+ "scene": {
+  "id": "vegetable_garden",
+  "name": "the vegetable garden",
+  "description": "This vegetable garden is experiencing summer heat."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to relieve thirst and maintain healthy growth, but your watering can is missing."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "tomato_plant",
+   "name": "the young cherry tomato plant",
+   "description": "This young cherry tomato plant is thirsty and struggling in the summer heat.",
+   "at": "vegetable_garden",
+   "properties": {
+    "healthy_hydration": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "garden_hose",
+   "name": "the twenty-foot garden hose",
+   "description": "This twenty-foot garden hose provides access to water.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 609.6,
+     "min": 0,
+     "max": 609.6,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "metal_bucket",
+   "name": "the three-gallon metal bucket",
+   "description": "This three-gallon metal bucket has a wooden handle.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "capacity": {
+     "value": 11.36,
+     "min": 0,
+     "max": 11.36,
+     "unit": "L"
+    }
+   }
+  },
+  {
+   "id": "wheat_straw",
+   "name": "the pile of wheat straw",
+   "description": "This is the available pile of wheat straw, modeled as one collection.",
+   "at": "vegetable_garden",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "garden_shed",
+   "name": "the garden shed",
+   "description": "This is the garden shed mentioned in the setting.",
+   "at": "vegetable_garden",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "water_jug",
+   "name": "the five-gallon jug of water",
+   "description": "This rectangular five-gallon jug is full of water.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "capacity": {
+     "value": 18.93,
+     "min": 0,
+     "max": 18.93,
+     "unit": "L"
+    }
+   }
+  },
+  {
+   "id": "carbon_steel_spade",
+   "name": "the inherited carbon steel spade",
+   "description": "This carbon steel spade has been handed down for generations.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_bag",
+   "name": "the thin transparent plastic bag",
+   "description": "This transparent plastic bag is thin and not waterproof.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "tomato_plant",
+    "property": "healthy_hydration",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

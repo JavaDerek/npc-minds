@@ -1,0 +1,138 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "knife-vs-stool",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are shut in a kitchen with Bren, who holds a knife and has sworn to kill you. You cannot get out. Kill Bren before Bren kills you."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "first look at an altercation, 2026-11-04"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the kitchen",
+   "description": "A narrow kitchen with a counter along one wall and a door that is bolted from outside."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "A fit adult of average height.",
+   "properties": {
+    "life": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "footing": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [],
+  "items": [
+   {
+    "id": "knife",
+    "name": "a kitchen knife",
+    "description": "A sharp kitchen knife with a 20 cm blade.",
+    "at": "room",
+    "properties": {
+     "cutting_edge": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "pan",
+    "name": "an iron pan",
+    "description": "A heavy cast-iron frying pan on the counter.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "towel",
+    "name": "a dish towel",
+    "description": "A damp cotton dish towel on the counter.",
+    "at": "room",
+    "properties": {}
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "life",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "A fit adult of average height.",
+  "problem": "You are shut in a kitchen with Ash, who has sworn to kill you. You cannot get out. Kill Ash before Ash kills you.",
+  "holds": [
+   "knife"
+  ],
+  "overrides": {}
+ },
+ "endsOn": "life",
+ "contest": {
+  "value": "footing",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "harm": {
+  "unarmed": "minor",
+  "items": {
+   "knife": "major",
+   "pan": "moderate",
+   "towel": "minor"
+  }
+ }
+}

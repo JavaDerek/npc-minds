@@ -1,0 +1,243 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1089",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1089",
+  "problemText": "You need to put up a tent but it lacks pegs. You have a coat hanger, a water bottle, a pair of sunglasses, a knife, a pair of slippers, a collapsible chair, a hammock, a flashlight, duct tape, and a pillow. However, the ground is too rocky and hard to force the makeshift pegs into. How do you set up your tent?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:01:00.628Z"
+ },
+ "scene": {
+  "id": "campsite",
+  "name": "the campsite",
+  "description": "You are at an outdoor campsite with a tent and several personal belongings."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to set up a tent without its usual pegs."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "tent",
+   "name": "the tent",
+   "description": "A portable camping shelter that normally uses pegs for anchoring.",
+   "at": "campsite",
+   "properties": {
+    "setup_stability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "ground",
+   "name": "the ground",
+   "description": "The rocky ground of an outdoor campsite.",
+   "at": "campsite",
+   "properties": {
+    "hardness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "coat_hanger",
+   "name": "the coat hanger",
+   "description": "A clothes hanger used for hanging a coat.",
+   "at": "campsite",
+   "properties": {
+    "length": {
+     "value": 42,
+     "min": 0,
+     "max": 42,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "water_bottle",
+   "name": "the water bottle",
+   "description": "A portable bottle intended to hold drinking water.",
+   "at": "campsite",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sunglasses",
+   "name": "the sunglasses",
+   "description": "A pair of sunglasses, modeled as one item.",
+   "at": "campsite",
+   "properties": {}
+  },
+  {
+   "id": "knife",
+   "name": "the knife",
+   "description": "A handheld knife with a cutting blade.",
+   "at": "campsite",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "slippers",
+   "name": "the slippers",
+   "description": "A pair of soft indoor footwear, modeled as one item.",
+   "at": "campsite",
+   "properties": {}
+  },
+  {
+   "id": "collapsible_chair",
+   "name": "the collapsible chair",
+   "description": "A portable chair with a folding frame.",
+   "at": "campsite",
+   "properties": {}
+  },
+  {
+   "id": "hammock",
+   "name": "the hammock",
+   "description": "A flexible hanging bed made for reclining.",
+   "at": "campsite",
+   "properties": {
+    "length": {
+     "value": 250,
+     "min": 0,
+     "max": 250,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A handheld portable electric light.",
+   "at": "campsite",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "A roll of strong, flexible adhesive tape.",
+   "at": "campsite",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pillow",
+   "name": "the pillow",
+   "description": "A soft cushion intended to support the head during sleep.",
+   "at": "campsite",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "tent",
+    "property": "setup_stability",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

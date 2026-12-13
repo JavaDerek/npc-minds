@@ -1,0 +1,172 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1576",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1576",
+  "problemText": "You need to change the channel on your analog TV but the knob has gone missing. The channel selector mechanism is deeply recessed into the TV and has small protrusions that require a precise object to manipulate. You have a flimsy toothpick, a small magnet with limited strength, a pencil with no eraser at the end, a metallic paperclip that has been straightened out, a heavy metal spoon, and a highly elastic rubber band. How can you change the channel?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.479Z"
+ },
+ "scene": {
+  "id": "television_area",
+  "name": "the viewing area",
+  "description": "This is the setting for changing an analog channel."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You want to change the channel despite a missing control knob."
+ },
+ "places": [
+  {
+   "id": "recessed_selector",
+   "name": "the recessed channel selector",
+   "description": "This channel-selector mechanism is deeply recessed and has small protrusions requiring precise manipulation.",
+   "properties": {
+    "distance": {
+     "value": 5,
+     "min": 0,
+     "max": 5,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "analog_tv",
+   "name": "the analog TV",
+   "description": "This analog TV is missing its channel knob.",
+   "at": "television_area",
+   "properties": {
+    "channel_selection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "flimsy_toothpick",
+   "name": "the flimsy toothpick",
+   "description": "This toothpick is flimsy.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 6.5,
+     "min": 0,
+     "max": 6.5,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "small_magnet",
+   "name": "the small weak magnet",
+   "description": "This magnet is small and has limited magnetic strength.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "pencil",
+   "name": "the pencil without an eraser",
+   "description": "This pencil has no eraser at its end.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "straightened_paperclip",
+   "name": "the straightened metal paperclip",
+   "description": "This metallic paperclip has already been straightened.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 9,
+     "min": 0,
+     "max": 9,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "metal_spoon",
+   "name": "the heavy metal spoon",
+   "description": "This spoon is heavy and made of metal.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "rubber_band",
+   "name": "the highly elastic rubber band",
+   "description": "This rubber band is highly elastic.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 5,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "analog_tv",
+    "property": "channel_selection",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

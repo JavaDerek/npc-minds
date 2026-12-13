@@ -1,0 +1,792 @@
+{
+  "1633": {
+    "scene": {
+      "id": "kitchen",
+      "name": "the kitchen",
+      "description": "This is a kitchen."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are attempting a repair."
+    },
+    "places": [
+      {
+        "id": "deep_recess",
+        "name": "the deep recess",
+        "description": "The recess is deep, narrow, and beyond fingertip reach.",
+        "properties": {
+          "distance": {
+            "value": 1.5,
+            "min": 0,
+            "max": 1.5,
+            "unit": "cm"
+          },
+          "opening_width": {
+            "value": 0.6,
+            "min": 0,
+            "max": 0.6,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "wall",
+        "name": "the wall",
+        "description": "The wall is a vertical surface.",
+        "at": "kitchen",
+        "properties": {}
+      },
+      {
+        "id": "hinge",
+        "name": "the hinge",
+        "description": "The hinge has come loose but is not detached.",
+        "at": "kitchen",
+        "properties": {
+          "length": {
+            "value": 7,
+            "min": 0,
+            "max": 7,
+            "unit": "cm"
+          },
+          "looseness": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "screw",
+        "name": "the screw",
+        "description": "The screw is deep-set, has a Phillips head with a tiny slotted end, and cannot be operated with a straight edge.",
+        "at": "deep_recess",
+        "properties": {
+          "length": {
+            "value": 2.5,
+            "min": 0,
+            "max": 2.5,
+            "unit": "cm"
+          },
+          "drive_width": {
+            "value": 0.3,
+            "min": 0,
+            "max": 0.3,
+            "unit": "cm"
+          },
+          "straight_edge_compatible": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "plastic_fork",
+        "name": "the plastic fork",
+        "description": "The fork is made of plastic.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 0,
+            "max": 18,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "cutting_edge": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "penny",
+        "name": "the penny",
+        "description": "The penny is small and worn.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 1.9,
+            "min": 0,
+            "max": 1.9,
+            "unit": "cm"
+          },
+          "diameter": {
+            "value": 1.9,
+            "min": 0,
+            "max": 1.9,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "cutting_edge": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "rusty_pliers",
+        "name": "the pair of rusty pliers",
+        "description": "The rusty pair of pliers is modeled as one tool.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 17,
+            "min": 0,
+            "max": 17,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "paper_clip",
+        "name": "the thick paper clip",
+        "description": "The paper clip is thick.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 3.5,
+            "min": 0,
+            "max": 10,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "cutting_edge": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "butter_knife",
+        "name": "the blunt butter knife",
+        "description": "The butter knife is blunt and has a straight edge.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "cutting_edge": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "frying_pan",
+        "name": "the heavy iron frying pan",
+        "description": "The frying pan is heavy and made of iron.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 40,
+            "min": 0,
+            "max": 40,
+            "unit": "cm"
+          },
+          "mass": {
+            "value": 2.5,
+            "min": 0,
+            "max": 2.5,
+            "unit": "kg"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "hinge",
+          "property": "looseness",
+          "op": "==",
+          "value": 0
+        }
+      ]
+    }
+  },
+  "359": {
+    "scene": {
+      "id": "bookcase_area",
+      "name": "the surrounding area",
+      "description": "This is the surrounding area at ordinary standing level."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are present and able to act."
+    },
+    "places": [
+      {
+        "id": "top_shelf",
+        "name": "the top shelf",
+        "description": "The top shelf is high above standing hand reach.",
+        "properties": {
+          "distance": {
+            "value": 60,
+            "min": 0,
+            "max": 60,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "bookcase",
+        "name": "the high bookcase",
+        "description": "The bookcase is high.",
+        "at": "bookcase_area",
+        "properties": {
+          "height": {
+            "value": 260,
+            "min": 0,
+            "max": 260,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "cat",
+        "name": "the cat",
+        "description": "The cat has climbed high and does not respond to laser illumination.",
+        "at": "top_shelf",
+        "properties": {
+          "length": {
+            "value": 45,
+            "min": 0,
+            "max": 45,
+            "unit": "cm"
+          },
+          "mass": {
+            "value": 4,
+            "min": 0,
+            "max": 4,
+            "unit": "kg"
+          },
+          "laser_response": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          },
+          "injury": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "laser_pointer",
+        "name": "the laser pointer",
+        "description": "The laser pointer is inoperative because its battery charge is exhausted.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "cm"
+          },
+          "battery_charge": {
+            "value": 0,
+            "min": 0,
+            "max": 100,
+            "unit": "%"
+          },
+          "brightness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "pillow",
+        "name": "the pillow",
+        "description": "The pillow is available.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 60,
+            "min": 0,
+            "max": 60,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "step_stool",
+        "name": "the step stool",
+        "description": "The step stool is available.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 40,
+            "min": 0,
+            "max": 40,
+            "unit": "cm"
+          },
+          "height": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "soft_blanket",
+        "name": "the soft blanket",
+        "description": "The blanket is soft.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 180,
+            "min": 0,
+            "max": 180,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "softness": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "long_stick",
+        "name": "the long stick",
+        "description": "The stick is long.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 180,
+            "min": 0,
+            "max": 180,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "backpack",
+        "name": "the backpack",
+        "description": "The backpack is available.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 45,
+            "min": 0,
+            "max": 45,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "item": "cat",
+          "at": "bookcase_area"
+        },
+        {
+          "entity": "cat",
+          "property": "injury",
+          "op": "==",
+          "value": 0
+        }
+      ]
+    }
+  },
+  "1641": {
+    "scene": {
+      "id": "roadside",
+      "name": "the roadside area",
+      "description": "This is a silent, snowy outdoor setting."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are alone."
+    },
+    "places": [
+      {
+        "id": "ditch",
+        "name": "the ditch",
+        "description": "The ditch is recessed below the surrounding surface.",
+        "properties": {
+          "distance": {
+            "value": 60,
+            "min": 0,
+            "max": 60,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "road",
+        "name": "the road",
+        "description": "The road is snowy and silent.",
+        "at": "roadside",
+        "properties": {}
+      },
+      {
+        "id": "car",
+        "name": "the car",
+        "description": "The car is stuck and immobilized.",
+        "at": "ditch",
+        "properties": {
+          "length": {
+            "value": 450,
+            "min": 0,
+            "max": 450,
+            "unit": "cm"
+          },
+          "mass": {
+            "value": 1500,
+            "min": 0,
+            "max": 1500,
+            "unit": "kg"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "stranded": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "snow",
+        "name": "the snow",
+        "description": "The snow is modeled as one accumulation two feet deep.",
+        "at": "ditch",
+        "properties": {
+          "depth": {
+            "value": 60.96,
+            "min": 0,
+            "max": 60.96,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the dim flashlight",
+        "description": "The flashlight is dim and has dwindling battery charge.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 15,
+            "min": 0,
+            "max": 15,
+            "unit": "cm"
+          },
+          "brightness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          },
+          "battery_charge": {
+            "value": 10,
+            "min": 0,
+            "max": 100,
+            "unit": "%"
+          }
+        }
+      },
+      {
+        "id": "gloves",
+        "name": "the pair of gloves",
+        "description": "The pair of gloves is modeled as one soaked, freezing pair.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 25,
+            "min": 0,
+            "max": 25,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "wetness": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          },
+          "temperature": {
+            "value": 0,
+            "min": -40,
+            "max": 40,
+            "unit": "°C"
+          }
+        }
+      },
+      {
+        "id": "torn_umbrella",
+        "name": "the torn umbrella",
+        "description": "The umbrella is torn.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 85,
+            "min": 0,
+            "max": 85,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "cat_litter_bag",
+        "name": "the bag of hardened clumping cat litter",
+        "description": "The bag of hardened clumping cat litter is modeled as one filled package.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 40,
+            "min": 0,
+            "max": 40,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hardness": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "granola_bar_box",
+        "name": "the box of stale granola bars",
+        "description": "The box of stale granola bars is modeled as one filled package with an unspecified count.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "floor_mat",
+        "name": "the tattered floor mat",
+        "description": "The floor mat is tattered.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 60,
+            "min": 0,
+            "max": 60,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "item": "car",
+          "at": "roadside"
+        },
+        {
+          "entity": "car",
+          "property": "stranded",
+          "op": "==",
+          "value": 0
+        }
+      ]
+    }
+  }
+}

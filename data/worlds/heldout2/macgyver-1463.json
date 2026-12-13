@@ -1,0 +1,209 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1463",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1463",
+  "problemText": "A branch from a dead tree is threatening to fall onto your shed but you have no chainsaw. You have a roll of wire, a basketball, a thick woolen scarf, a metal coat hanger, a box of nails, and a stepladder. However, your basketball is deflated and your roll of wire is thin. How can you remove or secure the branch?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:19:14.868Z"
+ },
+ "scene": {
+  "id": "yard",
+  "name": "the yard",
+  "description": "An outdoor yard containing a dead tree and a shed."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person working outdoors near a dead tree."
+ },
+ "places": [
+  {
+   "id": "upper_tree",
+   "name": "the upper tree",
+   "description": "The elevated upper part of a dead tree, beyond ordinary hand reach.",
+   "properties": {
+    "distance": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "branch",
+   "name": "the branch",
+   "description": "A substantial woody branch extending from a tree.",
+   "at": "upper_tree",
+   "properties": {
+    "fall_risk": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "shed",
+   "name": "the shed",
+   "description": "A small outdoor storage shed.",
+   "at": "yard",
+   "properties": {}
+  },
+  {
+   "id": "wire",
+   "name": "the roll of wire",
+   "description": "A roll of thin metal wire.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 800,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "basketball",
+   "name": "the basketball",
+   "description": "An inflatable basketball.",
+   "at": "you",
+   "properties": {
+    "inflation": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "woolen_scarf",
+   "name": "the woolen scarf",
+   "description": "A thick woolen scarf made from flexible fabric.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 170,
+     "min": 0,
+     "max": 170,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "coat_hanger",
+   "name": "the metal coat hanger",
+   "description": "A coat hanger made from metal wire.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "box_of_nails",
+   "name": "the box of nails",
+   "description": "A box containing a collection of metal nails, treated as one item.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "stepladder",
+   "name": "the stepladder",
+   "description": "A portable folding stepladder intended to support a person standing above ground level.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "branch",
+    "property": "fall_risk",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

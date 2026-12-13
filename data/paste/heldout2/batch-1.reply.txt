@@ -1,0 +1,780 @@
+```
+{
+  "1825": {
+    "scene": {
+      "id": "snowy_terrain",
+      "name": "the snowy terrain",
+      "description": "An open expanse of snow where you intend to create an intricate maze navigated using only footprints."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are standing on snowy terrain with supplies for creating a maze."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "snowfield",
+        "name": "the snowfield",
+        "description": "A continuous surface of snow.",
+        "at": "snowy_terrain",
+        "properties": {
+          "footprint_maze_quality": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "sled",
+        "name": "the sled",
+        "description": "A heavy-duty sled with a warped edge on its right side.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "whistle",
+        "name": "the whistle",
+        "description": "A metal whistle that produces a high-pitched sound.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "ski_pole",
+        "name": "the ski pole",
+        "description": "A single aluminium ski pole bent near its bottom.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 115, "min": 0, "max": 115, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "umbrella",
+        "name": "the umbrella",
+        "description": "A large patterned umbrella with a wooden handle.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 90, "min": 0, "max": 90, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "map",
+        "name": "the map",
+        "description": "A slightly torn geographical map of the local mountain range.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 60, "min": 0, "max": 60, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "tin_can",
+        "name": "the tin can",
+        "description": "A dented tin can with a reflective surface.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "snowfield",
+          "property": "footprint_maze_quality",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "685": {
+    "scene": {
+      "id": "hotel_room",
+      "name": "the hotel room",
+      "description": "A hotel room with a white carpet on which wine has accidentally been spilled."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are in the hotel room with available cleaning supplies."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "carpet",
+        "name": "the carpet",
+        "description": "A white hotel carpet made of material that absorbs liquids poorly.",
+        "at": "hotel_room",
+        "properties": {
+          "wine_stain_severity": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "coffee_filter",
+        "name": "the coffee filter",
+        "description": "A disposable coffee filter.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "vinegar",
+        "name": "the vinegar",
+        "description": "White vinegar that is too diluted.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "hairdryer",
+        "name": "the hairdryer",
+        "description": "A handheld electric hairdryer.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "spoon",
+        "name": "the spoon",
+        "description": "An ordinary spoon.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 16, "min": 0, "max": 16, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "dish_soap_bottle",
+        "name": "the dish soap bottle",
+        "description": "A bottle containing dish soap.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "toothpaste",
+        "name": "the toothpaste",
+        "description": "A supply of toothpaste.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "cotton_towel",
+        "name": "the cotton towel",
+        "description": "A towel made of cotton fabric.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 60, "min": 0, "max": 60, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "coffee_pot",
+        "name": "the coffee pot",
+        "description": "A coffee pot.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "carpet",
+          "property": "wine_stain_severity",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "1152": {
+    "scene": {
+      "id": "eating_area",
+      "name": "the eating area",
+      "description": "An area where you have soup that is too hot to eat comfortably. No fan is available."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You have hot soup and several everyday items available."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "soup",
+        "name": "the soup",
+        "description": "A serving of soup whose original taste is to be preserved.",
+        "at": "eating_area",
+        "properties": {
+          "temperature": {
+            "value": 80,
+            "min": 0,
+            "max": 100,
+            "unit": "C",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 8},
+                {"key": "moderate", "cap": 20},
+                {"key": "major", "cap": 40, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "taste_change": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "paper_plate",
+        "name": "the paper plate",
+        "description": "A disposable plate made of paper.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 23, "min": 0, "max": 23, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "cotton_swab",
+        "name": "the cotton swab",
+        "description": "A small cotton swab.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 8, "unit": "cm"}
+        }
+      },
+      {
+        "id": "sponge",
+        "name": "the sponge",
+        "description": "A soft, absorbent sponge.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "napkin",
+        "name": "the napkin",
+        "description": "An ordinary napkin.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "straw",
+        "name": "the straw",
+        "description": "A hollow drinking straw.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "serving_spoon",
+        "name": "the serving spoon",
+        "description": "A large serving spoon.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "fork",
+        "name": "the fork",
+        "description": "An ordinary eating fork.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"}
+        }
+      },
+      {
+        "id": "fruit_juice_ice_cubes",
+        "name": "the fruit juice ice cubes",
+        "description": "A group of ice cubes made from frozen fruit juice, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "temperature": {"value": -5, "min": -20, "max": 20, "unit": "C"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "soup",
+          "property": "temperature",
+          "op": "<=",
+          "value": 45
+        },
+        {
+          "entity": "soup",
+          "property": "taste_change",
+          "op": "==",
+          "value": 0
+        }
+      ]
+    }
+  },
+  "1821": {
+    "scene": {
+      "id": "open_water",
+      "name": "the open water",
+      "description": "You are aboard a boat drifting dangerously toward sharp rocks. A persistent wind pushes toward the rocks, and the engine has failed."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are aboard the drifting boat with several damaged or imperfect supplies."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "boat",
+        "name": "the boat",
+        "description": "A boat floating on open water.",
+        "at": "open_water",
+        "properties": {
+          "rock_collision_risk": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "engine",
+        "name": "the engine",
+        "description": "A boat engine.",
+        "at": "open_water",
+        "properties": {
+          "operability": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "sharp_rocks",
+        "name": "the sharp rocks",
+        "description": "A cluster of sharp rocks protruding from the water.",
+        "at": "open_water",
+        "properties": {}
+      },
+      {
+        "id": "plastic_bag",
+        "name": "the plastic bag",
+        "description": "A large bag made of thin plastic.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 80, "min": 0, "max": 80, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "glass_bottle",
+        "name": "the glass bottle",
+        "description": "A broken glass bottle with sharp edges.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "surfboard",
+        "name": "the surfboard",
+        "description": "A surfboard with a long crack along its middle.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 200, "min": 0, "max": 200, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rope",
+        "name": "the rope",
+        "description": "A ten-foot piece of medium-thickness rope with worn ends.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 304.8, "min": 0, "max": 304.8, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "wooden_paddle",
+        "name": "the wooden paddle",
+        "description": "A wooden paddle with a loose handle that wobbles when moved.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "inflatable_ring",
+        "name": "the inflatable ring",
+        "description": "A large inflatable ring.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "inflation": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "leak": {
+            "value": 3,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "boat",
+          "property": "rock_collision_risk",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "399": {
+    "scene": {
+      "id": "bedroom",
+      "name": "the bedroom",
+      "description": "You are inside a bedroom with a locked door. You cannot find the key, and you want to unlock the door and leave."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are inside the bedroom with several everyday objects available."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "bedroom_door",
+        "name": "the bedroom door",
+        "description": "An interior bedroom door.",
+        "at": "bedroom",
+        "properties": {
+          "exit_access": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "newspaper",
+        "name": "the newspaper",
+        "description": "An ordinary newspaper.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 60, "min": 0, "max": 60, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "drinking_straw",
+        "name": "the drinking straw",
+        "description": "A hollow drinking straw.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "coat_hanger",
+        "name": "the coat hanger",
+        "description": "A coat hanger.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 42, "min": 0, "max": 42, "unit": "cm"}
+        }
+      },
+      {
+        "id": "chewing_gum",
+        "name": "the chewing gum",
+        "description": "A piece of chewing gum.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "sticky": {"value": 8, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "tape_roll",
+        "name": "the roll of tape",
+        "description": "A roll of adhesive tape.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 500, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "compass",
+        "name": "the compass",
+        "description": "A compass.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "nail_polish",
+        "name": "the nail polish",
+        "description": "A bottle of nail polish.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "headphones",
+        "name": "the headphones",
+        "description": "A pair of headphones, modeled as one item.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "magazine",
+        "name": "the magazine",
+        "description": "An old magazine.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paper_clips",
+        "name": "the paper clips",
+        "description": "A few plastic-coated paper clips, modeled as one group item.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "bedroom_door",
+          "property": "exit_access",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1037": {
+    "scene": {
+      "id": "snowy_yard",
+      "name": "the snowy yard",
+      "description": "An outdoor area with snow available and a kiddie pool that you want to fill with snow as a playground for your dogs. No shovel or bucket is available."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are outside with access to several household and gardening items."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "kiddie_pool",
+        "name": "the kiddie pool",
+        "description": "A shallow recreational pool intended for small children.",
+        "at": "snowy_yard",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "snow_fill": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "snow",
+        "name": "the snow",
+        "description": "A quantity of loose snow covering the outdoor area, modeled as one item.",
+        "at": "snowy_yard",
+        "properties": {}
+      },
+      {
+        "id": "blanket",
+        "name": "the blanket",
+        "description": "A large flexible blanket.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "pool_float",
+        "name": "the pool float",
+        "description": "A recreational pool float.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "grill_spatula",
+        "name": "the grill spatula",
+        "description": "A small grill spatula with many holes through which snow falls when scooped.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 32, "min": 0, "max": 32, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "dustpan",
+        "name": "the dustpan",
+        "description": "A small dustpan with many holes through which snow falls when scooped.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "garden_hose",
+        "name": "the garden hose",
+        "description": "A flexible garden hose.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 600, "min": 0, "max": 600, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "barbecue_grill",
+        "name": "the barbecue grill",
+        "description": "An outdoor barbecue grill.",
+        "at": "snowy_yard",
+        "properties": {}
+      },
+      {
+        "id": "gardening_gloves",
+        "name": "the gardening gloves",
+        "description": "A pair of protective gardening gloves, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "kiddie_pool",
+          "property": "snow_fill",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+```

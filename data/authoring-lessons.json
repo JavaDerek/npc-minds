@@ -1,0 +1,288 @@
+{
+ "about": "The authoring lessons ledger. Every lesson here is in the author prompt (src/author/prompt.ts builds AUTHOR_SYSTEM from it, and the prompt version carries its hash) and is enforced by a validator rule (src/world/schema.ts VALIDATOR_RULES) and/or an audit checklist line (src/audit/audit.ts). A re-author request may cite only these ids (npm run paste -- reauthor). A new correction is added here first, never sent as a one-off note.",
+ "lessons": [
+  {
+   "id": "L1",
+   "title": "a goal must be reachable",
+   "promptText": "Every goal condition on a property other than \"length\" must be on a property you mark improvisable: moving, joining, bending, cutting and lengthening change where things are, what they are joined to, their shape and their length, and nothing else, so any other quantity the aim depends on (damage, an opening, standing upright, rust, protection) changes only through an improvised ruling. Give such a property tiers wide enough that a few rulings can reach the goal value.",
+   "enforcement": [
+    { "kind": "validator", "rule": "goal-reachable" },
+    { "kind": "audit", "checklistLine": "Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts." }
+   ],
+   "source": {
+    "set": "tuning",
+    "problems": ["1226", "1376", "1402", "652"],
+    "date": "2026-10-16",
+    "note": "Tuning batch 1 at prompt draft-1: four of five valid worlds had goals on values nothing could move (commit 4dcc832, data/paste/tuning/superseded-draft-1/)."
+   }
+  },
+  {
+   "id": "L2",
+   "title": "declare one thing once",
+   "promptText": "Declare each thing once. A thing the person can reach is an item; a spot beyond reach is a place; never both. If a shelf, an opening or a ledge lies beyond reach, declare it as the place only, and do not also declare an item for it at the scene, under the same id or any other.",
+   "enforcement": [
+    { "kind": "validator", "rule": "item-place-distinct-ids" },
+    { "kind": "audit", "checklistLine": "No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing." }
+   ],
+   "source": {
+    "set": "tuning",
+    "problems": ["359", "1633"],
+    "date": "2026-10-17",
+    "note": "Re-author 1 (data/paste/tuning/reauthor-1.prompt.txt): a shelf declared as an item at the scene and as a place beyond reach; an opening declared as an item and as a place."
+   }
+  },
+  {
+   "id": "L3",
+   "title": "state the aim, not a method",
+   "promptText": "The goal states the problem's aim, the state of affairs the problem asks for, never one way of reaching it: a loose fitting no longer loose, not the fitting attached to the wall; a vehicle free to drive away, not the vehicle resting on the road. A join or a location in the goal is a method unless the problem itself asks for exactly that. The goal is never already true in the world you describe.",
+   "enforcement": [
+    { "kind": "validator", "rule": "goal-not-already-met" },
+    { "kind": "audit", "checklistLine": "The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for." }
+   ],
+   "source": {
+    "set": "tuning",
+    "problems": ["1633", "1641"],
+    "date": "2026-10-17",
+    "note": "Re-author 1: 'hinge joined to wall (attached)' for a hinge that had only come loose; 'the car rests on the road' for getting a car out of a ditch."
+   }
+  },
+  {
+   "id": "L4",
+   "title": "a goal never needs a move nothing listed could make",
+   "promptText": "Never make a goal require moving a thing that nothing listed could move: the person's hands and the items given move, join, bend, cut and lengthen things, and none of that carries a vehicle or a piece of furniture out of where it is stuck. When the aim is such a thing getting free, state it as one improvisable value on that thing that says what it measures, not as its location.",
+   "enforcement": [
+    { "kind": "audit", "checklistLine": "Every item the goal requires to be somewhere could be carried or moved there by the person with the items given." }
+   ],
+   "source": {
+    "set": "tuning",
+    "problems": ["1641"],
+    "date": "2026-10-17",
+    "note": "Re-author 2 (data/paste/tuning/reauthor-2.prompt.txt): the goal required a 1500 kg car at the roadside, and nothing could carry or reach it."
+   }
+  },
+  {
+   "id": "L5",
+   "title": "the problem's own obstacle can change",
+   "promptText": "Never declare the problem's own obstacle, the thing the problem says is wrong or makes it hard, as a fixed number that is not improvisable: every judge reads a fixed number as permanent, so nothing the person tries could ever work on it. Either mark it improvisable with tiers, or leave it out as a number and let the description carry it.",
+   "enforcement": [
+    { "kind": "audit", "checklistLine": "The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it." }
+   ],
+   "source": {
+    "set": "tuning",
+    "problems": ["1259"],
+    "date": "2026-10-17",
+    "note": "Re-author 2: how well soft books stay stacked was declared as a fixed stack stability of 0."
+   }
+  },
+  {
+   "id": "L6",
+   "title": "one aim, one judged value, a reachable threshold",
+   "promptText": "State one aim as one judged value: one improvisable property on one thing, named for what it measures, with a threshold a few rulings can reach (\">=\" 8 on a 0 to 10 scale), never its exact maximum (\"==\" 10), which only a ruling that the whole thing is perfectly done can reach. Never split one aim into several overlapping judged values (how complete, how stable and how far a route reaches): a judge can credit one and never another, and the goal is never met.",
+   "enforcement": [
+    { "kind": "validator", "rule": "goal-exact-max" },
+    { "kind": "validator", "rule": "goal-judged-clauses" },
+    { "kind": "audit", "checklistLine": "Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach." }
+   ],
+   "source": {
+    "set": "tuning",
+    "problems": ["429"],
+    "date": "2026-10-17",
+    "note": "Re-author 3 (data/paste/tuning/reauthor-3.prompt.txt): completion, stability and bed access described one path three times, two of them needing an exact 10."
+   }
+  },
+  {
+   "id": "L7",
+   "title": "a name says what a thing is, never a state an act can change",
+   "promptText": "Name and describe each thing by what it is, never by a condition the person's acts could change: \"the pruning shears\", not \"the rusty pruning shears\", when removing the rust is the aim; \"the fire pit\", not \"the intended fire\", when lighting it is the aim. A condition the problem starts with belongs in an improvisable value, where an act can change it; a name never changes, so every later judge reads it as still true. This holds for every state, not only defects: hot, full, inflated, switched on, playing, unused, clean, wet are states too -- and the state the aim changes (the soup to cool, the music to stop) most of all. Write \"the soup\" with \"temperature\" 8, not \"a serving of hot soup\".",
+   "enforcement": [
+    { "kind": "audit", "checklistLine": "No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions." }
+   ],
+   "source": {
+    "set": "tuning",
+    "problems": ["1226", "1627"],
+    "date": "2026-10-18",
+    "note": "Run 10 (docs/reports/2026-10-18-overnight): every closing review of 1226 answered not_achieved citing 'the rusty pruning shears, the rusty rake,' after steps ruled to clean and coat them; 1627's fire is named 'the intended fire'."
+   }
+  },
+  {
+   "id": "L8",
+   "title": "an aim to remove something has a reachable threshold too",
+   "promptText": "When the aim is to bring something down -- a leak stopped, snow cleared, damage repaired -- give its value a threshold a few rulings can reach (\"<=\" 2 on a 0 to 10 scale), never its exact minimum (\"==\" 0 or \"<=\" 0) from above it, which only a ruling that the thing is wholly gone can reach. (A harm that starts at none and must stay there may be \"==\" 0: that keeps it, it does not ask for it to be cleared.)",
+   "enforcement": [
+    { "kind": "validator", "rule": "goal-exact-min" },
+    { "kind": "audit", "checklistLine": "An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none." }
+   ],
+   "source": {
+    "set": "tuning",
+    "problems": ["1376", "1180", "1827"],
+    "date": "2026-10-18",
+    "note": "Run 10 replays on the fixed review: the review read 'lowered (a major change)' and 'lowered (a moderate change)' twice as short of 'exactly 0' -- sandcastle damage, faucet leak, snow on the net -- every time; L6's mirror."
+   }
+  },
+  {
+   "id": "L9",
+   "title": "a thing that could reach or span declares its length",
+   "promptText": "Give every item a length (in cm) when it is long or flexible enough that the person might reach, push, prop, lay or hang something with it -- a stick, a stake, a pole, a broom, a rope, a string, a tarp, a hose: reach is the one piece of physics the engine computes, and it computes it from lengths, so a stake with no length reaches nothing, however long the problem says it is.",
+   "enforcement": [
+    { "kind": "audit", "checklistLine": "Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length." }
+   ],
+   "source": {
+    "set": "tuning",
+    "problems": ["1850"],
+    "date": "2026-10-18",
+    "note": "Run 11: the tarp, once cut into strips, could never be raised into the canopy 100 cm beyond reach -- the bamboo stakes declare no length, so their reach is 0 (refused out-of-reach, reach 0, via bamboo_stakes)."
+   }
+  },
+  {
+   "id": "L10",
+   "title": "distance is for what walking cannot close",
+   "promptText": "Declare a place beyond reach (a distance) only for what the person cannot get to by walking or stepping: the top of a high shelf, the inside of a pipe, a canopy overhead. Ground the person can walk onto or step down into -- a ditch beside the road, the far side of a room, a garden bed -- is not a place beyond reach: put what is there at the scene, within reach.",
+   "enforcement": [
+    { "kind": "audit", "checklistLine": "No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close." }
+   ],
+   "source": {
+    "set": "tuning",
+    "problems": ["1641"],
+    "date": "2026-10-18",
+    "note": "Runs 10-21: the car sits in 'the interior of the ditch, 60 cm beyond your reach'; 'walk into the ditch' moves nothing, so every step at the car is refused or judged from the roadside. The prose referee accepts the traction plan 2/2."
+   }
+  },
+  {
+   "id": "L11",
+   "title": "a property's min is below its max",
+   "promptText": "Every property's \"min\" is below its \"max\". For a length or a distance, \"min\" is 0: the value is how long or how far it is now, and \"max\" how long it could be made (or the same as the value). Never set \"min\" to the value itself.",
+   "enforcement": [
+    { "kind": "validator", "rule": "property-range" }
+   ],
+   "source": {
+    "set": "tuning",
+    "problems": ["1226"],
+    "date": "2026-10-18",
+    "note": "Re-author 5 (1226) came back with min = value = max on a length, and so did 23 of the 24 first held-out-2 worlds (seen as validator status only: id, property, numbers). The prompt said what max is and never what min is; every earlier author had used min 0 (165 of 165 lengths and distances in tuning). The validator already refused min >= max; the check now has a rule name."
+   }
+  },
+  {
+   "id": "L12",
+   "title": "conditions are values, on every thing that has one",
+   "promptText": "Every condition the problem gives a thing that an act could change (deflated, loose, cracked, torn, soaked, spilled, broken, failed, drifting, about to fall) is a numeric property on that thing, in points 0 to 10 and improvisable, and every thing the problem gives such a condition gets its own: never one item's defect as a value and another's only as words. Names and descriptions, the scene's included, say what a thing is and never what state it is in: \"a basketball\" with \"inflation\" 0, not \"a deflated basketball\"; the scene says where the person is, not what has gone wrong. Not only defects: a state the aim changes (hot, inflated, playing, unused, full) is a property too, never an adjective in a name or description. A fact no act could change (aluminium, for small children) may stay in words.",
+   "enforcement": [
+    { "kind": "audit", "checklistLine": "No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions." }
+   ],
+   "source": {
+    "set": "heldout2",
+    "problems": ["1825", "1312", "1037", "1821", "1463"],
+    "date": "2026-10-18",
+    "note": "Gemini's audit of the six seed-picked held-out-2 worlds (docs/audit/heldout2/GEMINI-AUDIT.md): L7 failed in 5 of 6 -- conditions left as words in descriptions and the scene (a deflated ball, a loose paddle handle, a soaked sponge, a branch about to fall), and in 1821 one item's defects modelled as values while two others' stayed words. L7 was an audit line only; nothing checked it automatically. Now checked on every world by the audit chair."
+   }
+  },
+  {
+   "id": "L13",
+   "title": "one thing, one entry",
+   "promptText": "Declare each thing once. A spill, stain or mess on a surface is a property of that surface (the floor with \"mustard\" 9), not also an item of its own; a thing whose own part is out of reach (a tree's upper branches, a shelf's top) is that place alone, not also an item standing at the scene. Two things, one fixed to the other (hooks on a wall), are two entries.",
+   "enforcement": [
+    { "kind": "audit", "checklistLine": "Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate." }
+   ],
+   "source": {
+    "set": "heldout2",
+    "problems": ["1312", "1463"],
+    "date": "2026-10-18",
+    "note": "Gemini's audit: L2 failed in 2 of 6 -- a mustard spill declared as an item and as the floor's residue (1312), a dead tree declared as an item at the scene and its upper part as a place beyond reach (1463). L2 was an audit line only. Now checked on every world by the audit chair."
+   }
+  },
+  {
+   "id": "L14",
+   "title": "a substance the person uses is an item",
+   "promptText": "A substance the person might pour, scoop, spread or apply -- water, oil, soap, sand, glue -- is an item of its own, named for the substance and described as being in its container (\"the water, in the sealed bottle\"), never only a property of the container (a seal, a fill level) or something the problem merely implies. A spill or stain already on a surface stays a property of that surface (L13).",
+   "enforcement": [
+    {
+     "kind": "audit",
+     "checklistLine": "Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface."
+    }
+   ],
+   "source": {
+    "set": "tuning2",
+    "problems": ["541", "2104"],
+    "date": "2026-10-19",
+    "note": "Overnight 2026-10-19: in 541 the mineral water existed only as the bottle's seal_intact, in 2104 the water only as implied by the bucket; pouring could only be ruled flavour and every later use of the water failed (unlisted_item / lacks_property). Proposed in the overnight report; added on Derek's decision the next morning, with a re-audit of every set."
+   }
+  },
+  {
+   "id": "L15",
+   "title": "a sheet, pad or cloth declares that it bends and how long it is",
+   "promptText": "Every sheet, pad or pliable thing -- paper, card and cardboard, a pad, notebook, magazine or newspaper, a map, a tarp, plastic sheet or bag, foil, a mat, towel, blanket, cloth or garment, tape, string, rope or cord -- declares \"bendable\" and a \"length\" (its longest side, in cm), whatever the problem seems to need it for. A rigid thing (a board, a tray, a book with hard covers) declares a length if it is long, and is not bendable.",
+   "enforcement": [
+    {
+     "kind": "audit",
+     "checklistLine": "Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\"."
+    }
+   ],
+   "source": {
+    "set": "tuning3",
+    "problems": ["1076"],
+    "date": "2026-10-19",
+    "note": "Tuning3 1076 (2026-10-19): the player's plan -- roll the sketchpad into a pole and push a tarp patch over the leak -- was refused not-bendable and failed on reach, because the sketchpad declared neither. Worded by what a thing is, not by how the player might use it (an external review's point): a rule by use asks the author to foresee the solution."
+   }
+  },
+  {
+   "id": "L16",
+   "title": "a goal's join kind is the one the problem's own words name",
+   "promptText": "A goal condition that says how two items are joined uses the join kind the problem's own words name, never one chosen because it looks tidy: things pressed, stuck, tied, hooked, glued or fixed together are \"attached\"; a thing set, laid or stacked on another is \"on\"; a thing put into a hollow one is \"inside\"; a thing propped beneath another is \"under\". When the problem says only that things end up together or joined, and names no arrangement, the kind is \"attached\".",
+   "enforcement": [
+    {
+     "kind": "audit",
+     "checklistLine": "Every goal condition that joins two items uses the join kind the problem's own words name (pressed, stuck, tied, hooked, glued or fixed together: \"attached\"; set, laid or stacked on: \"on\"; put into: \"inside\"; propped beneath: \"under\"), and \"attached\" where the problem names no arrangement."
+    }
+   ],
+   "source": {
+    "set": "tuning3",
+    "problems": [
+     "lab-pbj"
+    ],
+    "date": "2026-10-19",
+    "note": "Found by the lab page's first live run (2026-10-19), a typed problem rather than a set one: 'set' and the problem id above are placeholders the schema requires, not a stored world. A peanut butter and jelly sandwich, 'the two slices pressed together'. The author wrote the goal's join as \"on\"; the NPC pressed the slices together four times, the referee ruled attach each time (correctly), both judged coverages were met, and the goal never held -- 'on' is a placed arrangement, 'attached' is what pressing produces. The world passed every guardrail then in force, so the run ended exhausted for the world's fault. Worded by what the problem says, not by what the solution is."
+   }
+  },
+  {
+   "id": "L17",
+   "title": "a goal never places the person",
+   "promptText": "A goal never places the person: only an item can be placed, so never write a clause like {\"entity\":\"you\",\"at\":...} or {\"item\":<the person>,\"at\":...}. An aim about the person getting somewhere or reaching something is one improvisable value on something in the world, named for what it measures (progress toward the place, reach, distance covered), with a threshold a few rulings can reach.",
+   "enforcement": [
+    {
+     "kind": "validator",
+     "rule": "goal-places-person"
+    },
+    {
+     "kind": "audit",
+     "checklistLine": "No goal clause places the person; an aim about the person getting somewhere is one improvisable value on something in the world."
+    }
+   ],
+   "source": {
+    "set": "tuning3",
+    "problems": [
+     "lab-moon"
+    ],
+    "date": "2026-11-02",
+    "note": "Found by the lab page's runs with Gemma as author (2026-11-02), typed problems rather than a set one: 'set' and the problem id are placeholders the schema requires, not a stored world. 'Get to the moon by tonight', a bicycle and a ladder: the goal was written {entity: you, at: the_moon} or {item: you, at: ...}, a form the world cannot hold, and the author repeated it when told only 'Invalid input'. On the reworded puzzle Gemma wrote progress_to_moon, an improvisable value, for itself. Worded by the form, not by the puzzle."
+   }
+  },
+  {
+   "id": "L18",
+   "title": "a person's own body is not a loose item",
+   "promptText": "A part of a person's own body is never a loose item: do not declare a tooth, a hand or a mouth as something that sits in a place, can be put down or handed over. How a body feels (pain, hurt, tiredness) is a property of the person, not of the part. A part that can be harmed or detached is declared for that character only because the problem's text says so, never invented from a name or a gender. Name only the parts the problem touches.",
+   "enforcement": [
+    {
+     "kind": "audit",
+     "checklistLine": "No part of a person's own body is a loose item; how the body feels is a property of the person, and a part that can be harmed or detached is declared only where the text says so."
+    }
+   ],
+   "source": {
+    "set": "tuning3",
+    "problems": [
+     "lab-tooth"
+    ],
+    "date": "2026-11-03",
+    "note": "Found by the lab page, typed problem 'You have a sore tooth. There is a bottle of oral analgesic on the counter. Stop the pain.' ('set' and the problem id are placeholders the schema requires, not a stored world). Fable's world declared the tooth as an item at the person with the pain on the tooth, and the mouth absent; the NPC 'put the tooth down' and 'put it back in my mouth', ruled as a transfer to 'you'. It passed the audit because no line covered it."
+   }
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1226",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1226",
+  "problemText": "You have a set of garden tools that have become rusty. You have garden gloves, a scrub brush, some clear nail polish, a can of WD-40, pruning shears, a rake, and steel wool. The rust covers a large area of the tools, and the WD-40 can is nearly empty. How would you adjust your rust removal method to prevent further rusting?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2d215836c819191db4c7b18bbc2fc)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T01:41:05.607Z"
+ },
+ "scene": {
+  "id": "maintenance_setting",
+  "name": "the maintenance setting",
+  "description": "Maintenance is taking place at an otherwise unspecified location."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to remove widespread rust and prevent its return."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "garden_gloves",
+   "name": "the garden gloves",
+   "description": "The garden gloves are modeled as one pair.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "scrub_brush",
+   "name": "the scrub brush",
+   "description": "A scrub brush is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 16,
+     "min": 0,
+     "max": 16,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "clear_nail_polish",
+   "name": "the clear nail polish",
+   "description": "The nail polish is clear.",
+   "at": "you",
+   "properties": {
+    "volume": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "mL"
+    }
+   }
+  },
+  {
+   "id": "lubricant_can",
+   "name": "the WD-40 can",
+   "description": "The WD-40 can is nearly empty.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "contents_volume": {
+     "value": 3,
+     "min": 0,
+     "max": 300,
+     "unit": "mL"
+    }
+   }
+  },
+  {
+   "id": "pruning_shears",
+   "name": "the pruning shears",
+   "description": "The pruning shears are modeled as one paired tool with rust over a large area.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "rust_coverage": {
+     "value": 80,
+     "min": 0,
+     "max": 100,
+     "unit": "%",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 10
+       },
+       {
+        "key": "moderate",
+        "cap": 35
+       },
+       {
+        "key": "major",
+        "cap": 100,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "protection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "rake",
+   "name": "the rake",
+   "description": "The rake has rust over a large area.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "rust_coverage": {
+     "value": 80,
+     "min": 0,
+     "max": 100,
+     "unit": "%",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 10
+       },
+       {
+        "key": "moderate",
+        "cap": 35
+       },
+       {
+        "key": "major",
+        "cap": 100,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "protection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "steel_wool",
+   "name": "the steel wool",
+   "description": "The steel wool is modeled as one clump.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "pruning_shears",
+    "property": "rust_coverage",
+    "op": "==",
+    "value": 0
+   },
+   {
+    "entity": "pruning_shears",
+    "property": "protection",
+    "op": "==",
+    "value": 10
+   },
+   {
+    "entity": "rake",
+    "property": "rust_coverage",
+    "op": "==",
+    "value": 0
+   },
+   {
+    "entity": "rake",
+    "property": "protection",
+    "op": "==",
+    "value": 10
+   }
+  ]
+ }
+}

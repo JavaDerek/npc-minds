@@ -1,0 +1,235 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-987",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "987",
+  "problemText": "You have to protect an antique wooden chair from rainwater leaks in your garage. Items available are a tarpaulin, a roll of aluminum foil, duct tape, a plastic bucket, a torn raincoat, a can of waterproof spray but without a nozzle, shower curtain, and an umbrella with a broken handle. The problem is that the broken umbrella can't support any weight. How do you protect the chair?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.895Z"
+ },
+ "scene": {
+  "id": "garage",
+  "name": "the garage",
+  "description": "The garage has rainwater leaks."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are trying to protect an antique."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "wooden_chair",
+   "name": "the antique wooden chair",
+   "description": "The antique chair is wooden and needs protection from leaking rainwater.",
+   "at": "garage",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "rain_protection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "tarpaulin",
+   "name": "the tarpaulin",
+   "description": "A tarpaulin is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 300,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "foil_roll",
+   "name": "the roll of aluminum foil",
+   "description": "The aluminum foil is modeled as one roll.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 1000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "The duct tape is modeled as one available quantity.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_bucket",
+   "name": "the plastic bucket",
+   "description": "The bucket is plastic.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "raincoat",
+   "name": "the torn raincoat",
+   "description": "The raincoat is torn.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "waterproof_spray",
+   "name": "the can of waterproof spray",
+   "description": "The can of waterproof spray has no nozzle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "shower_curtain",
+   "name": "the shower curtain",
+   "description": "A shower curtain is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "umbrella",
+   "name": "the broken-handle umbrella",
+   "description": "The umbrella has a broken handle and cannot support any weight.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 90,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    },
+    "load_limit": {
+     "value": 0,
+     "min": 0,
+     "max": 5,
+     "unit": "kg"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "wooden_chair",
+    "property": "rain_protection",
+    "op": "==",
+    "value": 10
+   }
+  ]
+ }
+}

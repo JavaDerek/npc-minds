@@ -1,0 +1,125 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-746",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "746",
+  "problemText": "You're shopping and a product you really want is on the top shelf, far out of your reach. Tools available: a shopping cart, an umbrella, a broom from the cleaning aisle, and a stack of paper towels. The problem is, the broom has a short handle and would not reach the high shelf. How do you retrieve the item?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 82db53f08461",
+  "at": "2026-10-18T23:34:48.812Z"
+ },
+ "scene": {
+  "id": "store",
+  "name": "the store",
+  "description": "A retail store where a desired product is on a top shelf far beyond ordinary hand reach. A shopping cart, an umbrella, a short-handled broom from the cleaning aisle, and paper towels are available. The broom cannot reach the high shelf by itself."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are shopping in the store and want to retrieve a product from a high shelf."
+ },
+ "places": [
+  {
+   "id": "top_shelf",
+   "name": "the top shelf",
+   "description": "An elevated retail shelf beyond ordinary hand reach.",
+   "properties": {
+    "distance": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "desired_product",
+   "name": "the desired product",
+   "description": "A retail product that you want to retrieve.",
+   "at": "top_shelf",
+   "properties": {}
+  },
+  {
+   "id": "shopping_cart",
+   "name": "the shopping cart",
+   "description": "A wheeled retail shopping cart with an open basket.",
+   "at": "store",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "umbrella",
+   "name": "the umbrella",
+   "description": "A handheld umbrella with a folding canopy.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 85,
+     "min": 0,
+     "max": 85,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "broom",
+   "name": "the broom",
+   "description": "A cleaning broom with a short handle.",
+   "at": "store",
+   "properties": {
+    "length": {
+     "value": 65,
+     "min": 0,
+     "max": 65,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paper_towels",
+   "name": "the paper towels",
+   "description": "A stack of disposable paper towels, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "item": "desired_product",
+    "at": "you"
+   }
+  ]
+ }
+}

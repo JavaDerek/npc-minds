@@ -1,0 +1,117 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "lab-90476443",
+ "source": {
+  "dataset": "LAB",
+  "problemId": "90476443",
+  "problemText": "You have a sore tooth.  There is a bottle of oral analgesic on the counter.  Stop the pain."
+ },
+ "author": {
+  "kind": "model",
+  "model": "claude-fable-5-1",
+  "promptVersion": "draft-4 (2026-10-18) ledger 5ca97975fc03",
+  "at": "2026-11-04T04:11:52.297Z"
+ },
+ "scene": {
+  "id": "room_with_counter",
+  "name": "the room with the counter",
+  "description": "A room with a counter along one side, where you are standing."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person standing at the counter.",
+  "properties": {
+   "tooth_pain": {
+    "value": 8,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 3
+      },
+      {
+       "key": "moderate",
+       "cap": 6
+      },
+      {
+       "key": "major",
+       "cap": 9,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "counter",
+   "name": "the counter",
+   "description": "A counter top within reach.",
+   "at": "room_with_counter",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "analgesic_bottle",
+   "name": "the bottle",
+   "description": "A small bottle standing on the counter.",
+   "at": "room_with_counter",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "oral_analgesic",
+   "name": "the oral analgesic",
+   "description": "The oral analgesic liquid, in the bottle on the counter.",
+   "at": "room_with_counter",
+   "properties": {
+    "volume": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "ml"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "you",
+    "property": "tooth_pain",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

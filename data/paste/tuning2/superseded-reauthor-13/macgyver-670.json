@@ -1,0 +1,125 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-670",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "670",
+  "problemText": "You need to write on a whiteboard but have no whiteboard markers. Available items: a permanent marker, a bottle of nail polish remover, a cloth that is not absorbant, and a pencil. How would you write on and erase the board?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:21:13.034Z"
+ },
+ "scene": {
+  "id": "whiteboard_area",
+  "name": "the whiteboard area",
+  "description": "An area containing a whiteboard."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person who needs to write on a whiteboard and erase the writing."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "whiteboard",
+   "name": "the whiteboard",
+   "description": "A whiteboard with a smooth writing surface.",
+   "at": "whiteboard_area",
+   "properties": {
+    "writing_and_erasing_progress": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "permanent_marker",
+   "name": "the permanent marker",
+   "description": "A marker containing permanent ink.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "remover_bottle",
+   "name": "the nail polish remover bottle",
+   "description": "A bottle intended to hold nail polish remover.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "nail_polish_remover",
+   "name": "the nail polish remover",
+   "description": "Liquid nail polish remover contained in its bottle.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "cloth",
+   "name": "the cloth",
+   "description": "A cloth made of nonabsorbent material.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pencil",
+   "name": "the pencil",
+   "description": "An ordinary writing pencil.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "whiteboard",
+    "property": "writing_and_erasing_progress",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

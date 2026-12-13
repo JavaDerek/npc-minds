@@ -1,0 +1,130 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-616",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "616",
+  "problemText": "You have a vase of flowers you want to keep fresh, but no flower food. Items available: Sugar, concentrated bleach, aspirin in tablet form, and a teaspoon. How will you keep the flowers fresh using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.479Z"
+ },
+ "scene": {
+  "id": "flower_care",
+  "name": "the flower-care setting",
+  "description": "This is the setting for preserving freshness."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You want to keep a floral arrangement fresh and have no flower food."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "vase",
+   "name": "the vase",
+   "description": "This is the available vase.",
+   "at": "flower_care",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "flowers",
+   "name": "the flowers",
+   "description": "This is the group of flowers intended to stay fresh, modeled as one collection.",
+   "at": "flower_care",
+   "properties": {
+    "freshness_preservation": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "sugar",
+   "name": "the sugar",
+   "description": "This is the available sugar, modeled as one quantity.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "concentrated_bleach",
+   "name": "the concentrated bleach",
+   "description": "This is the available concentrated bleach.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "aspirin_tablets",
+   "name": "the aspirin tablets",
+   "description": "This is the available aspirin in tablet form, modeled as one collection.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "teaspoon",
+   "name": "the teaspoon",
+   "description": "This is the available teaspoon.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "flowers",
+    "property": "freshness_preservation",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

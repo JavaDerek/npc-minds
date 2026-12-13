@@ -1,0 +1,150 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-720",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "720",
+  "problemText": "You want to grill some sausages at the park but forgot the grilling tools. Available: a metal hanger, aluminum foil, plastic forks, a plastic bottle, and a pair of glasses. But your metal hanger is actually a wire hanger covered in plastic, not suitable for use with heat. How could you cook the sausages?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.479Z"
+ },
+ "scene": {
+  "id": "park",
+  "name": "the park",
+  "description": "This is the park where cooking is intended."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You want to cook sausages and have forgotten your grilling tools."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "sausages",
+   "name": "the sausages",
+   "description": "This is the group of sausages awaiting cooking, modeled as one collection.",
+   "at": "you",
+   "properties": {
+    "cooking_completion": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "coated_wire_hanger",
+   "name": "the plastic-coated wire hanger",
+   "description": "This wire hanger is covered in plastic and is unsuitable for use with heat.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 110,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "aluminum_foil",
+   "name": "the aluminum foil",
+   "description": "This is the available aluminum foil, modeled as one supply.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_forks",
+   "name": "the plastic forks",
+   "description": "This is the available group of plastic forks, modeled as one collection.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "plastic_bottle",
+   "name": "the plastic bottle",
+   "description": "This is the available plastic bottle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "glasses",
+   "name": "the pair of glasses",
+   "description": "This is the available pair of glasses, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "sausages",
+    "property": "cooking_completion",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

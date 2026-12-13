@@ -1,0 +1,281 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1607",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1607",
+  "problemText": "You need to send a hand-written letter using faded blue paper, but your renowned-brand ink pen has exhausted all its ink. You only have a single twisted paperclip, a pastel pink pencil, a slow-burning candle, a ballpoint pen without ink, a bent plastic ruler, and a hand-cranked sharpener. However, the soft colored pencil fails to produce any dark marks. How do you make the written letter legible amidst these conditions?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:15:34.458Z"
+ },
+ "scene": {
+  "id": "letter_writing_area",
+  "name": "the letter writing area",
+  "description": "An area where you are preparing a handwritten letter."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person who needs to produce a legible handwritten letter."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "paper",
+   "name": "the paper",
+   "description": "A sheet of faded blue paper.",
+   "at": "you",
+   "properties": {
+    "legibility": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "ink_pen",
+   "name": "the ink pen",
+   "description": "A renowned-brand ink pen.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    },
+    "ink_level": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "paperclip",
+   "name": "the paperclip",
+   "description": "A single twisted metal paperclip.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "twisting": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "colored_pencil",
+   "name": "the colored pencil",
+   "description": "A soft pastel pink colored pencil.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    },
+    "mark_darkness": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "candle",
+   "name": "the candle",
+   "description": "A slow-burning candle.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "ballpoint_pen",
+   "name": "the ballpoint pen",
+   "description": "A ballpoint writing pen.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    },
+    "ink_level": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "plastic_ruler",
+   "name": "the plastic ruler",
+   "description": "A plastic measuring ruler.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bending": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "sharpener",
+   "name": "the sharpener",
+   "description": "A hand-cranked pencil sharpener.",
+   "at": "you",
+   "properties": {
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "paper",
+    "property": "legibility",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

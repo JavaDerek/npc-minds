@@ -1,0 +1,271 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1274",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1274",
+  "problemText": "The hoop for your basketball game is broken, but the game must go on. You have a hammer, a hula hoop, a carabiner, some duct tape which doesn't have enough adhesive to keep the trash can attached to the hula hoop, a roll of thin wire, an inflatable beach ball, rope, a stepladder, and a trash can without a bottom. How do you set up an alternative hoop?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:14:41.114Z"
+ },
+ "scene": {
+  "id": "basketball_area",
+  "name": "the basketball playing area",
+  "description": "An area intended for playing a basketball game."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing equipment for a basketball game."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "existing_hoop",
+   "name": "the existing basketball hoop",
+   "description": "A basketball hoop belonging to the original game setup.",
+   "at": "basketball_area",
+   "properties": {
+    "integrity": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hammer",
+   "name": "the hammer",
+   "description": "A handheld hammer with a rigid handle and striking head.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 32,
+     "min": 0,
+     "max": 32,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "hula_hoop",
+   "name": "the hula hoop",
+   "description": "A large circular recreational hoop.",
+   "at": "basketball_area",
+   "properties": {
+    "diameter": {
+     "value": 80,
+     "min": 0,
+     "max": 80,
+     "unit": "cm"
+    },
+    "game_readiness": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "carabiner",
+   "name": "the carabiner",
+   "description": "A small metal loop with a spring-loaded gate.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "A roll of flexible adhesive-backed tape.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sticky": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "thin_wire",
+   "name": "the thin wire",
+   "description": "A roll of thin, flexible metal wire.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "beach_ball",
+   "name": "the beach ball",
+   "description": "An inflatable recreational beach ball.",
+   "at": "basketball_area",
+   "properties": {
+    "diameter": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rope",
+   "name": "the rope",
+   "description": "A length of flexible rope.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 400,
+     "min": 0,
+     "max": 400,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "stepladder",
+   "name": "the stepladder",
+   "description": "A portable folding ladder with steps.",
+   "at": "basketball_area",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "trash_can",
+   "name": "the trash can",
+   "description": "A rigid trash can with an open top and no bottom.",
+   "at": "basketball_area",
+   "properties": {
+    "height": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "hula_hoop",
+    "property": "game_readiness",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-436",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "436",
+  "problemText": "The garden fence is on the verge of collapse, and you need a temporary fix until it can be properly repaired. Tools available to you include a roll of toilet paper that is very thin and disintegrates easily, a chess board, a screwdriver with a broken handle that is too short, a bottle of white-out, a box of matches, a bag of marshmallows, an air freshener, a wire coat hanger, a pot lid, a pair of gardening gloves, a set of watercolor paints, and an old pair of reading glasses. How to prop up the fence temporarily using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:03:41.351Z"
+ },
+ "scene": {
+  "id": "garden",
+  "name": "the garden",
+  "description": "An outdoor garden bordered by a fence."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are a person working in a garden."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "garden_fence",
+   "name": "the garden fence",
+   "description": "A fence marking the boundary of the garden.",
+   "at": "garden",
+   "properties": {
+    "stability": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "toilet_paper_roll",
+   "name": "the roll of toilet paper",
+   "description": "A roll of very thin toilet paper made from material that disintegrates easily.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 1800,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "durability": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "chess_board",
+   "name": "the chess board",
+   "description": "A rigid board with a chess playing surface.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "screwdriver",
+   "name": "the screwdriver",
+   "description": "A hand screwdriver with a handle and a metal shaft.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "handle_integrity": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "white_out_bottle",
+   "name": "the bottle of white-out",
+   "description": "A small bottle intended to contain correction fluid.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "white_out",
+   "name": "the white-out",
+   "description": "White correction fluid contained in its bottle.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "box_of_matches",
+   "name": "the box of matches",
+   "description": "A small box containing matches.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 5,
+     "min": 0,
+     "max": 5,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bag_of_marshmallows",
+   "name": "the bag of marshmallows",
+   "description": "A flexible bag containing marshmallows.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "air_freshener",
+   "name": "the air freshener",
+   "description": "A household air freshener.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "wire_coat_hanger",
+   "name": "the wire coat hanger",
+   "description": "A clothes hanger made from bendable wire.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 43,
+     "min": 0,
+     "max": 43,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pot_lid",
+   "name": "the pot lid",
+   "description": "A rigid lid intended to cover a cooking pot.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "gardening_gloves",
+   "name": "the gardening gloves",
+   "description": "A pair of protective gloves for gardening, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 27,
+     "min": 0,
+     "max": 27,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "watercolor_paints",
+   "name": "the watercolor paints",
+   "description": "A set of watercolor paints for making pictures, modeled as one item.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "reading_glasses",
+   "name": "the reading glasses",
+   "description": "An old pair of eyeglasses for reading, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "garden_fence",
+    "property": "stability",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

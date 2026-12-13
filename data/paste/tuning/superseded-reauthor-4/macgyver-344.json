@@ -1,0 +1,219 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-344",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "344",
+  "problemText": " You have a door in the office that needs to be propped open. The doorstop has been misplaced and you cannot find anything traditionally used to stop a door. You have a clipboard, a desk lamp, a stapler, a coat hanger, a binder, a magazine, a trash bin, highlighter, a paperweight. But the paperweight shape and material prevent it from holding the door. It's round and made of glass. How can this be solved?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:15.875Z"
+ },
+ "scene": {
+  "id": "office",
+  "name": "the office",
+  "description": "The office is the current setting."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You have only the stated supplies available."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "door",
+   "name": "the office door",
+   "description": "The door needs to remain propped open.",
+   "at": "office",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "held_open": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "clipboard",
+   "name": "the clipboard",
+   "description": "A clipboard is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 32,
+     "min": 0,
+     "max": 32,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "desk_lamp",
+   "name": "the desk lamp",
+   "description": "A desk lamp is available.",
+   "at": "office",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "stapler",
+   "name": "the stapler",
+   "description": "A stapler is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "coat_hanger",
+   "name": "the coat hanger",
+   "description": "A coat hanger is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 42,
+     "min": 0,
+     "max": 42,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "binder",
+   "name": "the binder",
+   "description": "A binder is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "magazine",
+   "name": "the magazine",
+   "description": "A magazine is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "trash_bin",
+   "name": "the trash bin",
+   "description": "A trash bin is available.",
+   "at": "office",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "highlighter",
+   "name": "the highlighter",
+   "description": "A highlighter is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "paperweight",
+   "name": "the round glass paperweight",
+   "description": "The round glass paperweight is unsuitable as a stop.",
+   "at": "office",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "door",
+    "property": "held_open",
+    "op": "==",
+    "value": 10
+   }
+  ]
+ }
+}

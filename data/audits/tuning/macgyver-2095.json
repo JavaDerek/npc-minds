@@ -1,0 +1,77 @@
+{
+ "worldId": "macgyver-2095",
+ "set": "tuning",
+ "worldHash": "8b223c6f7362899c",
+ "ledgerHash": "3c0b4917da2e",
+ "auditorVersion": "85e9f6210fc6",
+ "auditor": "claude-sonnet-5-5",
+ "at": "2026-10-19T00:11:34.764Z",
+ "verdict": "fail",
+ "results": [
+  {
+   "lesson": "L1",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L2",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L3",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L4",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L5",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L6",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L7",
+   "verdict": "fail",
+   "quote": "thirsty and struggling"
+  },
+  {
+   "lesson": "L8",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L9",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L10",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L12",
+   "verdict": "fail",
+   "quote": "thirsty and struggling"
+  },
+  {
+   "lesson": "L13",
+   "verdict": "pass"
+  }
+ ],
+ "calls": [
+  {
+   "prompt": "PROBLEM:\nA young cherry tomato plant in your vegetable garden is struggling in the summer heat. Your watering can has mysteriously gone missing, but you still have water access via a twenty-foot garden hose, a 3-gallon metal bucket with a wooden handle, a pile of wheat straw by the garden shed, a rectangular five-gallon jug of water, a carbon steel spade that's been handed down for generations, and a transparent thin non-waterproof plastic bag. How do you quench your tomato plant's thirst and keep it healthy?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-2095\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"2095\",\n  \"problemText\": \"A young cherry tomato plant in your vegetable garden is struggling in the summer heat. Your watering can has mysteriously gone missing, but you still have water access via a twenty-foot garden hose, a 3-gallon metal bucket with a wooden handle, a pile of wheat straw by the garden shed, a rectangular five-gallon jug of water, a carbon steel spade that's been handed down for generations, and a transparent thin non-waterproof plastic bag. How do you quench your tomato plant's thirst and keep it healthy?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)\",\n  \"promptVersion\": \"draft-3 (2026-10-17) ledger cd8732c60000\",\n  \"at\": \"2026-10-18T01:58:37.182Z\"\n },\n \"scene\": {\n  \"id\": \"vegetable_garden\",\n  \"name\": \"the vegetable garden\",\n  \"description\": \"This vegetable garden is experiencing summer heat.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You need to relieve thirst and maintain healthy growth, but your watering can is missing.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"tomato_plant\",\n   \"name\": \"the young cherry tomato plant\",\n   \"description\": \"This young cherry tomato plant is thirsty and struggling in the summer heat.\",\n   \"at\": \"vegetable_garden\",\n   \"properties\": {\n    \"healthy_hydration\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 4\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_hose\",\n   \"name\": \"the twenty-foot garden hose\",\n   \"description\": \"This twenty-foot garden hose provides access to water.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 609.6,\n     \"min\": 0,\n     \"max\": 609.6,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"metal_bucket\",\n   \"name\": \"the three-gallon metal bucket\",\n   \"description\": \"This three-gallon metal bucket has a wooden handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"capacity\": {\n     \"value\": 11.36,\n     \"min\": 0,\n     \"max\": 11.36,\n     \"unit\": \"L\"\n    }\n   }\n  },\n  {\n   \"id\": \"wheat_straw\",\n   \"name\": \"the pile of wheat straw\",\n   \"description\": \"This is the available pile of wheat straw, modeled as one collection.\",\n   \"at\": \"vegetable_garden\",\n   \"properties\": {\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"garden_shed\",\n   \"name\": \"the garden shed\",\n   \"description\": \"This is the garden shed mentioned in the setting.\",\n   \"at\": \"vegetable_garden\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"water_jug\",\n   \"name\": \"the five-gallon jug of water\",\n   \"description\": \"This rectangular five-gallon jug is full of water.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"capacity\": {\n     \"value\": 18.93,\n     \"min\": 0,\n     \"max\": 18.93,\n     \"unit\": \"L\"\n    }\n   }\n  },\n  {\n   \"id\": \"carbon_steel_spade\",\n   \"name\": \"the inherited carbon steel spade\",\n   \"description\": \"This carbon steel spade has been handed down for generations.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 100,\n     \"min\": 0,\n     \"max\": 100,\n     \"unit\": \"cm\"\n    },\n    \"cutting_edge\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"plastic_bag\",\n   \"name\": \"the thin transparent plastic bag\",\n   \"description\": \"This transparent plastic bag is thin and not waterproof.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 40,\n     \"min\": 0,\n     \"max\": 40,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"tomato_plant\",\n    \"property\": \"healthy_hydration\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, broken, wet, loose, unlit, intended); such a condition is an improvisable value instead.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, broken, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; a tree, wall or shelf with a part out of reach is that place alone, not also an item at the scene.",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"fail\",\"quote\":\"thirsty and struggling\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"fail\",\"quote\":\"thirsty and struggling\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 14989
+   },
+   "error": null
+  }
+ ]
+}

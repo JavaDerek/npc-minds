@@ -1,0 +1,871 @@
+```
+{
+  "1028": {
+    "scene": {
+      "id": "fishing_area",
+      "name": "the fishing area",
+      "description": "An outdoor location where you are on a fishing trip."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person on a fishing trip who needs to repair fishing equipment."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "fishing_net",
+        "name": "the fishing net",
+        "description": "A mesh fishing net used to catch fish.",
+        "at": "you",
+        "properties": {
+          "damage": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"}
+        }
+      },
+      {
+        "id": "windbreaker",
+        "name": "the nylon windbreaker",
+        "description": "A lightweight jacket made of nylon fabric.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 75, "min": 0, "max": 75, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "matches",
+        "name": "the box of matches",
+        "description": "A box containing water-resistant matches.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rain_jacket",
+        "name": "the rain jacket",
+        "description": "An old jacket designed for protection from rain.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 80, "min": 0, "max": 80, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "kite_string",
+        "name": "the reel of kite string",
+        "description": "A reel holding a supply of thin string.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 2000, "min": 0, "max": 2000, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "fraying": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "tangling": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "field_guide",
+        "name": "the field guide",
+        "description": "A reference book for identifying birds.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"}
+        }
+      },
+      {
+        "id": "barbecue_skewers",
+        "name": "the barbecue skewers",
+        "description": "A group of slender, pointed skewers used for preparing food, modeled together as one item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      },
+      {
+        "id": "sunblock_tube",
+        "name": "the sunblock tube",
+        "description": "A squeezable tube for dispensing sunblock.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "sunblock",
+        "name": "the sunblock",
+        "description": "A quantity of topical sunscreen contained in a tube.",
+        "at": "you",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "fishing_net", "property": "damage", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "1622": {
+    "scene": {
+      "id": "sidewalk_area",
+      "name": "the sidewalk area",
+      "description": "An outdoor pedestrian area where you need to determine a sidewalk's width."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person who needs an accurate width measurement without a ruler or measuring tape."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "sidewalk",
+        "name": "the sidewalk",
+        "description": "A paved pedestrian walking surface with a width to be measured.",
+        "at": "sidewalk_area",
+        "properties": {
+          "width_measurement_accuracy": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "shoe",
+        "name": "the shoe",
+        "description": "A shoe with a curved front.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"}
+        }
+      },
+      {
+        "id": "iphone",
+        "name": "the iPhone",
+        "description": "A handheld smartphone.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"},
+          "edge_visibility": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "phone_case",
+        "name": "the rubber protective case",
+        "description": "A bulky rubber casing designed to surround and protect a smartphone.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 16, "min": 0, "max": 16, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "pen",
+        "name": "the pen",
+        "description": "A writing pen that has undergone extensive use.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 9, "min": 0, "max": 9, "unit": "cm"}
+        }
+      },
+      {
+        "id": "credit_card",
+        "name": "the credit card",
+        "description": "A rectangular plastic payment card.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 8.6, "min": 0, "max": 8.6, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "corner_integrity": {
+            "value": 5,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bandana",
+        "name": "the bandana",
+        "description": "A square piece of flexible fabric.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 55, "min": 0, "max": 55, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "wrinkling": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "water_bottle",
+        "name": "the water bottle",
+        "description": "A cylindrical container for drinking water.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 23, "min": 0, "max": 23, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "water",
+        "name": "the water",
+        "description": "A quantity of drinking water contained in a bottle.",
+        "at": "you",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "sidewalk", "property": "width_measurement_accuracy", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "1719": {
+    "scene": {
+      "id": "indoor_room",
+      "name": "the indoor room",
+      "description": "An indoor room with limited square footage and little space for physical activity.",
+      "properties": {
+        "cardio_workout_effectiveness": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {"key": "minor", "cap": 2},
+              {"key": "moderate", "cap": 5},
+              {"key": "major", "cap": 8, "requiresConfirmation": true}
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person who needs to complete a cardio workout while remaining indoors."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "laundry_baskets",
+        "name": "the laundry baskets",
+        "description": "A set of sturdy, high-sided, collapsible laundry baskets modeled together as one item.",
+        "at": "indoor_room",
+        "properties": {
+          "length": {"value": 55, "min": 0, "max": 55, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "load_support": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "broom",
+        "name": "the broom",
+        "description": "A broom with a long handle, intended for sweeping.",
+        "at": "indoor_room",
+        "properties": {
+          "length": {"value": 140, "min": 0, "max": 140, "unit": "cm"},
+          "structural_strength": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "coffee_table_book",
+        "name": "the coffee table book",
+        "description": "A large, bulky book intended for display or reading.",
+        "at": "indoor_room",
+        "properties": {
+          "length": {"value": 34, "min": 0, "max": 34, "unit": "cm"}
+        }
+      },
+      {
+        "id": "gardening_gloves",
+        "name": "the gardening gloves",
+        "description": "A pair of heavy-duty gardening gloves that restrict fine finger movement, modeled together as one item.",
+        "at": "indoor_room",
+        "properties": {
+          "length": {"value": 27, "min": 0, "max": 27, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "china_mug",
+        "name": "the china mug",
+        "description": "A delicate drinking mug made of china.",
+        "at": "indoor_room",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "house_plant",
+        "name": "the house plant",
+        "description": "A tall indoor decorative plant.",
+        "at": "indoor_room",
+        "properties": {
+          "length": {"value": 120, "min": 0, "max": 120, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "plant_pot",
+        "name": "the plant pot",
+        "description": "A heavy, brittle container for a house plant.",
+        "at": "indoor_room",
+        "properties": {
+          "length": {"value": 40, "min": 0, "max": 40, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "indoor_room", "property": "cardio_workout_effectiveness", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "1943": {
+    "scene": {
+      "id": "hotel_room",
+      "name": "the hotel room",
+      "description": "A hotel room where you are preparing to get dressed before leaving."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person in a hurry who needs clothes to look presentable."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "clothes",
+        "name": "the clothes",
+        "description": "The garments you need to make presentable, modeled together as one item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 85, "min": 0, "max": 85, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "wrinkling": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "iron",
+        "name": "the iron",
+        "description": "An electric clothes iron provided in a hotel room.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 27, "min": 0, "max": 27, "unit": "cm"},
+          "heating_effectiveness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "reading_book",
+        "name": "the reading book",
+        "description": "A reading book with rigid hardback covers.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 24, "min": 0, "max": 24, "unit": "cm"}
+        }
+      },
+      {
+        "id": "comb",
+        "name": "the comb",
+        "description": "A flat grooming comb.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"}
+        }
+      },
+      {
+        "id": "towel",
+        "name": "the towel",
+        "description": "A flexible fabric towel.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 75, "min": 0, "max": 75, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "wetness": {
+            "value": 5,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hair_straightener",
+        "name": "the ceramic hair straightener",
+        "description": "A miniature, palm-sized ceramic hair-straightening appliance with a narrow heating panel.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 12, "unit": "cm"},
+          "panel_width": {"value": 2.5, "min": 0, "max": 2.5, "unit": "cm"}
+        }
+      },
+      {
+        "id": "coffee_sachet",
+        "name": "the coffee sachet",
+        "description": "A small flexible packet containing coffee.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 9, "min": 0, "max": 9, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "toiletry_kit",
+        "name": "the toiletry kit",
+        "description": "A portable kit for personal grooming and hygiene.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "clothes", "property": "wrinkling", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "412": {
+    "scene": {
+      "id": "garden",
+      "name": "the garden",
+      "description": "An outdoor garden containing plants that require watering."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person responsible for watering garden plants without an available watering can."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "garden_plants",
+        "name": "the garden plants",
+        "description": "A group of plants growing in the garden, modeled together as one item.",
+        "at": "garden",
+        "properties": {
+          "moisture": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "drinking_straw",
+        "name": "the drinking straw",
+        "description": "A narrow tubular drinking straw.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "teapot",
+        "name": "the teapot",
+        "description": "A vessel with a spout, normally used for preparing and serving tea.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 24, "min": 0, "max": 24, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "ladle",
+        "name": "the ladle",
+        "description": "A scooping utensil with a short handle and a bowl-shaped end.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "bucket",
+        "name": "the bucket",
+        "description": "A heavy bucket designed for carrying liquids.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 35, "min": 0, "max": 35, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "fill_level": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "water",
+        "name": "the water",
+        "description": "A quantity of water contained in a heavy bucket.",
+        "at": "garden",
+        "properties": {}
+      },
+      {
+        "id": "colander",
+        "name": "the colander",
+        "description": "A perforated kitchen vessel used for draining liquids.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 29, "min": 0, "max": 29, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "garden_plants", "property": "moisture", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "436": {
+    "scene": {
+      "id": "garden_fence_area",
+      "name": "the garden fence area",
+      "description": "An outdoor garden area with a fence that needs temporary structural support."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person who needs to keep a garden fence standing until a permanent repair can be made."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "garden_fence",
+        "name": "the garden fence",
+        "description": "A garden boundary structure made of connected fencing sections.",
+        "at": "garden_fence_area",
+        "properties": {
+          "stability": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "toilet_paper",
+        "name": "the roll of toilet paper",
+        "description": "A roll of very thin, easily disintegrating paper.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 1000, "min": 0, "max": 1000, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "material_strength": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "chess_board",
+        "name": "the chess board",
+        "description": "A flat, rigid board with a checkered playing surface.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 40, "min": 0, "max": 40, "unit": "cm"}
+        }
+      },
+      {
+        "id": "screwdriver",
+        "name": "the screwdriver",
+        "description": "A short hand tool used for driving screws.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 10, "unit": "cm"},
+          "handle_integrity": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "whiteout_bottle",
+        "name": "the white-out bottle",
+        "description": "A small bottle for holding correction fluid.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "whiteout",
+        "name": "the white-out",
+        "description": "A quantity of white correction fluid contained in a bottle.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "matches",
+        "name": "the box of matches",
+        "description": "A small box containing matches.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "marshmallow_bag",
+        "name": "the marshmallow bag",
+        "description": "A flexible bag for containing marshmallows.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "marshmallows",
+        "name": "the marshmallows",
+        "description": "A group of soft confectionery pieces contained in a bag, modeled together as one item.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "air_freshener",
+        "name": "the air freshener",
+        "description": "A household product intended to freshen the smell of indoor air.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "wire_coat_hanger",
+        "name": "the wire coat hanger",
+        "description": "A garment hanger made of shaped wire.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 42, "min": 0, "max": 42, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "pot_lid",
+        "name": "the pot lid",
+        "description": "A rigid cooking-pot cover.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"}
+        }
+      },
+      {
+        "id": "gardening_gloves",
+        "name": "the gardening gloves",
+        "description": "A pair of protective gloves intended for gardening, modeled together as one item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 26, "min": 0, "max": 26, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "watercolor_paints",
+        "name": "the watercolor paints",
+        "description": "A set of watercolor painting pigments modeled together as one item.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "reading_glasses",
+        "name": "the reading glasses",
+        "description": "An old pair of eyeglasses intended for reading, modeled together as one item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 14, "min": 0, "max": 14, "unit": "cm"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "garden_fence", "property": "stability", "op": ">=", "value": 8}
+      ]
+    }
+  }
+}
+```

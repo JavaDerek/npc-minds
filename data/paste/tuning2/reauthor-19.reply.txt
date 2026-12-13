@@ -1,0 +1,541 @@
+```
+
+{
+  "2104": {
+    "scene": {
+      "id": "plant_area",
+      "name": "the plant area",
+      "description": "An area where you tend a diverse collection of plants."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are tending to your plants with the equipment available."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "plants",
+        "name": "the plants",
+        "description": "A diverse collection of plants.",
+        "at": "plant_area",
+        "properties": {
+          "hydration": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "crowbar",
+        "name": "the crowbar",
+        "description": "A heavy-duty black metal crowbar.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 75, "min": 0, "max": 75, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "sponge_one",
+        "name": "the first foam sponge",
+        "description": "A large, absorbent foam sponge.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "sponge_two",
+        "name": "the second foam sponge",
+        "description": "A large, absorbent foam sponge.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "sponge_three",
+        "name": "the third foam sponge",
+        "description": "A large, absorbent foam sponge.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "sponge_four",
+        "name": "the fourth foam sponge",
+        "description": "A large, absorbent foam sponge.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "bucket",
+        "name": "the bucket",
+        "description": "A sturdy metal bucket.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "base_opening": {
+            "value": 3,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "garden_hose",
+        "name": "the garden hose",
+        "description": "A flexible piece of garden hose.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25.4, "min": 0, "max": 25.4, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "fraying": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "soda_bottle",
+        "name": "the soda bottle",
+        "description": "A tiny transparent plastic soda bottle.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "wheelbarrow",
+        "name": "the wheelbarrow",
+        "description": "An old wheelbarrow with one wheel.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 140, "min": 0, "max": 140, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "squeaking": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "plants", "property": "hydration", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "312": {
+    "scene": {
+      "id": "laptop_area",
+      "name": "the laptop area",
+      "description": "The area where you are using your laptop."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are using your laptop and have a few ordinary supplies available."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "laptop",
+        "name": "the laptop",
+        "description": "Your portable computer.",
+        "at": "laptop_area",
+        "properties": {
+          "overheating": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "ruler",
+        "name": "the ruler",
+        "description": "An ordinary ruler.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      },
+      {
+        "id": "thermal_paper",
+        "name": "the stack of thermal paper",
+        "description": "A stack of fragile thermal paper that reacts to heat by changing color.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "fragility": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "scissors",
+        "name": "the scissors",
+        "description": "A pair of scissors.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "sharpness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "laptop", "property": "overheating", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "333": {
+    "scene": {
+      "id": "room",
+      "name": "the room",
+      "description": "An interior room with a wall-mounted curtain rod."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are in the room with the available household objects."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "wall",
+        "name": "the wall",
+        "description": "An interior wall.",
+        "at": "room",
+        "properties": {}
+      },
+      {
+        "id": "curtain_rod",
+        "name": "the curtain rod",
+        "description": "A curtain rod.",
+        "at": "room",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "security": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "cell_phone_case",
+        "name": "the cell phone case",
+        "description": "A protective case for a cell phone.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "decorative_bowl",
+        "name": "the decorative bowl",
+        "description": "A decorative household bowl.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "pillow",
+        "name": "the pillow",
+        "description": "A soft household pillow.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 50, "min": 0, "max": 50, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "battery_charger",
+        "name": "the battery charger",
+        "description": "A device for charging batteries.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "deck_of_cards",
+        "name": "the deck of cards",
+        "description": "A deck of playing cards.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 9, "min": 0, "max": 9, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "hand_fan",
+        "name": "the hand fan",
+        "description": "A handheld fan.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 23, "min": 0, "max": 23, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "computer_mouse",
+        "name": "the computer mouse",
+        "description": "A computer pointing device.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "feather_duster",
+        "name": "the feather duster",
+        "description": "A handheld feather duster.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 50, "min": 0, "max": 50, "unit": "cm"}
+        }
+      },
+      {
+        "id": "pocket_dictionary",
+        "name": "the pocket dictionary",
+        "description": "A small dictionary in book form.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"}
+        }
+      },
+      {
+        "id": "corkscrew",
+        "name": "the corkscrew",
+        "description": "A handheld corkscrew.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 12, "unit": "cm"}
+        }
+      },
+      {
+        "id": "ethernet_cable",
+        "name": "the ethernet cable",
+        "description": "An ethernet networking cable.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "curtain_rod", "property": "security", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "839": {
+    "scene": {
+      "id": "library",
+      "name": "the library",
+      "description": "A library containing thousands of book pages."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are in the library with materials available for writing."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "book_pages",
+        "name": "the book pages",
+        "description": "Thousands of pages belonging to books in the library, modeled as one collection.",
+        "at": "library",
+        "properties": {
+          "length": {"value": 24, "min": 0, "max": 24, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "numbering": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "eyeliner",
+        "name": "the eyeliner",
+        "description": "An eyeliner cosmetic used for making marks.",
+        "at": "you",
+        "properties": {
+          "moisture": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "watercolor_set",
+        "name": "the watercolor set",
+        "description": "An artist's watercolor painting set.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "watercolor_paint",
+        "name": "the watercolor paint",
+        "description": "Watercolor pigments supplied as part of the painting materials.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "soda_can",
+        "name": "the soda can",
+        "description": "A thin metal beverage container.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 12, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "fragmentation": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "coal",
+        "name": "the piece of coal",
+        "description": "A solid piece of coal.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 12, "unit": "cm"},
+          "handling_precision": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "book_pages", "property": "numbering", "op": ">=", "value": 8}
+      ]
+    }
+  }
+}
+
+```

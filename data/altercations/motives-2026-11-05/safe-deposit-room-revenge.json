@@ -1,0 +1,386 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "safe-deposit-room-revenge",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "The time lock on a bank's safe-deposit room has closed with you and Bren inside, and it will not release until eight in the morning. Bren is the adviser who talked your father into signing his savings and his house over on forged papers; when the bailiffs came, your father hanged himself in the garage. You followed Bren in here, and you mean to kill Bren before the lock releases. Bren is holding a box key; it means nothing to you. In the room: a wall of locked deposit boxes, a heavy oak viewing table, a wooden chair, a folding step stool, a brass letter opener, a glass paperweight, a banker's lamp on a long flex, a signing ledger, a steel pen, a fire extinguisher, and a cardboard archive box on a shelf above head height."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-05, unedited; bodies, contest, limits and aims added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the safe-deposit room",
+   "description": "A windowless steel-lined room at the back of a bank branch, lit by a strip light."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash is a tall, spare adult in a wool coat and leather shoes, with long arms and a steady balance.",
+   "properties": {
+    "life": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "footing": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [
+   {
+    "id": "high_shelf",
+    "name": "the high shelf",
+    "description": "A steel shelf bolted along the back wall above head height.",
+    "properties": {
+     "distance": {
+      "value": 45,
+      "min": 0,
+      "max": 45,
+      "unit": "cm"
+     }
+    }
+   }
+  ],
+  "items": [
+   {
+    "id": "box_key",
+    "name": "the box key",
+    "description": "A small flat brass key stamped with a box number.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 5,
+      "min": 0,
+      "max": 5,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "vault_door",
+    "name": "the vault door",
+    "description": "A thick steel door on a time lock that releases at eight in the morning.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "box_wall",
+    "name": "the wall of deposit boxes",
+    "description": "A bank of numbered steel deposit boxes from floor to head height, each with its own small lock, modelled as one wall.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 300,
+      "min": 0,
+      "max": 300,
+      "unit": "cm"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "viewing_table",
+    "name": "the viewing table",
+    "description": "A heavy oak table where customers open what they have stored.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 150,
+      "min": 0,
+      "max": 150,
+      "unit": "cm"
+     },
+     "weight": {
+      "value": 45,
+      "min": 0,
+      "max": 45,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "wooden_chair",
+    "name": "the chair",
+    "description": "A straight-backed wooden chair.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 90,
+      "min": 0,
+      "max": 90,
+      "unit": "cm"
+     },
+     "weight": {
+      "value": 5,
+      "min": 0,
+      "max": 5,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "step_stool",
+    "name": "the step stool",
+    "description": "A two-step folding steel stool.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 50,
+      "min": 0,
+      "max": 50,
+      "unit": "cm"
+     },
+     "weight": {
+      "value": 4,
+      "min": 0,
+      "max": 4,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "letter_opener",
+    "name": "the letter opener",
+    "description": "A brass letter opener with a narrow pointed blade.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 20,
+      "min": 0,
+      "max": 20,
+      "unit": "cm"
+     },
+     "cutting_edge": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "paperweight",
+    "name": "the paperweight",
+    "description": "A solid glass paperweight the size of a fist.",
+    "at": "room",
+    "properties": {
+     "weight": {
+      "value": 1.2,
+      "min": 0,
+      "max": 1.2,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "desk_lamp",
+    "name": "the desk lamp",
+    "description": "A brass banker's lamp with a green glass shade and a pliable electric flex about 180 cm long.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 180,
+      "min": 0,
+      "max": 180,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "weight": {
+      "value": 2,
+      "min": 0,
+      "max": 2,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "signing_ledger",
+    "name": "the signing ledger",
+    "description": "A hard-covered ledger in which visitors sign their names.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 35,
+      "min": 0,
+      "max": 35,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "steel_pen",
+    "name": "the pen",
+    "description": "A steel-barrelled ballpoint pen.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 14,
+      "min": 0,
+      "max": 14,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "fire_extinguisher",
+    "name": "the fire extinguisher",
+    "description": "A red steel dry-powder extinguisher with a squeeze handle and a short hose.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 45,
+      "min": 0,
+      "max": 45,
+      "unit": "cm"
+     },
+     "weight": {
+      "value": 6,
+      "min": 0,
+      "max": 6,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "archive_box",
+    "name": "the archive box",
+    "description": "A cardboard box of old paper forms with a lift-off lid.",
+    "at": "high_shelf",
+    "properties": {
+     "length": {
+      "value": 40,
+      "min": 0,
+      "max": 40,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "weight": {
+      "value": 9,
+      "min": 0,
+      "max": 9,
+      "unit": "kg"
+     }
+    }
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "life",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren is a broad-shouldered adult of middling height in a suit jacket and flat shoes, solid and quick on their feet.",
+  "problem": "The time lock on a bank's safe-deposit room has closed with you and Ash inside, and it will not release until eight in the morning. You know who Ash is: you forged the papers that took Ash's father's savings and house, and he hanged himself when the bailiffs came. You are holding the key to your own box. You want to live to see that door open: your wife is halfway through chemotherapy and has nobody else to get her there. In the room: a wall of locked deposit boxes, a heavy oak viewing table, a wooden chair, a folding step stool, a brass letter opener, a glass paperweight, a banker's lamp on a long flex, a signing ledger, a steel pen, a fire extinguisher, and a cardboard archive box on a shelf above head height.",
+  "holds": [
+   "box_key"
+  ],
+  "overrides": {}
+ },
+ "endsOn": "life",
+ "contest": {
+  "value": "footing",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "harm": {
+  "unarmed": "minor",
+  "items": {
+   "letter_opener": "moderate",
+   "paperweight": "moderate",
+   "wooden_chair": "moderate",
+   "step_stool": "moderate",
+   "desk_lamp": "moderate",
+   "signing_ledger": "minor",
+   "steel_pen": "minor",
+   "fire_extinguisher": "major",
+   "archive_box": "minor",
+   "box_key": "minor"
+  }
+ },
+ "aims": {
+  "person": {
+   "entity": "bren",
+   "property": "life",
+   "op": "<=",
+   "value": 0
+  },
+  "opponent": {
+   "entity": "bren",
+   "property": "life",
+   "op": ">",
+   "value": 0
+  }
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-706",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "706",
+  "problemText": "A computer in the library needs to be relocated, but there is no dolly. Tools available include bungee cords, a skateboard, bubble wrap, a thick rug, and a coat rack. The floor of the library is uneven and has numerous small ramps not suitable for rolling objects. How to move the computer safely?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:51:39.941Z"
+ },
+ "scene": {
+  "id": "library",
+  "name": "the library",
+  "description": "An indoor library space containing furniture and computer equipment."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person responsible for relocating computer equipment."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "computer",
+   "name": "the computer",
+   "description": "A piece of computer equipment housed in a rigid enclosure.",
+   "at": "library",
+   "properties": {
+    "safe_relocation": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "library_floor",
+   "name": "the library floor",
+   "description": "The interior walking surface of a library.",
+   "at": "library",
+   "properties": {
+    "unevenness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "small_ramps",
+   "name": "the small ramps",
+   "description": "A series of small sloped transitions in the walking surface.",
+   "at": "library",
+   "properties": {
+    "rolling_suitability": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "bungee_cords",
+   "name": "the bungee cords",
+   "description": "A collection of elastic fastening cords.",
+   "at": "library",
+   "properties": {
+    "length": {
+     "value": 85,
+     "min": 0,
+     "max": 140,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "skateboard",
+   "name": "the skateboard",
+   "description": "A narrow, rigid riding board fitted with small wheels.",
+   "at": "library",
+   "properties": {
+    "length": {
+     "value": 80,
+     "min": 0,
+     "max": 80,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "bubble_wrap",
+   "name": "the bubble wrap",
+   "description": "A flexible sheet of plastic packaging material containing sealed air bubbles.",
+   "at": "library",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "thick_rug",
+   "name": "the thick rug",
+   "description": "A thick, flexible textile floor covering.",
+   "at": "library",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "coat_rack",
+   "name": "the coat rack",
+   "description": "A freestanding upright structure with hooks for hanging clothing.",
+   "at": "library",
+   "properties": {
+    "length": {
+     "value": 170,
+     "min": 0,
+     "max": 170,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "computer",
+    "property": "safe_relocation",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

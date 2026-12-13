@@ -1,0 +1,1228 @@
+```
+
+{
+  "1204": {
+    "scene": {
+      "id": "garden",
+      "name": "the garden",
+      "description": "You are in a garden containing an outdoor light and several household items."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You need to hang a garden light after its supporting wire has broken."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "garden_light",
+        "name": "the garden light",
+        "description": "An outdoor garden light of substantial weight.",
+        "at": "garden",
+        "properties": {
+          "weight": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "kg"
+          },
+          "hanging_security": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "supporting_wire",
+        "name": "the supporting wire",
+        "description": "A length of wire originally used to suspend an outdoor light.",
+        "at": "garden",
+        "properties": {
+          "length": {
+            "value": 60,
+            "min": 0,
+            "max": 60,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "integrity": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "clothespins",
+        "name": "the clothespins",
+        "description": "A few spring-loaded clothespins, modeled as one collection.",
+        "at": "garden",
+        "properties": {
+          "length": {
+            "value": 7,
+            "min": 0,
+            "max": 7,
+            "unit": "cm"
+          },
+          "clamping_security": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "ladder",
+        "name": "the small ladder",
+        "description": "A small ladder used for reaching elevated positions.",
+        "at": "garden",
+        "properties": {
+          "length": {
+            "value": 150,
+            "min": 0,
+            "max": 150,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "fishing_line",
+        "name": "the fishing line",
+        "description": "A length of thin, flexible fishing line.",
+        "at": "garden",
+        "properties": {
+          "length": {
+            "value": 200,
+            "min": 0,
+            "max": 200,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "shoelaces",
+        "name": "the extra shoelaces",
+        "description": "An extra pair of flexible shoelaces, modeled as one collection.",
+        "at": "garden",
+        "properties": {
+          "length": {
+            "value": 100,
+            "min": 0,
+            "max": 100,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "duct_tape",
+        "name": "the duct tape",
+        "description": "A roll of strong, flexible adhesive tape.",
+        "at": "garden",
+        "properties": {
+          "length": {
+            "value": 10,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "thread_bobbin",
+        "name": "the thread bobbin",
+        "description": "A bobbin holding a length of sewing thread.",
+        "at": "garden",
+        "properties": {
+          "length": {
+            "value": 5,
+            "min": 0,
+            "max": 300,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "garden_light",
+          "property": "hanging_security",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1089": {
+    "scene": {
+      "id": "campsite",
+      "name": "the campsite",
+      "description": "You are at an outdoor campsite with a tent and several personal belongings."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You need to set up a tent without its usual pegs."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "tent",
+        "name": "the tent",
+        "description": "A portable camping shelter that normally uses pegs for anchoring.",
+        "at": "campsite",
+        "properties": {
+          "setup_stability": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "ground",
+        "name": "the ground",
+        "description": "The rocky ground of an outdoor campsite.",
+        "at": "campsite",
+        "properties": {
+          "hardness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "coat_hanger",
+        "name": "the coat hanger",
+        "description": "A clothes hanger used for hanging a coat.",
+        "at": "campsite",
+        "properties": {
+          "length": {
+            "value": 42,
+            "min": 0,
+            "max": 42,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "water_bottle",
+        "name": "the water bottle",
+        "description": "A portable bottle intended to hold drinking water.",
+        "at": "campsite",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "sunglasses",
+        "name": "the sunglasses",
+        "description": "A pair of sunglasses, modeled as one item.",
+        "at": "campsite",
+        "properties": {}
+      },
+      {
+        "id": "knife",
+        "name": "the knife",
+        "description": "A handheld knife with a cutting blade.",
+        "at": "campsite",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "slippers",
+        "name": "the slippers",
+        "description": "A pair of soft indoor footwear, modeled as one item.",
+        "at": "campsite",
+        "properties": {}
+      },
+      {
+        "id": "collapsible_chair",
+        "name": "the collapsible chair",
+        "description": "A portable chair with a folding frame.",
+        "at": "campsite",
+        "properties": {}
+      },
+      {
+        "id": "hammock",
+        "name": "the hammock",
+        "description": "A flexible hanging bed made for reclining.",
+        "at": "campsite",
+        "properties": {
+          "length": {
+            "value": 250,
+            "min": 0,
+            "max": 250,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the flashlight",
+        "description": "A handheld portable electric light.",
+        "at": "campsite",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 0,
+            "max": 18,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "duct_tape",
+        "name": "the duct tape",
+        "description": "A roll of strong, flexible adhesive tape.",
+        "at": "campsite",
+        "properties": {
+          "length": {
+            "value": 10,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "pillow",
+        "name": "the pillow",
+        "description": "A soft cushion intended to support the head during sleep.",
+        "at": "campsite",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "tent",
+          "property": "setup_stability",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "333": {
+    "scene": {
+      "id": "room",
+      "name": "the room",
+      "description": "You are in a room containing a wall-mounted curtain rod and various household belongings."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You need to secure a curtain rod without screws or conventional tools."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "curtain_rod",
+        "name": "the curtain rod",
+        "description": "A long rod used to support curtains.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 180,
+            "min": 0,
+            "max": 180,
+            "unit": "cm"
+          },
+          "mount_security": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "wall",
+        "name": "the wall",
+        "description": "An interior wall serving as a mounting surface.",
+        "at": "room",
+        "properties": {}
+      },
+      {
+        "id": "cell_phone_case",
+        "name": "the cell phone case",
+        "description": "A protective case designed to fit around a mobile phone.",
+        "at": "room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "decorative_bowl",
+        "name": "the decorative bowl",
+        "description": "A bowl intended for decorative display.",
+        "at": "room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "pillow",
+        "name": "the pillow",
+        "description": "A soft household cushion.",
+        "at": "room",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "battery_charger",
+        "name": "the battery charger",
+        "description": "An electrical device designed to charge batteries.",
+        "at": "room",
+        "properties": {}
+      },
+      {
+        "id": "deck_of_cards",
+        "name": "the deck of cards",
+        "description": "A collection of playing cards, modeled as one item.",
+        "at": "room",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "hand_fan",
+        "name": "the hand fan",
+        "description": "A handheld fan used to move air.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 25,
+            "min": 0,
+            "max": 25,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "computer_mouse",
+        "name": "the computer mouse",
+        "description": "A handheld pointing device used with computers.",
+        "at": "room",
+        "properties": {}
+      },
+      {
+        "id": "feather_duster",
+        "name": "the feather duster",
+        "description": "A lightweight dusting implement with a long handle and soft feathers.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 45,
+            "min": 0,
+            "max": 45,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "pocket_dictionary",
+        "name": "the pocket dictionary",
+        "description": "A small bound book containing word definitions.",
+        "at": "room",
+        "properties": {}
+      },
+      {
+        "id": "corkscrew",
+        "name": "the corkscrew",
+        "description": "A handheld implement with a pointed metal spiral.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 12,
+            "min": 0,
+            "max": 12,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "ethernet_cable",
+        "name": "the ethernet cable",
+        "description": "A short, flexible network cable.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 35,
+            "min": 0,
+            "max": 35,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "curtain_rod",
+          "property": "mount_security",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1887": {
+    "scene": {
+      "id": "bedroom",
+      "name": "the bedroom",
+      "description": "You are in a bedroom containing a brick wall and several small household tools."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are trying to capture a large insect located beyond your arm's reach."
+    },
+    "places": [
+      {
+        "id": "wall_crack",
+        "name": "the crack",
+        "description": "A narrow, recessed crack in brickwork.",
+        "properties": {
+          "distance": {
+            "value": 40,
+            "min": 0,
+            "max": 40,
+            "unit": "cm"
+          },
+          "width": {
+            "value": 1.5,
+            "min": 0,
+            "max": 10,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "brick_wall",
+        "name": "the brick wall",
+        "description": "An interior wall constructed from bricks.",
+        "at": "bedroom",
+        "properties": {}
+      },
+      {
+        "id": "insect",
+        "name": "the insect",
+        "description": "A large crawling insect.",
+        "at": "wall_crack",
+        "properties": {
+          "body_length": {
+            "value": 4,
+            "min": 0,
+            "max": 10,
+            "unit": "cm"
+          },
+          "capture_security": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "rubber_band",
+        "name": "the rubber band",
+        "description": "An elastic rubber loop stretched into an elongated shape.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 50,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "flathead_screwdriver",
+        "name": "the flathead screwdriver",
+        "description": "A handheld screwdriver with a flat metal tip.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          },
+          "rust": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "acrylic_ruler",
+        "name": "the acrylic ruler",
+        "description": "A rigid acrylic measuring ruler exposed to sunlight over an extended period.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          },
+          "integrity": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "color_fading": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "glass_jar",
+        "name": "the glass jar",
+        "description": "A small glass container with a threaded neck.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "height": {
+            "value": 12,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "jar_lid",
+        "name": "the screw-top lid",
+        "description": "A threaded closure for a small jar.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "drinking_straw",
+        "name": "the plastic drinking straw",
+        "description": "A wide, hollow plastic drinking straw.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 22,
+            "min": 0,
+            "max": 22,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "inner_diameter": {
+            "value": 0.8,
+            "min": 0,
+            "max": 2,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "tweezers",
+        "name": "the tweezers",
+        "description": "A pair of handheld tweezers with sharp, pointed tips.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 12,
+            "min": 0,
+            "max": 12,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "insect",
+          "property": "capture_security",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1561": {
+    "scene": {
+      "id": "school_bus_area",
+      "name": "the school bus area",
+      "description": "You are near a school bus with children nearby and several available items."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You need to produce an audible safety warning for schoolchildren."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "school_bus",
+        "name": "the school bus",
+        "description": "A motor vehicle used to transport schoolchildren.",
+        "at": "school_bus_area",
+        "properties": {}
+      },
+      {
+        "id": "bus_horn",
+        "name": "the bus horn",
+        "description": "An installed vehicle horn designed to emit an audible warning.",
+        "at": "school_bus_area",
+        "properties": {
+          "operability": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "schoolchildren",
+        "name": "the schoolchildren",
+        "description": "A group of children, modeled collectively as one entity.",
+        "at": "school_bus_area",
+        "properties": {
+          "safety_alert": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hardcover_book",
+        "name": "the hardcover book",
+        "description": "A hefty book with a hard cover.",
+        "at": "school_bus_area",
+        "properties": {
+          "weight": {
+            "value": 1.5,
+            "min": 0,
+            "max": 5,
+            "unit": "kg"
+          }
+        }
+      },
+      {
+        "id": "rubber_ball",
+        "name": "the rubber ball",
+        "description": "A rubber ball intended for recreational use.",
+        "at": "school_bus_area",
+        "properties": {
+          "material_integrity": {
+            "value": 3,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "cell_phone",
+        "name": "the cell phone",
+        "description": "A portable mobile telephone.",
+        "at": "school_bus_area",
+        "properties": {
+          "battery_charge": {
+            "value": 10,
+            "min": 0,
+            "max": 100,
+            "unit": "percent",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 10},
+                {"key": "moderate", "cap": 30},
+                {"key": "major", "cap": 60, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bicycle_horn",
+        "name": "the bicycle horn",
+        "description": "A manually operated bicycle horn designed to use a rubber bulb, which is absent.",
+        "at": "school_bus_area",
+        "properties": {
+          "operability": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "megaphone",
+        "name": "the megaphone",
+        "description": "A portable device designed to amplify spoken sound.",
+        "at": "school_bus_area",
+        "properties": {
+          "buzz": {
+            "value": 4,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "tape",
+        "name": "the tape",
+        "description": "A length of flexible adhesive tape.",
+        "at": "school_bus_area",
+        "properties": {
+          "length": {
+            "value": 10,
+            "min": 0,
+            "max": 300,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "adhesiveness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "schoolchildren",
+          "property": "safety_alert",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1257": {
+    "scene": {
+      "id": "bedroom",
+      "name": "the bedroom",
+      "description": "You are in your bedroom at nighttime."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You need to illuminate your bedroom without electrical power."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "bedroom_light",
+        "name": "the bedroom lighting",
+        "description": "The illumination of the bedroom's interior.",
+        "at": "bedroom",
+        "properties": {
+          "brightness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "mirror",
+        "name": "the mirror",
+        "description": "A household mirror with a reflective surface.",
+        "at": "bedroom",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "picture_frame",
+        "name": "the picture frame",
+        "description": "A frame intended for displaying a picture.",
+        "at": "bedroom",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "matches",
+        "name": "the matches",
+        "description": "A collection of combustible matches, modeled as one item.",
+        "at": "bedroom",
+        "properties": {
+          "length": {
+            "value": 4,
+            "min": 0,
+            "max": 4,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "solar_panel",
+        "name": "the solar panel",
+        "description": "A photovoltaic panel designed to generate electricity from sunlight.",
+        "at": "bedroom",
+        "properties": {}
+      },
+      {
+        "id": "radio",
+        "name": "the radio",
+        "description": "An electronic device intended to receive radio broadcasts.",
+        "at": "bedroom",
+        "properties": {}
+      },
+      {
+        "id": "post_its",
+        "name": "the post-it notes",
+        "description": "A collection of small adhesive paper notes, modeled as one item.",
+        "at": "bedroom",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "pencil",
+        "name": "the pencil",
+        "description": "An ordinary graphite writing pencil.",
+        "at": "bedroom",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 0,
+            "max": 18,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the flashlight",
+        "description": "A battery-powered handheld lighting device with no batteries installed.",
+        "at": "bedroom",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 0,
+            "max": 18,
+            "unit": "cm"
+          },
+          "operability": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "glass",
+        "name": "the glass",
+        "description": "A transparent drinking glass.",
+        "at": "bedroom",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "bedroom_light",
+          "property": "brightness",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+
+```

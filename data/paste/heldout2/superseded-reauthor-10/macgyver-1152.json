@@ -1,0 +1,215 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1152",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1152",
+  "problemText": "Your soup is too hot but you don't have a fan. You have a paper plate, a cotton swab, a sponge, a napkin, a straw, a serving spoon, a fork, and ice cubes made from fruit juice. How can you cool down the soup without altering the taste?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:19:14.868Z"
+ },
+ "scene": {
+  "id": "eating_area",
+  "name": "the eating area",
+  "description": "An ordinary indoor area where a person is preparing to eat soup."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing to eat soup."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "soup",
+   "name": "the soup",
+   "description": "A serving of prepared liquid soup.",
+   "at": "eating_area",
+   "properties": {
+    "heat": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "taste_change": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "paper_plate",
+   "name": "the paper plate",
+   "description": "A disposable plate made from paper.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cotton_swab",
+   "name": "the cotton swab",
+   "description": "A small stick with cotton tips.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "sponge",
+   "name": "the sponge",
+   "description": "A soft, absorbent household sponge.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "napkin",
+   "name": "the napkin",
+   "description": "A lightweight absorbent napkin.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "straw",
+   "name": "the straw",
+   "description": "A narrow drinking straw.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "serving_spoon",
+   "name": "the serving spoon",
+   "description": "A large spoon intended for serving food.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "fork",
+   "name": "the fork",
+   "description": "An ordinary eating fork.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 19,
+     "min": 0,
+     "max": 19,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "juice_ice_cubes",
+   "name": "the fruit-juice ice cubes",
+   "description": "A collection of frozen cubes made from fruit juice.",
+   "at": "you",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "soup",
+    "property": "heat",
+    "op": "<=",
+    "value": 3
+   },
+   {
+    "entity": "soup",
+    "property": "taste_change",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

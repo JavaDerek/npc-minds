@@ -1,0 +1,210 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1980",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1980",
+  "problemText": "You need to store leather gloves and woolen hats for winter but have a small closet. You have a blue and white bandana, a red silk formal tie, a roll of resilient string, a small cardboard box, binder clips made of sturdy metal, and long, cylindrical postal mailing tubes. However, the postal mailing tubes are too narrow in diameter to fit the winter hats. How can you create a storage system for winter accessories?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:51:39.941Z"
+ },
+ "scene": {
+  "id": "home_room",
+  "name": "the home room",
+  "description": "A room in a home used for keeping clothing and personal belongings."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing to store winter clothing accessories."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "closet",
+   "name": "the small closet",
+   "description": "A small enclosed storage space with limited capacity.",
+   "at": "home_room",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "winter_accessory_storage": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "leather_gloves",
+   "name": "the leather gloves",
+   "description": "A pair of gloves made of leather.",
+   "at": "home_room",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "woolen_hats",
+   "name": "the woolen hats",
+   "description": "A collection of soft winter hats made of wool.",
+   "at": "home_room",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bandana",
+   "name": "the blue and white bandana",
+   "description": "A square cloth bandana with blue and white coloring.",
+   "at": "home_room",
+   "properties": {
+    "length": {
+     "value": 55,
+     "min": 0,
+     "max": 55,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "silk_tie",
+   "name": "the red silk formal tie",
+   "description": "A long, narrow formal necktie made of red silk.",
+   "at": "home_room",
+   "properties": {
+    "length": {
+     "value": 145,
+     "min": 0,
+     "max": 145,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "string_roll",
+   "name": "the roll of resilient string",
+   "description": "A roll containing a long length of resilient, flexible string.",
+   "at": "home_room",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cardboard_box",
+   "name": "the small cardboard box",
+   "description": "A small container made of cardboard.",
+   "at": "home_room",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "binder_clips",
+   "name": "the binder clips",
+   "description": "A collection of sturdy metal binder clips with spring-loaded gripping jaws.",
+   "at": "home_room",
+   "properties": {}
+  },
+  {
+   "id": "mailing_tubes",
+   "name": "the postal mailing tubes",
+   "description": "A group of long, cylindrical postal tubes with narrow interior openings.",
+   "at": "home_room",
+   "properties": {
+    "length": {
+     "value": 75,
+     "min": 0,
+     "max": 75,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "closet",
+    "property": "winter_accessory_storage",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

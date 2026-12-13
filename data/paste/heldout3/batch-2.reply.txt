@@ -1,0 +1,831 @@
+```
+{
+  "1624": {
+    "scene": {
+      "id": "campsite",
+      "name": "the campsite",
+      "description": "An outdoor camping area exposed to the weather."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person camping outdoors."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "tent",
+        "name": "the tent",
+        "description": "A fabric camping tent providing shelter from the weather.",
+        "at": "campsite",
+        "properties": {
+          "hole_opening": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "hole_roundness": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "plastic_bag",
+        "name": "the plastic bag",
+        "description": "A thin, translucent plastic bag.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 45, "min": 0, "max": 45, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "tears": {
+            "value": 3,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "thermal_blanket",
+        "name": "the thermal blanket",
+        "description": "A bulky metallic thermal blanket made from material that does not fold easily.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 210, "min": 0, "max": 210, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "rigidity": {"value": 8, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "insect_repellent",
+        "name": "the insect repellent",
+        "description": "A quantity of watery insect repellent.",
+        "at": "you",
+        "properties": {
+          "viscosity": {"value": 2, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "plastic_shovel",
+        "name": "the plastic shovel",
+        "description": "A small, lightweight plastic shovel.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 35, "min": 0, "max": 35, "unit": "cm"}
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the flashlight",
+        "description": "A large, heavy-duty flashlight.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"}
+        }
+      },
+      {
+        "id": "duct_tape",
+        "name": "the duct tape",
+        "description": "A short strip of duct tape with an adhesive backside.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "stickiness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "dirtiness": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "tent", "property": "hole_opening", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "1923": {
+    "scene": {
+      "id": "room",
+      "name": "the room",
+      "description": "An interior room with walls to be painted."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person undertaking an interior painting task."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "room_walls",
+        "name": "the room walls",
+        "description": "The interior wall surfaces of the room, modeled as one item.",
+        "at": "room",
+        "properties": {
+          "paint_coverage": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bamboo_stick",
+        "name": "the bamboo stick",
+        "description": "A long, lightweight, flexible stick made from bamboo.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "load_support": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "coffee_filter",
+        "name": "the coffee filter",
+        "description": "A circular coffee filter made from porous material.",
+        "at": "you",
+        "properties": {
+          "diameter": {"value": 15, "min": 0, "max": 15, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paint_roller",
+        "name": "the paint roller",
+        "description": "A cylindrical paint roller with a small hole for attaching a handle.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 23, "min": 0, "max": 23, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "attachment_hole_diameter": {"value": 1, "min": 0, "max": 1, "unit": "cm"}
+        }
+      },
+      {
+        "id": "clothes_hanger",
+        "name": "the clothes hanger",
+        "description": "A metallic clothes hanger.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 45, "min": 0, "max": 45, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "plastic_straw",
+        "name": "the plastic straw",
+        "description": "A hollow plastic drinking straw.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "duct_tape",
+        "name": "the duct tape",
+        "description": "A length of duct tape with an adhesive surface.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 200, "min": 0, "max": 200, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "stickiness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "dustiness": {
+            "value": 6,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "paint",
+        "name": "the paint",
+        "description": "Paint intended for coating interior surfaces.",
+        "at": "room",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "room_walls", "property": "paint_coverage", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "516": {
+    "scene": {
+      "id": "workspace",
+      "name": "the workspace",
+      "description": "An indoor area for preparing and presenting a history timeline.",
+      "properties": {
+        "timeline_completion": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {"key": "minor", "cap": 3},
+              {"key": "moderate", "cap": 6},
+              {"key": "major", "cap": 10, "requiresConfirmation": true}
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person preparing a visual history presentation."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "crayons",
+        "name": "the crayons",
+        "description": "An array of coloring crayons modeled as one item.",
+        "at": "you",
+        "properties": {
+          "breakage": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "butcher_paper",
+        "name": "the butcher paper",
+        "description": "A long stretch of butcher paper.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 300, "min": 0, "max": 300, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "cotton_balls",
+        "name": "the bag of cotton balls",
+        "description": "A bag containing a group of soft cotton balls, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "scissors",
+        "name": "the scissors",
+        "description": "A pair of scissors with cutting blades.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "sharpness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "glue",
+        "name": "the glue",
+        "description": "An adhesive substance for joining materials.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "aluminum_foil",
+        "name": "the aluminum foil",
+        "description": "A stack of aluminum foil sheets modeled as one item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paper_clips",
+        "name": "the box of paper clips",
+        "description": "A box containing a group of metal paper clips, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "markers",
+        "name": "the markers",
+        "description": "A group of felt-tip writing markers modeled as one item.",
+        "at": "you",
+        "properties": {
+          "ink_wetness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "magazines",
+        "name": "the old magazines",
+        "description": "A group of previously published magazines containing printed pages, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "water_bottles",
+        "name": "the water bottles",
+        "description": "A group of plastic water bottles modeled as one item.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "water_content": {"value": 0, "min": 0, "max": 1000, "unit": "mL"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "workspace", "property": "timeline_completion", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "617": {
+    "scene": {
+      "id": "garden",
+      "name": "the garden",
+      "description": "An outdoor garden containing plants.",
+      "properties": {
+        "clean_hand_mulch_distribution": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {"key": "minor", "cap": 3},
+              {"key": "moderate", "cap": 6},
+              {"key": "major", "cap": 10, "requiresConfirmation": true}
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person working in a garden."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "plants",
+        "name": "the plants",
+        "description": "A group of garden plants modeled as one item.",
+        "at": "garden",
+        "properties": {}
+      },
+      {
+        "id": "bag_of_mulch",
+        "name": "the bag of mulch",
+        "description": "A bag containing garden mulch material.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "t_shirt",
+        "name": "the T-shirt",
+        "description": "An old fabric T-shirt.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 70, "min": 0, "max": 70, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "holes": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "duct_tape",
+        "name": "the duct tape",
+        "description": "A length of flexible adhesive duct tape.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 100, "min": 0, "max": 100, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "spatula",
+        "name": "the spatula",
+        "description": "A small flat spatula with a handle.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "garden", "property": "clean_hand_mulch_distribution", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "484": {
+    "scene": {
+      "id": "hiking_area",
+      "name": "the hiking area",
+      "description": "An outdoor location along a hiking route beneath cloudy skies.",
+      "properties": {
+        "campfire_burning": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {"key": "minor", "cap": 3},
+              {"key": "moderate", "cap": 6},
+              {"key": "major", "cap": 10, "requiresConfirmation": true}
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person hiking outdoors."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "magnifying_glass",
+        "name": "the magnifying glass",
+        "description": "A handheld magnifying glass with a transparent lens.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"},
+          "lens_diameter": {"value": 7, "min": 0, "max": 7, "unit": "cm"}
+        }
+      },
+      {
+        "id": "metal_water_bottle",
+        "name": "the metal water bottle",
+        "description": "A reusable metal water bottle.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "hiking_mat",
+        "name": "the hiking mat",
+        "description": "A portable mat for outdoor use.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "compass",
+        "name": "the compass",
+        "description": "A handheld compass for determining direction.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "chocolate_bar",
+        "name": "the chocolate bar",
+        "description": "A bar of chocolate.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 12, "unit": "cm"}
+        }
+      },
+      {
+        "id": "rain_jacket",
+        "name": "the rain jacket",
+        "description": "A wearable rain jacket.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 75, "min": 0, "max": 75, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "twigs",
+        "name": "the twigs",
+        "description": "A group of small woody twigs modeled as one item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      },
+      {
+        "id": "camping_stove",
+        "name": "the camping stove",
+        "description": "A portable stove designed for cooking outdoors.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "dry_leaves",
+        "name": "the leaves",
+        "description": "A group of fallen leaves modeled as one item.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "wetness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "aluminum_foil",
+        "name": "the aluminum foil",
+        "description": "A sheet of thin aluminum foil.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the flashlight",
+        "description": "A portable handheld flashlight.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"}
+        }
+      },
+      {
+        "id": "dry_cloth",
+        "name": "the cloth",
+        "description": "A piece of flexible fabric cloth.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 40, "min": 0, "max": 40, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "wetness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "hiking_area", "property": "campfire_burning", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "1114": {
+    "scene": {
+      "id": "room",
+      "name": "the room",
+      "description": "An indoor space containing a table and everyday objects."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person working with everyday objects."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "table",
+        "name": "the table",
+        "description": "A table with a flat surface.",
+        "at": "room",
+        "properties": {
+          "smoothness": {"value": 9, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "pencil",
+        "name": "the pencil",
+        "description": "A cylindrical writing pencil.",
+        "at": "room",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"},
+          "rolling_risk": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "leaf",
+        "name": "the leaf",
+        "description": "A leaf from a plant.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 10, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "coffee_mug",
+        "name": "the coffee mug",
+        "description": "A drinking mug with a handle and open interior.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "height": {"value": 10, "min": 0, "max": 10, "unit": "cm"}
+        }
+      },
+      {
+        "id": "shoe",
+        "name": "the shoe",
+        "description": "A shoe worn on a foot.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "string",
+        "name": "the string",
+        "description": "A length of string made from a slippery material.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 100, "min": 0, "max": 100, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "slipperiness": {"value": 9, "min": 0, "max": 10, "unit": "points"},
+          "knot_security": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "pencil", "property": "rolling_risk", "op": "<=", "value": 2}
+      ]
+    }
+  }
+}
+```

@@ -1,0 +1,231 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1204",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1204",
+  "problemText": "The wire holding a garden light has broken, and you don't have any replacements. You have a few clothespins, a small ladder, a fishing line, an extra pair of shoelaces, a roll of duct tape, and a thread bobbin. However, the weight of the light is too heavy and pulls the clothespin open. How can you hang up the garden light?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:19:35.261Z"
+ },
+ "scene": {
+  "id": "garden",
+  "name": "the garden",
+  "description": "An outdoor garden area."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person tending to a garden light."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "garden_light",
+   "name": "the garden light",
+   "description": "A light fixture designed to hang in a garden.",
+   "at": "garden",
+   "properties": {
+    "suspension_security": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "support_wire",
+   "name": "the supporting wire",
+   "description": "A length of wire intended for suspending an object.",
+   "at": "garden",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "integrity": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "clothespins",
+   "name": "the clothespins",
+   "description": "A few spring-loaded clothespins.",
+   "at": "garden",
+   "properties": {
+    "closure": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "ladder",
+   "name": "the ladder",
+   "description": "A small portable ladder.",
+   "at": "garden",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "fishing_line",
+   "name": "the fishing line",
+   "description": "A length of thin flexible fishing line.",
+   "at": "garden",
+   "properties": {
+    "length": {
+     "value": 300,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "shoelaces",
+   "name": "the shoelaces",
+   "description": "An extra pair of flexible shoelaces.",
+   "at": "garden",
+   "properties": {
+    "length": {
+     "value": 90,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "A roll of adhesive duct tape.",
+   "at": "garden",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "thread_bobbin",
+   "name": "the thread bobbin",
+   "description": "A small bobbin carrying wound thread.",
+   "at": "garden",
+   "properties": {
+    "length": {
+     "value": 5,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "garden_light",
+    "property": "suspension_security",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

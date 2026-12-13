@@ -1,0 +1,283 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-2168",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "2168",
+  "problemText": "In a tropical downpour, you need to fabricate a quick makeshift shelter using the thick, sturdy branches of neighbouring trees. Unfortunately, the hanging vines are dried out and brittle, proving them unsuitable for tying the branches together. You don't have a knife or an axe. However, you have an empty plastic water bottle with a screw cap, a wide-brimmed hat made of straw, a small handy umbrella with a metal frame, a heavy-duty hand saw made from hardened steel, and some malleable but brittle vine. How do you do it?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:52:39.134Z"
+ },
+ "scene": {
+  "id": "tropical_woodland",
+  "name": "the tropical woodland",
+  "description": "An outdoor tropical area experiencing a heavy downpour."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person outdoors during tropical rainfall."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "neighboring_trees",
+   "name": "the neighboring trees",
+   "description": "A collection of trees growing near one another.",
+   "at": "tropical_woodland",
+   "properties": {}
+  },
+  {
+   "id": "tree_branches",
+   "name": "the tree branches",
+   "description": "Thick, sturdy tree branches, represented as one collection.",
+   "at": "tropical_woodland",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "shelter_coverage": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hanging_vines",
+   "name": "the hanging vines",
+   "description": "A collection of hanging plant vines.",
+   "at": "tropical_woodland",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "dryness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "brittleness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "water_bottle",
+   "name": "the water bottle",
+   "description": "An empty plastic water bottle with a screw cap.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "straw_hat",
+   "name": "the straw hat",
+   "description": "A wide-brimmed hat made from straw.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "umbrella",
+   "name": "the umbrella",
+   "description": "A small handheld umbrella with a metal frame.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hand_saw",
+   "name": "the hand saw",
+   "description": "A heavy-duty hand saw made from hardened steel.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "vine",
+   "name": "the vine",
+   "description": "A length of malleable plant vine.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "brittleness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "tree_branches",
+    "property": "shelter_coverage",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

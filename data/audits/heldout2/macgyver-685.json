@@ -1,0 +1,339 @@
+{
+ "worldId": "macgyver-685",
+ "set": "heldout2",
+ "worldHash": "abfe1eff86d12bdd",
+ "ledgerHash": "0f61f06cfcc3",
+ "auditorVersion": "adf9f9aa2166",
+ "auditor": "claude-sonnet-5-5",
+ "at": "2026-10-19T19:37:20.663Z",
+ "verdict": "pass",
+ "results": [
+  {
+   "lesson": "L1",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L2",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L3",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L4",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L5",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L6",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L7",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L8",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L9",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L10",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L12",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L13",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L14",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L15",
+   "verdict": "pass"
+  }
+ ],
+ "calls": [
+  {
+   "prompt": "PROBLEM:\nYou accidentally spilled wine on the hotel's white carpet. Available tools: a disposable coffee filter, white vinegar, a hairdryer, a spoon, a dish soap bottle, toothpaste, a cotton towel, and a coffee pot. Unfortunately, the vinegar is too diluted, and the material of the carpet doesn't absorb liquids well. How can you clean the wine stain using only these tools?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-685\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"685\",\n  \"problemText\": \"You accidentally spilled wine on the hotel's white carpet. Available tools: a disposable coffee filter, white vinegar, a hairdryer, a spoon, a dish soap bottle, toothpaste, a cotton towel, and a coffee pot. Unfortunately, the vinegar is too diluted, and the material of the carpet doesn't absorb liquids well. How can you clean the wine stain using only these tools?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger d145739cd95f\",\n  \"at\": \"2026-10-19T12:21:43.372Z\"\n },\n \"scene\": {\n  \"id\": \"hotel_room\",\n  \"name\": \"the hotel room\",\n  \"description\": \"A room in a hotel.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You are staying at a hotel.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"carpet\",\n   \"name\": \"the hotel carpet\",\n   \"description\": \"A white carpet made of material that does not absorb liquids well.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"wine_stain\": {\n     \"value\": 9,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"coffee_filter\",\n   \"name\": \"the disposable coffee filter\",\n   \"description\": \"A disposable paper coffee filter.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 12,\n     \"min\": 0,\n     \"max\": 12,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"white_vinegar\",\n   \"name\": \"the white vinegar\",\n   \"description\": \"A quantity of white vinegar available for use.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"concentration\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"hairdryer\",\n   \"name\": \"the hairdryer\",\n   \"description\": \"A handheld electric hairdryer.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 23,\n     \"min\": 0,\n     \"max\": 23,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"spoon\",\n   \"name\": \"the spoon\",\n   \"description\": \"A handheld eating spoon.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 16,\n     \"min\": 0,\n     \"max\": 16,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"dish_soap_bottle\",\n   \"name\": \"the dish soap bottle\",\n   \"description\": \"A bottle designed to hold liquid dish soap.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 20,\n     \"min\": 0,\n     \"max\": 20,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"dish_soap\",\n   \"name\": \"the dish soap\",\n   \"description\": \"Liquid dish soap contained in its bottle.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"toothpaste\",\n   \"name\": \"the toothpaste\",\n   \"description\": \"A quantity of toothpaste available for use.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"cotton_towel\",\n   \"name\": \"the cotton towel\",\n   \"description\": \"A towel made of cotton fabric.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 60,\n     \"min\": 0,\n     \"max\": 60,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"coffee_pot\",\n   \"name\": \"the coffee pot\",\n   \"description\": \"A vessel for holding and pouring coffee.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"carpet\",\n    \"property\": \"wine_stain\",\n    \"op\": \"<=\",\n    \"value\": 2\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 12304
+   },
+   "error": null
+  },
+  {
+   "prompt": "PROBLEM:\nYou accidentally spilled wine on the hotel's white carpet. Available tools: a disposable coffee filter, white vinegar, a hairdryer, a spoon, a dish soap bottle, toothpaste, a cotton towel, and a coffee pot. Unfortunately, the vinegar is too diluted, and the material of the carpet doesn't absorb liquids well. How can you clean the wine stain using only these tools?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-685\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"685\",\n  \"problemText\": \"You accidentally spilled wine on the hotel's white carpet. Available tools: a disposable coffee filter, white vinegar, a hairdryer, a spoon, a dish soap bottle, toothpaste, a cotton towel, and a coffee pot. Unfortunately, the vinegar is too diluted, and the material of the carpet doesn't absorb liquids well. How can you clean the wine stain using only these tools?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger d145739cd95f\",\n  \"at\": \"2026-10-19T12:21:43.372Z\"\n },\n \"scene\": {\n  \"id\": \"hotel_room\",\n  \"name\": \"the hotel room\",\n  \"description\": \"A room in a hotel.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You are staying at a hotel.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"carpet\",\n   \"name\": \"the hotel carpet\",\n   \"description\": \"A white carpet made of material that does not absorb liquids well.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"wine_stain\": {\n     \"value\": 9,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"coffee_filter\",\n   \"name\": \"the disposable coffee filter\",\n   \"description\": \"A disposable paper coffee filter.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 12,\n     \"min\": 0,\n     \"max\": 12,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"white_vinegar\",\n   \"name\": \"the white vinegar\",\n   \"description\": \"A quantity of white vinegar available for use.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"concentration\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"hairdryer\",\n   \"name\": \"the hairdryer\",\n   \"description\": \"A handheld electric hairdryer.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 23,\n     \"min\": 0,\n     \"max\": 23,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"spoon\",\n   \"name\": \"the spoon\",\n   \"description\": \"A handheld eating spoon.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 16,\n     \"min\": 0,\n     \"max\": 16,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"dish_soap_bottle\",\n   \"name\": \"the dish soap bottle\",\n   \"description\": \"A bottle designed to hold liquid dish soap.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 20,\n     \"min\": 0,\n     \"max\": 20,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"dish_soap\",\n   \"name\": \"the dish soap\",\n   \"description\": \"Liquid dish soap contained in its bottle.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"toothpaste\",\n   \"name\": \"the toothpaste\",\n   \"description\": \"A quantity of toothpaste available for use.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"cotton_towel\",\n   \"name\": \"the cotton towel\",\n   \"description\": \"A towel made of cotton fabric.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 60,\n     \"min\": 0,\n     \"max\": 60,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"coffee_pot\",\n   \"name\": \"the coffee pot\",\n   \"description\": \"A vessel for holding and pouring coffee.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"carpet\",\n    \"property\": \"wine_stain\",\n    \"op\": \"<=\",\n    \"value\": 2\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 14052
+   },
+   "error": null
+  },
+  {
+   "prompt": "PROBLEM:\nYou accidentally spilled wine on the hotel's white carpet. Available tools: a disposable coffee filter, white vinegar, a hairdryer, a spoon, a dish soap bottle, toothpaste, a cotton towel, and a coffee pot. Unfortunately, the vinegar is too diluted, and the material of the carpet doesn't absorb liquids well. How can you clean the wine stain using only these tools?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-685\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"685\",\n  \"problemText\": \"You accidentally spilled wine on the hotel's white carpet. Available tools: a disposable coffee filter, white vinegar, a hairdryer, a spoon, a dish soap bottle, toothpaste, a cotton towel, and a coffee pot. Unfortunately, the vinegar is too diluted, and the material of the carpet doesn't absorb liquids well. How can you clean the wine stain using only these tools?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger d145739cd95f\",\n  \"at\": \"2026-10-19T12:21:43.372Z\"\n },\n \"scene\": {\n  \"id\": \"hotel_room\",\n  \"name\": \"the hotel room\",\n  \"description\": \"A room in a hotel.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You are staying at a hotel.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"carpet\",\n   \"name\": \"the hotel carpet\",\n   \"description\": \"A white carpet made of material that does not absorb liquids well.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"wine_stain\": {\n     \"value\": 9,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"coffee_filter\",\n   \"name\": \"the disposable coffee filter\",\n   \"description\": \"A disposable paper coffee filter.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 12,\n     \"min\": 0,\n     \"max\": 12,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"white_vinegar\",\n   \"name\": \"the white vinegar\",\n   \"description\": \"A quantity of white vinegar available for use.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"concentration\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"hairdryer\",\n   \"name\": \"the hairdryer\",\n   \"description\": \"A handheld electric hairdryer.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 23,\n     \"min\": 0,\n     \"max\": 23,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"spoon\",\n   \"name\": \"the spoon\",\n   \"description\": \"A handheld eating spoon.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 16,\n     \"min\": 0,\n     \"max\": 16,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"dish_soap_bottle\",\n   \"name\": \"the dish soap bottle\",\n   \"description\": \"A bottle designed to hold liquid dish soap.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 20,\n     \"min\": 0,\n     \"max\": 20,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"dish_soap\",\n   \"name\": \"the dish soap\",\n   \"description\": \"Liquid dish soap contained in its bottle.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"toothpaste\",\n   \"name\": \"the toothpaste\",\n   \"description\": \"A quantity of toothpaste available for use.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"cotton_towel\",\n   \"name\": \"the cotton towel\",\n   \"description\": \"A towel made of cotton fabric.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 60,\n     \"min\": 0,\n     \"max\": 60,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"coffee_pot\",\n   \"name\": \"the coffee pot\",\n   \"description\": \"A vessel for holding and pouring coffee.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"carpet\",\n    \"property\": \"wine_stain\",\n    \"op\": \"<=\",\n    \"value\": 2\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+   "reply": "[{\"lesson\":\"L1\",\"verdict\":\"pass\"},{\"lesson\":\"L2\",\"verdict\":\"pass\"},{\"lesson\":\"L3\",\"verdict\":\"pass\"},{\"lesson\":\"L4\",\"verdict\":\"pass\"},{\"lesson\":\"L5\",\"verdict\":\"pass\"},{\"lesson\":\"L6\",\"verdict\":\"pass\"},{\"lesson\":\"L7\",\"verdict\":\"pass\"},{\"lesson\":\"L8\",\"verdict\":\"pass\"},{\"lesson\":\"L9\",\"verdict\":\"pass\"},{\"lesson\":\"L10\",\"verdict\":\"pass\"},{\"lesson\":\"L12\",\"verdict\":\"pass\"},{\"lesson\":\"L13\",\"verdict\":\"pass\"},{\"lesson\":\"L14\",\"verdict\":\"pass\"},{\"lesson\":\"L15\",\"verdict\":\"pass\"}]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 9027
+   },
+   "error": null
+  }
+ ],
+ "votes": [
+  {
+   "verdict": "pass",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L15",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\nYou accidentally spilled wine on the hotel's white carpet. Available tools: a disposable coffee filter, white vinegar, a hairdryer, a spoon, a dish soap bottle, toothpaste, a cotton towel, and a coffee pot. Unfortunately, the vinegar is too diluted, and the material of the carpet doesn't absorb liquids well. How can you clean the wine stain using only these tools?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-685\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"685\",\n  \"problemText\": \"You accidentally spilled wine on the hotel's white carpet. Available tools: a disposable coffee filter, white vinegar, a hairdryer, a spoon, a dish soap bottle, toothpaste, a cotton towel, and a coffee pot. Unfortunately, the vinegar is too diluted, and the material of the carpet doesn't absorb liquids well. How can you clean the wine stain using only these tools?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger d145739cd95f\",\n  \"at\": \"2026-10-19T12:21:43.372Z\"\n },\n \"scene\": {\n  \"id\": \"hotel_room\",\n  \"name\": \"the hotel room\",\n  \"description\": \"A room in a hotel.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You are staying at a hotel.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"carpet\",\n   \"name\": \"the hotel carpet\",\n   \"description\": \"A white carpet made of material that does not absorb liquids well.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"wine_stain\": {\n     \"value\": 9,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"coffee_filter\",\n   \"name\": \"the disposable coffee filter\",\n   \"description\": \"A disposable paper coffee filter.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 12,\n     \"min\": 0,\n     \"max\": 12,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"white_vinegar\",\n   \"name\": \"the white vinegar\",\n   \"description\": \"A quantity of white vinegar available for use.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"concentration\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"hairdryer\",\n   \"name\": \"the hairdryer\",\n   \"description\": \"A handheld electric hairdryer.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 23,\n     \"min\": 0,\n     \"max\": 23,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"spoon\",\n   \"name\": \"the spoon\",\n   \"description\": \"A handheld eating spoon.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 16,\n     \"min\": 0,\n     \"max\": 16,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"dish_soap_bottle\",\n   \"name\": \"the dish soap bottle\",\n   \"description\": \"A bottle designed to hold liquid dish soap.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 20,\n     \"min\": 0,\n     \"max\": 20,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"dish_soap\",\n   \"name\": \"the dish soap\",\n   \"description\": \"Liquid dish soap contained in its bottle.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"toothpaste\",\n   \"name\": \"the toothpaste\",\n   \"description\": \"A quantity of toothpaste available for use.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"cotton_towel\",\n   \"name\": \"the cotton towel\",\n   \"description\": \"A towel made of cotton fabric.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 60,\n     \"min\": 0,\n     \"max\": 60,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"coffee_pot\",\n   \"name\": \"the coffee pot\",\n   \"description\": \"A vessel for holding and pouring coffee.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"carpet\",\n    \"property\": \"wine_stain\",\n    \"op\": \"<=\",\n    \"value\": 2\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+     "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 12304
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "verdict": "pass",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L15",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\nYou accidentally spilled wine on the hotel's white carpet. Available tools: a disposable coffee filter, white vinegar, a hairdryer, a spoon, a dish soap bottle, toothpaste, a cotton towel, and a coffee pot. Unfortunately, the vinegar is too diluted, and the material of the carpet doesn't absorb liquids well. How can you clean the wine stain using only these tools?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-685\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"685\",\n  \"problemText\": \"You accidentally spilled wine on the hotel's white carpet. Available tools: a disposable coffee filter, white vinegar, a hairdryer, a spoon, a dish soap bottle, toothpaste, a cotton towel, and a coffee pot. Unfortunately, the vinegar is too diluted, and the material of the carpet doesn't absorb liquids well. How can you clean the wine stain using only these tools?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger d145739cd95f\",\n  \"at\": \"2026-10-19T12:21:43.372Z\"\n },\n \"scene\": {\n  \"id\": \"hotel_room\",\n  \"name\": \"the hotel room\",\n  \"description\": \"A room in a hotel.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You are staying at a hotel.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"carpet\",\n   \"name\": \"the hotel carpet\",\n   \"description\": \"A white carpet made of material that does not absorb liquids well.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"wine_stain\": {\n     \"value\": 9,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"coffee_filter\",\n   \"name\": \"the disposable coffee filter\",\n   \"description\": \"A disposable paper coffee filter.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 12,\n     \"min\": 0,\n     \"max\": 12,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"white_vinegar\",\n   \"name\": \"the white vinegar\",\n   \"description\": \"A quantity of white vinegar available for use.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"concentration\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"hairdryer\",\n   \"name\": \"the hairdryer\",\n   \"description\": \"A handheld electric hairdryer.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 23,\n     \"min\": 0,\n     \"max\": 23,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"spoon\",\n   \"name\": \"the spoon\",\n   \"description\": \"A handheld eating spoon.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 16,\n     \"min\": 0,\n     \"max\": 16,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"dish_soap_bottle\",\n   \"name\": \"the dish soap bottle\",\n   \"description\": \"A bottle designed to hold liquid dish soap.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 20,\n     \"min\": 0,\n     \"max\": 20,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"dish_soap\",\n   \"name\": \"the dish soap\",\n   \"description\": \"Liquid dish soap contained in its bottle.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"toothpaste\",\n   \"name\": \"the toothpaste\",\n   \"description\": \"A quantity of toothpaste available for use.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"cotton_towel\",\n   \"name\": \"the cotton towel\",\n   \"description\": \"A towel made of cotton fabric.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 60,\n     \"min\": 0,\n     \"max\": 60,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"coffee_pot\",\n   \"name\": \"the coffee pot\",\n   \"description\": \"A vessel for holding and pouring coffee.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"carpet\",\n    \"property\": \"wine_stain\",\n    \"op\": \"<=\",\n    \"value\": 2\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+     "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 14052
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "verdict": "pass",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L15",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\nYou accidentally spilled wine on the hotel's white carpet. Available tools: a disposable coffee filter, white vinegar, a hairdryer, a spoon, a dish soap bottle, toothpaste, a cotton towel, and a coffee pot. Unfortunately, the vinegar is too diluted, and the material of the carpet doesn't absorb liquids well. How can you clean the wine stain using only these tools?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-685\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"685\",\n  \"problemText\": \"You accidentally spilled wine on the hotel's white carpet. Available tools: a disposable coffee filter, white vinegar, a hairdryer, a spoon, a dish soap bottle, toothpaste, a cotton towel, and a coffee pot. Unfortunately, the vinegar is too diluted, and the material of the carpet doesn't absorb liquids well. How can you clean the wine stain using only these tools?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger d145739cd95f\",\n  \"at\": \"2026-10-19T12:21:43.372Z\"\n },\n \"scene\": {\n  \"id\": \"hotel_room\",\n  \"name\": \"the hotel room\",\n  \"description\": \"A room in a hotel.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You are staying at a hotel.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"carpet\",\n   \"name\": \"the hotel carpet\",\n   \"description\": \"A white carpet made of material that does not absorb liquids well.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"wine_stain\": {\n     \"value\": 9,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"coffee_filter\",\n   \"name\": \"the disposable coffee filter\",\n   \"description\": \"A disposable paper coffee filter.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 12,\n     \"min\": 0,\n     \"max\": 12,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"white_vinegar\",\n   \"name\": \"the white vinegar\",\n   \"description\": \"A quantity of white vinegar available for use.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"concentration\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"hairdryer\",\n   \"name\": \"the hairdryer\",\n   \"description\": \"A handheld electric hairdryer.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 23,\n     \"min\": 0,\n     \"max\": 23,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"spoon\",\n   \"name\": \"the spoon\",\n   \"description\": \"A handheld eating spoon.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 16,\n     \"min\": 0,\n     \"max\": 16,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"dish_soap_bottle\",\n   \"name\": \"the dish soap bottle\",\n   \"description\": \"A bottle designed to hold liquid dish soap.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 20,\n     \"min\": 0,\n     \"max\": 20,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"dish_soap\",\n   \"name\": \"the dish soap\",\n   \"description\": \"Liquid dish soap contained in its bottle.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"toothpaste\",\n   \"name\": \"the toothpaste\",\n   \"description\": \"A quantity of toothpaste available for use.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"cotton_towel\",\n   \"name\": \"the cotton towel\",\n   \"description\": \"A towel made of cotton fabric.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 60,\n     \"min\": 0,\n     \"max\": 60,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"coffee_pot\",\n   \"name\": \"the coffee pot\",\n   \"description\": \"A vessel for holding and pouring coffee.\",\n   \"at\": \"hotel_room\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"carpet\",\n    \"property\": \"wine_stain\",\n    \"op\": \"<=\",\n    \"value\": 2\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+     "reply": "[{\"lesson\":\"L1\",\"verdict\":\"pass\"},{\"lesson\":\"L2\",\"verdict\":\"pass\"},{\"lesson\":\"L3\",\"verdict\":\"pass\"},{\"lesson\":\"L4\",\"verdict\":\"pass\"},{\"lesson\":\"L5\",\"verdict\":\"pass\"},{\"lesson\":\"L6\",\"verdict\":\"pass\"},{\"lesson\":\"L7\",\"verdict\":\"pass\"},{\"lesson\":\"L8\",\"verdict\":\"pass\"},{\"lesson\":\"L9\",\"verdict\":\"pass\"},{\"lesson\":\"L10\",\"verdict\":\"pass\"},{\"lesson\":\"L12\",\"verdict\":\"pass\"},{\"lesson\":\"L13\",\"verdict\":\"pass\"},{\"lesson\":\"L14\",\"verdict\":\"pass\"},{\"lesson\":\"L15\",\"verdict\":\"pass\"}]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 9027
+     },
+     "error": null
+    }
+   ]
+  }
+ ]
+}

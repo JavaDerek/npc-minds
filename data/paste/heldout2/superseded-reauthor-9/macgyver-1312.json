@@ -1,0 +1,265 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1312",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1312",
+  "problemText": "You're having a picnic in the dining room and accidentally knock over a bottle of mustard, causing a large sticky mess on the floor. The only items available are a napkin, a spatula, a plastic fork, a piece of bread, a stack of paper plates, and a sponge that is soaked in a soapy solution. How can you effectively clean up the mustard spill without leaving any residue behind using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:19:14.868Z"
+ },
+ "scene": {
+  "id": "dining_room",
+  "name": "the dining room",
+  "description": "An indoor dining room being used for a picnic."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person having a picnic indoors."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "floor",
+   "name": "the floor",
+   "description": "The floor surface of the dining room.",
+   "at": "dining_room",
+   "properties": {
+    "mustard_residue": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "stickiness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "mustard_bottle",
+   "name": "the mustard bottle",
+   "description": "A bottle used to hold mustard.",
+   "at": "dining_room",
+   "properties": {
+    "uprightness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "napkin",
+   "name": "the napkin",
+   "description": "A lightweight absorbent napkin.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "spatula",
+   "name": "the spatula",
+   "description": "A handheld kitchen spatula.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "plastic_fork",
+   "name": "the plastic fork",
+   "description": "A lightweight disposable plastic eating fork.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bread",
+   "name": "the piece of bread",
+   "description": "A single piece of edible bread.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paper_plates",
+   "name": "the stack of paper plates",
+   "description": "A stack of disposable paper plates treated as one collection.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sponge",
+   "name": "the sponge",
+   "description": "An absorbent household sponge.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "wetness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "soap_content": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "floor",
+    "property": "mustard_residue",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

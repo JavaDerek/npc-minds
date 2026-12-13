@@ -1,0 +1,268 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1836",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1836",
+  "problemText": "You are trying to create realistic animal footprints in the snow for a game, but your own footprints are creating a mess on the path. You have a tub of paint which is thick and drying up, a toy of the animal which is too small and lacks detail, a cardboard box which is slightly wet, a metal ladder which is too short, a pair of ski poles, and several crumpled pages of newspaper. How can you create the convincing footprints without spoiling the path?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2e01e7fe081918cfe622aa6b24aaa, the 'continue' reply)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:52:43.576Z"
+ },
+ "scene": {
+  "id": "snowy_path_setting",
+  "name": "the snowy path setting",
+  "description": "The setting is snowy and being used for a game."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are preparing a game."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "path",
+   "name": "the path",
+   "description": "The path is being spoiled by unwanted human tracks.",
+   "at": "snowy_path_setting",
+   "properties": {
+    "unwanted_marks": {
+     "value": 6,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "snow",
+   "name": "the snow",
+   "description": "The snow is modeled as one aggregate surface covering.",
+   "at": "snowy_path_setting",
+   "properties": {}
+  },
+  {
+   "id": "animal_footprints",
+   "name": "the intended animal footprints",
+   "description": "The animal footprints are modeled as one aggregate pattern of unspecified count that has yet to be created.",
+   "at": "snowy_path_setting",
+   "properties": {
+    "completion": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "realism": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "paint_tub",
+   "name": "the tub of thick paint",
+   "description": "The tub contains thick paint that is drying up.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fluidity": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "animal_toy",
+   "name": "the small animal toy",
+   "description": "The animal toy is too small and lacks detail.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 5,
+     "min": 0,
+     "max": 5,
+     "unit": "cm"
+    },
+    "detail": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "cardboard_box",
+   "name": "the slightly wet cardboard box",
+   "description": "The cardboard box is slightly wet.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "wetness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "metal_ladder",
+   "name": "the short metal ladder",
+   "description": "The metal ladder is too short for the intended task.",
+   "at": "snowy_path_setting",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "ski_poles",
+   "name": "the ski poles",
+   "description": "The ski poles are modeled as one pair.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "newspaper_pages",
+   "name": "the crumpled newspaper pages",
+   "description": "The several crumpled newspaper pages are modeled as one aggregate group with an unspecified count.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "animal_footprints",
+    "property": "completion",
+    "op": "==",
+    "value": 10
+   },
+   {
+    "entity": "animal_footprints",
+    "property": "realism",
+    "op": ">=",
+    "value": 8
+   },
+   {
+    "entity": "path",
+    "property": "unwanted_marks",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

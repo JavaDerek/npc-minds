@@ -1,0 +1,312 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-2104",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "2104",
+  "problemText": "Your diverse collection of plants need to be watered, but you lack an automatic sprinkler system. All you have is a heavy-duty, black crowbar, four large, absorbent foam sponges, a sturdy metal bucket with a small hole in its base, a frayed but flexible 10-inch piece of garden hose, a transparent, tiny plastic soda bottle, and an old, squeaky wheelbarrow with one wheel. What steps will you take?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:41:38.947Z"
+ },
+ "scene": {
+  "id": "plant_area",
+  "name": "the plant area",
+  "description": "An area where you tend a diverse collection of plants."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are tending to your plants with the equipment available."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "plants",
+   "name": "the plants",
+   "description": "A diverse collection of plants.",
+   "at": "plant_area",
+   "properties": {
+    "hydration": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "crowbar",
+   "name": "the crowbar",
+   "description": "A heavy-duty black metal crowbar.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 75,
+     "min": 0,
+     "max": 75,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sponge_one",
+   "name": "the first foam sponge",
+   "description": "A large, absorbent foam sponge.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sponge_two",
+   "name": "the second foam sponge",
+   "description": "A large, absorbent foam sponge.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sponge_three",
+   "name": "the third foam sponge",
+   "description": "A large, absorbent foam sponge.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sponge_four",
+   "name": "the fourth foam sponge",
+   "description": "A large, absorbent foam sponge.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bucket",
+   "name": "the bucket",
+   "description": "A sturdy metal bucket.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "base_opening": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "garden_hose",
+   "name": "the garden hose",
+   "description": "A flexible piece of garden hose.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25.4,
+     "min": 0,
+     "max": 25.4,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fraying": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "soda_bottle",
+   "name": "the soda bottle",
+   "description": "A tiny transparent plastic soda bottle.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "wheelbarrow",
+   "name": "the wheelbarrow",
+   "description": "An old wheelbarrow with one wheel.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 140,
+     "min": 0,
+     "max": 140,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "squeaking": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "plants",
+    "property": "hydration",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

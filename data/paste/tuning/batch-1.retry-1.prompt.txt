@@ -1,0 +1,3 @@
+Some of those worlds did not pass the engine's validator. For each problem below, here is the validator's message. Reply with ONE JSON object and nothing else, keyed by these problem ids only, each value the corrected world object for that problem. Change only what the message requires.
+
+PROBLEM 429: Error: world: newspaper_pile.wetting_time: min 0 must be below max 0

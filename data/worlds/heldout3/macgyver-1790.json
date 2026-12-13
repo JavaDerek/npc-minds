@@ -1,0 +1,256 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1790",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1790",
+  "problemText": "Your boat has sprung a small leak while you're fishing on a lake. You have a water gun, a tube of sunscreen, a metal lunchbox, a life jacket, a beach ball, and a fishing net. Just as you're about to use them, you find that there is just an empty tube of sunscreen, all of it has been used up during the day. The water gun has a minute capacity making continuous bailing ineffective. How would you keep the boat afloat till you reach the shore?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:52:10.163Z"
+ },
+ "scene": {
+  "id": "lake",
+  "name": "the lake",
+  "description": "A lake where you are fishing from a boat."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person fishing on a lake."
+ },
+ "places": [
+  {
+   "id": "shore",
+   "name": "the shore",
+   "description": "The land at the edge of the lake.",
+   "properties": {
+    "distance": {
+     "value": 30000,
+     "min": 0,
+     "max": 30000,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "boat",
+   "name": "the boat",
+   "description": "A small fishing boat with a hull and an interior.",
+   "at": "lake",
+   "properties": {
+    "length": {
+     "value": 350,
+     "min": 0,
+     "max": 350,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "leak": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "afloat_security": {
+     "value": 5,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "water_gun",
+   "name": "the water gun",
+   "description": "A small-capacity water gun.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "capacity": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "mL"
+    }
+   }
+  },
+  {
+   "id": "sunscreen_tube",
+   "name": "the sunscreen tube",
+   "description": "A squeezable tube made to contain sunscreen.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sunscreen_remaining": {
+     "value": 0,
+     "min": 0,
+     "max": 120,
+     "unit": "mL"
+    }
+   }
+  },
+  {
+   "id": "metal_lunchbox",
+   "name": "the metal lunchbox",
+   "description": "A metal lunchbox with an interior storage compartment.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "life_jacket",
+   "name": "the life jacket",
+   "description": "A wearable flotation jacket.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "beach_ball",
+   "name": "the beach ball",
+   "description": "An inflatable beach ball.",
+   "at": "you",
+   "properties": {
+    "diameter": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "fishing_net",
+   "name": "the fishing net",
+   "description": "A flexible fishing net made from netting.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "boat",
+    "property": "afloat_security",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

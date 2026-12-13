@@ -1,0 +1,155 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1498",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1498",
+  "problemText": "You need to remove hair product build-up but are all out of clarifying shampoo. Available items are a hair straightener, your regular shampoo (which is near its expiry date), a measuring spoon (that is a large quantity tablespoon), a comb, and baking soda. However, your baking soda has turned into a solid block due to exposure to moisture, and neither the hair straightener nor the comb will help in this case. How can you get rid of hair product build-up?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:15:34.458Z"
+ },
+ "scene": {
+  "id": "hair_care_area",
+  "name": "the hair care area",
+  "description": "An area where you are tending to your hair."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person who needs to remove hair product build-up."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "hair",
+   "name": "the hair",
+   "description": "The hair on your head.",
+   "at": "you",
+   "properties": {
+    "product_buildup": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hair_straightener",
+   "name": "the hair straightener",
+   "description": "An electric hair straightening tool.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 27,
+     "min": 0,
+     "max": 27,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "regular_shampoo",
+   "name": "the regular shampoo",
+   "description": "Regular hair shampoo in its container, approaching its expiry date.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "measuring_spoon",
+   "name": "the measuring spoon",
+   "description": "A large tablespoon-sized measuring spoon.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 16,
+     "min": 0,
+     "max": 16,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "comb",
+   "name": "the comb",
+   "description": "A comb for grooming hair.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "baking_soda",
+   "name": "the baking soda",
+   "description": "Baking soda that has been exposed to moisture.",
+   "at": "you",
+   "properties": {
+    "solidification": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "hair",
+    "property": "product_buildup",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

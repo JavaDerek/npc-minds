@@ -1,0 +1,203 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1141",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1141",
+  "problemText": "How to make cheese and crackers? I have got the following ingredients: block of cheese and saltine crackers plus a loaf of bread, some grapes, and a tub of cream cheese. I have the following utilities: a cheese slicer, a bottle of wine, a butter knife, a serving dish, a tray, and a wine opener. The cheese slicer is broken. How can you prepare the cheese and crackers without any other things available?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:51:07.977Z"
+ },
+ "scene": {
+  "id": "food_preparation_area",
+  "name": "the food preparation area",
+  "description": "You are in an area with ingredients and utensils available for preparing food."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are preparing cheese and crackers using only the available ingredients and utensils."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "cheese_block",
+   "name": "the block of cheese",
+   "description": "A solid block of cheese.",
+   "at": "food_preparation_area",
+   "properties": {}
+  },
+  {
+   "id": "saltine_crackers",
+   "name": "the saltine crackers",
+   "description": "A collection of saltine crackers, modeled as one item.",
+   "at": "food_preparation_area",
+   "properties": {
+    "cheese_and_crackers_preparation": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "bread",
+   "name": "the loaf of bread",
+   "description": "A loaf of bread.",
+   "at": "food_preparation_area",
+   "properties": {}
+  },
+  {
+   "id": "grapes",
+   "name": "the grapes",
+   "description": "A collection of grapes, modeled as one item.",
+   "at": "food_preparation_area",
+   "properties": {}
+  },
+  {
+   "id": "cream_cheese",
+   "name": "the tub of cream cheese",
+   "description": "A tub containing soft cream cheese.",
+   "at": "food_preparation_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cheese_slicer",
+   "name": "the cheese slicer",
+   "description": "A handheld utensil designed to slice cheese.",
+   "at": "food_preparation_area",
+   "properties": {
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "operability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wine_bottle",
+   "name": "the bottle of wine",
+   "description": "A bottle containing wine.",
+   "at": "food_preparation_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "butter_knife",
+   "name": "the butter knife",
+   "description": "A blunt-edged table knife ordinarily used for spreading soft foods.",
+   "at": "food_preparation_area",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "serving_dish",
+   "name": "the serving dish",
+   "description": "A dish intended for presenting food.",
+   "at": "food_preparation_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "tray",
+   "name": "the tray",
+   "description": "A flat tray for carrying or presenting items.",
+   "at": "food_preparation_area",
+   "properties": {}
+  },
+  {
+   "id": "wine_opener",
+   "name": "the wine opener",
+   "description": "A handheld tool designed to open wine bottles.",
+   "at": "food_preparation_area",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "saltine_crackers",
+    "property": "cheese_and_crackers_preparation",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

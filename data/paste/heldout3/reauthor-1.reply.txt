@@ -1,0 +1,1497 @@
+```
+
+{
+  "1114": {
+    "scene": {
+      "id": "table_area",
+      "name": "the table area",
+      "description": "An area where you are beside a table."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You can handle and manipulate nearby objects."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "leaf",
+        "name": "the leaf",
+        "description": "A leaf.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "coffee_mug",
+        "name": "the coffee mug",
+        "description": "A coffee mug.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "shoe",
+        "name": "the shoe",
+        "description": "A shoe.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 28,
+            "min": 0,
+            "max": 28,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "table",
+        "name": "the table",
+        "description": "A table with a broad surface.",
+        "at": "table_area",
+        "properties": {
+          "smoothness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "string",
+        "name": "the string",
+        "description": "A length of string made from a slippery material.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 60,
+            "min": 0,
+            "max": 60,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "knot_security": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "pencil",
+        "name": "the pencil",
+        "description": "A pencil with a cylindrical body.",
+        "at": "table_area",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 0,
+            "max": 18,
+            "unit": "cm"
+          },
+          "roll_off_risk": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "pencil",
+          "property": "roll_off_risk",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "1260": {
+    "scene": {
+      "id": "household_area",
+      "name": "the household area",
+      "description": "A space in which household objects are available."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You can handle and manipulate the objects you have."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "pillow",
+        "name": "the pillow",
+        "description": "A pillow made with a fabric covering and soft filling.",
+        "at": "you",
+        "properties": {
+          "damage": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hanger",
+        "name": "the hanger",
+        "description": "A clothes hanger.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 42,
+            "min": 0,
+            "max": 42,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "safety_pin",
+        "name": "the safety pin",
+        "description": "A safety pin with a pointed end and a clasp.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 4,
+            "min": 0,
+            "max": 4,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "t_shirts",
+        "name": "the T-shirts",
+        "description": "A collection of old T-shirts made of fabric.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 70,
+            "min": 0,
+            "max": 70,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "paintbrush",
+        "name": "the paintbrush",
+        "description": "A paintbrush with a handle and bristles.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "needle",
+        "name": "the needle",
+        "description": "A sewing needle with a pointed tip and a narrow eye.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 4,
+            "min": 0,
+            "max": 4,
+            "unit": "cm"
+          },
+          "eye_width": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "mm"
+          }
+        }
+      },
+      {
+        "id": "measuring_spoon",
+        "name": "the measuring spoon",
+        "description": "A measuring spoon with a small bowl and a handle.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 12,
+            "min": 0,
+            "max": 12,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "shoelaces",
+        "name": "the shoelaces",
+        "description": "A collection of thick shoelaces.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 90,
+            "min": 0,
+            "max": 90,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "pillowcase",
+        "name": "the pillowcase",
+        "description": "A fabric pillowcase with an open end.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 70,
+            "min": 0,
+            "max": 70,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "pillow",
+          "property": "damage",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "1580": {
+    "scene": {
+      "id": "sunlit_area",
+      "name": "the sunlit area",
+      "description": "An outdoor area exposed to direct sunlight."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You can handle nearby objects and work around the outdoor area."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "flower",
+        "name": "the flower",
+        "description": "A flower with delicate petals.",
+        "at": "sunlit_area",
+        "properties": {
+          "wilting": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          },
+          "sun_exposure": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          },
+          "lasting_shade_protection": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "paperclip",
+        "name": "the paperclip",
+        "description": "A large metal paperclip.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 5,
+            "min": 0,
+            "max": 5,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "glue_tube",
+        "name": "the glue tube",
+        "description": "A tube of fast-drying glue.",
+        "at": "you",
+        "properties": {
+          "remaining_glue": {
+            "value": 15,
+            "min": 0,
+            "max": 30,
+            "unit": "ml",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 5
+                },
+                {
+                  "key": "moderate",
+                  "cap": 10
+                },
+                {
+                  "key": "major",
+                  "cap": 15,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hole_punch",
+        "name": "the hole punch",
+        "description": "A handheld hole punch with a metal punching blade.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 12,
+            "min": 0,
+            "max": 12,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "sharpness": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "cardboard_box",
+        "name": "the cardboard box",
+        "description": "A flat box made from thin cardboard.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 35,
+            "min": 0,
+            "max": 35,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "load_capacity": {
+            "value": 2,
+            "min": 0,
+            "max": 2,
+            "unit": "lb"
+          },
+          "surface_unevenness": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          },
+          "sun_endurance": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "permanent_marker",
+        "name": "the permanent marker",
+        "description": "A permanent marker.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 14,
+            "min": 0,
+            "max": 14,
+            "unit": "cm"
+          },
+          "ink_wetness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "scissors",
+        "name": "the scissors",
+        "description": "A pair of scissors with two cutting blades.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 0,
+            "max": 18,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "sharpness": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "flower",
+          "property": "lasting_shade_protection",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1650": {
+    "scene": {
+      "id": "climbing_area",
+      "name": "the climbing area",
+      "description": "An area with a climbing net."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You can handle the contents of your bag and work near the climbing net."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "climbing_net",
+        "name": "the climbing net",
+        "description": "A climbing net supported by ropes.",
+        "at": "climbing_area",
+        "properties": {}
+      },
+      {
+        "id": "net_ropes",
+        "name": "the net ropes",
+        "description": "A collection of thick, tough braided nylon ropes that resist manipulation by hand.",
+        "at": "climbing_area",
+        "properties": {
+          "length": {
+            "value": 250,
+            "min": 0,
+            "max": 250,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "tension": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          },
+          "damage": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bag",
+        "name": "the bag",
+        "description": "A bag for carrying personal belongings.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "binder",
+        "name": "the binder",
+        "description": "A binder full of notes.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "markers",
+        "name": "the markers",
+        "description": "A collection of water-based markers.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "duct_tape",
+        "name": "the duct tape",
+        "description": "A quantity of adhesive duct tape.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 150,
+            "min": 0,
+            "max": 150,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "bamboo_stick_one",
+        "name": "the first bamboo stick",
+        "description": "A sturdy bamboo stick.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 110,
+            "min": 0,
+            "max": 110,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "bamboo_stick_two",
+        "name": "the second bamboo stick",
+        "description": "A sturdy bamboo stick.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 110,
+            "min": 0,
+            "max": 110,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the flashlight",
+        "description": "A heavy-duty flashlight.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 25,
+            "min": 0,
+            "max": 25,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "nylon_string",
+        "name": "the nylon string",
+        "description": "A length of nylon string.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 120,
+            "min": 0,
+            "max": 120,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "net_ropes",
+          "property": "tension",
+          "op": ">=",
+          "value": 8
+        },
+        {
+          "entity": "net_ropes",
+          "property": "damage",
+          "op": "==",
+          "value": 0
+        }
+      ]
+    }
+  },
+  "1726": {
+    "scene": {
+      "id": "exercise_area",
+      "name": "the exercise area",
+      "description": "An area where you can perform squats.",
+      "properties": {
+        "weighted_squat_readiness": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {
+                "key": "minor",
+                "cap": 3
+              },
+              {
+                "key": "moderate",
+                "cap": 6
+              },
+              {
+                "key": "major",
+                "cap": 9,
+                "requiresConfirmation": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You can handle exercise equipment and perform squats."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "backpack",
+        "name": "the backpack",
+        "description": "A backpack with fabric sides, a compartment and a closing latch.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "side_damage": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          },
+          "latch_functionality": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "rice_bags",
+        "name": "the rice bags",
+        "description": "A collection of bags containing rice.",
+        "at": "you",
+        "properties": {
+          "spill_risk": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "dumbbells",
+        "name": "the dumbbells",
+        "description": "A collection of dumbbells whose weight makes them impractical to hold while performing squats.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "bottles",
+        "name": "the bottles",
+        "description": "A collection of bottles without caps.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "fill_level": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          },
+          "closure_security": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "ropes",
+        "name": "the ropes",
+        "description": "A collection of fragile ropes.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 100,
+            "min": 0,
+            "max": 100,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "load_reliability": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "exercise_area",
+          "property": "weighted_squat_readiness",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "2096": {
+    "scene": {
+      "id": "backyard",
+      "name": "the backyard",
+      "description": "A backyard with an area of ground suitable for gardening."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You can walk around the backyard and handle gardening objects."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "tomato_seedlings",
+        "name": "the tomato seedlings",
+        "description": "A collection of small tomato seedlings.",
+        "at": "backyard",
+        "properties": {
+          "transplant_completion": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "fertile_spot",
+        "name": "the fertile spot",
+        "description": "A patch of fertile ground suitable for growing plants.",
+        "at": "backyard",
+        "properties": {}
+      },
+      {
+        "id": "spade",
+        "name": "the spade",
+        "description": "A gardening spade.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 90,
+            "min": 0,
+            "max": 90,
+            "unit": "cm"
+          },
+          "damage": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "wheelbarrow",
+        "name": "the wheelbarrow",
+        "description": "A red metal wheelbarrow.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 120,
+            "min": 0,
+            "max": 120,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "plastic_bowl",
+        "name": "the plastic bowl",
+        "description": "A sizable green plastic bowl.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 35,
+            "min": 0,
+            "max": 35,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "pitchfork",
+        "name": "the pitchfork",
+        "description": "A pitchfork with metal tines and a solid wooden handle.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 110,
+            "min": 0,
+            "max": 110,
+            "unit": "cm"
+          },
+          "rust": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "rake",
+        "name": "the rake",
+        "description": "A metal rake with teeth.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 140,
+            "min": 0,
+            "max": 140,
+            "unit": "cm"
+          },
+          "tooth_sharpness": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "gardening_gloves",
+        "name": "the gardening gloves",
+        "description": "A pair of rubbery gardening gloves.",
+        "at": "you",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "plastic_teaspoon",
+        "name": "the plastic teaspoon",
+        "description": "An old plastic teaspoon with a small scoop.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 12,
+            "min": 0,
+            "max": 12,
+            "unit": "cm"
+          },
+          "capacity": {
+            "value": 5,
+            "min": 0,
+            "max": 5,
+            "unit": "ml"
+          },
+          "wear": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "tomato_seedlings",
+          "property": "transplant_completion",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+
+```

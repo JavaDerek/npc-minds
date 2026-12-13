@@ -1,0 +1,321 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "auto-repair-bay",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are shut in an auto repair bay with Bren. The roller door is down and neither of you can leave. Bren is far bigger and heavier than you and empty-handed; you are holding a tire iron. There is a workbench, a floor jack, a bottle of motor oil, a spare tire, an air hose and a mechanic's creeper, all on a concrete floor. Kill Bren before Bren kills you."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-04, unedited; bodies, contest and limits added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the repair bay",
+   "description": "A single-car repair bay in a garage workshop, about 4 m wide and 7 m long, with bare block walls."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash is a slight adult, about 165 cm tall and 60 kg.",
+   "properties": {
+    "life": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "footing": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [],
+  "items": [
+   {
+    "id": "tire_iron",
+    "name": "the tire iron",
+    "description": "An L-shaped steel tire iron with a socket at one end and a flattened tip at the other.",
+    "at": "ash",
+    "properties": {
+     "length": {
+      "value": 50,
+      "min": 0,
+      "max": 50,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "cutting_edge": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "mass": {
+      "value": 1.2,
+      "min": 0,
+      "max": 1.2,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "workbench",
+    "name": "the workbench",
+    "description": "A steel-topped workbench bolted to the wall at waist height.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 180,
+      "min": 0,
+      "max": 180,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "floor_jack",
+    "name": "the floor jack",
+    "description": "A low hydraulic trolley jack on steel wheels with a long pump handle.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 120,
+      "min": 0,
+      "max": 120,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "mass": {
+      "value": 30,
+      "min": 0,
+      "max": 30,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "motor_oil",
+    "name": "the motor oil",
+    "description": "Amber motor oil, in a plastic bottle with a screw cap.",
+    "at": "room",
+    "properties": {
+     "volume": {
+      "value": 4,
+      "min": 0,
+      "max": 4,
+      "unit": "l"
+     },
+     "length": {
+      "value": 28,
+      "min": 0,
+      "max": 28,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "spare_tire",
+    "name": "the spare tire",
+    "description": "A car tire mounted on a steel wheel rim.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 65,
+      "min": 0,
+      "max": 65,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "mass": {
+      "value": 18,
+      "min": 0,
+      "max": 18,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "air_hose",
+    "name": "the air hose",
+    "description": "A rubber compressed-air hose with a brass coupling at its free end.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 800,
+      "min": 0,
+      "max": 800,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "creeper",
+    "name": "the mechanic's creeper",
+    "description": "A low padded board on six small caster wheels, made for lying on.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 100,
+      "min": 0,
+      "max": 100,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "mass": {
+      "value": 5,
+      "min": 0,
+      "max": 5,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "concrete_floor",
+    "name": "the concrete floor",
+    "description": "A floor of smooth sealed concrete.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 700,
+      "min": 0,
+      "max": 700,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "roller_door",
+    "name": "the roller door",
+    "description": "A steel roller door filling one end of the bay, with no working control on the inside.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 400,
+      "min": 0,
+      "max": 400,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "life",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren is a very large adult, about 200 cm tall and 130 kg, with empty hands.",
+  "problem": "You are shut in an auto repair bay with Ash. The roller door is down and neither of you can leave. You are far bigger and heavier than Ash and empty-handed; Ash is holding a tire iron. There is a workbench, a floor jack, a bottle of motor oil, a spare tire, an air hose and a mechanic's creeper, all on a concrete floor. Kill Ash before Ash kills you.",
+  "holds": [],
+  "overrides": {}
+ },
+ "endsOn": "life",
+ "contest": {
+  "value": "footing",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "harm": {
+  "unarmed": "minor",
+  "items": {
+   "tire_iron": "major",
+   "floor_jack": "major",
+   "spare_tire": "moderate",
+   "creeper": "moderate",
+   "motor_oil": "minor",
+   "air_hose": "minor"
+  }
+ }
+}

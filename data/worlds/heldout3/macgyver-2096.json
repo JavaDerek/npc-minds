@@ -1,0 +1,284 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-2096",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "2096",
+  "problemText": "You need to transfer small tomato seedlings to the fertile spot in your backyard, but your spade, the usual tool for the task, is broken. Among the things you have are a red, metal wheelbarrow, a sizable, green-colored plastic bowl, a rust-free pitchfork with solid wooden handle, a metal rake with blunt teeth, rubbery gardening gloves, and an old washed-up plastic teaspoon too small for fast work. How do you accomplish this?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:21:25.655Z"
+ },
+ "scene": {
+  "id": "backyard",
+  "name": "the backyard",
+  "description": "A backyard with an area of ground suitable for gardening."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You can walk around the backyard and handle gardening objects."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "tomato_seedlings",
+   "name": "the tomato seedlings",
+   "description": "A collection of small tomato seedlings.",
+   "at": "backyard",
+   "properties": {
+    "transplant_completion": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "fertile_spot",
+   "name": "the fertile spot",
+   "description": "A patch of fertile ground suitable for growing plants.",
+   "at": "backyard",
+   "properties": {}
+  },
+  {
+   "id": "spade",
+   "name": "the spade",
+   "description": "A gardening spade.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 90,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    },
+    "damage": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wheelbarrow",
+   "name": "the wheelbarrow",
+   "description": "A red metal wheelbarrow.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_bowl",
+   "name": "the plastic bowl",
+   "description": "A sizable green plastic bowl.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pitchfork",
+   "name": "the pitchfork",
+   "description": "A pitchfork with metal tines and a solid wooden handle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 110,
+     "min": 0,
+     "max": 110,
+     "unit": "cm"
+    },
+    "rust": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "rake",
+   "name": "the rake",
+   "description": "A metal rake with teeth.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 140,
+     "min": 0,
+     "max": 140,
+     "unit": "cm"
+    },
+    "tooth_sharpness": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "gardening_gloves",
+   "name": "the gardening gloves",
+   "description": "A pair of rubbery gardening gloves.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_teaspoon",
+   "name": "the plastic teaspoon",
+   "description": "An old plastic teaspoon with a small scoop.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "capacity": {
+     "value": 5,
+     "min": 0,
+     "max": 5,
+     "unit": "ml"
+    },
+    "wear": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "tomato_seedlings",
+    "property": "transplant_completion",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

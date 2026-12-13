@@ -1,0 +1,170 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1825",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1825",
+  "problemText": "You tasked yourself with creating an intricate snow maze, aiming to only leave your footprints as a navigational instruction. You have a heavy-duty sled with a warped edge on the right side, a high-pitched whistle made of metal, a single aluminium ski pole that's bent near the bottom, a large patterned umbrella with a wooden handle, a slightly torn geographical map of the local mountain range, and a dented but reflective tin can. How can you devise a strategy to efficiently plan and create this maze with these supplies?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 82db53f08461",
+  "at": "2026-10-18T23:19:27.767Z"
+ },
+ "scene": {
+  "id": "snowy_terrain",
+  "name": "the snowy terrain",
+  "description": "An open expanse of snow where you intend to create an intricate maze navigated using only footprints."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are standing on snowy terrain with supplies for creating a maze."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "snowfield",
+   "name": "the snowfield",
+   "description": "A continuous surface of snow.",
+   "at": "snowy_terrain",
+   "properties": {
+    "footprint_maze_quality": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "sled",
+   "name": "the sled",
+   "description": "A heavy-duty sled with a warped edge on its right side.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "whistle",
+   "name": "the whistle",
+   "description": "A metal whistle that produces a high-pitched sound.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "ski_pole",
+   "name": "the ski pole",
+   "description": "A single aluminium ski pole bent near its bottom.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 115,
+     "min": 0,
+     "max": 115,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "umbrella",
+   "name": "the umbrella",
+   "description": "A large patterned umbrella with a wooden handle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 90,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "map",
+   "name": "the map",
+   "description": "A slightly torn geographical map of the local mountain range.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "tin_can",
+   "name": "the tin can",
+   "description": "A dented tin can with a reflective surface.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "snowfield",
+    "property": "footprint_maze_quality",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

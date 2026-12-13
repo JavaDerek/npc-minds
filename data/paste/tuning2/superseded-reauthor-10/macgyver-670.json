@@ -1,0 +1,125 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-670",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "670",
+  "problemText": "You need to write on a whiteboard but have no whiteboard markers. Available items: a permanent marker, a bottle of nail polish remover, a cloth that is not absorbant, and a pencil. How would you write on and erase the board?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:38:40.132Z"
+ },
+ "scene": {
+  "id": "whiteboard_area",
+  "name": "the whiteboard area",
+  "description": "An area where you need to write on a whiteboard and then erase the writing."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to write on and erase a whiteboard without a whiteboard marker."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "whiteboard",
+   "name": "the whiteboard",
+   "description": "A whiteboard with a surface intended for writing and erasing.",
+   "at": "whiteboard_area",
+   "properties": {
+    "write_erase_completion": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 4
+       },
+       {
+        "key": "moderate",
+        "cap": 8
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "permanent_marker",
+   "name": "the permanent marker",
+   "description": "A marker containing permanent ink.",
+   "at": "whiteboard_area",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "nail_polish_remover",
+   "name": "the bottle of nail polish remover",
+   "description": "A bottle containing nail polish remover.",
+   "at": "whiteboard_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cloth",
+   "name": "the cloth",
+   "description": "A piece of nonabsorbent cloth.",
+   "at": "whiteboard_area",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pencil",
+   "name": "the pencil",
+   "description": "An ordinary writing pencil.",
+   "at": "whiteboard_area",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "whiteboard",
+    "property": "write_erase_completion",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,294 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1089",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1089",
+  "problemText": "You need to put up a tent but it lacks pegs. You have a coat hanger, a water bottle, a pair of sunglasses, a knife, a pair of slippers, a collapsible chair, a hammock, a flashlight, duct tape, and a pillow. However, the ground is too rocky and hard to force the makeshift pegs into. How do you set up your tent?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:04:13.114Z"
+ },
+ "scene": {
+  "id": "campsite",
+  "name": "the campsite",
+  "description": "An outdoor area intended for camping."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person attempting to set up a tent at a campsite."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "tent",
+   "name": "the tent",
+   "description": "A portable fabric camping shelter.",
+   "at": "campsite",
+   "properties": {
+    "length": {
+     "value": 240,
+     "min": 0,
+     "max": 240,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "setup_stability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "ground",
+   "name": "the ground",
+   "description": "The rocky ground surface of the campsite.",
+   "at": "campsite",
+   "properties": {
+    "hardness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "coat_hanger",
+   "name": "the coat hanger",
+   "description": "A conventional coat hanger.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "water_bottle",
+   "name": "the water bottle",
+   "description": "A portable bottle intended for holding water.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sunglasses",
+   "name": "the sunglasses",
+   "description": "A pair of sunglasses with tinted lenses.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "knife",
+   "name": "the knife",
+   "description": "A handheld knife with a cutting blade.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "slippers",
+   "name": "the slippers",
+   "description": "A pair of soft indoor slippers.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "collapsible_chair",
+   "name": "the collapsible chair",
+   "description": "A portable chair designed to fold into a compact form.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 80,
+     "min": 0,
+     "max": 80,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "hammock",
+   "name": "the hammock",
+   "description": "A flexible suspended resting sling.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 250,
+     "min": 0,
+     "max": 250,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A handheld portable flashlight.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 16,
+     "min": 0,
+     "max": 16,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "A roll of flexible adhesive duct tape.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "stickiness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "pillow",
+   "name": "the pillow",
+   "description": "A soft cushioned pillow.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 55,
+     "min": 0,
+     "max": 55,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "tent",
+    "property": "setup_stability",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

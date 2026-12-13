@@ -1,0 +1,159 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-800",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "800",
+  "problemText": "You need to fix a leak in your inflatable pool float but can't find a patch. Available tools: a piece of duct tape, a piece of plastic bag, a hair blow dryer, and super glue. Regrettably, the blow dryer broke and can't heat up to warm the adhesive. How would you fix the leak using these?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:03:00.462Z"
+ },
+ "scene": {
+  "id": "poolside",
+  "name": "the poolside area",
+  "description": "An area beside a swimming pool."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person attempting to repair an inflatable pool accessory."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "pool_float",
+   "name": "the inflatable pool float",
+   "description": "An inflatable recreational float made of flexible, air-holding material.",
+   "at": "poolside",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "leak": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the piece of duct tape",
+   "description": "A piece of flexible, fabric-reinforced adhesive tape.",
+   "at": "poolside",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_bag_piece",
+   "name": "the piece of plastic bag",
+   "description": "A thin, flexible piece of plastic bag material.",
+   "at": "poolside",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "blow_dryer",
+   "name": "the hair blow dryer",
+   "description": "A handheld electrical appliance designed to blow heated air.",
+   "at": "poolside",
+   "properties": {
+    "heat_output": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "super_glue",
+   "name": "the super glue",
+   "description": "A strong, fast-setting liquid adhesive.",
+   "at": "poolside",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "pool_float",
+    "property": "leak",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

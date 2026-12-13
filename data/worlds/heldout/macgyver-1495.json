@@ -1,0 +1,131 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1495",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1495",
+  "problemText": "You need to color a small section of hair for costume purposes but have no temporary hair color. All you have is a comb (whose teeth are not fine enough), a hairbrush, a hair straightener, powdered eyeshadow (which is in a dark purple shade), and hairspray. The thing is, the eyeshadow is waterproof and tends to lump when compressed and the hair straightener won’t help in getting the hair color. How can you temporarily color your hair?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.479Z"
+ },
+ "scene": {
+  "id": "costume_preparation",
+  "name": "the costume preparation area",
+  "description": "This is the setting for preparing a costume appearance."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need temporary hair coloration for a costume and have no temporary hair color."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "hair_section",
+   "name": "the small section of hair",
+   "description": "This is the small section of hair intended for temporary coloration, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "temporary_coloration": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "comb",
+   "name": "the coarse-toothed comb",
+   "description": "This comb does not have sufficiently fine teeth.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "hairbrush",
+   "name": "the hairbrush",
+   "description": "This is the available hairbrush.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "hair_straightener",
+   "name": "the hair straightener",
+   "description": "This hair straightener does not provide the needed coloration.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 26,
+     "min": 0,
+     "max": 26,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "purple_eyeshadow",
+   "name": "the dark purple powdered eyeshadow",
+   "description": "This dark purple powdered eyeshadow is waterproof and tends to form lumps when compressed.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "hairspray",
+   "name": "the hairspray",
+   "description": "This is the available hairspray.",
+   "at": "you",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "hair_section",
+    "property": "temporary_coloration",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

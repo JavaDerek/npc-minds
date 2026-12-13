@@ -1,0 +1,883 @@
+```
+{
+  "392": {
+    "scene": {
+      "id": "living_room",
+      "name": "the living room",
+      "description": "A living room in a home."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person who can handle and manipulate nearby objects."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "wall_clock",
+        "name": "the wall clock",
+        "description": "A clock designed to hang on a wall.",
+        "at": "living_room",
+        "properties": {
+          "stability": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "wall",
+        "name": "the living room wall",
+        "description": "A vertical interior wall.",
+        "at": "living_room",
+        "properties": {}
+      },
+      {
+        "id": "screw",
+        "name": "the screw",
+        "description": "A small threaded metal fastener.",
+        "at": "living_room",
+        "properties": {
+          "length": {"value": 3, "min": 0, "max": 3, "unit": "cm"}
+        }
+      },
+      {
+        "id": "plastic_knife",
+        "name": "the disposable plastic knife",
+        "description": "A lightweight disposable eating utensil made of plastic.",
+        "at": "living_room",
+        "properties": {
+          "length": {"value": 16, "min": 0, "max": 16, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "chopsticks",
+        "name": "the pair of chopsticks",
+        "description": "A pair of slender eating sticks, modeled as one item.",
+        "at": "living_room",
+        "properties": {
+          "length": {"value": 23, "min": 0, "max": 23, "unit": "cm"}
+        }
+      },
+      {
+        "id": "tweezers",
+        "name": "the tweezers",
+        "description": "A small two-armed gripping instrument.",
+        "at": "living_room",
+        "properties": {
+          "length": {"value": 11, "min": 0, "max": 11, "unit": "cm"}
+        }
+      },
+      {
+        "id": "pen",
+        "name": "the pen",
+        "description": "A handheld writing instrument.",
+        "at": "living_room",
+        "properties": {
+          "length": {"value": 14, "min": 0, "max": 14, "unit": "cm"},
+          "damage": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "banana",
+        "name": "the banana",
+        "description": "A banana fruit with a peel.",
+        "at": "living_room",
+        "properties": {
+          "length": {"value": 19, "min": 0, "max": 19, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "credit_card",
+        "name": "the credit card",
+        "description": "A thin rectangular plastic payment card.",
+        "at": "living_room",
+        "properties": {
+          "length": {"value": 8.6, "min": 0, "max": 8.6, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "door_stopper",
+        "name": "the door stopper",
+        "description": "An object intended to keep a door from moving.",
+        "at": "living_room",
+        "properties": {
+          "length": {"value": 11, "min": 0, "max": 11, "unit": "cm"}
+        }
+      },
+      {
+        "id": "toothpick",
+        "name": "the toothpick",
+        "description": "A small slender pointed stick.",
+        "at": "living_room",
+        "properties": {
+          "length": {"value": 6.5, "min": 0, "max": 6.5, "unit": "cm"}
+        }
+      },
+      {
+        "id": "paper_clip",
+        "name": "the paper clip",
+        "description": "A small bent metal wire fastener.",
+        "at": "living_room",
+        "properties": {
+          "length": {"value": 3.3, "min": 0, "max": 10, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "screw_head",
+        "name": "the screw head",
+        "description": "The head portion of a metal screw.",
+        "at": "living_room",
+        "properties": {
+          "damage": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "wall_clock", "property": "stability", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "412": {
+    "scene": {
+      "id": "garden",
+      "name": "the garden",
+      "description": "An outdoor garden containing growing plants."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person able to move around and handle nearby objects."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "garden_plants",
+        "name": "the garden plants",
+        "description": "A group of living garden plants, modeled as one item.",
+        "at": "garden",
+        "properties": {
+          "hydration": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "drinking_straw",
+        "name": "the drinking straw",
+        "description": "A narrow tube intended for drinking liquids.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "teapot",
+        "name": "the teapot",
+        "description": "A vessel for holding and pouring tea, with a spout and handle.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 23, "min": 0, "max": 23, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "ladle",
+        "name": "the ladle",
+        "description": "A bowl-shaped scooping utensil with a short handle.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "bucket",
+        "name": "the bucket",
+        "description": "A heavy container for carrying liquids.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "fullness": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "water",
+        "name": "the water",
+        "description": "The water contained in the bucket.",
+        "at": "garden",
+        "properties": {}
+      },
+      {
+        "id": "colander",
+        "name": "the colander",
+        "description": "A bowl-shaped kitchen utensil with many drainage holes.",
+        "at": "garden",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "garden_plants", "property": "hydration", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "824": {
+    "scene": {
+      "id": "beach",
+      "name": "the beach",
+      "description": "A sandy beach suitable for a picnic."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person enjoying a picnic and able to handle nearby objects."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "wooden_board",
+        "name": "the wooden board",
+        "description": "A broad piece of wood.",
+        "at": "beach",
+        "properties": {
+          "length": {"value": 80, "min": 0, "max": 80, "unit": "cm"},
+          "flatness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "table_function": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "water_bottle_one",
+        "name": "the first water bottle",
+        "description": "One of four water bottles, of a distinct small size.",
+        "at": "beach",
+        "properties": {
+          "length": {"value": 14, "min": 0, "max": 14, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "water_bottle_two",
+        "name": "the second water bottle",
+        "description": "One of four water bottles, larger than the smallest.",
+        "at": "beach",
+        "properties": {
+          "length": {"value": 19, "min": 0, "max": 19, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "water_bottle_three",
+        "name": "the third water bottle",
+        "description": "One of four water bottles, of a relatively large size.",
+        "at": "beach",
+        "properties": {
+          "length": {"value": 24, "min": 0, "max": 24, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "water_bottle_four",
+        "name": "the fourth water bottle",
+        "description": "One of four water bottles, of the largest size.",
+        "at": "beach",
+        "properties": {
+          "length": {"value": 29, "min": 0, "max": 29, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "duct_tape",
+        "name": "the roll of duct tape",
+        "description": "A roll of strong adhesive-backed flexible tape.",
+        "at": "beach",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 500, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "wooden_board", "property": "table_function", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "914": {
+    "scene": {
+      "id": "apartment_entrance",
+      "name": "the apartment entrance",
+      "description": "The entrance area of an apartment."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person able to handle objects in the immediate surroundings."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "door",
+        "name": "the apartment door",
+        "description": "An exterior entrance door with a lower edge near ground level.",
+        "at": "apartment_entrance",
+        "properties": {
+          "rainwater_leak": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "ground",
+        "name": "the ground",
+        "description": "The ground surface at the apartment entrance.",
+        "at": "apartment_entrance",
+        "properties": {
+          "slipperiness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "cotton_balls",
+        "name": "the packet of cotton balls",
+        "description": "A packet containing multiple soft cotton balls, modeled as one item.",
+        "at": "apartment_entrance",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "plastic_bag",
+        "name": "the plastic bag",
+        "description": "A lightweight flexible bag made of plastic.",
+        "at": "apartment_entrance",
+        "properties": {
+          "length": {"value": 38, "min": 0, "max": 38, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "magazine",
+        "name": "the magazine",
+        "description": "A bound publication made from printed paper sheets.",
+        "at": "apartment_entrance",
+        "properties": {
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rubber_floor_mat",
+        "name": "the rubber floor mat",
+        "description": "A flexible rectangular mat made of rubber.",
+        "at": "apartment_entrance",
+        "properties": {
+          "length": {"value": 65, "min": 0, "max": 65, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "slip_risk": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "lunchbox",
+        "name": "the lunchbox",
+        "description": "A portable container intended to hold food.",
+        "at": "apartment_entrance",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rubber_gloves",
+        "name": "the pair of rubber gloves",
+        "description": "Two flexible protective rubber gloves, modeled as one item.",
+        "at": "apartment_entrance",
+        "properties": {
+          "length": {"value": 27, "min": 0, "max": 27, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "aluminum_foil",
+        "name": "the roll of aluminum foil",
+        "description": "A roll of thin flexible aluminum sheet material.",
+        "at": "apartment_entrance",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 600, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "tape",
+        "name": "the roll of tape",
+        "description": "A roll of flexible adhesive-backed tape.",
+        "at": "apartment_entrance",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 500, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "door", "property": "rainwater_leak", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "916": {
+    "scene": {
+      "id": "room",
+      "name": "the room",
+      "description": "An enclosed room in a home.",
+      "properties": {
+        "visibility": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {"key": "minor", "cap": 3},
+              {"key": "moderate", "cap": 6},
+              {"key": "major", "cap": 10, "requiresConfirmation": true}
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person able to handle objects in the immediate surroundings."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "candle",
+        "name": "the candle",
+        "description": "A small wax candle with a wick.",
+        "at": "room",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 8, "unit": "cm"}
+        }
+      },
+      {
+        "id": "lunchbox",
+        "name": "the lunchbox",
+        "description": "A portable container intended to carry food.",
+        "at": "room",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "knitting_needles",
+        "name": "the knitting needles",
+        "description": "A pair of long, slender knitting needles, modeled as one item.",
+        "at": "room",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      },
+      {
+        "id": "foam_cup",
+        "name": "the disposable foam cup",
+        "description": "A lightweight disposable drinking cup made of foam.",
+        "at": "room",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 10, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "toy_car",
+        "name": "the toy car",
+        "description": "A small wheeled toy vehicle.",
+        "at": "room",
+        "properties": {
+          "length": {"value": 13, "min": 0, "max": 13, "unit": "cm"}
+        }
+      },
+      {
+        "id": "aluminum_foil",
+        "name": "the aluminum foil",
+        "description": "A flexible sheet of thin reflective aluminum material.",
+        "at": "room",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paper_fan",
+        "name": "the paper fan",
+        "description": "A handheld fan made from folded paper.",
+        "at": "room",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 35, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "glasses",
+        "name": "the pair of glasses",
+        "description": "A pair of eyeglasses with curved surfaces, modeled as one item.",
+        "at": "room",
+        "properties": {
+          "length": {"value": 14, "min": 0, "max": 14, "unit": "cm"},
+          "flat_placement": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "water_bottle",
+        "name": "the water bottle",
+        "description": "A portable bottle for carrying drinking water.",
+        "at": "room",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "fullness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "water",
+        "name": "the water",
+        "description": "The drinking water contained in the bottle.",
+        "at": "room",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "room", "property": "visibility", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "975": {
+    "scene": {
+      "id": "packing_area",
+      "name": "the packing area",
+      "description": "An indoor area used for preparing possessions for a move."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person preparing household possessions for transport."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "china_set",
+        "name": "the china set",
+        "description": "A set of delicate china pieces, modeled as one item.",
+        "at": "packing_area",
+        "properties": {
+          "protection": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "newspapers",
+        "name": "the old newspapers",
+        "description": "A stack of old printed newspapers, modeled as one item.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 58, "min": 0, "max": 58, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "brittleness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "crumbliness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "scratch_risk": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "scotch_tape",
+        "name": "the roll of scotch tape",
+        "description": "A roll of thin transparent adhesive tape.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 7, "min": 0, "max": 300, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "cling_wrap",
+        "name": "the roll of cling wrap",
+        "description": "A roll of thin flexible plastic film.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 9, "min": 0, "max": 3000, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "old_towels",
+        "name": "the old towels",
+        "description": "A bundle of old fabric towels, modeled as one item.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 85, "min": 0, "max": 85, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "roughness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "scissors",
+        "name": "the pair of scissors",
+        "description": "A hand-operated cutting tool with two pivoting blades.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "cotton_balls",
+        "name": "the pack of cotton balls",
+        "description": "A pack containing multiple soft cotton balls, modeled as one item.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "toilet_paper",
+        "name": "the roll of toilet paper",
+        "description": "A roll of lightweight soft paper tissue.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 2000, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "tissues",
+        "name": "the pack of tissues",
+        "description": "A pack containing multiple thin paper tissues, modeled as one item.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "china_set", "property": "protection", "op": ">=", "value": 8}
+      ]
+    }
+  }
+}
+```

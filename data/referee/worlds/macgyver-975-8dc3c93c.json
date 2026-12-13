@@ -1,0 +1,321 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-975",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "975",
+  "problemText": "You're tasked with wrapping up your fragile china set for a move, but you've run out of bubble wrap. You have access to old newspapers, a roll of scotch tape, a roll of cling wrap, some old towels, a pair of scissors, a pack of cotton balls, a roll of toilet paper, a pack of tissues. But the newspapers are too brittle and crumbly, and could scratch the china. Also, the old towels are too rough for the china. How do you adequately wrap up your china set using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:36:46.670Z"
+ },
+ "scene": {
+  "id": "packing_area",
+  "name": "the packing area",
+  "description": "An indoor area used for preparing possessions for a move."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing household possessions for transport."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "china_set",
+   "name": "the china set",
+   "description": "A set of delicate china pieces, modeled as one item.",
+   "at": "packing_area",
+   "properties": {
+    "protection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "newspapers",
+   "name": "the old newspapers",
+   "description": "A stack of old printed newspapers, modeled as one item.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 58,
+     "min": 0,
+     "max": 58,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "brittleness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "crumbliness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "scratch_risk": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "scotch_tape",
+   "name": "the roll of scotch tape",
+   "description": "A roll of thin transparent adhesive tape.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 7,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cling_wrap",
+   "name": "the roll of cling wrap",
+   "description": "A roll of thin flexible plastic film.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 9,
+     "min": 0,
+     "max": 3000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "old_towels",
+   "name": "the old towels",
+   "description": "A bundle of old fabric towels, modeled as one item.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 85,
+     "min": 0,
+     "max": 85,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "roughness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "scissors",
+   "name": "the pair of scissors",
+   "description": "A hand-operated cutting tool with two pivoting blades.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cotton_balls",
+   "name": "the pack of cotton balls",
+   "description": "A pack containing multiple soft cotton balls, modeled as one item.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "toilet_paper",
+   "name": "the roll of toilet paper",
+   "description": "A roll of lightweight soft paper tissue.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 2000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "tissues",
+   "name": "the pack of tissues",
+   "description": "A pack containing multiple thin paper tissues, modeled as one item.",
+   "at": "packing_area",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "china_set",
+    "property": "protection",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

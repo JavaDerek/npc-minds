@@ -1,0 +1,212 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1376",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1376",
+  "problemText": "During a beach cleanup, you encounter a damaged sandcastle that needs to be repaired. However, you don't have any tools or building materials typically used for sandcastles. The only items you have are a pair of sunglasses, a plastic cup, a frisbee, a small inflatable toy, a beach towel, and a seashell. The cup has a hole in the bottom making it unfit for molding purposes. How can you creatively repair the sandcastle using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2d074a2908191846c4c05389a04ca)",
+  "promptVersion": "draft-1 (2026-10-16)",
+  "at": "2026-10-17T01:34:48.086Z"
+ },
+ "scene": {
+  "id": "beach",
+  "name": "the beach",
+  "description": "The beach is being cleaned up."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are participating in a cleanup."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "sandcastle",
+   "name": "the sandcastle",
+   "description": "The sandcastle is damaged and needs repair.",
+   "at": "beach",
+   "properties": {
+    "length": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "cm"
+    },
+    "damage": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "sunglasses",
+   "name": "the sunglasses",
+   "description": "The sunglasses are modeled as one pair.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "plastic_cup",
+   "name": "the plastic cup",
+   "description": "The plastic cup is currently unfit for molding.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    },
+    "diameter": {
+     "value": 7,
+     "min": 0,
+     "max": 7,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cup_bottom",
+   "name": "the cup bottom",
+   "description": "The bottom surface is perforated.",
+   "at": "beach",
+   "properties": {
+    "length": {
+     "value": 7,
+     "min": 0,
+     "max": 7,
+     "unit": "cm"
+    },
+    "perforation_area": {
+     "value": 0.79,
+     "min": 0,
+     "max": 0.79,
+     "unit": "cm^2"
+    }
+   }
+  },
+  {
+   "id": "cup_hole",
+   "name": "the cup hole",
+   "description": "The hole passes completely through.",
+   "at": "beach",
+   "properties": {
+    "length": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "frisbee",
+   "name": "the frisbee",
+   "description": "A frisbee is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 27,
+     "min": 0,
+     "max": 27,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "inflatable_toy",
+   "name": "the small inflatable toy",
+   "description": "The inflatable toy is small.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "beach_towel",
+   "name": "the beach towel",
+   "description": "A beach towel is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "seashell",
+   "name": "the seashell",
+   "description": "A seashell is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 7,
+     "min": 0,
+     "max": 7,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "sandcastle",
+    "property": "damage",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

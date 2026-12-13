@@ -1,0 +1,181 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-719",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "719",
+  "problemText": "You have to peel an orange at the park for your child, but you've forgotten a knife. Tools: a spoon, a comb, a house key, a plastic fork, and a coin. Unfortunately, your house key is a modern, smooth edge key that doesn't have a sharp edge to cut with. How do you peel the orange?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:03:21.390Z"
+ },
+ "scene": {
+  "id": "park",
+  "name": "the park",
+  "description": "An outdoor public park."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person at a park with a child."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "orange",
+   "name": "the orange",
+   "description": "A whole citrus fruit with an outer peel.",
+   "at": "you",
+   "properties": {
+    "diameter": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "peel_remaining": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "spoon",
+   "name": "the spoon",
+   "description": "A household eating spoon with a rounded bowl.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 16,
+     "min": 0,
+     "max": 16,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "comb",
+   "name": "the comb",
+   "description": "A grooming comb with a row of teeth.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "house_key",
+   "name": "the house key",
+   "description": "A modern house key with smooth edges.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 6,
+     "min": 0,
+     "max": 6,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_fork",
+   "name": "the plastic fork",
+   "description": "A plastic eating fork with several tines.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 16,
+     "min": 0,
+     "max": 16,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "coin",
+   "name": "the coin",
+   "description": "A small circular metal coin.",
+   "at": "you",
+   "properties": {
+    "diameter": {
+     "value": 2.5,
+     "min": 0,
+     "max": 2.5,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "orange",
+    "property": "peel_remaining",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

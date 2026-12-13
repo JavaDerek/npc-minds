@@ -1,0 +1,129 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "lab-90476443",
+ "source": {
+  "dataset": "LAB",
+  "problemId": "90476443",
+  "problemText": "You have a sore tooth.  There is a bottle of oral analgesic on the counter.  Stop the pain."
+ },
+ "author": {
+  "kind": "model",
+  "model": "claude-fable-5-1",
+  "promptVersion": "draft-4 (2026-10-18) ledger 522116e78d02",
+  "at": "2026-11-04T00:14:12.906Z"
+ },
+ "scene": {
+  "id": "room_with_counter",
+  "name": "the room with the counter",
+  "description": "A room with a counter along one side."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person standing in the room, with a tooth in their mouth."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "tooth",
+   "name": "the tooth",
+   "description": "One of the person's own teeth, in their mouth.",
+   "at": "you",
+   "properties": {
+    "pain": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "oral_analgesic",
+   "name": "the oral analgesic",
+   "description": "The oral analgesic, a liquid in its bottle.",
+   "at": "room_with_counter",
+   "properties": {
+    "quantity": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "analgesic_bottle",
+   "name": "the bottle",
+   "description": "A small bottle with a cap, standing on the counter.",
+   "at": "room_with_counter",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "counter",
+   "name": "the counter",
+   "description": "A counter along one side of the room, at waist height.",
+   "at": "room_with_counter",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "tooth",
+    "property": "pain",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

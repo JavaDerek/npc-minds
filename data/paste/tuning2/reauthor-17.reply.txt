@@ -1,0 +1,673 @@
+```
+
+{
+  "670": {
+    "scene": {
+      "id": "whiteboard_area",
+      "name": "the whiteboard area",
+      "description": "An area where a person can stand and write on a whiteboard."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person able to handle and manipulate nearby objects."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "whiteboard",
+        "name": "the whiteboard",
+        "description": "A smooth writing surface.",
+        "at": "whiteboard_area",
+        "properties": {
+          "writing_and_erasing": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "permanent_marker",
+        "name": "the permanent marker",
+        "description": "A marker containing permanent ink.",
+        "at": "whiteboard_area",
+        "properties": {
+          "length": {"value": 14, "min": 0, "max": 14, "unit": "cm"}
+        }
+      },
+      {
+        "id": "remover_bottle",
+        "name": "the bottle of nail polish remover",
+        "description": "A bottle intended to contain a liquid solvent.",
+        "at": "whiteboard_area",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "nail_polish_remover",
+        "name": "the nail polish remover",
+        "description": "A liquid solvent supplied in a bottle.",
+        "at": "whiteboard_area",
+        "properties": {}
+      },
+      {
+        "id": "cloth",
+        "name": "the cloth",
+        "description": "A piece of cloth.",
+        "at": "whiteboard_area",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "absorbency": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "pencil",
+        "name": "the pencil",
+        "description": "A conventional writing pencil.",
+        "at": "whiteboard_area",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "whiteboard",
+          "property": "writing_and_erasing",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "839": {
+    "scene": {
+      "id": "library",
+      "name": "the library",
+      "description": "A library containing thousands of book pages that need numbering."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person able to handle and manipulate nearby objects."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "book_pages",
+        "name": "the book pages",
+        "description": "A collection of thousands of book pages, represented together as one item.",
+        "at": "library",
+        "properties": {
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "numbering": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "eyeliner",
+        "name": "the eyeliner",
+        "description": "A cosmetic implement used for drawing lines.",
+        "at": "library",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 12, "unit": "cm"},
+          "moisture": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "watercolor_set",
+        "name": "the watercolor set",
+        "description": "A set of materials intended for watercolor painting.",
+        "at": "library",
+        "properties": {}
+      },
+      {
+        "id": "watercolor_paints",
+        "name": "the watercolor paints",
+        "description": "A collection of colored watercolor pigments.",
+        "at": "library",
+        "properties": {}
+      },
+      {
+        "id": "soda_can_metal",
+        "name": "the soda can metal",
+        "description": "Pieces of thin metal from a soda can, represented together as one item.",
+        "at": "library",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "coal",
+        "name": "the piece of coal",
+        "description": "A piece of solid coal.",
+        "at": "library",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 10, "unit": "cm"},
+          "precision": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "book_pages",
+          "property": "numbering",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "846": {
+    "scene": {
+      "id": "cart_area",
+      "name": "the book cart area",
+      "description": "An area containing a book cart and tools."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person able to handle and manipulate nearby objects."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "book_cart",
+        "name": "the book cart",
+        "description": "A wheeled cart designed to transport books.",
+        "at": "cart_area",
+        "properties": {}
+      },
+      {
+        "id": "wheel",
+        "name": "the wheel",
+        "description": "A circular cart wheel designed to rotate.",
+        "at": "cart_area",
+        "properties": {
+          "rollability": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "rust": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "nail_file",
+        "name": "the nail file",
+        "description": "A small abrasive tool used for filing nails.",
+        "at": "cart_area",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 12, "unit": "cm"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "marble_bag",
+        "name": "the bag",
+        "description": "A bag intended to hold small objects.",
+        "at": "cart_area",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "marbles",
+        "name": "the marbles",
+        "description": "A collection of small, round marbles, represented together as one item.",
+        "at": "cart_area",
+        "properties": {}
+      },
+      {
+        "id": "cooking_spray_tin",
+        "name": "the tin of cooking spray",
+        "description": "A metal container designed to dispense cooking spray.",
+        "at": "cart_area",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "cooking_spray",
+        "name": "the cooking spray",
+        "description": "A liquid cooking lubricant supplied in a tin.",
+        "at": "cart_area",
+        "properties": {}
+      },
+      {
+        "id": "rubber_band_package",
+        "name": "the package",
+        "description": "A package used to contain rubber bands.",
+        "at": "cart_area",
+        "properties": {}
+      },
+      {
+        "id": "rubber_bands",
+        "name": "the rubber bands",
+        "description": "A collection of elastic rubber loops, represented together as one item.",
+        "at": "cart_area",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 8, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "wheel",
+          "property": "rollability",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "858": {
+    "scene": {
+      "id": "packing_area",
+      "name": "the packing area",
+      "description": "An area where belongings are being prepared for a move."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person able to handle and manipulate nearby objects."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "dumbbells",
+        "name": "the dumbbells",
+        "description": "A set of medium-sized, heavy exercise dumbbells, represented together as one item.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "packing_security": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "lunchbox",
+        "name": "the lunchbox",
+        "description": "A portable container intended for carrying meals.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 24, "min": 0, "max": 24, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "bubble_wrap",
+        "name": "the bubble wrap",
+        "description": "A flexible sheet of plastic cushioning material.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 100, "min": 0, "max": 100, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "holding_security": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "sticky_notes",
+        "name": "the pack of sticky notes",
+        "description": "A collection of small adhesive-backed paper notes, represented together as one item.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 8, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "old_books",
+        "name": "the old books",
+        "description": "Several semi-hardcover books, represented together as one item.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "form_retention": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "yoga_mat",
+        "name": "the yoga mat",
+        "description": "A flexible exercise mat.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "duct_tape",
+        "name": "the duct tape",
+        "description": "A roll of flexible adhesive tape.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 1000, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "sticky": {"value": 8, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "zip_ties",
+        "name": "the pack of zip ties",
+        "description": "A collection of flexible plastic fastening strips, represented together as one item.",
+        "at": "packing_area",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "dumbbells",
+          "property": "packing_security",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "919": {
+    "scene": {
+      "id": "car_area",
+      "name": "the area beside the car",
+      "description": "An outdoor area beside a car during rainfall."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person able to handle and manipulate nearby objects."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "car_trunk",
+        "name": "the car trunk",
+        "description": "A rear storage compartment of a car.",
+        "at": "car_area",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "leak": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "paperwork",
+        "name": "the paperwork",
+        "description": "A collection of delicate paper documents, represented together as one item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "wetness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "dry_transport": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "plastic_crate",
+        "name": "the plastic crate",
+        "description": "A large rigid plastic storage crate.",
+        "at": "car_area",
+        "properties": {
+          "length": {"value": 60, "min": 0, "max": 60, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "bottom_hole": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 7},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "plastic_bag",
+        "name": "the plastic bag",
+        "description": "A flexible plastic carrying bag.",
+        "at": "car_area",
+        "properties": {
+          "length": {"value": 55, "min": 0, "max": 55, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "beach_towel",
+        "name": "the beach towel",
+        "description": "A large piece of absorbent fabric.",
+        "at": "car_area",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "frisbee",
+        "name": "the frisbee",
+        "description": "A circular flying disc made of plastic.",
+        "at": "car_area",
+        "properties": {
+          "length": {"value": 27, "min": 0, "max": 27, "unit": "cm"}
+        }
+      },
+      {
+        "id": "sponge",
+        "name": "the sponge",
+        "description": "A porous, compressible material that absorbs liquid.",
+        "at": "car_area",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rain_jacket",
+        "name": "the rain jacket",
+        "description": "A flexible garment made to resist rainwater.",
+        "at": "car_area",
+        "properties": {
+          "length": {"value": 80, "min": 0, "max": 80, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "beach_ball",
+        "name": "the beach ball",
+        "description": "An inflatable ball made from flexible plastic.",
+        "at": "car_area",
+        "properties": {
+          "length": {"value": 40, "min": 0, "max": 40, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "duct_tape",
+        "name": "the duct tape",
+        "description": "A roll of flexible adhesive tape.",
+        "at": "car_area",
+        "properties": {
+          "length": {"value": 10, "min": 0, "max": 1000, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "sticky": {"value": 8, "min": 0, "max": 10, "unit": "points"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "paperwork",
+          "property": "dry_transport",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+
+```

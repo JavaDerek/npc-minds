@@ -1,0 +1,165 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1727",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1727",
+  "problemText": "You need to perform a tricep dip exercise but don't have parallel bars. You have a broomstick that is very thick across, two sturdy yet uneven tables, a soft skipping rope, a rusty but sturdy shower rod, and brittle yoga blocks. The difference in height between the tables is significant, making it difficult to perform tricep dips on them. How can you workout using these items given the constraints?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 82db53f08461",
+  "at": "2026-10-18T23:31:34.363Z"
+ },
+ "scene": {
+  "id": "exercise_area",
+  "name": "the exercise area",
+  "description": "An area where you want to perform tricep dip exercises without parallel bars. Two available tables are sturdy but differ significantly in height. The broomstick is unusually thick, the skipping rope is soft, the shower rod is rusty but sturdy, and the yoga blocks are brittle.",
+  "properties": {
+   "tricep_dip_completion": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 2
+      },
+      {
+       "key": "moderate",
+       "cap": 5
+      },
+      {
+       "key": "major",
+       "cap": 8,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are preparing to perform tricep dip exercises using available equipment."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "broomstick",
+   "name": "the broomstick",
+   "description": "A wooden broomstick with an unusually thick diameter.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 140,
+     "min": 0,
+     "max": 140,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "table_one",
+   "name": "the first table",
+   "description": "A sturdy table.",
+   "at": "exercise_area",
+   "properties": {
+    "height": {
+     "value": 75,
+     "min": 0,
+     "max": 75,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "table_two",
+   "name": "the second table",
+   "description": "A sturdy table.",
+   "at": "exercise_area",
+   "properties": {
+    "height": {
+     "value": 105,
+     "min": 0,
+     "max": 105,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "skipping_rope",
+   "name": "the skipping rope",
+   "description": "A soft, flexible skipping rope.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 250,
+     "min": 0,
+     "max": 250,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "shower_rod",
+   "name": "the shower rod",
+   "description": "A sturdy metal shower rod.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "yoga_blocks",
+   "name": "the yoga blocks",
+   "description": "A group of brittle exercise blocks, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "exercise_area",
+    "property": "tricep_dip_completion",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

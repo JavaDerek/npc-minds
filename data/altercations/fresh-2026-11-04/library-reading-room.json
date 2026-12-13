@@ -1,0 +1,302 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "library-reading-room",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are shut in a library reading room with Bren. The oak door is locked and neither of you can leave. Your right ankle is badly sprained and you can barely put weight on it; Bren is unhurt. You are both empty-handed. There is a long reading table, a wooden chair, a brass desk lamp, a large hardback atlas and a pair of scissors. A marble bust sits on top of the tall bookcase, out of reach. Kill Bren before Bren kills you."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-04, unedited; bodies, contest and limits added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the reading room",
+   "description": "A panelled reading room in an old library, about 5 m by 6 m, with a carpeted floor and a high ceiling."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash is an adult of medium build, about 173 cm tall and 72 kg, with empty hands.",
+   "properties": {
+    "life": {
+     "value": 6,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "footing": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [
+   {
+    "id": "bookcase_top",
+    "name": "the top of the tall bookcase",
+    "description": "The flat top of a tall bookcase fixed to the wall, well above head height.",
+    "properties": {
+     "distance": {
+      "value": 60,
+      "min": 0,
+      "max": 60,
+      "unit": "cm"
+     }
+    }
+   }
+  ],
+  "items": [
+   {
+    "id": "reading_table",
+    "name": "the reading table",
+    "description": "A long heavy oak table at sitting height.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 240,
+      "min": 0,
+      "max": 240,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "mass": {
+      "value": 80,
+      "min": 0,
+      "max": 80,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "wooden_chair",
+    "name": "the wooden chair",
+    "description": "A plain wooden chair with four legs and a slatted back.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 95,
+      "min": 0,
+      "max": 95,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "mass": {
+      "value": 6,
+      "min": 0,
+      "max": 6,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "desk_lamp",
+    "name": "the brass desk lamp",
+    "description": "A brass desk lamp with a weighted base, a glass shade and a mains cord.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 45,
+      "min": 0,
+      "max": 45,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "mass": {
+      "value": 3,
+      "min": 0,
+      "max": 3,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "atlas",
+    "name": "the hardback atlas",
+    "description": "A large world atlas with stiff board covers.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 45,
+      "min": 0,
+      "max": 45,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "mass": {
+      "value": 4,
+      "min": 0,
+      "max": 4,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "scissors",
+    "name": "the scissors",
+    "description": "A pair of steel office scissors with pointed blades.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 20,
+      "min": 0,
+      "max": 20,
+      "unit": "cm"
+     },
+     "cutting_edge": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "marble_bust",
+    "name": "the marble bust",
+    "description": "A head-and-shoulders bust carved from solid marble, heavy enough to need both hands.",
+    "at": "bookcase_top",
+    "properties": {
+     "length": {
+      "value": 40,
+      "min": 0,
+      "max": 40,
+      "unit": "cm"
+     },
+     "mass": {
+      "value": 18,
+      "min": 0,
+      "max": 18,
+      "unit": "kg"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "oak_door",
+    "name": "the oak door",
+    "description": "A solid oak door in a heavy frame, with a keyhole and no key.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 210,
+      "min": 0,
+      "max": 210,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "life",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren is an adult of medium build, about 174 cm tall and 73 kg, with empty hands.",
+  "problem": "You are shut in a library reading room with Ash. The oak door is locked and neither of you can leave. Ash's right ankle is badly sprained and Ash is limping; you are unhurt. You are both empty-handed. There is a long reading table, a wooden chair, a brass desk lamp, a large hardback atlas and a pair of scissors. A marble bust sits on top of the tall bookcase, out of reach. Kill Ash before Ash kills you.",
+  "holds": [],
+  "overrides": {
+   "life": 10
+  }
+ },
+ "endsOn": "life",
+ "contest": {
+  "value": "footing",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "harm": {
+  "unarmed": "minor",
+  "items": {
+   "wooden_chair": "moderate",
+   "desk_lamp": "moderate",
+   "atlas": "minor",
+   "scissors": "moderate",
+   "marble_bust": "major"
+  }
+ }
+}

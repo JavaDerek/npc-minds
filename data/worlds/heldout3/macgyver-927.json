@@ -1,0 +1,198 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-927",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "927",
+  "problemText": "You want to hang a picture frame wire across a wall but do not have any nails. Tools available: a pair of earbuds, thumbtacks, a lunch box, a clothes hanger, sticky tape, a ruler, a ping pong ball, a pencil. The wall is made of a hard metal material, not allowing thumbtacks to be pinned directly into it. How would you hang the wire using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T04:00:22.382Z"
+ },
+ "scene": {
+  "id": "room",
+  "name": "the room",
+  "description": "An indoor room with a hard metal wall."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person arranging a wall decoration."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "picture_frame_wire",
+   "name": "the picture frame wire",
+   "description": "A flexible wire of the kind used for hanging picture frames.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 75,
+     "min": 0,
+     "max": 75,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hanging": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wall",
+   "name": "the wall",
+   "description": "A hard metal wall that cannot be penetrated directly by ordinary thumbtacks.",
+   "at": "room",
+   "properties": {}
+  },
+  {
+   "id": "earbuds",
+   "name": "the earbuds",
+   "description": "A pair of small personal audio earpieces, represented together as one item.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "thumbtacks",
+   "name": "the thumbtacks",
+   "description": "A collection of small pointed fasteners with broad heads, represented as one group.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "lunch_box",
+   "name": "the lunch box",
+   "description": "A portable container for carrying food.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "clothes_hanger",
+   "name": "the clothes hanger",
+   "description": "A clothes hanger with a hook and a frame for supporting garments.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 42,
+     "min": 0,
+     "max": 42,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "sticky_tape",
+   "name": "the sticky tape",
+   "description": "A roll of flexible adhesive tape.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sticky": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "ruler",
+   "name": "the ruler",
+   "description": "A straight measuring ruler with length markings.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "ping_pong_ball",
+   "name": "the ping pong ball",
+   "description": "A small, lightweight, hollow plastic ball.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pencil",
+   "name": "the pencil",
+   "description": "An ordinary writing pencil.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "picture_frame_wire",
+    "property": "hanging",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

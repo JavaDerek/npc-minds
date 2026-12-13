@@ -1,0 +1,1629 @@
+```
+
+{
+  "1028": {
+    "scene": {
+      "id": "fishing_site",
+      "name": "the fishing site",
+      "description": "An outdoor location during a fishing trip."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person on a fishing trip."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "fishing_net",
+        "name": "the fishing net",
+        "description": "A flexible mesh fishing net.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 120,
+            "min": 0,
+            "max": 120,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "tear": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "nylon_windbreaker",
+        "name": "the nylon windbreaker",
+        "description": "A lightweight garment made from nylon fabric.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 75,
+            "min": 0,
+            "max": 75,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "matchbox",
+        "name": "the box of matches",
+        "description": "A box containing water-resistant matches.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "water_resistance": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "rain_jacket",
+        "name": "the rain jacket",
+        "description": "An older garment made for protection from rain.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 80,
+            "min": 0,
+            "max": 80,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "kite_string_reel",
+        "name": "the reel of kite string",
+        "description": "A reel holding a length of kite string.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 600,
+            "min": 0,
+            "max": 600,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "fraying": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          },
+          "tangling": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "field_guide",
+        "name": "the field guide",
+        "description": "A book containing information for identifying birds.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 22,
+            "min": 0,
+            "max": 22,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "barbecue_skewers",
+        "name": "the bundle of barbecue skewers",
+        "description": "A collection of slender skewers used for barbecuing.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "sunblock_tube",
+        "name": "the sunblock tube",
+        "description": "A squeezable tube used to contain sunblock.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "sunblock",
+        "name": "the sunblock",
+        "description": "A spreadable substance used to protect skin from sunlight.",
+        "at": "you",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "fishing_net",
+          "property": "tear",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "1076": {
+    "scene": {
+      "id": "campsite",
+      "name": "the campsite",
+      "description": "An outdoor camping area during rainfall."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person camping outdoors during rain."
+    },
+    "places": [
+      {
+        "id": "tent_roof",
+        "name": "the high section of the tent",
+        "description": "An overhead section of the tent that forms part of its weather barrier.",
+        "properties": {
+          "distance": {
+            "value": 75,
+            "min": 0,
+            "max": 75,
+            "unit": "cm"
+          },
+          "leak": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "boots",
+        "name": "the pair of boots",
+        "description": "A pair of footwear intended for outdoor use.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "sketchpad",
+        "name": "the sketchpad",
+        "description": "A pad containing sheets of drawing paper.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "pocket_knife",
+        "name": "the pocket knife",
+        "description": "A compact knife designed to be carried in a pocket.",
+        "at": "you",
+        "properties": {
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "length": {
+            "value": 9,
+            "min": 0,
+            "max": 9,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "carabiner",
+        "name": "the carabiner",
+        "description": "A metal connector with a spring-operated gate.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 8,
+            "min": 0,
+            "max": 8,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "tin_can",
+        "name": "the tin can",
+        "description": "A cylindrical metal container.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "length": {
+            "value": 12,
+            "min": 0,
+            "max": 12,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "zip_ties",
+        "name": "the pack of zip ties",
+        "description": "A pack containing flexible plastic fastening strips.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 25,
+            "min": 0,
+            "max": 25,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "headlamp",
+        "name": "the headlamp",
+        "description": "A portable light designed to be worn on the head.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "plastic_tarp",
+        "name": "the plastic tarp",
+        "description": "A broad sheet of flexible plastic material.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 300,
+            "min": 0,
+            "max": 300,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "tent_roof",
+          "property": "leak",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "1607": {
+    "scene": {
+      "id": "writing_area",
+      "name": "the writing area",
+      "description": "A place where a handwritten letter can be prepared."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person needing to prepare a legible handwritten letter."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "blue_paper",
+        "name": "the blue paper",
+        "description": "A sheet of blue writing paper.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 28,
+            "min": 0,
+            "max": 28,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "color_saturation": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          },
+          "legibility": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 8
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "ink_pen",
+        "name": "the renowned-brand ink pen",
+        "description": "A writing pen manufactured by a renowned brand.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 14,
+            "min": 0,
+            "max": 14,
+            "unit": "cm"
+          },
+          "ink_level": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "paperclip",
+        "name": "the paperclip",
+        "description": "A single metal wire paperclip.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 3,
+            "min": 0,
+            "max": 10,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "twisting": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "pink_pencil",
+        "name": "the pastel pink pencil",
+        "description": "A soft colored pencil with pastel pink pigment.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 17,
+            "min": 0,
+            "max": 17,
+            "unit": "cm"
+          },
+          "mark_darkness": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "candle",
+        "name": "the candle",
+        "description": "A wax candle designed to burn slowly.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 15,
+            "min": 0,
+            "max": 15,
+            "unit": "cm"
+          },
+          "burn_rate": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "cm/hour"
+          }
+        }
+      },
+      {
+        "id": "ballpoint_pen",
+        "name": "the ballpoint pen",
+        "description": "A pen with a ballpoint writing mechanism.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 14,
+            "min": 0,
+            "max": 14,
+            "unit": "cm"
+          },
+          "ink_level": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "plastic_ruler",
+        "name": "the plastic ruler",
+        "description": "A plastic measuring ruler.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 25,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "curvature": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "sharpener",
+        "name": "the hand-cranked sharpener",
+        "description": "A manually operated pencil sharpener with a rotating cutting mechanism.",
+        "at": "you",
+        "properties": {
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "blue_paper",
+          "property": "legibility",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1622": {
+    "scene": {
+      "id": "streetside",
+      "name": "the streetside",
+      "description": "An outdoor pedestrian area."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person needing to measure the width of a sidewalk."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "sidewalk",
+        "name": "the sidewalk",
+        "description": "A paved pedestrian walking surface with two lateral boundaries.",
+        "at": "streetside",
+        "properties": {
+          "width": {
+            "value": 150,
+            "min": 0,
+            "max": 150,
+            "unit": "cm"
+          },
+          "measurement_accuracy": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 8
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "shoe",
+        "name": "the shoe",
+        "description": "An item of footwear with a rounded front.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 28,
+            "min": 0,
+            "max": 28,
+            "unit": "cm"
+          },
+          "toe_curvature": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "iphone",
+        "name": "the iPhone",
+        "description": "A handheld smartphone.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 15,
+            "min": 0,
+            "max": 15,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "phone_case",
+        "name": "the protective phone case",
+        "description": "A bulky protective enclosure made of rubber.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 17,
+            "min": 0,
+            "max": 17,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "edge_obstruction": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "short_pen",
+        "name": "the pen",
+        "description": "A handheld writing instrument.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 8,
+            "min": 0,
+            "max": 8,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "credit_card",
+        "name": "the credit card",
+        "description": "A standard-sized rigid payment card.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 8.56,
+            "min": 0,
+            "max": 8.56,
+            "unit": "cm"
+          },
+          "corner_integrity": {
+            "value": 3,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bandana",
+        "name": "the bandana",
+        "description": "A square piece of flexible fabric.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 55,
+            "min": 0,
+            "max": 55,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "wrinkling": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "water_bottle",
+        "name": "the water bottle",
+        "description": "A cylindrical container for drinking water.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 23,
+            "min": 0,
+            "max": 23,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "water",
+        "name": "the water",
+        "description": "Liquid drinking water held in a container.",
+        "at": "you",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "sidewalk",
+          "property": "measurement_accuracy",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1703": {
+    "scene": {
+      "id": "volcanic_area",
+      "name": "the volcanic area",
+      "description": "An outdoor geological area near a dormant volcano."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person examining a geological formation."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "rock_formation",
+        "name": "the rock formation",
+        "description": "A geological formation consisting of delicate crystalline material.",
+        "at": "volcanic_area",
+        "properties": {
+          "dust_coverage": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          },
+          "fragility": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          },
+          "acid_sensitivity": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          },
+          "erosion_damage": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "snack_bar",
+        "name": "the honey-almond snack bar",
+        "description": "An edible snack bar made with honey and almonds.",
+        "at": "you",
+        "properties": {
+          "cohesion": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "leather_gloves",
+        "name": "the pair of leather gloves",
+        "description": "A pair of gloves made from rough leather.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 27,
+            "min": 0,
+            "max": 27,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "roughness": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "plastic_bag",
+        "name": "the plastic bag",
+        "description": "A thin bag made from flexible plastic film.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 35,
+            "min": 0,
+            "max": 35,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "tear_susceptibility": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          },
+          "tearing": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "silk_bandana",
+        "name": "the silk bandana",
+        "description": "A square piece of fine silk fabric.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 55,
+            "min": 0,
+            "max": 55,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the hand-cranked flashlight",
+        "description": "A portable light powered by a manually operated crank.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 0,
+            "max": 18,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "water_bottle",
+        "name": "the water bottle",
+        "description": "A portable container for holding drinking water.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 23,
+            "min": 0,
+            "max": 23,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "mineral_water",
+        "name": "the mineral water",
+        "description": "Drinking water containing dissolved minerals and trace acidity, held in a bottle.",
+        "at": "you",
+        "properties": {
+          "acid_content": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "rock_formation",
+          "property": "dust_coverage",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "1719": {
+    "scene": {
+      "id": "indoor_room",
+      "name": "the indoor room",
+      "description": "A room indoors with limited square footage available for physical activity.",
+      "properties": {
+        "floor_area": {
+          "value": 9,
+          "min": 0,
+          "max": 9,
+          "unit": "m2"
+        },
+        "cardio_workout_progress": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {
+                "key": "minor",
+                "cap": 3
+              },
+              {
+                "key": "moderate",
+                "cap": 8
+              },
+              {
+                "key": "major",
+                "cap": 10,
+                "requiresConfirmation": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person needing to complete an indoor cardio workout."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "laundry_baskets",
+        "name": "the set of laundry baskets",
+        "description": "A set of high-sided, sturdy, collapsible laundry baskets.",
+        "at": "indoor_room",
+        "properties": {
+          "length": {
+            "value": 55,
+            "min": 0,
+            "max": 55,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "collapsibility": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          },
+          "rim_support": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "broom",
+        "name": "the broom",
+        "description": "A broom with a long handle and a fragile construction.",
+        "at": "indoor_room",
+        "properties": {
+          "length": {
+            "value": 135,
+            "min": 0,
+            "max": 135,
+            "unit": "cm"
+          },
+          "fragility": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          },
+          "damage": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "coffee_table_book",
+        "name": "the coffee table book",
+        "description": "A bulky, rigid book intended for display.",
+        "at": "indoor_room",
+        "properties": {
+          "length": {
+            "value": 35,
+            "min": 0,
+            "max": 35,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "gardening_gloves",
+        "name": "the pair of gardening gloves",
+        "description": "A pair of heavy-duty gardening gloves made from protective material.",
+        "at": "indoor_room",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "dexterity": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "china_mug",
+        "name": "the china mug",
+        "description": "A drinking mug made of delicate china.",
+        "at": "indoor_room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "fragility": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          },
+          "damage": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "house_plant",
+        "name": "the house plant",
+        "description": "A tall living indoor plant.",
+        "at": "indoor_room",
+        "properties": {
+          "height": {
+            "value": 110,
+            "min": 0,
+            "max": 110,
+            "unit": "cm"
+          },
+          "length": {
+            "value": 110,
+            "min": 0,
+            "max": 110,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "plant_pot",
+        "name": "the plant pot",
+        "description": "A heavy, brittle container intended for growing a plant.",
+        "at": "indoor_room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "weight": {
+            "value": 8,
+            "min": 0,
+            "max": 15,
+            "unit": "kg"
+          },
+          "brittleness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          },
+          "damage": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 7
+                },
+                {
+                  "key": "major",
+                  "cap": 10,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "indoor_room",
+          "property": "cardio_workout_progress",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+
+```

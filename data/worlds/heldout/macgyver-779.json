@@ -1,0 +1,216 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-779",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "779",
+  "problemText": "A soccer ball has rolled into a thorny bush. All you have is a sketchbook, some markers, a hat, a kite, and a picnic basket. The kite string is too short to reach the soccer ball, and lacks the tensile strength to retrieve the soccer ball without breaking. How do you get the ball back without injuring yourself?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.635Z"
+ },
+ "scene": {
+  "id": "bush_setting",
+  "name": "the thorny bush setting",
+  "description": "The surrounding location is unspecified.",
+  "properties": {
+   "your_injury": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 2
+      },
+      {
+       "key": "moderate",
+       "cap": 5
+      },
+      {
+       "key": "major",
+       "cap": 10,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to retrieve something without injuring yourself."
+ },
+ "places": [
+  {
+   "id": "bush_interior",
+   "name": "the thorny interior",
+   "description": "The interior is beyond unaided reach and obstructed by thorns.",
+   "properties": {
+    "distance": {
+     "value": 80,
+     "min": 0,
+     "max": 80,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "thorny_bush",
+   "name": "the thorny bush",
+   "description": "The bush is thorny.",
+   "at": "bush_setting",
+   "properties": {
+    "thorniness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "soccer_ball",
+   "name": "the soccer ball",
+   "description": "The soccer ball has rolled into a difficult position.",
+   "at": "bush_interior",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "mass": {
+     "value": 0.43,
+     "min": 0,
+     "max": 0.43,
+     "unit": "kg"
+    }
+   }
+  },
+  {
+   "id": "sketchbook",
+   "name": "the sketchbook",
+   "description": "A sketchbook is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "markers",
+   "name": "the markers",
+   "description": "The markers are modeled as one aggregate group with an unspecified count.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "hat",
+   "name": "the hat",
+   "description": "A hat is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "kite",
+   "name": "the kite",
+   "description": "A kite is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "kite_string",
+   "name": "the short weak kite string",
+   "description": "The kite string is short and cannot withstand a substantial pulling load.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "breaking_load": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "N"
+    }
+   }
+  },
+  {
+   "id": "picnic_basket",
+   "name": "the picnic basket",
+   "description": "A picnic basket is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "item": "soccer_ball",
+    "at": "you"
+   },
+   {
+    "entity": "bush_setting",
+    "property": "your_injury",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

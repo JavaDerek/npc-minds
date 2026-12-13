@@ -1,0 +1,198 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-824",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "824",
+  "problemText": "During a beach picnic, you realize that you have forgotten your makeshift table. Available tools: a wooden board that is uneven, four water bottles, each of different sizes, and a roll of duct tape. How can you make a makeshift table?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:36:46.670Z"
+ },
+ "scene": {
+  "id": "beach",
+  "name": "the beach",
+  "description": "A sandy beach suitable for a picnic."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person enjoying a picnic and able to handle nearby objects."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "wooden_board",
+   "name": "the wooden board",
+   "description": "A broad piece of wood.",
+   "at": "beach",
+   "properties": {
+    "length": {
+     "value": 80,
+     "min": 0,
+     "max": 80,
+     "unit": "cm"
+    },
+    "flatness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "table_function": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "water_bottle_one",
+   "name": "the first water bottle",
+   "description": "One of four water bottles, of a distinct small size.",
+   "at": "beach",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "water_bottle_two",
+   "name": "the second water bottle",
+   "description": "One of four water bottles, larger than the smallest.",
+   "at": "beach",
+   "properties": {
+    "length": {
+     "value": 19,
+     "min": 0,
+     "max": 19,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "water_bottle_three",
+   "name": "the third water bottle",
+   "description": "One of four water bottles, of a relatively large size.",
+   "at": "beach",
+   "properties": {
+    "length": {
+     "value": 24,
+     "min": 0,
+     "max": 24,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "water_bottle_four",
+   "name": "the fourth water bottle",
+   "description": "One of four water bottles, of the largest size.",
+   "at": "beach",
+   "properties": {
+    "length": {
+     "value": 29,
+     "min": 0,
+     "max": 29,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the roll of duct tape",
+   "description": "A roll of strong adhesive-backed flexible tape.",
+   "at": "beach",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "wooden_board",
+    "property": "table_function",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

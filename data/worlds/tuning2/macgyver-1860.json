@@ -1,0 +1,238 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1860",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1860",
+  "problemText": "You are exploring through a zoo, and there's a giraffe that requires feeding. However, the sturdy ladder used to reach the giraffe’s height passed its prime time and lay broken. Thankfully, you have a coil of strong hemp rope, a sturdy metallic bucket, a polished long wooden plank, a neon hoop, an incredibly light bamboo stick that lacks robustness, a deflated soccer ball, and a basket full of fresh vegetables. The long stick droops pathetically under the weight of a filled bucket and thus can't be relied upon. What's the best solution to feed the giraffe without causing it discomfort?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:57:14.756Z"
+ },
+ "scene": {
+  "id": "zoo",
+  "name": "the zoo",
+  "description": "An outdoor zoological park with an area for viewing and feeding animals."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person exploring a zoo and responsible for feeding an animal."
+ },
+ "places": [
+  {
+   "id": "giraffe_mouth",
+   "name": "the giraffe's mouth",
+   "description": "The mouth of a tall giraffe, elevated above ordinary hand reach.",
+   "properties": {
+    "distance": {
+     "value": 250,
+     "min": 0,
+     "max": 250,
+     "unit": "cm"
+    },
+    "comfortable_feeding": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "ladder",
+   "name": "the ladder",
+   "description": "A sturdy climbing ladder designed to provide access to elevated positions.",
+   "at": "zoo",
+   "properties": {
+    "length": {
+     "value": 300,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "structural_integrity": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hemp_rope",
+   "name": "the coil of hemp rope",
+   "description": "A long, strong rope made from braided hemp fibers.",
+   "at": "zoo",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 600,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "metal_bucket",
+   "name": "the metallic bucket",
+   "description": "A sturdy metal container with an open top.",
+   "at": "zoo",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "wooden_plank",
+   "name": "the wooden plank",
+   "description": "A long, polished, rigid piece of wood.",
+   "at": "zoo",
+   "properties": {
+    "length": {
+     "value": 250,
+     "min": 0,
+     "max": 250,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "neon_hoop",
+   "name": "the neon hoop",
+   "description": "A circular hoop with bright neon coloring.",
+   "at": "zoo",
+   "properties": {}
+  },
+  {
+   "id": "bamboo_stick",
+   "name": "the bamboo stick",
+   "description": "An exceptionally lightweight, long stick made of bamboo, with little resistance to bending under a heavy load.",
+   "at": "zoo",
+   "properties": {
+    "length": {
+     "value": 240,
+     "min": 0,
+     "max": 240,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "soccer_ball",
+   "name": "the soccer ball",
+   "description": "An inflatable ball used for soccer.",
+   "at": "zoo",
+   "properties": {
+    "inflation": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "vegetable_basket",
+   "name": "the vegetable basket",
+   "description": "A basket containing a collection of fresh vegetables.",
+   "at": "zoo",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "giraffe_mouth",
+    "property": "comfortable_feeding",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

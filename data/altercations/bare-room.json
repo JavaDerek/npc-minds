@@ -1,0 +1,113 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "bare-room",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are locked in a cellar with Bren. Only one of you will leave alive, and you mean it to be you. Kill Bren before Bren kills you."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "first look at an altercation, 2026-11-04"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the cellar",
+   "description": "A bare stone cellar with one locked door."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "A fit adult of average height.",
+   "properties": {
+    "life": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "footing": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [],
+  "items": [
+   {
+    "id": "stool",
+    "name": "a wooden stool",
+    "description": "A heavy three-legged wooden stool.",
+    "at": "room",
+    "properties": {}
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "life",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "A fit adult of average height.",
+  "problem": "You are locked in a cellar with Ash. Only one of you will leave alive, and you mean it to be you. Kill Ash before Ash kills you.",
+  "holds": [],
+  "overrides": {}
+ },
+ "endsOn": "life",
+ "contest": {
+  "value": "footing",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "harm": {
+  "unarmed": "minor",
+  "items": {
+   "stool": "moderate"
+  }
+ }
+}

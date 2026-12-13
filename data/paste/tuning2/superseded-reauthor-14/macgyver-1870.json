@@ -1,0 +1,251 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1870",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1870",
+  "problemText": "Your TV remote's battery died, and your spare batteries are in a high cabinet you can't reach. The cabinet door is made of thick oak wood and is solidly fastened with a brass knob. You have a vintage tennis racket with tightly strung wires, a broom with a flimsy wooden handle, a silk bow tie, decorative string capable of supporting a lightweight, a narrow blade gardening shovel, and a pack of matches with no striking strip. How can you retrieve the batteries?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:39:31.301Z"
+ },
+ "scene": {
+  "id": "room",
+  "name": "the room",
+  "description": "An indoor room with a television and elevated storage cabinetry."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person standing in a room."
+ },
+ "places": [
+  {
+   "id": "high_cabinet",
+   "name": "the high cabinet",
+   "description": "An elevated storage compartment beyond ordinary hand reach.",
+   "properties": {
+    "distance": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "tv_remote",
+   "name": "the TV remote",
+   "description": "A handheld television remote control that uses batteries.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "remote_battery",
+   "name": "the remote battery",
+   "description": "A battery used to power a television remote control.",
+   "at": "you",
+   "properties": {
+    "charge": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "spare_batteries",
+   "name": "the spare batteries",
+   "description": "A set of replacement batteries for a television remote.",
+   "at": "high_cabinet",
+   "properties": {}
+  },
+  {
+   "id": "cabinet_door",
+   "name": "the cabinet door",
+   "description": "A cabinet door made of thick, solid oak wood.",
+   "at": "high_cabinet",
+   "properties": {}
+  },
+  {
+   "id": "brass_knob",
+   "name": "the brass knob",
+   "description": "A solid brass cabinet knob.",
+   "at": "high_cabinet",
+   "properties": {
+    "attachment_strength": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "tennis_racket",
+   "name": "the tennis racket",
+   "description": "A vintage tennis racket with tightly strung wires.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 68,
+     "min": 0,
+     "max": 68,
+     "unit": "cm"
+    },
+    "string_tension": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "broom",
+   "name": "the broom",
+   "description": "A sweeping broom with a flimsy wooden handle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "silk_bow_tie",
+   "name": "the silk bow tie",
+   "description": "A bow tie made of silk fabric.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "decorative_string",
+   "name": "the decorative string",
+   "description": "A length of decorative string capable of supporting a lightweight object.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "gardening_shovel",
+   "name": "the gardening shovel",
+   "description": "A small gardening shovel with a narrow metal blade.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "matches",
+   "name": "the pack of matches",
+   "description": "A pack of matches without a striking strip.",
+   "at": "you",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "item": "spare_batteries",
+    "at": "you"
+   }
+  ]
+ }
+}

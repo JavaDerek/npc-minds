@@ -1,0 +1,232 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-630",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "630",
+  "problemText": "You need to core an apple but don't have an apple corer. Tools available include: a cupcake corer, a screwdriver with a head too large to make a small core, a thin strong straw, an old key, a small funnel, and a too shallow melon baller. What can you use to core the apple?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2d074a2908191846c4c05389a04ca)",
+  "promptVersion": "draft-1 (2026-10-16)",
+  "at": "2026-10-17T01:34:48.086Z"
+ },
+ "scene": {
+  "id": "preparation_setting",
+  "name": "the preparation setting",
+  "description": "A food preparation task is taking place at an otherwise unspecified location."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to perform a coring task."
+ },
+ "places": [
+  {
+   "id": "apple_interior",
+   "name": "the apple interior",
+   "description": "The interior is initially enclosed.",
+   "properties": {
+    "distance": {
+     "value": 3,
+     "min": 0,
+     "max": 3,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "apple",
+   "name": "the apple",
+   "description": "The apple has not been cored.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "apple_core",
+   "name": "the apple core",
+   "description": "The core has not been removed.",
+   "at": "apple_interior",
+   "properties": {
+    "length": {
+     "value": 6,
+     "min": 0,
+     "max": 6,
+     "unit": "cm"
+    },
+    "diameter": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "cupcake_corer",
+   "name": "the cupcake corer",
+   "description": "A cupcake corer is available.",
+   "at": "preparation_setting",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "screwdriver",
+   "name": "the screwdriver",
+   "description": "The screwdriver has an oversized head.",
+   "at": "preparation_setting",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "head_width": {
+     "value": 3,
+     "min": 0,
+     "max": 3,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "straw",
+   "name": "the straw",
+   "description": "The straw is thin and strong.",
+   "at": "preparation_setting",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "diameter": {
+     "value": 0.5,
+     "min": 0,
+     "max": 0.5,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "strength": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "old_key",
+   "name": "the old key",
+   "description": "The key is old.",
+   "at": "preparation_setting",
+   "properties": {
+    "length": {
+     "value": 6,
+     "min": 0,
+     "max": 6,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "small_funnel",
+   "name": "the small funnel",
+   "description": "The funnel is small.",
+   "at": "preparation_setting",
+   "properties": {
+    "length": {
+     "value": 6,
+     "min": 0,
+     "max": 6,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "melon_baller",
+   "name": "the melon baller",
+   "description": "The melon baller is too shallow.",
+   "at": "preparation_setting",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "bowl_depth": {
+     "value": 0.5,
+     "min": 0,
+     "max": 0.5,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "any": [
+   {
+    "item": "apple_core",
+    "at": "you"
+   },
+   {
+    "item": "apple_core",
+    "at": "preparation_setting"
+   }
+  ]
+ }
+}

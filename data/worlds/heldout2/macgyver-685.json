@@ -1,0 +1,222 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-685",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "685",
+  "problemText": "You accidentally spilled wine on the hotel's white carpet. Available tools: a disposable coffee filter, white vinegar, a hairdryer, a spoon, a dish soap bottle, toothpaste, a cotton towel, and a coffee pot. Unfortunately, the vinegar is too diluted, and the material of the carpet doesn't absorb liquids well. How can you clean the wine stain using only these tools?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:21:43.372Z"
+ },
+ "scene": {
+  "id": "hotel_room",
+  "name": "the hotel room",
+  "description": "A room in a hotel."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are staying at a hotel."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "carpet",
+   "name": "the hotel carpet",
+   "description": "A white carpet made of material that does not absorb liquids well.",
+   "at": "hotel_room",
+   "properties": {
+    "wine_stain": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "coffee_filter",
+   "name": "the disposable coffee filter",
+   "description": "A disposable paper coffee filter.",
+   "at": "hotel_room",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "white_vinegar",
+   "name": "the white vinegar",
+   "description": "A quantity of white vinegar available for use.",
+   "at": "hotel_room",
+   "properties": {
+    "concentration": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hairdryer",
+   "name": "the hairdryer",
+   "description": "A handheld electric hairdryer.",
+   "at": "hotel_room",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "spoon",
+   "name": "the spoon",
+   "description": "A handheld eating spoon.",
+   "at": "hotel_room",
+   "properties": {
+    "length": {
+     "value": 16,
+     "min": 0,
+     "max": 16,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "dish_soap_bottle",
+   "name": "the dish soap bottle",
+   "description": "A bottle designed to hold liquid dish soap.",
+   "at": "hotel_room",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "dish_soap",
+   "name": "the dish soap",
+   "description": "Liquid dish soap contained in its bottle.",
+   "at": "hotel_room",
+   "properties": {}
+  },
+  {
+   "id": "toothpaste",
+   "name": "the toothpaste",
+   "description": "A quantity of toothpaste available for use.",
+   "at": "hotel_room",
+   "properties": {}
+  },
+  {
+   "id": "cotton_towel",
+   "name": "the cotton towel",
+   "description": "A towel made of cotton fabric.",
+   "at": "hotel_room",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "coffee_pot",
+   "name": "the coffee pot",
+   "description": "A vessel for holding and pouring coffee.",
+   "at": "hotel_room",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "carpet",
+    "property": "wine_stain",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

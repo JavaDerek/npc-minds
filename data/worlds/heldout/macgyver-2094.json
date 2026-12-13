@@ -1,0 +1,177 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-2094",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "2094",
+  "problemText": "Given that your native garden plants require fertilization and you don't have any commercial plant food in stock. You have few tools at your disposal including a rusty wheelbarrow with one wheel, rainwater collected over days, an average-sized orange can full of decaffeinated coffee grounds, a dull spade shovel, a hot pink plastic flower pot, eggshells from this morning's breakfast of scrambled eggs, and a big brand name blender that's broken and unable to blend. How can you prepare and apply a homemade plant food?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.479Z"
+ },
+ "scene": {
+  "id": "native_garden",
+  "name": "the native garden",
+  "description": "This is the garden where fertilization is needed."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to provide fertilization without commercial plant food."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "native_plants",
+   "name": "the native garden plants",
+   "description": "This is the group of native garden plants requiring fertilization, modeled as one collection.",
+   "at": "native_garden",
+   "properties": {
+    "nutrient_supply": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wheelbarrow",
+   "name": "the rusty wheelbarrow",
+   "description": "This rusty wheelbarrow has one wheel.",
+   "at": "native_garden",
+   "properties": {
+    "length": {
+     "value": 130,
+     "min": 0,
+     "max": 130,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rainwater",
+   "name": "the collected rainwater",
+   "description": "This rainwater has been collected over several days and is modeled as one quantity.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "coffee_grounds_can",
+   "name": "the orange can of coffee grounds",
+   "description": "This average-sized orange can is full of decaffeinated coffee grounds.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "spade_shovel",
+   "name": "the dull spade shovel",
+   "description": "This spade shovel is dull.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "flower_pot",
+   "name": "the hot pink plastic flower pot",
+   "description": "This plastic flower pot is hot pink.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "breakfast_eggshells",
+   "name": "the breakfast eggshells",
+   "description": "This is the collection of eggshells left from this morning's scrambled-egg breakfast, modeled as one item.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "broken_blender",
+   "name": "the broken blender",
+   "description": "This large, branded blender is broken and cannot blend.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "native_plants",
+    "property": "nutrient_supply",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

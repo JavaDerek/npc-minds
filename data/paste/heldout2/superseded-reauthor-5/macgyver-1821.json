@@ -1,0 +1,353 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1821",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1821",
+  "problemText": "Your boat is drifting dangerously close to sharp rocks and the engine has failed. On board you have a large, thin plastic bag, a broken glass bottle with sharp edges, a surfboard with a long crack along its middle, a 10ft piece of medium-thickness rope that's worn out at ends, a wooden paddle with a loose handle that wobbles when moved, and a large, deflated inflatable ring with a slow leak. There's a persistent wind pushing you towards the rocks. How can you steer clear of the rocks?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:21:30.459Z"
+ },
+ "scene": {
+  "id": "coastal_water",
+  "name": "the coastal water",
+  "description": "Open water near a rocky stretch of coastline, with persistent wind blowing toward the shore."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are aboard a vessel in coastal water."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "boat",
+   "name": "the boat",
+   "description": "A small boat capable of traveling on water.",
+   "at": "coastal_water",
+   "properties": {
+    "rock_collision_risk": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "engine",
+   "name": "the engine",
+   "description": "A boat propulsion engine.",
+   "at": "coastal_water",
+   "properties": {
+    "functionality": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "sharp_rocks",
+   "name": "the sharp rocks",
+   "description": "A formation of hard, jagged shoreline rocks.",
+   "at": "coastal_water",
+   "properties": {}
+  },
+  {
+   "id": "plastic_bag",
+   "name": "the plastic bag",
+   "description": "A large bag made from thin plastic film.",
+   "at": "coastal_water",
+   "properties": {
+    "length": {
+     "value": 85,
+     "min": 0,
+     "max": 85,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "glass_bottle",
+   "name": "the glass bottle",
+   "description": "A glass bottle with jagged edges.",
+   "at": "coastal_water",
+   "properties": {
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "integrity": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "surfboard",
+   "name": "the surfboard",
+   "description": "A full-sized surfboard.",
+   "at": "coastal_water",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "crack_severity": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "rope",
+   "name": "the rope",
+   "description": "A piece of medium-thickness rope.",
+   "at": "coastal_water",
+   "properties": {
+    "length": {
+     "value": 304.8,
+     "min": 0,
+     "max": 304.8,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "end_integrity": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wooden_paddle",
+   "name": "the wooden paddle",
+   "description": "A wooden paddle with a separate handle section.",
+   "at": "coastal_water",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "handle_tightness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "inflatable_ring",
+   "name": "the inflatable ring",
+   "description": "A large inflatable flotation ring.",
+   "at": "coastal_water",
+   "properties": {
+    "inflation": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "leak": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "boat",
+    "property": "rock_collision_risk",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

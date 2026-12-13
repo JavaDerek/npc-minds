@@ -1,0 +1,223 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1940",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1940",
+  "problemText": "1940 In your luxury hotel suite, the air conditioner unit is chillingly too cold and there appears to be no way to adjust or temper the temperature. The room is quite large and the AC unit is mounted very high, making it unreachable.  You have a hard-shelled suitcase, a broadsheet newspaper, a compact hair dryer that only emits warm air, a small hand towel, a basic sewing kit, and a thin plastic wrapper from the in-room snacks. To add to your predicament, the AC remote is mysteriously missing. How can you comfortably adjust the temperature in your room?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.635Z"
+ },
+ "scene": {
+  "id": "hotel_suite",
+  "name": "the luxury hotel suite",
+  "description": "The luxury hotel suite is large and uncomfortably cold.",
+  "properties": {
+   "temperature": {
+    "value": 15,
+    "min": -10,
+    "max": 50,
+    "unit": "degC",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 2
+      },
+      {
+       "key": "moderate",
+       "cap": 5
+      },
+      {
+       "key": "major",
+       "cap": 15,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   },
+   "volume": {
+    "value": 180,
+    "min": 0,
+    "max": 500,
+    "unit": "m^3"
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are uncomfortably cold."
+ },
+ "places": [
+  {
+   "id": "high_mount",
+   "name": "the high mounting position",
+   "description": "The mounting position is very high and beyond unaided reach.",
+   "properties": {
+    "distance": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "air_conditioner",
+   "name": "the air conditioner",
+   "description": "The air conditioner is cooling excessively and has no apparent accessible temperature adjustment.",
+   "at": "high_mount",
+   "properties": {
+    "length": {
+     "value": 80,
+     "min": 0,
+     "max": 80,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "suitcase",
+   "name": "the hard-shelled suitcase",
+   "description": "The suitcase has a hard shell.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 70,
+     "min": 0,
+     "max": 70,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "rigidity": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "newspaper",
+   "name": "the broadsheet newspaper",
+   "description": "The newspaper is broadsheet-sized.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hair_dryer",
+   "name": "the compact hair dryer",
+   "description": "The compact hair dryer emits only warm air.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "air_temperature": {
+     "value": 40,
+     "min": 30,
+     "max": 45,
+     "unit": "degC"
+    }
+   }
+  },
+  {
+   "id": "hand_towel",
+   "name": "the small hand towel",
+   "description": "The hand towel is small.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sewing_kit",
+   "name": "the basic sewing kit",
+   "description": "The basic sewing kit is modeled as one aggregate kit with unspecified contents.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "snack_wrapper",
+   "name": "the thin plastic snack wrapper",
+   "description": "The snack wrapper is thin plastic.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "hotel_suite",
+    "property": "temperature",
+    "op": ">=",
+    "value": 20
+   },
+   {
+    "entity": "hotel_suite",
+    "property": "temperature",
+    "op": "<=",
+    "value": 25
+   }
+  ]
+ }
+}

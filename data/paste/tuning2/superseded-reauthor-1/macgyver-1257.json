@@ -1,0 +1,204 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1257",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1257",
+  "problemText": "In your bedroom, the power is out but you only have a mirror, a picture frame, matches, a solar panel, a radio, some post-its, a pencil, a flashlight with no batteries, and a glass. Unfortunately, it’s nighttime with no access to direct sunlight. How can you illuminate the room without electricity?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:01:00.628Z"
+ },
+ "scene": {
+  "id": "bedroom",
+  "name": "the bedroom",
+  "description": "You are in your bedroom at nighttime."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to illuminate your bedroom without electrical power."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "bedroom_light",
+   "name": "the bedroom lighting",
+   "description": "The illumination of the bedroom's interior.",
+   "at": "bedroom",
+   "properties": {
+    "brightness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "mirror",
+   "name": "the mirror",
+   "description": "A household mirror with a reflective surface.",
+   "at": "bedroom",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "picture_frame",
+   "name": "the picture frame",
+   "description": "A frame intended for displaying a picture.",
+   "at": "bedroom",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "matches",
+   "name": "the matches",
+   "description": "A collection of combustible matches, modeled as one item.",
+   "at": "bedroom",
+   "properties": {
+    "length": {
+     "value": 4,
+     "min": 0,
+     "max": 4,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "solar_panel",
+   "name": "the solar panel",
+   "description": "A photovoltaic panel designed to generate electricity from sunlight.",
+   "at": "bedroom",
+   "properties": {}
+  },
+  {
+   "id": "radio",
+   "name": "the radio",
+   "description": "An electronic device intended to receive radio broadcasts.",
+   "at": "bedroom",
+   "properties": {}
+  },
+  {
+   "id": "post_its",
+   "name": "the post-it notes",
+   "description": "A collection of small adhesive paper notes, modeled as one item.",
+   "at": "bedroom",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pencil",
+   "name": "the pencil",
+   "description": "An ordinary graphite writing pencil.",
+   "at": "bedroom",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A battery-powered handheld lighting device with no batteries installed.",
+   "at": "bedroom",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "operability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "glass",
+   "name": "the glass",
+   "description": "A transparent drinking glass.",
+   "at": "bedroom",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "bedroom_light",
+    "property": "brightness",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

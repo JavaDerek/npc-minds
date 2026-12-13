@@ -1,0 +1,620 @@
+```
+
+{
+  "1260": {
+    "scene": {
+      "id": "repair_area",
+      "name": "the repair area",
+      "description": "An area where a household textile repair is being attempted."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are trying to mend a pillow using the available belongings."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "pillow",
+        "name": "the pillow",
+        "description": "A pillow.",
+        "at": "repair_area",
+        "properties": {
+          "damage": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hanger",
+        "name": "the hanger",
+        "description": "A clothes hanger.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 42, "min": 0, "max": 42, "unit": "cm"}
+        }
+      },
+      {
+        "id": "safety_pin",
+        "name": "the safety pin",
+        "description": "A fastening pin with a pointed end and a clasp.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 4, "min": 0, "max": 4, "unit": "cm"}
+        }
+      },
+      {
+        "id": "old_tshirts",
+        "name": "the old T-shirts",
+        "description": "Several old fabric T-shirts, represented together as one item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 70, "min": 0, "max": 70, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "paintbrush",
+        "name": "the paintbrush",
+        "description": "A handheld paintbrush.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"}
+        }
+      },
+      {
+        "id": "needle",
+        "name": "the needle",
+        "description": "A sewing needle with a narrow eye.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 4, "min": 0, "max": 4, "unit": "cm"}
+        }
+      },
+      {
+        "id": "measuring_spoon",
+        "name": "the measuring spoon",
+        "description": "A small spoon used to measure quantities.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 14, "min": 0, "max": 14, "unit": "cm"}
+        }
+      },
+      {
+        "id": "shoelaces",
+        "name": "the shoelaces",
+        "description": "A pair of thick shoelaces, represented together as one item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 90, "min": 0, "max": 90, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "pillowcase",
+        "name": "the pillowcase",
+        "description": "A fabric pillowcase.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 70, "min": 0, "max": 70, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "pillow", "property": "damage", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "1726": {
+    "scene": {
+      "id": "exercise_area",
+      "name": "the exercise area",
+      "description": "An area where weighted squat exercises are planned.",
+      "properties": {
+        "weighted_squat_readiness": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {"key": "minor", "cap": 3},
+              {"key": "moderate", "cap": 6},
+              {"key": "major", "cap": 10, "requiresConfirmation": true}
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You want to perform squats with additional weight without your weighted vest."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "backpack",
+        "name": "the backpack",
+        "description": "A backpack with fabric sides and a closing latch.",
+        "at": "exercise_area",
+        "properties": {
+          "side_damage": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "latch_function": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "rice_bags",
+        "name": "the bags of rice",
+        "description": "Several bags containing rice, represented together as one item.",
+        "at": "exercise_area",
+        "properties": {
+          "spill_risk": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "dumbbells",
+        "name": "the dumbbells",
+        "description": "A set of dumbbells whose weight is too great to hold while performing squats.",
+        "at": "exercise_area",
+        "properties": {}
+      },
+      {
+        "id": "bottles",
+        "name": "the bottles",
+        "description": "Several bottles with neck openings, supplied without caps and represented together as one item.",
+        "at": "exercise_area",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "fill_level": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "seal_quality": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "ropes",
+        "name": "the ropes",
+        "description": "Several fragile ropes that can break under excessive tension, represented together as one item.",
+        "at": "exercise_area",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "exercise_area", "property": "weighted_squat_readiness", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "484": {
+    "scene": {
+      "id": "hiking_area",
+      "name": "the hiking area",
+      "description": "An outdoor area along a hiking route on a cloudy day with insufficient direct sunlight for concentrating solar heat."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are hiking and need to start a campfire without matches or a lighter."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "magnifying_glass",
+        "name": "the magnifying glass",
+        "description": "A handheld magnifying lens.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "metal_water_bottle",
+        "name": "the metal water bottle",
+        "description": "A reusable bottle made of metal.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "hiking_mat",
+        "name": "the hiking mat",
+        "description": "A portable mat used during hiking.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "compass",
+        "name": "the compass",
+        "description": "A handheld magnetic direction-finding instrument.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "chocolate_bar",
+        "name": "the chocolate bar",
+        "description": "A bar of chocolate.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "rain_jacket",
+        "name": "the rain jacket",
+        "description": "A jacket intended to protect against rain.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 75, "min": 0, "max": 75, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "twigs",
+        "name": "the twigs",
+        "description": "A group of small woody twigs, represented together as one item.",
+        "at": "hiking_area",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"}
+        }
+      },
+      {
+        "id": "camping_stove",
+        "name": "the camping stove",
+        "description": "A portable stove intended for outdoor cooking.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "dry_leaves",
+        "name": "the dry leaves",
+        "description": "A group of dry leaves, represented together as one item.",
+        "at": "hiking_area",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "aluminum_foil",
+        "name": "the aluminum foil",
+        "description": "A sheet of thin aluminum foil.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the flashlight",
+        "description": "A portable electric light.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"}
+        }
+      },
+      {
+        "id": "dry_cloth",
+        "name": "the dry cloth",
+        "description": "A piece of dry fabric.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 35, "min": 0, "max": 35, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "campfire",
+        "name": "the campfire",
+        "description": "An outdoor campfire.",
+        "at": "hiking_area",
+        "properties": {
+          "flame_intensity": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "campfire", "property": "flame_intensity", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "719": {
+    "scene": {
+      "id": "park",
+      "name": "the park",
+      "description": "A public park where you are spending time with your child."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You need to peel an orange for your child without a knife."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "orange",
+        "name": "the orange",
+        "description": "A whole citrus fruit with a peel.",
+        "at": "you",
+        "properties": {
+          "peel_remaining": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "spoon",
+        "name": "the spoon",
+        "description": "A handheld eating spoon.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"}
+        }
+      },
+      {
+        "id": "comb",
+        "name": "the comb",
+        "description": "A comb with a row of teeth.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 17, "min": 0, "max": 17, "unit": "cm"}
+        }
+      },
+      {
+        "id": "house_key",
+        "name": "the house key",
+        "description": "A modern house key with a smooth edge rather than a sharp cutting edge.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 6, "min": 0, "max": 6, "unit": "cm"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "plastic_fork",
+        "name": "the plastic fork",
+        "description": "An eating fork made of plastic with several prongs.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"}
+        }
+      },
+      {
+        "id": "coin",
+        "name": "the coin",
+        "description": "A small round metal coin.",
+        "at": "you",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "orange", "property": "peel_remaining", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "927": {
+    "scene": {
+      "id": "wall_area",
+      "name": "the wall area",
+      "description": "An area beside a wall where a picture frame wire is to be hung."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You want to hang a picture frame wire across a wall without nails."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "wall",
+        "name": "the wall",
+        "description": "A wall made of hard metal that resists direct insertion of thumbtacks.",
+        "at": "wall_area",
+        "properties": {}
+      },
+      {
+        "id": "picture_frame_wire",
+        "name": "the picture frame wire",
+        "description": "A length of flexible wire intended for hanging a picture frame.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 100, "min": 0, "max": 100, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hanging_security": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "earbuds",
+        "name": "the earbuds",
+        "description": "A pair of personal audio earbuds.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "thumbtacks",
+        "name": "the thumbtacks",
+        "description": "Several small pointed fastening tacks, represented together as one item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 1.5, "min": 0, "max": 1.5, "unit": "cm"}
+        }
+      },
+      {
+        "id": "lunch_box",
+        "name": "the lunch box",
+        "description": "A portable container for carrying lunch.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "clothes_hanger",
+        "name": "the clothes hanger",
+        "description": "A hanger used to support clothing.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 42, "min": 0, "max": 42, "unit": "cm"}
+        }
+      },
+      {
+        "id": "sticky_tape",
+        "name": "the sticky tape",
+        "description": "A length of flexible adhesive tape.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 200, "min": 0, "max": 200, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "sticky": {"value": 8, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "ruler",
+        "name": "the ruler",
+        "description": "A straight measuring ruler.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      },
+      {
+        "id": "ping_pong_ball",
+        "name": "the ping pong ball",
+        "description": "A small lightweight hollow ball used for table tennis.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "pencil",
+        "name": "the pencil",
+        "description": "A handheld writing pencil.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "picture_frame_wire", "property": "hanging_security", "op": ">=", "value": 8}
+      ]
+    }
+  }
+}
+
+```

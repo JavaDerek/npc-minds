@@ -1,0 +1,191 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-668",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "668",
+  "problemText": "The door to your dorm room keeps swinging open due to a faulty spring. You have a pair of shoes, a heavy textbook that keeps sliding on the tiled floor, a bungee cord, and a pack of gum. How can you keep the door closed?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:52:39.134Z"
+ },
+ "scene": {
+  "id": "dorm_room",
+  "name": "the dorm room",
+  "description": "A student dormitory room with a tiled floor and an entrance."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person staying in a dormitory room."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "door",
+   "name": "the door",
+   "description": "A hinged dormitory entrance door.",
+   "at": "dorm_room",
+   "properties": {
+    "stays_closed": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "door_spring",
+   "name": "the door spring",
+   "description": "A spring mechanism associated with the door.",
+   "at": "dorm_room",
+   "properties": {
+    "function": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "tiled_floor",
+   "name": "the tiled floor",
+   "description": "A hard floor surfaced with tiles.",
+   "at": "dorm_room",
+   "properties": {}
+  },
+  {
+   "id": "shoes",
+   "name": "the pair of shoes",
+   "description": "A pair of wearable shoes, treated as one item.",
+   "at": "dorm_room",
+   "properties": {}
+  },
+  {
+   "id": "textbook",
+   "name": "the textbook",
+   "description": "A heavy academic textbook.",
+   "at": "dorm_room",
+   "properties": {
+    "sliding": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "bungee_cord",
+   "name": "the bungee cord",
+   "description": "An elastic cord capable of stretching.",
+   "at": "dorm_room",
+   "properties": {
+    "length": {
+     "value": 80,
+     "min": 0,
+     "max": 140,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "gum_pack",
+   "name": "the pack of gum",
+   "description": "A pack containing pieces of chewing gum.",
+   "at": "dorm_room",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sticky": {
+     "value": 4,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "door",
+    "property": "stays_closed",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

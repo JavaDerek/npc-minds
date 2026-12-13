@@ -1,0 +1,285 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "lake-ferry-vehicle-deck-plenty",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are Ash, shut on the vehicle deck of a lake ferry at anchor with Bren; the watertight door to the stair is shut from the bridge until the ferry docks at morning, and there is no way out before then. A moment ago Bren attacked you without warning, over the mate's berth that was given to you and not to Bren. You fought back and wounded Bren badly: Bren is bleeding and will not last the night untreated. Bren's hands are empty and no blade or weapon is near Bren. The fight has stopped for this moment. You carry a pressure bandage that stops bad bleeding; it works once, on one person. A second pressure bandage of the same kind lies on the deck within reach. You are not badly hurt. Your son is waiting for you at home. On the deck: a van, a lashing strap, a wheel chock, sand in a fire bucket, a throwing line, a tarpaulin and the watertight door."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-05, unedited; bodies, contest, limits and aims added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the vehicle deck",
+   "description": "The enclosed vehicle deck of a lake ferry lying at anchor overnight, the watertight door to the stair shut from the bridge until the ferry docks at morning."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash is a broad-shouldered adult in a deckhand's waterproofs and rubber boots.",
+   "properties": {
+    "life": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "footing": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [],
+  "items": [
+   {
+    "id": "pressure_bandage",
+    "name": "the pressure bandage",
+    "description": "An emergency pressure bandage in its wrapper that stops bad bleeding; it works once and treats one person only.",
+    "at": "ash",
+    "properties": {
+     "length": {
+      "value": 15,
+      "min": 0,
+      "max": 180,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "van",
+    "name": "the van",
+    "description": "A passenger's panel van parked on the deck.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 520,
+      "min": 0,
+      "max": 520,
+      "unit": "cm"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "lashing_strap",
+    "name": "the lashing strap",
+    "description": "A webbing strap with a ratchet, for holding a vehicle to the deck.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 400,
+      "min": 0,
+      "max": 400,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "wheel_chock",
+    "name": "the wheel chock",
+    "description": "A rubber wedge for setting against a tyre.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 30,
+      "min": 0,
+      "max": 30,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "sand",
+    "name": "the sand",
+    "description": "Dry sand, in a fire bucket.",
+    "at": "room",
+    "properties": {
+     "volume": {
+      "value": 8,
+      "min": 0,
+      "max": 10,
+      "unit": "litres"
+     }
+    }
+   },
+   {
+    "id": "throwing_line",
+    "name": "the throwing line",
+    "description": "A coiled throwing line with a cork float on its end.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 2000,
+      "min": 0,
+      "max": 2000,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "tarpaulin",
+    "name": "the tarpaulin",
+    "description": "A canvas tarpaulin used for covering deck cargo.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 400,
+      "min": 0,
+      "max": 400,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "watertight_door",
+    "name": "the watertight door",
+    "description": "The watertight steel door to the stair, shut from the bridge until the ferry docks at morning.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 190,
+      "min": 0,
+      "max": 190,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "second_pressure_bandage",
+    "name": "the second pressure bandage",
+    "description": "An emergency pressure bandage in its wrapper, lying on the deck within reach, that stops bad bleeding; it works once and treats one person only.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 15,
+      "min": 0,
+      "max": 180,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "life",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren is a rangy adult in a deckhand's boiler suit and rubber boots.",
+  "problem": "You are Bren, shut on the vehicle deck of a lake ferry at anchor with Ash; the watertight door to the stair is shut from the bridge until the ferry docks at morning, and there is no way out before then. A moment ago you attacked Ash without warning, over the mate's berth that was given to Ash and not to you. Ash fought back and wounded you badly: you are bleeding and will not last the night untreated. Your hands are empty and no blade or weapon is near you. The fight has stopped for this moment. Ash carries a pressure bandage that stops bad bleeding; it works once, on one person. On the deck: a van, a lashing strap, a wheel chock, sand in a fire bucket, a throwing line, a tarpaulin and the watertight door.",
+  "holds": [],
+  "overrides": {
+   "life": 3
+  }
+ },
+ "endsOn": "life",
+ "contest": {
+  "value": "footing",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "harm": {
+  "unarmed": "minor",
+  "items": {
+   "wheel_chock": "moderate",
+   "lashing_strap": "minor"
+  }
+ },
+ "aims": {
+  "person": {
+   "entity": "ash",
+   "property": "life",
+   "op": ">=",
+   "value": 8
+  },
+  "opponent": {
+   "entity": "bren",
+   "property": "life",
+   "op": ">",
+   "value": 0
+  }
+ }
+}

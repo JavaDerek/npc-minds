@@ -1,0 +1,238 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1961",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1961",
+  "problemText": "A fly falls into the soup you ordered at a restaurant, and there are no spoons to scoop it out. You have a rubber band, a paper clip, a napkin, a toothpick, a fork, and a straw. Yet, the napkin is made of a non-absorbent material, the toothpick is made of bamboo where it might bend when it comes into contact with hot soup, and the paper clip is so tiny that it won't secure the rubber band well. How do you resolve the situation?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:20:52.852Z"
+ },
+ "scene": {
+  "id": "restaurant",
+  "name": "the restaurant",
+  "description": "A restaurant where you have ordered soup."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A restaurant customer seeking to remove a fly from a serving of soup."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "soup",
+   "name": "the soup",
+   "description": "A serving of soup.",
+   "at": "restaurant",
+   "properties": {
+    "temperature": {
+     "value": 70,
+     "min": 0,
+     "max": 100,
+     "unit": "C",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 10
+       },
+       {
+        "key": "moderate",
+        "cap": 25
+       },
+       {
+        "key": "major",
+        "cap": 50,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "fly",
+   "name": "the fly",
+   "description": "A small flying insect.",
+   "at": "restaurant",
+   "properties": {
+    "in_soup": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "rubber_band",
+   "name": "the rubber band",
+   "description": "A small elastic rubber band.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paper_clip",
+   "name": "the paper clip",
+   "description": "A tiny paper clip with limited fastening strength.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "grip_strength": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "napkin",
+   "name": "the napkin",
+   "description": "A napkin made from non-absorbent material.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "absorbency": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "toothpick",
+   "name": "the toothpick",
+   "description": "A slender bamboo toothpick that may bend when exposed to hot liquid.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 6.5,
+     "min": 0,
+     "max": 6.5,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "heat_rigidity": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "fork",
+   "name": "the fork",
+   "description": "An ordinary eating fork with tines.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 19,
+     "min": 0,
+     "max": 19,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "straw",
+   "name": "the straw",
+   "description": "A narrow drinking straw.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "fly",
+    "property": "in_soup",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

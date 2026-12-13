@@ -1,0 +1,138 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-719",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "719",
+  "problemText": "You have to peel an orange at the park for your child, but you've forgotten a knife. Tools: a spoon, a comb, a house key, a plastic fork, and a coin. Unfortunately, your house key is a modern, smooth edge key that doesn't have a sharp edge to cut with. How do you peel the orange?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:39:00.907Z"
+ },
+ "scene": {
+  "id": "park",
+  "name": "the park",
+  "description": "A public park where you are spending time with your child."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to peel an orange for your child without a knife."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "orange",
+   "name": "the orange",
+   "description": "A whole citrus fruit with a peel.",
+   "at": "you",
+   "properties": {
+    "peel_remaining": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "spoon",
+   "name": "the spoon",
+   "description": "A handheld eating spoon.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "comb",
+   "name": "the comb",
+   "description": "A comb with a row of teeth.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "house_key",
+   "name": "the house key",
+   "description": "A modern house key with a smooth edge rather than a sharp cutting edge.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 6,
+     "min": 0,
+     "max": 6,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_fork",
+   "name": "the plastic fork",
+   "description": "An eating fork made of plastic with several prongs.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "coin",
+   "name": "the coin",
+   "description": "A small round metal coin.",
+   "at": "you",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "orange",
+    "property": "peel_remaining",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

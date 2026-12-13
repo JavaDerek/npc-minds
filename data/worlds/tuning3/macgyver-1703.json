@@ -1,0 +1,284 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1703",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1703",
+  "problemText": "You've discovered an interesting rock formation that has a delicate crystalline structure but it's covered with a substantial dust layer that seems to be a result of volcanic ash from the nearby dormant volcano. You don't have a brush or blower. Tools available are a honey-almond snack bar that crumbles easily, a pair of gloves made of rough leather, a thin plastic bag that gets ripped at any sharp corners, a silk bandana, a hand-cranked flash light, and a water bottle filled with mineral water. The rock formation is fragile and highly reactive to any form of acids, including the trace amount in the mineral water from the water bottle, so using the bandana soaked with water might lead to erosion and potential damage. How can you clean the rock for a better view?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:03:25.606Z"
+ },
+ "scene": {
+  "id": "volcanic_area",
+  "name": "the volcanic area",
+  "description": "An outdoor geological area near a dormant volcano."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person examining a geological formation."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "rock_formation",
+   "name": "the rock formation",
+   "description": "A geological formation consisting of delicate crystalline material.",
+   "at": "volcanic_area",
+   "properties": {
+    "dust_coverage": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "fragility": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "acid_sensitivity": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "erosion_damage": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "snack_bar",
+   "name": "the honey-almond snack bar",
+   "description": "An edible snack bar made with honey and almonds.",
+   "at": "you",
+   "properties": {
+    "cohesion": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "leather_gloves",
+   "name": "the pair of leather gloves",
+   "description": "A pair of gloves made from rough leather.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 27,
+     "min": 0,
+     "max": 27,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "roughness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "plastic_bag",
+   "name": "the plastic bag",
+   "description": "A thin bag made from flexible plastic film.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "tear_susceptibility": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "tearing": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "silk_bandana",
+   "name": "the silk bandana",
+   "description": "A square piece of fine silk fabric.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 55,
+     "min": 0,
+     "max": 55,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the hand-cranked flashlight",
+   "description": "A portable light powered by a manually operated crank.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "water_bottle",
+   "name": "the water bottle",
+   "description": "A portable container for holding drinking water.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "mineral_water",
+   "name": "the mineral water",
+   "description": "Drinking water containing dissolved minerals and trace acidity, held in a bottle.",
+   "at": "you",
+   "properties": {
+    "acid_content": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "rock_formation",
+    "property": "dust_coverage",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

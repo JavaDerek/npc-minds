@@ -1,0 +1,187 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1838",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1838",
+  "problemText": "Your dog has fleas, but you ran out of flea shampoo. You have a retractable leash that extends up to 16 ft, a handheld hairdryer with a cool air setting, a microfiber towel, apple cider vinegar with a spray nozzle, organic dish soap, and a fine-toothed comb. However, the dog is averse to water and vehemently resists every attempt to bathe him. With these items and conditions, how can you remove the fleas?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:52:39.134Z"
+ },
+ "scene": {
+  "id": "dog_care_area",
+  "name": "the dog care area",
+  "description": "An unspecified area where a person can attend to a pet dog."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person caring for a pet dog."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "dog",
+   "name": "the dog",
+   "description": "A domestic pet dog.",
+   "at": "dog_care_area",
+   "properties": {
+    "flea_load": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "bath_resistance": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "retractable_leash",
+   "name": "the retractable leash",
+   "description": "A retractable dog leash capable of extending up to sixteen feet.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 487.68,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hairdryer",
+   "name": "the handheld hairdryer",
+   "description": "A handheld electric hairdryer with a cool-air setting.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "microfiber_towel",
+   "name": "the microfiber towel",
+   "description": "A soft, absorbent microfiber towel.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 70,
+     "min": 0,
+     "max": 70,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "apple_cider_vinegar",
+   "name": "the apple cider vinegar",
+   "description": "Apple cider vinegar in a container equipped with a spray nozzle.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "dish_soap",
+   "name": "the dish soap",
+   "description": "A quantity of organic dish-cleaning soap.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "fine_toothed_comb",
+   "name": "the fine-toothed comb",
+   "description": "A grooming comb with closely spaced teeth.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "dog",
+    "property": "flea_load",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

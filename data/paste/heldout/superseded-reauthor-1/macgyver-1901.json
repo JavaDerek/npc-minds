@@ -1,0 +1,170 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1901",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1901",
+  "problemText": "You spotted a snake in your garden but you're out of snake repellent. You have a squirt bottle, garlic, an umbrella, mothballs, a loud whistle, and a broom. However, the snake in question prefers a more urban habitat and is used to noise pollution, making the sound of the whistle less effective and it is a snake species that is not repelled by the smell of garlic. The broom bristles are soft and the umbrella has a torn fabric. How do you attempt to repel the snake?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.895Z"
+ },
+ "scene": {
+  "id": "garden",
+  "name": "the garden",
+  "description": "The garden is the current setting."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are attempting to repel an unwanted visitor."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "snake",
+   "name": "the snake",
+   "description": "The snake prefers urban habitat and is accustomed to noise pollution.",
+   "at": "garden",
+   "properties": {
+    "noise_response": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "retreat": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "squirt_bottle",
+   "name": "the squirt bottle",
+   "description": "A squirt bottle is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "garlic",
+   "name": "the garlic",
+   "description": "The garlic has no repellent effect here.",
+   "at": "you",
+   "properties": {
+    "deterrence": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "umbrella",
+   "name": "the torn umbrella",
+   "description": "The umbrella has torn fabric.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 90,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "mothballs",
+   "name": "the mothballs",
+   "description": "The mothballs are modeled as one aggregate quantity with an unspecified count.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "whistle",
+   "name": "the loud whistle",
+   "description": "The whistle is loud but has reduced deterrent effectiveness here.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 5,
+     "min": 0,
+     "max": 5,
+     "unit": "cm"
+    },
+    "loudness": {
+     "value": 110,
+     "min": 0,
+     "max": 130,
+     "unit": "dB"
+    }
+   }
+  },
+  {
+   "id": "broom",
+   "name": "the soft-bristled broom",
+   "description": "The broom has soft bristles.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "bristle_rigidity": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "snake",
+    "property": "retreat",
+    "op": "==",
+    "value": 10
+   }
+  ]
+ }
+}

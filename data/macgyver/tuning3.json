@@ -1,0 +1,104 @@
+{
+ "description": "TUNING3 (2026-10-19): 24 solvable unconventional problems drawn with seed 20261021 from those never used (not the screen's, not any earlier set). A tuning set: build and tune against it.",
+ "seed": 20261021,
+ "sourceSha256": "sha256:e201bd3c7057582b7a0330c65551c9387ef224e440a1579029478aea37782f24",
+ "excluded": 232,
+ "problems": [
+  {
+   "id": "1665",
+   "problem": "You want to protect your polished hardwood floors while moving your antique, ornate furniture, but you don't have any felt pads. You have a roll of duct tape with limited stickiness, double-sided tape, a blunt pair of scissors, a pile of thin newspapers, old t-shirts, and slippery rubber gloves. The furniture is overly heavy which causes the cut pieces of t-shirt to scrunch and slide off when pulling the furniture. How could you protect your floors?"
+  },
+  {
+   "id": "1274",
+   "problem": "The hoop for your basketball game is broken, but the game must go on. You have a hammer, a hula hoop, a carabiner, some duct tape which doesn't have enough adhesive to keep the trash can attached to the hula hoop, a roll of thin wire, an inflatable beach ball, rope, a stepladder, and a trash can without a bottom. How do you set up an alternative hoop?"
+  },
+  {
+   "id": "1488",
+   "problem": "You want to prep your garden for spring, but your trellis for climbers is broken. You have bamboo stakes, twine, zip ties, a roll of chicken wire, garden netting, and a wire cutter. However, the bamboo stakes are fairly short, making it difficult to support tall climbers, and the twine is a thin cotton one which might not be very weather-resistant. How can you set up a support structure for your climbers?"
+  },
+  {
+   "id": "436",
+   "problem": "The garden fence is on the verge of collapse, and you need a temporary fix until it can be properly repaired. Tools available to you include a roll of toilet paper that is very thin and disintegrates easily, a chess board, a screwdriver with a broken handle that is too short, a bottle of white-out, a box of matches, a bag of marshmallows, an air freshener, a wire coat hanger, a pot lid, a pair of gardening gloves, a set of watercolor paints, and an old pair of reading glasses. How to prop up the fence temporarily using only these items?"
+  },
+  {
+   "id": "975",
+   "problem": "You're tasked with wrapping up your fragile china set for a move, but you've run out of bubble wrap. You have access to old newspapers, a roll of scotch tape, a roll of cling wrap, some old towels, a pair of scissors, a pack of cotton balls, a roll of toilet paper, a pack of tissues. But the newspapers are too brittle and crumbly, and could scratch the china. Also, the old towels are too rough for the china. How do you adequately wrap up your china set using these items?"
+  },
+  {
+   "id": "914",
+   "problem": "The raining water makes it way into your apartment through the two ends - ground and the bottom of your door. The tools available are a packet of cotton balls, a plastic bag, a magazine, a rubber floor mat, a lunchbox, a pair of rubber gloves, a roll of aluminum foil, and a roll of tapes. The mat may slip due to the slippery ground. How can you stop the rainwater leaking using only these items?"
+  },
+  {
+   "id": "1161",
+   "problem": "You want to squeeze juice from an orange but you're not equipped with a juicer. You have a glass cup, a metal mesh strainer, an unused pair of chopsticks, a meat tenderizer, a ceramic bowl, a four-pronged fork that is too large to effectively penetrate the orange's pulp, a potato peeler, and a spoon. How can you juice the orange?"
+  },
+  {
+   "id": "1703",
+   "problem": "You've discovered an interesting rock formation that has a delicate crystalline structure but it's covered with a substantial dust layer that seems to be a result of volcanic ash from the nearby dormant volcano. You don't have a brush or blower. Tools available are a honey-almond snack bar that crumbles easily, a pair of gloves made of rough leather, a thin plastic bag that gets ripped at any sharp corners, a silk bandana, a hand-cranked flash light, and a water bottle filled with mineral water. The rock formation is fragile and highly reactive to any form of acids, including the trace amount in the mineral water from the water bottle, so using the bandana soaked with water might lead to erosion and potential damage. How can you clean the rock for a better view?"
+  },
+  {
+   "id": "1719",
+   "problem": "You need to get your cardio workout done but you're stuck indoors in a room with limited square footage. You have a set of high-sided, sturdy laundry baskets, but they're the collapsible type and cannot support the weight of the long-handled broom you have, which is also fragile and as such, cannot be leaned on. You also have a bulky coffee table book, a pair of heavy-duty gardening gloves that limit dexterity, a delicate china mug, and a tall house plant in a heavy, brittle pot. How can you setup an effective indoor cardio workout?"
+  },
+  {
+   "id": "824",
+   "problem": "During a beach picnic, you realize that you have forgotten your makeshift table. Available tools: a wooden board that is uneven, four water bottles, each of different sizes, and a roll of duct tape. How can you make a makeshift table?"
+  },
+  {
+   "id": "1943",
+   "problem": "You're in a rush and the underpowered iron in your hotel room isn't heating up sufficiently to get rid of the wrinkles in your clothes. You have a hardback reading book, a flat comb, a moderately damp towel, a miniature ceramic hair straightener, a sachet of coffee, and your toiletry kit with you. However, the hair straightener is only palm-sized, and it has a small width heating panel. How can you make your clothes presentable?"
+  },
+  {
+   "id": "1028",
+   "problem": "During a fishing trip, your fishing net has torn and you need to fix it. You only have a nylon windbreaker, a box of water resistant matches, an old rain jacket, a reel of kite string which is frayed and tangled, a field guide book to identify birds, some barbecue skewers, and a tube of sunblock. How can you repair the net?"
+  },
+  {
+   "id": "916",
+   "problem": "The rain has caused a power cut and you can't see anything in your room. The only illuminating tool you have is a small candle. A small candle, a lunchbox, knitting needles, a disposable foam cup, a toy car, aluminum foil, a paper fan, a pair of glasses, and a bottle of water are your available tools during a power cut caused by rain. The glasses have a curved surface and cannot sit flat on the aluminum foil. How can you boost the candle's light with these items?"
+  },
+  {
+   "id": "544",
+   "problem": "The hotel bathroom door handle is broken and you can't exit. Tools available: a smartphone with low battery, a hair comb, a teaspoon, a toothbrush, a wire hanger, a hotel shoe horn, a bottle of lotion. The door handle doesn't have any openings. How do you get out using only these tools?"
+  },
+  {
+   "id": "1076",
+   "problem": "During a camping trip in the rain, you realize that your tent has a leak. The tent is too high for you to reach the leaking spot. The available items are a pair of boots, a sketchpad, a pocket knife, a carabiner, a tin can, a pack of zip ties, a headlamp, and a plastic tarp. How can you fix the leak in your tent using only these items to keep yourself dry during the night?"
+  },
+  {
+   "id": "334",
+   "problem": " A shard of glass is lodged in your extra firm type mattress, causing no deformation visible when pressed with a credit card. You have a credit card, a bicycle helmet, a toothpaste tube, a small notebook, a toy car, an eyeglass repair kit, a clothes hanger, a sewing needle, a pair of socks, a bottle of lotion, and a band-aid. How can you safely locate and remove the glass shard?"
+  },
+  {
+   "id": "392",
+   "problem": " A screw has fallen out of your living room wall clock, and it's now loose and wobbling. You have a disposable plastic knife, a pair of chopsticks, tweezers, a broken pen, a banana, a credit card, a door stopper, a toothpick, a paper clip, and a stripped screw head. How do you secure the wall clock back in place?"
+  },
+  {
+   "id": "1796",
+   "problem": "You need to quickly cool a six-pack of soda, but your cooler is damaged and cannot hold ice. You have a heavy-duty metal grilling spatula, small-sized ice cubes, a large thick towel, an inflated beach ball, a large plastic bag with numerous small holes across its surface, and a metal bottle opener. The plastic bag has holes that the ice cubes slip out of, not holding the ice securely. How can you keep the sodas cool?"
+  },
+  {
+   "id": "1607",
+   "problem": "You need to send a hand-written letter using faded blue paper, but your renowned-brand ink pen has exhausted all its ink. You only have a single twisted paperclip, a pastel pink pencil, a slow-burning candle, a ballpoint pen without ink, a bent plastic ruler, and a hand-cranked sharpener. However, the soft colored pencil fails to produce any dark marks. How do you make the written letter legible amidst these conditions?"
+  },
+  {
+   "id": "1498",
+   "problem": "You need to remove hair product build-up but are all out of clarifying shampoo. Available items are a hair straightener, your regular shampoo (which is near its expiry date), a measuring spoon (that is a large quantity tablespoon), a comb, and baking soda. However, your baking soda has turned into a solid block due to exposure to moisture, and neither the hair straightener nor the comb will help in this case. How can you get rid of hair product build-up?"
+  },
+  {
+   "id": "1622",
+   "problem": "Though you need to measure the width of a sidewalk, you have no ruler or measuring tape. However, you do have your shoe which has a curved front, an iPhone encased in a bulky, rubber protective case that obscures the edges, a pen that's unusually shorter than a typical one due to extensive use, a credit card with a chipped corner, a wrinkly bandana, and a cylindrical bottle of water. How do you measure it accurately considering the shape and condition of your tools at hand?"
+  },
+  {
+   "id": "412",
+   "problem": " Your watering can has gone missing, and your garden plants need to be watered. Tools available to you include a drinking straw, a teapot, a ladle with a short handle, a heavy bucket filled with water, and a colander. How can you water the garden using these items?"
+  },
+  {
+   "id": "795",
+   "problem": "Your pool's vacuum broke and you must clean the pool floor without it. Available tools: a mop, a dustpan, a brush, a collapsible fishing net, and a pair of tongs. The issue is that the mop's handle is too short to reach the deep end of the pool. How would you clean the pool floor using these items?"
+  },
+  {
+   "id": "1782",
+   "problem": "During a beach picnic, you need to slice watermelon for kids but accidentally find that you have forgotten the knife. You have a thin and sharp seashell, a heavy wooden spatula, an unopened soda can, a thick plastic comb with wide teeth, a plastic credit card that is warped from the heat, and a spacious plastic bucket. Unfortunately, the credit card you have is not a standard plastic one but made of paper as it is a temporary card. How can you slice the watermelon?"
+  }
+ ]
+}

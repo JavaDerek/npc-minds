@@ -1,0 +1,165 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1804",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1804",
+  "problemText": "You are stuck in a desert storm, and you need to create an emergency shelter. You have a small floral-patterned umbrella, a long but frail stick, a pair of blunt-end scissors, a hollow can, a bunch of small, round rocks, and a thin, fragile emergency blanket that tears easily. However, the blanket is not sufficient to provide shelter against the escalating wind and sand particles. How will you create your shelter?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.182Z"
+ },
+ "scene": {
+  "id": "desert_storm",
+  "name": "the desert storm",
+  "description": "This desert storm has escalating wind and blowing sand.",
+  "properties": {
+   "shelter_protection": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 2
+      },
+      {
+       "key": "moderate",
+       "cap": 4
+      },
+      {
+       "key": "major",
+       "cap": 8,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are caught in a desert storm and need emergency shelter."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "floral_umbrella",
+   "name": "the small floral umbrella",
+   "description": "This small umbrella has a floral pattern.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "frail_stick",
+   "name": "the long frail stick",
+   "description": "This stick is long but frail.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "scissors",
+   "name": "the blunt-ended scissors",
+   "description": "This is the available pair of blunt-ended scissors.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hollow_can",
+   "name": "the hollow can",
+   "description": "This is the available hollow can.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rock_bunch",
+   "name": "the bunch of small rocks",
+   "description": "This is the bunch of small, round rocks, modeled as one collection.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "emergency_blanket",
+   "name": "the fragile emergency blanket",
+   "description": "This thin emergency blanket tears easily and is insufficient shelter against the escalating wind and sand.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 210,
+     "min": 0,
+     "max": 210,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "desert_storm",
+    "property": "shelter_protection",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

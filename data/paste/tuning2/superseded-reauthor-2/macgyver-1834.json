@@ -1,0 +1,258 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1834",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1834",
+  "problemText": "You want to make an igloo out of heavy, wet snow but aren’t sure how to create the entrance door. You have a wooden spade, a small and flimsy plastic sheet that's transparent, a floodlight with a weak beam, a hammer with a loose head, pieces of old and worn cloth, and a metal watering can without a sprinkler head. How can you create a door without jeopardizing the stability of your igloo?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:57:44.747Z"
+ },
+ "scene": {
+  "id": "snowy_area",
+  "name": "the snowy area",
+  "description": "An outdoor snow-covered location where an igloo is to be constructed."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person undertaking construction of a snow shelter."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "igloo",
+   "name": "the igloo",
+   "description": "A dome-shaped shelter constructed from snow.",
+   "at": "snowy_area",
+   "properties": {
+    "safe_entrance": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "stability": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "snow",
+   "name": "the snow",
+   "description": "A quantity of heavy snow suitable for shaping into solid structures.",
+   "at": "snowy_area",
+   "properties": {
+    "wetness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wooden_spade",
+   "name": "the wooden spade",
+   "description": "A digging spade made from wood.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "plastic_sheet",
+   "name": "the plastic sheet",
+   "description": "A small, flimsy sheet of transparent plastic.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "floodlight",
+   "name": "the floodlight",
+   "description": "A portable floodlight producing a weak beam of light.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "hammer",
+   "name": "the hammer",
+   "description": "A hammer with a handle and a separate striking head.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "head_looseness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "cloth_pieces",
+   "name": "the cloth pieces",
+   "description": "Several pieces of old, worn fabric, treated as one collection.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "wear": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "watering_can",
+   "name": "the watering can",
+   "description": "A metal watering can without a sprinkler head.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "igloo",
+    "property": "safe_entrance",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

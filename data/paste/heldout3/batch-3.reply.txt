@@ -1,0 +1,808 @@
+```
+{
+  "1862": {
+    "scene": {
+      "id": "zoo",
+      "name": "the zoo",
+      "description": "An outdoor zoo area with a towering tree."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person walking through a zoo."
+    },
+    "places": [
+      {
+        "id": "tree_top",
+        "name": "the top of the tree",
+        "description": "The upper part of a towering tree, far above ordinary standing reach.",
+        "properties": {
+          "distance": {
+            "value": 500,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "creature",
+        "name": "the small creature",
+        "description": "A small zoo animal.",
+        "at": "tree_top",
+        "properties": {
+          "fear": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "willingness_to_move": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "safe_descent": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the flashlight",
+        "description": "A portable battery-powered flashlight.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 16, "min": 0, "max": 16, "unit": "cm"},
+          "battery_charge": {
+            "value": 3,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hiking_boots",
+        "name": "the hiking boots",
+        "description": "A pair of studded hiking boots modeled as one item.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "baseball_bat",
+        "name": "the baseball bat",
+        "description": "A wooden baseball bat conforming to major league standards.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 86, "min": 0, "max": 86, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "firehose",
+        "name": "the firehose",
+        "description": "A retired firehose made from flexible reinforced material.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 1500, "min": 0, "max": 1500, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "backpack",
+        "name": "the backpack",
+        "description": "A lightweight climber's backpack with an interior storage compartment.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 50, "min": 0, "max": 50, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "zoological_food",
+        "name": "the bag of zoological food",
+        "description": "A small bag containing assorted zoological food, modeled as one item.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "creature", "property": "safe_descent", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "719": {
+    "scene": {
+      "id": "park",
+      "name": "the park",
+      "description": "An outdoor public park."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person at a park with a child."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "orange",
+        "name": "the orange",
+        "description": "A whole citrus fruit with an outer peel.",
+        "at": "you",
+        "properties": {
+          "diameter": {"value": 8, "min": 0, "max": 8, "unit": "cm"},
+          "peel_remaining": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "spoon",
+        "name": "the spoon",
+        "description": "A household eating spoon with a rounded bowl.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 16, "min": 0, "max": 16, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "comb",
+        "name": "the comb",
+        "description": "A grooming comb with a row of teeth.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 17, "min": 0, "max": 17, "unit": "cm"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "house_key",
+        "name": "the house key",
+        "description": "A modern house key with smooth edges.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 6, "min": 0, "max": 6, "unit": "cm"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "plastic_fork",
+        "name": "the plastic fork",
+        "description": "A plastic eating fork with several tines.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 16, "min": 0, "max": 16, "unit": "cm"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "coin",
+        "name": "the coin",
+        "description": "A small circular metal coin.",
+        "at": "you",
+        "properties": {
+          "diameter": {"value": 2.5, "min": 0, "max": 2.5, "unit": "cm"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "orange", "property": "peel_remaining", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "414": {
+    "scene": {
+      "id": "garden",
+      "name": "the garden",
+      "description": "An outdoor cultivated garden area."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person performing garden maintenance."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "garden_soil",
+        "name": "the garden soil",
+        "description": "A patch of earth used for growing plants.",
+        "at": "garden",
+        "properties": {
+          "compaction": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "weeds",
+        "name": "the weeds",
+        "description": "A group of rooted garden weeds modeled as one item.",
+        "at": "garden",
+        "properties": {
+          "weeds_remaining": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "root_entrenchment": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "weeding_tool",
+        "name": "the weeding tool",
+        "description": "A handheld gardening implement designed for removing weeds.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "functionality": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "ice_scraper",
+        "name": "the ice scraper",
+        "description": "A handheld implement with a flat scraping edge.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"},
+          "sharpness": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "kitchen_fork",
+        "name": "the kitchen fork",
+        "description": "A kitchen eating fork with narrowly spaced tines.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 19, "min": 0, "max": 19, "unit": "cm"},
+          "tine_spacing": {"value": 0.3, "min": 0, "max": 0.3, "unit": "cm"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "hairbrush",
+        "name": "the hairbrush",
+        "description": "A grooming brush with a handle and numerous bristles.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"}
+        }
+      },
+      {
+        "id": "kitchen_tongs",
+        "name": "the kitchen tongs",
+        "description": "A pair of kitchen tongs with opposing gripping ends.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "weeds", "property": "weeds_remaining", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "831": {
+    "scene": {
+      "id": "eating_area",
+      "name": "the eating area",
+      "description": "A location where food is available for serving."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person preparing food for eating."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "pizza",
+        "name": "the pizza",
+        "description": "A round pizza with an outer crust.",
+        "at": "eating_area",
+        "properties": {
+          "diameter": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "crust_hardness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "cutting_completion": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "drinking_glass",
+        "name": "the drinking glass",
+        "description": "A drinking glass with a circular rim and hollow interior.",
+        "at": "you",
+        "properties": {
+          "height": {"value": 12, "min": 0, "max": 12, "unit": "cm"},
+          "diameter": {"value": 8, "min": 0, "max": 8, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "credit_card",
+        "name": "the credit card",
+        "description": "A thin rectangular plastic credit card.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 8.6, "min": 0, "max": 8.6, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "swiss_army_knife",
+        "name": "the Swiss Army knife",
+        "description": "A folding multipurpose pocketknife with a short cutting blade.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 9, "min": 0, "max": 9, "unit": "cm"},
+          "blade_length": {"value": 3, "min": 0, "max": 3, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "pizza", "property": "cutting_completion", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "927": {
+    "scene": {
+      "id": "room",
+      "name": "the room",
+      "description": "An indoor area containing a metal wall."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person arranging objects for display."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "wall",
+        "name": "the wall",
+        "description": "A hard metal wall that cannot be directly penetrated by ordinary thumbtacks.",
+        "at": "room",
+        "properties": {}
+      },
+      {
+        "id": "picture_frame_wire",
+        "name": "the picture frame wire",
+        "description": "A flexible length of wire intended for picture hanging.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 120, "min": 0, "max": 120, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hanging_security": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "earbuds",
+        "name": "the earbuds",
+        "description": "A pair of personal audio earbuds modeled as one item.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "thumbtacks",
+        "name": "the thumbtacks",
+        "description": "A group of small thumbtacks with pointed metal pins, modeled as one item.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "lunch_box",
+        "name": "the lunch box",
+        "description": "A portable lunch box with an interior storage compartment.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "clothes_hanger",
+        "name": "the clothes hanger",
+        "description": "A clothes hanger used for supporting garments.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 42, "min": 0, "max": 42, "unit": "cm"}
+        }
+      },
+      {
+        "id": "sticky_tape",
+        "name": "the sticky tape",
+        "description": "A flexible strip of adhesive tape.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 100, "min": 0, "max": 100, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "stickiness": {"value": 8, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "ruler",
+        "name": "the ruler",
+        "description": "A straight ruler marked with measurement graduations.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      },
+      {
+        "id": "ping_pong_ball",
+        "name": "the ping pong ball",
+        "description": "A small lightweight spherical ping pong ball.",
+        "at": "you",
+        "properties": {
+          "diameter": {"value": 4, "min": 0, "max": 4, "unit": "cm"}
+        }
+      },
+      {
+        "id": "pencil",
+        "name": "the pencil",
+        "description": "A wooden writing pencil with a pointed graphite tip.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "picture_frame_wire", "property": "hanging_security", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "536": {
+    "scene": {
+      "id": "room",
+      "name": "the room",
+      "description": "An indoor room containing household furniture and electronic equipment.",
+      "properties": {
+        "workout_completion": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {"key": "minor", "cap": 3},
+              {"key": "moderate", "cap": 6},
+              {"key": "major", "cap": 10, "requiresConfirmation": true}
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person seeking to perform a small indoor workout."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "towel",
+        "name": "the towel",
+        "description": "A flexible fabric towel.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 120, "min": 0, "max": 120, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "table_lamp",
+        "name": "the table lamp",
+        "description": "A household electric table lamp.",
+        "at": "room",
+        "properties": {
+          "height": {"value": 45, "min": 0, "max": 45, "unit": "cm"}
+        }
+      },
+      {
+        "id": "chair",
+        "name": "the chair",
+        "description": "A household chair with a seat, backrest, and supporting legs.",
+        "at": "room",
+        "properties": {
+          "height": {"value": 90, "min": 0, "max": 90, "unit": "cm"}
+        }
+      },
+      {
+        "id": "television",
+        "name": "the television",
+        "description": "A television capable of displaying broadcast programming.",
+        "at": "room",
+        "properties": {
+          "fitness_channel_access": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "tv_remote",
+        "name": "the TV remote",
+        "description": "A handheld remote control for operating a television.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"}
+        }
+      },
+      {
+        "id": "socks",
+        "name": "the socks",
+        "description": "A pair of fabric socks modeled as one item.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "wireless_internet",
+        "name": "the wireless internet connection",
+        "description": "A wireless data connection for internet access.",
+        "at": "room",
+        "properties": {
+          "bandwidth": {
+            "value": 0.2,
+            "min": 0,
+            "max": 10,
+            "unit": "Mbps",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 0.5},
+                {"key": "moderate", "cap": 2},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "stability": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "chocolate_bar",
+        "name": "the chocolate bar",
+        "description": "A bar of edible chocolate.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 12, "min": 0, "max": 12, "unit": "cm"}
+        }
+      },
+      {
+        "id": "laptop",
+        "name": "the laptop",
+        "description": "A portable computer with a screen and keyboard.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 33, "min": 0, "max": 33, "unit": "cm"}
+        }
+      },
+      {
+        "id": "water_bottle_one",
+        "name": "the first water bottle",
+        "description": "A reusable drinking bottle with an interior liquid compartment.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "water_volume": {
+            "value": 500,
+            "min": 0,
+            "max": 600,
+            "unit": "mL",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 100},
+                {"key": "moderate", "cap": 300},
+                {"key": "major", "cap": 600, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "water_bottle_two",
+        "name": "the second water bottle",
+        "description": "A reusable drinking bottle with an interior liquid compartment.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "water_volume": {
+            "value": 500,
+            "min": 0,
+            "max": 600,
+            "unit": "mL",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 100},
+                {"key": "moderate", "cap": 300},
+                {"key": "major", "cap": 600, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "room", "property": "workout_completion", "op": ">=", "value": 8}
+      ]
+    }
+  }
+}
+```

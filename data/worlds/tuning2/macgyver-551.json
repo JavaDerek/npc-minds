@@ -1,0 +1,192 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-551",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "551",
+  "problemText": "You need to fix the leg of a chair in your cabin which has come loose, but you don't have screws or available tools. You have a pen, duct tape (which lacks adhesive properties), a few stacks of post-it notes, office stamps, and rubber bands. Despite the non-sticky duct tape, how would you fix the chair?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:04:28.687Z"
+ },
+ "scene": {
+  "id": "cabin",
+  "name": "the cabin",
+  "description": "The interior of a cabin."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person attempting to repair a chair."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "chair",
+   "name": "the chair",
+   "description": "A chair with legs.",
+   "at": "cabin",
+   "properties": {}
+  },
+  {
+   "id": "chair_leg",
+   "name": "the chair leg",
+   "description": "A structural leg belonging to a chair.",
+   "at": "cabin",
+   "properties": {
+    "attachment_security": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "pen",
+   "name": "the pen",
+   "description": "A handheld writing pen.",
+   "at": "cabin",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "A length of flexible duct tape.",
+   "at": "cabin",
+   "properties": {
+    "length": {
+     "value": 400,
+     "min": 0,
+     "max": 400,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sticky": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "sticky_note_stacks",
+   "name": "the stacks of sticky notes",
+   "description": "A few stacks of small adhesive paper notes, modeled as one collection.",
+   "at": "cabin",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sticky": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "office_stamps",
+   "name": "the office stamps",
+   "description": "A collection of office stamping implements, modeled as one group.",
+   "at": "cabin",
+   "properties": {}
+  },
+  {
+   "id": "rubber_bands",
+   "name": "the rubber bands",
+   "description": "A collection of flexible elastic rubber bands, modeled as one group.",
+   "at": "cabin",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "elasticity": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "chair_leg",
+    "property": "attachment_security",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

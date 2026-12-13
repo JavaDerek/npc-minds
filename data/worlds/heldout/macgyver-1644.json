@@ -1,0 +1,276 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1644",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1644",
+  "problemText": "Your car's exhaust pipe came loose. You have a silk tie, a metal clothes hanger that is already snapped and too short, a pair of rusted pliers, a bucket with a cracked bottom, a set of jumper cables and duct tape that has lost much of its adhesive. The exhaust pipe is suspended quite high from the ground. How will you temporarily fix the exhaust pipe?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2e01e7fe081918cfe622aa6b24aaa, the 'continue' reply)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:52:43.576Z"
+ },
+ "scene": {
+  "id": "car_setting",
+  "name": "the car repair setting",
+  "description": "The surrounding location is unspecified."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to make a temporary repair."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "car",
+   "name": "the car",
+   "description": "A car is present.",
+   "at": "car_setting",
+   "properties": {
+    "length": {
+     "value": 450,
+     "min": 0,
+     "max": 450,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "ground",
+   "name": "the ground",
+   "description": "The ground is present.",
+   "at": "car_setting",
+   "properties": {}
+  },
+  {
+   "id": "exhaust_pipe",
+   "name": "the loose exhaust pipe",
+   "description": "The exhaust pipe has come loose and hangs well above ground level.",
+   "at": "car_setting",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "height": {
+     "value": 60,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "looseness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "silk_tie",
+   "name": "the silk tie",
+   "description": "The tie is silk.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "metal_hanger",
+   "name": "the snapped metal clothes hanger",
+   "description": "The metal clothes hanger is already snapped and too short.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pliers",
+   "name": "the rusted pliers",
+   "description": "The rusted pliers are modeled as one paired tool.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "rust": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "bucket",
+   "name": "the damaged bucket",
+   "description": "The bucket has a damaged base.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bucket_bottom",
+   "name": "the cracked bucket bottom",
+   "description": "The bottom is cracked.",
+   "at": "car_setting",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "crack": {
+     "value": 6,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "jumper_cables",
+   "name": "the set of jumper cables",
+   "description": "The jumper cables are modeled as one aggregate set.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 250,
+     "min": 0,
+     "max": 250,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the weakened duct tape",
+   "description": "The duct tape has lost much of its adhesive strength.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sticky": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "item": "exhaust_pipe",
+    "joinedTo": "car",
+    "join": "attached"
+   },
+   {
+    "entity": "exhaust_pipe",
+    "property": "looseness",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

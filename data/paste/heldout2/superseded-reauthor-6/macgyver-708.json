@@ -1,0 +1,195 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-708",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "708",
+  "problemText": "A poster needing to hang in the library but no ladder is available. Tools available: a broomstick, a mop, sticky tape, a long scarf, and table. The ceiling where the poster needs to hang is too high even when standing on the table with the broomstick. How can you hang up the poster?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:17:56.022Z"
+ },
+ "scene": {
+  "id": "library",
+  "name": "the library",
+  "description": "You are inside a library."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are a person in the library."
+ },
+ "places": [
+  {
+   "id": "ceiling",
+   "name": "the ceiling",
+   "description": "The high ceiling of the library.",
+   "properties": {
+    "distance": {
+     "value": 280,
+     "min": 0,
+     "max": 280,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "poster",
+   "name": "the poster",
+   "description": "A flexible paper poster.",
+   "at": "library",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "ceiling_hanging": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "broomstick",
+   "name": "the broomstick",
+   "description": "A long, rigid broomstick.",
+   "at": "library",
+   "properties": {
+    "length": {
+     "value": 140,
+     "min": 0,
+     "max": 140,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "mop",
+   "name": "the mop",
+   "description": "A floor-cleaning mop with a long handle.",
+   "at": "library",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sticky_tape",
+   "name": "the sticky tape",
+   "description": "A length of flexible adhesive tape.",
+   "at": "library",
+   "properties": {
+    "length": {
+     "value": 300,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sticky": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "scarf",
+   "name": "the long scarf",
+   "description": "A long, flexible fabric scarf.",
+   "at": "library",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "table",
+   "name": "the table",
+   "description": "A table sturdy enough for a person to stand on.",
+   "at": "library",
+   "properties": {
+    "height": {
+     "value": 75,
+     "min": 0,
+     "max": 75,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "poster",
+    "property": "ceiling_hanging",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

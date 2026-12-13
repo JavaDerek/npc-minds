@@ -1,0 +1,339 @@
+{
+ "worldId": "macgyver-1152",
+ "set": "heldout2",
+ "worldHash": "3801b269515926c5",
+ "ledgerHash": "0f61f06cfcc3",
+ "auditorVersion": "adf9f9aa2166",
+ "auditor": "claude-sonnet-5-5",
+ "at": "2026-10-19T20:07:28.294Z",
+ "verdict": "pass",
+ "results": [
+  {
+   "lesson": "L1",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L2",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L3",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L4",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L5",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L6",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L7",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L8",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L9",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L10",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L12",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L13",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L14",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L15",
+   "verdict": "pass"
+  }
+ ],
+ "calls": [
+  {
+   "prompt": "PROBLEM:\nYour soup is too hot but you don't have a fan. You have a paper plate, a cotton swab, a sponge, a napkin, a straw, a serving spoon, a fork, and ice cubes made from fruit juice. How can you cool down the soup without altering the taste?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-1152\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"1152\",\n  \"problemText\": \"Your soup is too hot but you don't have a fan. You have a paper plate, a cotton swab, a sponge, a napkin, a straw, a serving spoon, a fork, and ice cubes made from fruit juice. How can you cool down the soup without altering the taste?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 0f61f06cfcc3\",\n  \"at\": \"2026-10-19T20:00:49.235Z\"\n },\n \"scene\": {\n  \"id\": \"soup_area\",\n  \"name\": \"the soup area\",\n  \"description\": \"An indoor area where a person has soup and several everyday objects.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You are a person who can handle and manipulate objects within reach.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"soup\",\n   \"name\": \"the soup\",\n   \"description\": \"A serving of soup intended for eating.\",\n   \"at\": \"soup_area\",\n   \"properties\": {\n    \"temperature\": {\n     \"value\": 78,\n     \"min\": 0,\n     \"max\": 100,\n     \"unit\": \"C\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 10\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 25\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 40,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    },\n    \"taste_change\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"paper_plate\",\n   \"name\": \"the paper plate\",\n   \"description\": \"A disposable plate made of paper.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 23,\n     \"min\": 0,\n     \"max\": 23,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"cotton_swab\",\n   \"name\": \"the cotton swab\",\n   \"description\": \"A small swab with cotton at its ends.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 8,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"sponge\",\n   \"name\": \"the sponge\",\n   \"description\": \"A soft, porous sponge.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 11,\n     \"min\": 0,\n     \"max\": 11,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"napkin\",\n   \"name\": \"the napkin\",\n   \"description\": \"A lightweight, absorbent napkin.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"straw\",\n   \"name\": \"the straw\",\n   \"description\": \"A narrow drinking straw.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 20,\n     \"min\": 0,\n     \"max\": 20,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"serving_spoon\",\n   \"name\": \"the serving spoon\",\n   \"description\": \"A large spoon used for serving food.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"fork\",\n   \"name\": \"the fork\",\n   \"description\": \"An ordinary eating fork with metal tines.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 19,\n     \"min\": 0,\n     \"max\": 19,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"ice_cubes\",\n   \"name\": \"the ice cubes\",\n   \"description\": \"A group of small cubes of frozen fruit juice.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"temperature\": {\n     \"value\": -5,\n     \"min\": -30,\n     \"max\": 30,\n     \"unit\": \"C\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 15\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 30,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"soup\",\n    \"property\": \"temperature\",\n    \"op\": \"<=\",\n    \"value\": 45\n   },\n   {\n    \"entity\": \"soup\",\n    \"property\": \"taste_change\",\n    \"op\": \"==\",\n    \"value\": 0\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+   "reply": "[{\"lesson\":\"L1\",\"verdict\":\"pass\"},{\"lesson\":\"L2\",\"verdict\":\"pass\"},{\"lesson\":\"L3\",\"verdict\":\"pass\"},{\"lesson\":\"L4\",\"verdict\":\"pass\"},{\"lesson\":\"L5\",\"verdict\":\"pass\"},{\"lesson\":\"L6\",\"verdict\":\"pass\"},{\"lesson\":\"L7\",\"verdict\":\"pass\"},{\"lesson\":\"L8\",\"verdict\":\"pass\"},{\"lesson\":\"L9\",\"verdict\":\"pass\"},{\"lesson\":\"L10\",\"verdict\":\"pass\"},{\"lesson\":\"L12\",\"verdict\":\"pass\"},{\"lesson\":\"L13\",\"verdict\":\"pass\"},{\"lesson\":\"L14\",\"verdict\":\"pass\"},{\"lesson\":\"L15\",\"verdict\":\"pass\"}]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 11425
+   },
+   "error": null
+  },
+  {
+   "prompt": "PROBLEM:\nYour soup is too hot but you don't have a fan. You have a paper plate, a cotton swab, a sponge, a napkin, a straw, a serving spoon, a fork, and ice cubes made from fruit juice. How can you cool down the soup without altering the taste?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-1152\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"1152\",\n  \"problemText\": \"Your soup is too hot but you don't have a fan. You have a paper plate, a cotton swab, a sponge, a napkin, a straw, a serving spoon, a fork, and ice cubes made from fruit juice. How can you cool down the soup without altering the taste?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 0f61f06cfcc3\",\n  \"at\": \"2026-10-19T20:00:49.235Z\"\n },\n \"scene\": {\n  \"id\": \"soup_area\",\n  \"name\": \"the soup area\",\n  \"description\": \"An indoor area where a person has soup and several everyday objects.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You are a person who can handle and manipulate objects within reach.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"soup\",\n   \"name\": \"the soup\",\n   \"description\": \"A serving of soup intended for eating.\",\n   \"at\": \"soup_area\",\n   \"properties\": {\n    \"temperature\": {\n     \"value\": 78,\n     \"min\": 0,\n     \"max\": 100,\n     \"unit\": \"C\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 10\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 25\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 40,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    },\n    \"taste_change\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"paper_plate\",\n   \"name\": \"the paper plate\",\n   \"description\": \"A disposable plate made of paper.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 23,\n     \"min\": 0,\n     \"max\": 23,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"cotton_swab\",\n   \"name\": \"the cotton swab\",\n   \"description\": \"A small swab with cotton at its ends.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 8,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"sponge\",\n   \"name\": \"the sponge\",\n   \"description\": \"A soft, porous sponge.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 11,\n     \"min\": 0,\n     \"max\": 11,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"napkin\",\n   \"name\": \"the napkin\",\n   \"description\": \"A lightweight, absorbent napkin.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"straw\",\n   \"name\": \"the straw\",\n   \"description\": \"A narrow drinking straw.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 20,\n     \"min\": 0,\n     \"max\": 20,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"serving_spoon\",\n   \"name\": \"the serving spoon\",\n   \"description\": \"A large spoon used for serving food.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"fork\",\n   \"name\": \"the fork\",\n   \"description\": \"An ordinary eating fork with metal tines.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 19,\n     \"min\": 0,\n     \"max\": 19,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"ice_cubes\",\n   \"name\": \"the ice cubes\",\n   \"description\": \"A group of small cubes of frozen fruit juice.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"temperature\": {\n     \"value\": -5,\n     \"min\": -30,\n     \"max\": 30,\n     \"unit\": \"C\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 15\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 30,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"soup\",\n    \"property\": \"temperature\",\n    \"op\": \"<=\",\n    \"value\": 45\n   },\n   {\n    \"entity\": \"soup\",\n    \"property\": \"taste_change\",\n    \"op\": \"==\",\n    \"value\": 0\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+   "reply": "[{\"lesson\":\"L1\",\"verdict\":\"pass\"},{\"lesson\":\"L2\",\"verdict\":\"pass\"},{\"lesson\":\"L3\",\"verdict\":\"pass\"},{\"lesson\":\"L4\",\"verdict\":\"pass\"},{\"lesson\":\"L5\",\"verdict\":\"pass\"},{\"lesson\":\"L6\",\"verdict\":\"pass\"},{\"lesson\":\"L7\",\"verdict\":\"pass\"},{\"lesson\":\"L8\",\"verdict\":\"pass\"},{\"lesson\":\"L9\",\"verdict\":\"pass\"},{\"lesson\":\"L10\",\"verdict\":\"pass\"},{\"lesson\":\"L12\",\"verdict\":\"pass\"},{\"lesson\":\"L13\",\"verdict\":\"pass\"},{\"lesson\":\"L14\",\"verdict\":\"pass\"},{\"lesson\":\"L15\",\"verdict\":\"pass\"}]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 15360
+   },
+   "error": null
+  },
+  {
+   "prompt": "PROBLEM:\nYour soup is too hot but you don't have a fan. You have a paper plate, a cotton swab, a sponge, a napkin, a straw, a serving spoon, a fork, and ice cubes made from fruit juice. How can you cool down the soup without altering the taste?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-1152\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"1152\",\n  \"problemText\": \"Your soup is too hot but you don't have a fan. You have a paper plate, a cotton swab, a sponge, a napkin, a straw, a serving spoon, a fork, and ice cubes made from fruit juice. How can you cool down the soup without altering the taste?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 0f61f06cfcc3\",\n  \"at\": \"2026-10-19T20:00:49.235Z\"\n },\n \"scene\": {\n  \"id\": \"soup_area\",\n  \"name\": \"the soup area\",\n  \"description\": \"An indoor area where a person has soup and several everyday objects.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You are a person who can handle and manipulate objects within reach.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"soup\",\n   \"name\": \"the soup\",\n   \"description\": \"A serving of soup intended for eating.\",\n   \"at\": \"soup_area\",\n   \"properties\": {\n    \"temperature\": {\n     \"value\": 78,\n     \"min\": 0,\n     \"max\": 100,\n     \"unit\": \"C\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 10\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 25\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 40,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    },\n    \"taste_change\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"paper_plate\",\n   \"name\": \"the paper plate\",\n   \"description\": \"A disposable plate made of paper.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 23,\n     \"min\": 0,\n     \"max\": 23,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"cotton_swab\",\n   \"name\": \"the cotton swab\",\n   \"description\": \"A small swab with cotton at its ends.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 8,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"sponge\",\n   \"name\": \"the sponge\",\n   \"description\": \"A soft, porous sponge.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 11,\n     \"min\": 0,\n     \"max\": 11,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"napkin\",\n   \"name\": \"the napkin\",\n   \"description\": \"A lightweight, absorbent napkin.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"straw\",\n   \"name\": \"the straw\",\n   \"description\": \"A narrow drinking straw.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 20,\n     \"min\": 0,\n     \"max\": 20,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"serving_spoon\",\n   \"name\": \"the serving spoon\",\n   \"description\": \"A large spoon used for serving food.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"fork\",\n   \"name\": \"the fork\",\n   \"description\": \"An ordinary eating fork with metal tines.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 19,\n     \"min\": 0,\n     \"max\": 19,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"ice_cubes\",\n   \"name\": \"the ice cubes\",\n   \"description\": \"A group of small cubes of frozen fruit juice.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"temperature\": {\n     \"value\": -5,\n     \"min\": -30,\n     \"max\": 30,\n     \"unit\": \"C\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 15\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 30,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"soup\",\n    \"property\": \"temperature\",\n    \"op\": \"<=\",\n    \"value\": 45\n   },\n   {\n    \"entity\": \"soup\",\n    \"property\": \"taste_change\",\n    \"op\": \"==\",\n    \"value\": 0\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 9609
+   },
+   "error": null
+  }
+ ],
+ "votes": [
+  {
+   "verdict": "pass",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L15",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\nYour soup is too hot but you don't have a fan. You have a paper plate, a cotton swab, a sponge, a napkin, a straw, a serving spoon, a fork, and ice cubes made from fruit juice. How can you cool down the soup without altering the taste?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-1152\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"1152\",\n  \"problemText\": \"Your soup is too hot but you don't have a fan. You have a paper plate, a cotton swab, a sponge, a napkin, a straw, a serving spoon, a fork, and ice cubes made from fruit juice. How can you cool down the soup without altering the taste?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 0f61f06cfcc3\",\n  \"at\": \"2026-10-19T20:00:49.235Z\"\n },\n \"scene\": {\n  \"id\": \"soup_area\",\n  \"name\": \"the soup area\",\n  \"description\": \"An indoor area where a person has soup and several everyday objects.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You are a person who can handle and manipulate objects within reach.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"soup\",\n   \"name\": \"the soup\",\n   \"description\": \"A serving of soup intended for eating.\",\n   \"at\": \"soup_area\",\n   \"properties\": {\n    \"temperature\": {\n     \"value\": 78,\n     \"min\": 0,\n     \"max\": 100,\n     \"unit\": \"C\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 10\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 25\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 40,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    },\n    \"taste_change\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"paper_plate\",\n   \"name\": \"the paper plate\",\n   \"description\": \"A disposable plate made of paper.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 23,\n     \"min\": 0,\n     \"max\": 23,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"cotton_swab\",\n   \"name\": \"the cotton swab\",\n   \"description\": \"A small swab with cotton at its ends.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 8,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"sponge\",\n   \"name\": \"the sponge\",\n   \"description\": \"A soft, porous sponge.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 11,\n     \"min\": 0,\n     \"max\": 11,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"napkin\",\n   \"name\": \"the napkin\",\n   \"description\": \"A lightweight, absorbent napkin.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"straw\",\n   \"name\": \"the straw\",\n   \"description\": \"A narrow drinking straw.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 20,\n     \"min\": 0,\n     \"max\": 20,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"serving_spoon\",\n   \"name\": \"the serving spoon\",\n   \"description\": \"A large spoon used for serving food.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"fork\",\n   \"name\": \"the fork\",\n   \"description\": \"An ordinary eating fork with metal tines.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 19,\n     \"min\": 0,\n     \"max\": 19,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"ice_cubes\",\n   \"name\": \"the ice cubes\",\n   \"description\": \"A group of small cubes of frozen fruit juice.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"temperature\": {\n     \"value\": -5,\n     \"min\": -30,\n     \"max\": 30,\n     \"unit\": \"C\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 15\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 30,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"soup\",\n    \"property\": \"temperature\",\n    \"op\": \"<=\",\n    \"value\": 45\n   },\n   {\n    \"entity\": \"soup\",\n    \"property\": \"taste_change\",\n    \"op\": \"==\",\n    \"value\": 0\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+     "reply": "[{\"lesson\":\"L1\",\"verdict\":\"pass\"},{\"lesson\":\"L2\",\"verdict\":\"pass\"},{\"lesson\":\"L3\",\"verdict\":\"pass\"},{\"lesson\":\"L4\",\"verdict\":\"pass\"},{\"lesson\":\"L5\",\"verdict\":\"pass\"},{\"lesson\":\"L6\",\"verdict\":\"pass\"},{\"lesson\":\"L7\",\"verdict\":\"pass\"},{\"lesson\":\"L8\",\"verdict\":\"pass\"},{\"lesson\":\"L9\",\"verdict\":\"pass\"},{\"lesson\":\"L10\",\"verdict\":\"pass\"},{\"lesson\":\"L12\",\"verdict\":\"pass\"},{\"lesson\":\"L13\",\"verdict\":\"pass\"},{\"lesson\":\"L14\",\"verdict\":\"pass\"},{\"lesson\":\"L15\",\"verdict\":\"pass\"}]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 11425
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "verdict": "pass",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L15",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\nYour soup is too hot but you don't have a fan. You have a paper plate, a cotton swab, a sponge, a napkin, a straw, a serving spoon, a fork, and ice cubes made from fruit juice. How can you cool down the soup without altering the taste?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-1152\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"1152\",\n  \"problemText\": \"Your soup is too hot but you don't have a fan. You have a paper plate, a cotton swab, a sponge, a napkin, a straw, a serving spoon, a fork, and ice cubes made from fruit juice. How can you cool down the soup without altering the taste?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 0f61f06cfcc3\",\n  \"at\": \"2026-10-19T20:00:49.235Z\"\n },\n \"scene\": {\n  \"id\": \"soup_area\",\n  \"name\": \"the soup area\",\n  \"description\": \"An indoor area where a person has soup and several everyday objects.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You are a person who can handle and manipulate objects within reach.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"soup\",\n   \"name\": \"the soup\",\n   \"description\": \"A serving of soup intended for eating.\",\n   \"at\": \"soup_area\",\n   \"properties\": {\n    \"temperature\": {\n     \"value\": 78,\n     \"min\": 0,\n     \"max\": 100,\n     \"unit\": \"C\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 10\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 25\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 40,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    },\n    \"taste_change\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"paper_plate\",\n   \"name\": \"the paper plate\",\n   \"description\": \"A disposable plate made of paper.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 23,\n     \"min\": 0,\n     \"max\": 23,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"cotton_swab\",\n   \"name\": \"the cotton swab\",\n   \"description\": \"A small swab with cotton at its ends.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 8,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"sponge\",\n   \"name\": \"the sponge\",\n   \"description\": \"A soft, porous sponge.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 11,\n     \"min\": 0,\n     \"max\": 11,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"napkin\",\n   \"name\": \"the napkin\",\n   \"description\": \"A lightweight, absorbent napkin.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"straw\",\n   \"name\": \"the straw\",\n   \"description\": \"A narrow drinking straw.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 20,\n     \"min\": 0,\n     \"max\": 20,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"serving_spoon\",\n   \"name\": \"the serving spoon\",\n   \"description\": \"A large spoon used for serving food.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"fork\",\n   \"name\": \"the fork\",\n   \"description\": \"An ordinary eating fork with metal tines.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 19,\n     \"min\": 0,\n     \"max\": 19,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"ice_cubes\",\n   \"name\": \"the ice cubes\",\n   \"description\": \"A group of small cubes of frozen fruit juice.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"temperature\": {\n     \"value\": -5,\n     \"min\": -30,\n     \"max\": 30,\n     \"unit\": \"C\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 15\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 30,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"soup\",\n    \"property\": \"temperature\",\n    \"op\": \"<=\",\n    \"value\": 45\n   },\n   {\n    \"entity\": \"soup\",\n    \"property\": \"taste_change\",\n    \"op\": \"==\",\n    \"value\": 0\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+     "reply": "[{\"lesson\":\"L1\",\"verdict\":\"pass\"},{\"lesson\":\"L2\",\"verdict\":\"pass\"},{\"lesson\":\"L3\",\"verdict\":\"pass\"},{\"lesson\":\"L4\",\"verdict\":\"pass\"},{\"lesson\":\"L5\",\"verdict\":\"pass\"},{\"lesson\":\"L6\",\"verdict\":\"pass\"},{\"lesson\":\"L7\",\"verdict\":\"pass\"},{\"lesson\":\"L8\",\"verdict\":\"pass\"},{\"lesson\":\"L9\",\"verdict\":\"pass\"},{\"lesson\":\"L10\",\"verdict\":\"pass\"},{\"lesson\":\"L12\",\"verdict\":\"pass\"},{\"lesson\":\"L13\",\"verdict\":\"pass\"},{\"lesson\":\"L14\",\"verdict\":\"pass\"},{\"lesson\":\"L15\",\"verdict\":\"pass\"}]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 15360
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "verdict": "pass",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L15",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\nYour soup is too hot but you don't have a fan. You have a paper plate, a cotton swab, a sponge, a napkin, a straw, a serving spoon, a fork, and ice cubes made from fruit juice. How can you cool down the soup without altering the taste?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-1152\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"1152\",\n  \"problemText\": \"Your soup is too hot but you don't have a fan. You have a paper plate, a cotton swab, a sponge, a napkin, a straw, a serving spoon, a fork, and ice cubes made from fruit juice. How can you cool down the soup without altering the taste?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 0f61f06cfcc3\",\n  \"at\": \"2026-10-19T20:00:49.235Z\"\n },\n \"scene\": {\n  \"id\": \"soup_area\",\n  \"name\": \"the soup area\",\n  \"description\": \"An indoor area where a person has soup and several everyday objects.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You are a person who can handle and manipulate objects within reach.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"soup\",\n   \"name\": \"the soup\",\n   \"description\": \"A serving of soup intended for eating.\",\n   \"at\": \"soup_area\",\n   \"properties\": {\n    \"temperature\": {\n     \"value\": 78,\n     \"min\": 0,\n     \"max\": 100,\n     \"unit\": \"C\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 10\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 25\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 40,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    },\n    \"taste_change\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 9,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"paper_plate\",\n   \"name\": \"the paper plate\",\n   \"description\": \"A disposable plate made of paper.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 23,\n     \"min\": 0,\n     \"max\": 23,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"cotton_swab\",\n   \"name\": \"the cotton swab\",\n   \"description\": \"A small swab with cotton at its ends.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 8,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"sponge\",\n   \"name\": \"the sponge\",\n   \"description\": \"A soft, porous sponge.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 11,\n     \"min\": 0,\n     \"max\": 11,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"napkin\",\n   \"name\": \"the napkin\",\n   \"description\": \"A lightweight, absorbent napkin.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"straw\",\n   \"name\": \"the straw\",\n   \"description\": \"A narrow drinking straw.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 20,\n     \"min\": 0,\n     \"max\": 20,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"serving_spoon\",\n   \"name\": \"the serving spoon\",\n   \"description\": \"A large spoon used for serving food.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"fork\",\n   \"name\": \"the fork\",\n   \"description\": \"An ordinary eating fork with metal tines.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 19,\n     \"min\": 0,\n     \"max\": 19,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"ice_cubes\",\n   \"name\": \"the ice cubes\",\n   \"description\": \"A group of small cubes of frozen fruit juice.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"temperature\": {\n     \"value\": -5,\n     \"min\": -30,\n     \"max\": 30,\n     \"unit\": \"C\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 15\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 30,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"soup\",\n    \"property\": \"temperature\",\n    \"op\": \"<=\",\n    \"value\": 45\n   },\n   {\n    \"entity\": \"soup\",\n    \"property\": \"taste_change\",\n    \"op\": \"==\",\n    \"value\": 0\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+     "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 9609
+     },
+     "error": null
+    }
+   ]
+  }
+ ]
+}

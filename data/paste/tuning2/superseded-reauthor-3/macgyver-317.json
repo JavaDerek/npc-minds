@@ -1,0 +1,274 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-317",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "317",
+  "problemText": " Your computer is not getting proper ventilation and overheating due to being placed in a confined area of your cubicle. You can use different items like a tall coffee mug, a picture frame, a ream of printing paper, an empty document file, a desk lamp with dim light, a pile of sticky notes, a thick company manual, and a desk fan which isn't working. But, the ream of printing paper is too thin to provide any substantial elevation. How can you prevent your computer from overheating?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:55:47.583Z"
+ },
+ "scene": {
+  "id": "cubicle",
+  "name": "the office cubicle",
+  "description": "You are in an office cubicle containing a computer and various office supplies."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are trying to prevent your computer from overheating in a confined workspace."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "computer",
+   "name": "the computer",
+   "description": "An electronic computer positioned in a confined part of the workspace.",
+   "at": "cubicle",
+   "properties": {
+    "overheating": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "ventilation": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "coffee_mug",
+   "name": "the tall coffee mug",
+   "description": "A tall drinking mug intended for coffee.",
+   "at": "cubicle",
+   "properties": {
+    "length": {
+     "value": 16,
+     "min": 0,
+     "max": 16,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "picture_frame",
+   "name": "the picture frame",
+   "description": "A rigid frame intended for displaying a picture.",
+   "at": "cubicle",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "printing_paper",
+   "name": "the ream of printing paper",
+   "description": "A ream of thin printing paper sheets, modeled as one item.",
+   "at": "cubicle",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "elevation_capacity": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "document_file",
+   "name": "the document file",
+   "description": "An empty file folder used for holding documents.",
+   "at": "cubicle",
+   "properties": {
+    "length": {
+     "value": 32,
+     "min": 0,
+     "max": 32,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "desk_lamp",
+   "name": "the desk lamp",
+   "description": "A lamp intended to illuminate a desktop.",
+   "at": "cubicle",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "brightness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "sticky_notes",
+   "name": "the pile of sticky notes",
+   "description": "A pile of small adhesive paper notes, modeled as one item.",
+   "at": "cubicle",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "company_manual",
+   "name": "the thick company manual",
+   "description": "A thick bound book containing company information.",
+   "at": "cubicle",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "desk_fan",
+   "name": "the desk fan",
+   "description": "A small electric fan intended for desktop use.",
+   "at": "cubicle",
+   "properties": {
+    "operability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "computer",
+    "property": "overheating",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

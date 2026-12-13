@@ -1,0 +1,327 @@
+{
+ "worldId": "macgyver-719",
+ "set": "heldout3",
+ "worldHash": "e1e66d97164214de",
+ "ledgerHash": "d145739cd95f",
+ "auditorVersion": "adf9f9aa2166",
+ "auditor": "claude-sonnet-5-5",
+ "at": "2026-10-19T10:10:58.008Z",
+ "verdict": "fail",
+ "results": [
+  {
+   "lesson": "L1",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L2",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L3",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L4",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L5",
+   "verdict": "fail",
+   "quote": "cutting_edge"
+  },
+  {
+   "lesson": "L6",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L7",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L8",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L9",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L10",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L12",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L13",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L14",
+   "verdict": "pass"
+  }
+ ],
+ "calls": [
+  {
+   "prompt": "PROBLEM:\nYou have to peel an orange at the park for your child, but you've forgotten a knife. Tools: a spoon, a comb, a house key, a plastic fork, and a coin. Unfortunately, your house key is a modern, smooth edge key that doesn't have a sharp edge to cut with. How do you peel the orange?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-719\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"719\",\n  \"problemText\": \"You have to peel an orange at the park for your child, but you've forgotten a knife. Tools: a spoon, a comb, a house key, a plastic fork, and a coin. Unfortunately, your house key is a modern, smooth edge key that doesn't have a sharp edge to cut with. How do you peel the orange?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T04:00:22.382Z\"\n },\n \"scene\": {\n  \"id\": \"park\",\n  \"name\": \"the park\",\n  \"description\": \"A public outdoor park.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A parent preparing fruit for a child.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"orange\",\n   \"name\": \"the orange\",\n   \"description\": \"A citrus fruit with an edible interior and an outer rind.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"peel_remaining\": {\n     \"value\": 10,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"spoon\",\n   \"name\": \"the spoon\",\n   \"description\": \"An ordinary eating spoon with a rounded bowl and a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"comb\",\n   \"name\": \"the comb\",\n   \"description\": \"A handheld comb with a row of teeth.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 18,\n     \"min\": 0,\n     \"max\": 18,\n     \"unit\": \"cm\"\n    },\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"house_key\",\n   \"name\": \"the house key\",\n   \"description\": \"A modern house key with a smooth, nonsharp edge.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"plastic_fork\",\n   \"name\": \"the plastic fork\",\n   \"description\": \"A lightweight eating fork made of plastic, with prongs and a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"coin\",\n   \"name\": \"the coin\",\n   \"description\": \"A small round metal coin.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"orange\",\n    \"property\": \"peel_remaining\",\n    \"op\": \"<=\",\n    \"value\": 2\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"fail\",\"quote\":\"cutting_edge\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 11966
+   },
+   "error": null
+  },
+  {
+   "prompt": "PROBLEM:\nYou have to peel an orange at the park for your child, but you've forgotten a knife. Tools: a spoon, a comb, a house key, a plastic fork, and a coin. Unfortunately, your house key is a modern, smooth edge key that doesn't have a sharp edge to cut with. How do you peel the orange?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-719\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"719\",\n  \"problemText\": \"You have to peel an orange at the park for your child, but you've forgotten a knife. Tools: a spoon, a comb, a house key, a plastic fork, and a coin. Unfortunately, your house key is a modern, smooth edge key that doesn't have a sharp edge to cut with. How do you peel the orange?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T04:00:22.382Z\"\n },\n \"scene\": {\n  \"id\": \"park\",\n  \"name\": \"the park\",\n  \"description\": \"A public outdoor park.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A parent preparing fruit for a child.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"orange\",\n   \"name\": \"the orange\",\n   \"description\": \"A citrus fruit with an edible interior and an outer rind.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"peel_remaining\": {\n     \"value\": 10,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"spoon\",\n   \"name\": \"the spoon\",\n   \"description\": \"An ordinary eating spoon with a rounded bowl and a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"comb\",\n   \"name\": \"the comb\",\n   \"description\": \"A handheld comb with a row of teeth.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 18,\n     \"min\": 0,\n     \"max\": 18,\n     \"unit\": \"cm\"\n    },\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"house_key\",\n   \"name\": \"the house key\",\n   \"description\": \"A modern house key with a smooth, nonsharp edge.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"plastic_fork\",\n   \"name\": \"the plastic fork\",\n   \"description\": \"A lightweight eating fork made of plastic, with prongs and a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"coin\",\n   \"name\": \"the coin\",\n   \"description\": \"A small round metal coin.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"orange\",\n    \"property\": \"peel_remaining\",\n    \"op\": \"<=\",\n    \"value\": 2\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"fail\",\"quote\":\"cutting_edge\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 13981
+   },
+   "error": null
+  },
+  {
+   "prompt": "PROBLEM:\nYou have to peel an orange at the park for your child, but you've forgotten a knife. Tools: a spoon, a comb, a house key, a plastic fork, and a coin. Unfortunately, your house key is a modern, smooth edge key that doesn't have a sharp edge to cut with. How do you peel the orange?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-719\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"719\",\n  \"problemText\": \"You have to peel an orange at the park for your child, but you've forgotten a knife. Tools: a spoon, a comb, a house key, a plastic fork, and a coin. Unfortunately, your house key is a modern, smooth edge key that doesn't have a sharp edge to cut with. How do you peel the orange?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T04:00:22.382Z\"\n },\n \"scene\": {\n  \"id\": \"park\",\n  \"name\": \"the park\",\n  \"description\": \"A public outdoor park.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A parent preparing fruit for a child.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"orange\",\n   \"name\": \"the orange\",\n   \"description\": \"A citrus fruit with an edible interior and an outer rind.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"peel_remaining\": {\n     \"value\": 10,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"spoon\",\n   \"name\": \"the spoon\",\n   \"description\": \"An ordinary eating spoon with a rounded bowl and a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"comb\",\n   \"name\": \"the comb\",\n   \"description\": \"A handheld comb with a row of teeth.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 18,\n     \"min\": 0,\n     \"max\": 18,\n     \"unit\": \"cm\"\n    },\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"house_key\",\n   \"name\": \"the house key\",\n   \"description\": \"A modern house key with a smooth, nonsharp edge.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"plastic_fork\",\n   \"name\": \"the plastic fork\",\n   \"description\": \"A lightweight eating fork made of plastic, with prongs and a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"coin\",\n   \"name\": \"the coin\",\n   \"description\": \"A small round metal coin.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"orange\",\n    \"property\": \"peel_remaining\",\n    \"op\": \"<=\",\n    \"value\": 2\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"fail\",\"quote\":\"\\\"cutting_edge\\\"\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 13403
+   },
+   "error": null
+  }
+ ],
+ "votes": [
+  {
+   "verdict": "fail",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "fail",
+     "quote": "cutting_edge"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\nYou have to peel an orange at the park for your child, but you've forgotten a knife. Tools: a spoon, a comb, a house key, a plastic fork, and a coin. Unfortunately, your house key is a modern, smooth edge key that doesn't have a sharp edge to cut with. How do you peel the orange?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-719\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"719\",\n  \"problemText\": \"You have to peel an orange at the park for your child, but you've forgotten a knife. Tools: a spoon, a comb, a house key, a plastic fork, and a coin. Unfortunately, your house key is a modern, smooth edge key that doesn't have a sharp edge to cut with. How do you peel the orange?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T04:00:22.382Z\"\n },\n \"scene\": {\n  \"id\": \"park\",\n  \"name\": \"the park\",\n  \"description\": \"A public outdoor park.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A parent preparing fruit for a child.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"orange\",\n   \"name\": \"the orange\",\n   \"description\": \"A citrus fruit with an edible interior and an outer rind.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"peel_remaining\": {\n     \"value\": 10,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"spoon\",\n   \"name\": \"the spoon\",\n   \"description\": \"An ordinary eating spoon with a rounded bowl and a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"comb\",\n   \"name\": \"the comb\",\n   \"description\": \"A handheld comb with a row of teeth.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 18,\n     \"min\": 0,\n     \"max\": 18,\n     \"unit\": \"cm\"\n    },\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"house_key\",\n   \"name\": \"the house key\",\n   \"description\": \"A modern house key with a smooth, nonsharp edge.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"plastic_fork\",\n   \"name\": \"the plastic fork\",\n   \"description\": \"A lightweight eating fork made of plastic, with prongs and a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"coin\",\n   \"name\": \"the coin\",\n   \"description\": \"A small round metal coin.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"orange\",\n    \"property\": \"peel_remaining\",\n    \"op\": \"<=\",\n    \"value\": 2\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.",
+     "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"fail\",\"quote\":\"cutting_edge\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"}\n]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 11966
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "verdict": "fail",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "fail",
+     "quote": "cutting_edge"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\nYou have to peel an orange at the park for your child, but you've forgotten a knife. Tools: a spoon, a comb, a house key, a plastic fork, and a coin. Unfortunately, your house key is a modern, smooth edge key that doesn't have a sharp edge to cut with. How do you peel the orange?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-719\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"719\",\n  \"problemText\": \"You have to peel an orange at the park for your child, but you've forgotten a knife. Tools: a spoon, a comb, a house key, a plastic fork, and a coin. Unfortunately, your house key is a modern, smooth edge key that doesn't have a sharp edge to cut with. How do you peel the orange?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T04:00:22.382Z\"\n },\n \"scene\": {\n  \"id\": \"park\",\n  \"name\": \"the park\",\n  \"description\": \"A public outdoor park.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A parent preparing fruit for a child.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"orange\",\n   \"name\": \"the orange\",\n   \"description\": \"A citrus fruit with an edible interior and an outer rind.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"peel_remaining\": {\n     \"value\": 10,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"spoon\",\n   \"name\": \"the spoon\",\n   \"description\": \"An ordinary eating spoon with a rounded bowl and a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"comb\",\n   \"name\": \"the comb\",\n   \"description\": \"A handheld comb with a row of teeth.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 18,\n     \"min\": 0,\n     \"max\": 18,\n     \"unit\": \"cm\"\n    },\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"house_key\",\n   \"name\": \"the house key\",\n   \"description\": \"A modern house key with a smooth, nonsharp edge.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"plastic_fork\",\n   \"name\": \"the plastic fork\",\n   \"description\": \"A lightweight eating fork made of plastic, with prongs and a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"coin\",\n   \"name\": \"the coin\",\n   \"description\": \"A small round metal coin.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"orange\",\n    \"property\": \"peel_remaining\",\n    \"op\": \"<=\",\n    \"value\": 2\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.",
+     "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"fail\",\"quote\":\"cutting_edge\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"}\n]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 13981
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "verdict": "fail",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "fail",
+     "quote": "\"cutting_edge\""
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\nYou have to peel an orange at the park for your child, but you've forgotten a knife. Tools: a spoon, a comb, a house key, a plastic fork, and a coin. Unfortunately, your house key is a modern, smooth edge key that doesn't have a sharp edge to cut with. How do you peel the orange?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-719\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"719\",\n  \"problemText\": \"You have to peel an orange at the park for your child, but you've forgotten a knife. Tools: a spoon, a comb, a house key, a plastic fork, and a coin. Unfortunately, your house key is a modern, smooth edge key that doesn't have a sharp edge to cut with. How do you peel the orange?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T04:00:22.382Z\"\n },\n \"scene\": {\n  \"id\": \"park\",\n  \"name\": \"the park\",\n  \"description\": \"A public outdoor park.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A parent preparing fruit for a child.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"orange\",\n   \"name\": \"the orange\",\n   \"description\": \"A citrus fruit with an edible interior and an outer rind.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"peel_remaining\": {\n     \"value\": 10,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 8,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"spoon\",\n   \"name\": \"the spoon\",\n   \"description\": \"An ordinary eating spoon with a rounded bowl and a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"comb\",\n   \"name\": \"the comb\",\n   \"description\": \"A handheld comb with a row of teeth.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 18,\n     \"min\": 0,\n     \"max\": 18,\n     \"unit\": \"cm\"\n    },\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"house_key\",\n   \"name\": \"the house key\",\n   \"description\": \"A modern house key with a smooth, nonsharp edge.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"plastic_fork\",\n   \"name\": \"the plastic fork\",\n   \"description\": \"A lightweight eating fork made of plastic, with prongs and a handle.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"coin\",\n   \"name\": \"the coin\",\n   \"description\": \"A small round metal coin.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"cutting_edge\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"orange\",\n    \"property\": \"peel_remaining\",\n    \"op\": \"<=\",\n    \"value\": 2\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.",
+     "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"fail\",\"quote\":\"\\\"cutting_edge\\\"\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"}\n]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 13403
+     },
+     "error": null
+    }
+   ]
+  }
+ ]
+}

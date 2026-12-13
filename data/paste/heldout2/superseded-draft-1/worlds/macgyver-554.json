@@ -1,0 +1,124 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-554",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "554",
+  "problemText": "You need to arrange your files but your file rack is not available. Tools available are stack of books, a shoebox (filled with miscellaneous items), metal paperclips, and rubber bands. How can you manage the filing given that the shoebox is out of limits?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger fffc197baec9",
+  "at": "2026-10-18T23:09:50.935Z"
+ },
+ "scene": {
+  "id": "filing_area",
+  "name": "the filing area",
+  "description": "An area where files need organizing. The usual file rack is unavailable. A shoebox is already filled with miscellaneous items and is out of limits for the filing task."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to arrange your files without using the unavailable rack or the occupied shoebox."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "files",
+   "name": "the files",
+   "description": "A group of files requiring arrangement, modeled together as one item.",
+   "at": "filing_area",
+   "properties": {
+    "organization": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "books",
+   "name": "the books",
+   "description": "A stack of books, modeled together as one item.",
+   "at": "filing_area",
+   "properties": {}
+  },
+  {
+   "id": "shoebox",
+   "name": "the shoebox",
+   "description": "A cardboard shoebox filled with miscellaneous items.",
+   "at": "filing_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paperclips",
+   "name": "the paperclips",
+   "description": "A group of metal paperclips, modeled together as one item.",
+   "at": "filing_area",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_bands",
+   "name": "the rubber bands",
+   "description": "A group of flexible rubber bands, modeled together as one item.",
+   "at": "filing_area",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 8,
+     "max": 16,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "files",
+    "property": "organization",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

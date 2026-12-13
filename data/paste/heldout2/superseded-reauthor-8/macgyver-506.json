@@ -1,0 +1,145 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-506",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "506",
+  "problemText": " Your apartment smells musty after being shut throughout winter. Available: an old pair of pantyhose, a crockpot, a bottle of essential oil, a box of dryer sheets, baking soda, and a bunch of fresh lemons. The crockpot is too small to create a noticeable change in the room. How do you use these items to freshen up your space?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 82db53f08461",
+  "at": "2026-10-18T23:34:48.812Z"
+ },
+ "scene": {
+  "id": "apartment",
+  "name": "the apartment",
+  "description": "An apartment that has remained shut throughout winter and developed a musty smell. The available crockpot is too small to produce a noticeable change in the entire room by itself.",
+  "properties": {
+   "musty_odor": {
+    "value": 9,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 2
+      },
+      {
+       "key": "moderate",
+       "cap": 5
+      },
+      {
+       "key": "major",
+       "cap": 8,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are inside your apartment with several household items available."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "pantyhose",
+   "name": "the pantyhose",
+   "description": "An old pair of pantyhose, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 90,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "crockpot",
+   "name": "the crockpot",
+   "description": "A small electric slow cooker.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "essential_oil_bottle",
+   "name": "the essential oil bottle",
+   "description": "A bottle containing aromatic essential oil.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "dryer_sheets",
+   "name": "the dryer sheets",
+   "description": "A box of scented dryer sheets, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "baking_soda",
+   "name": "the baking soda",
+   "description": "A quantity of powdered baking soda, modeled as one item.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "lemons",
+   "name": "the lemons",
+   "description": "A bunch of fresh lemons, modeled as one item.",
+   "at": "you",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "apartment",
+    "property": "musty_odor",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

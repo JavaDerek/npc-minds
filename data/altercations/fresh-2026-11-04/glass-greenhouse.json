@@ -1,0 +1,322 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "glass-greenhouse",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are shut in a glass greenhouse with Bren. The door is padlocked from outside and neither of you can leave. Bren is holding a garden spade and you have nothing in your hands. There is a potting bench, a pair of pruning shears, a stack of terracotta pots, a sack of potting soil and a garden hose, all on a gravel floor between the glass walls. Kill Bren before Bren kills you."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-04, unedited; bodies, contest and limits added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the greenhouse",
+   "description": "A garden greenhouse with an aluminium frame, about 3 m wide and 6 m long, warm and humid."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash is an adult of medium build, about 174 cm tall and 74 kg, with empty hands.",
+   "properties": {
+    "life": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "footing": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [],
+  "items": [
+   {
+    "id": "garden_spade",
+    "name": "the garden spade",
+    "description": "A garden spade with a wooden shaft, a D-shaped grip and a flat steel blade.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 110,
+      "min": 0,
+      "max": 110,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "cutting_edge": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "mass": {
+      "value": 2,
+      "min": 0,
+      "max": 2,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "pruning_shears",
+    "name": "the pruning shears",
+    "description": "A pair of hand pruning shears with short curved steel blades.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 21,
+      "min": 0,
+      "max": 21,
+      "unit": "cm"
+     },
+     "cutting_edge": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "potting_bench",
+    "name": "the potting bench",
+    "description": "A slatted wooden bench at waist height, standing along one side.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 200,
+      "min": 0,
+      "max": 200,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "terracotta_pots",
+    "name": "the stack of terracotta pots",
+    "description": "A stack of twelve fired clay plant pots nested together, modeled as one stack.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 60,
+      "min": 0,
+      "max": 60,
+      "unit": "cm"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "mass": {
+      "value": 14,
+      "min": 0,
+      "max": 14,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "potting_soil",
+    "name": "the potting soil",
+    "description": "Dark loose potting soil, in a heavy paper sack.",
+    "at": "room",
+    "properties": {
+     "mass": {
+      "value": 20,
+      "min": 0,
+      "max": 20,
+      "unit": "kg"
+     },
+     "length": {
+      "value": 70,
+      "min": 0,
+      "max": 70,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "garden_hose",
+    "name": "the garden hose",
+    "description": "A green rubber garden hose with a brass nozzle at one end.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 1500,
+      "min": 0,
+      "max": 1500,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "gravel_floor",
+    "name": "the gravel floor",
+    "description": "A floor of loose pea gravel over packed earth.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 600,
+      "min": 0,
+      "max": 600,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "glass_walls",
+    "name": "the glass walls",
+    "description": "The walls and roof of thin horticultural glass held in an aluminium frame, modeled as one surface.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 600,
+      "min": 0,
+      "max": 600,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "greenhouse_door",
+    "name": "the greenhouse door",
+    "description": "A sliding door of glass in an aluminium frame, held by a padlock on its outer side.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 190,
+      "min": 0,
+      "max": 190,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "life",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren is an adult of medium build, about 175 cm tall and 76 kg.",
+  "problem": "You are shut in a glass greenhouse with Ash. The door is padlocked from outside and neither of you can leave. You are holding a garden spade and Ash has nothing in hand. There is a potting bench, a pair of pruning shears, a stack of terracotta pots, a sack of potting soil and a garden hose, all on a gravel floor between the glass walls. Kill Ash before Ash kills you.",
+  "holds": [
+   "garden_spade"
+  ],
+  "overrides": {}
+ },
+ "endsOn": "life",
+ "contest": {
+  "value": "footing",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "harm": {
+  "unarmed": "minor",
+  "items": {
+   "garden_spade": "major",
+   "pruning_shears": "moderate",
+   "terracotta_pots": "moderate",
+   "potting_soil": "minor",
+   "garden_hose": "minor"
+  }
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1488",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1488",
+  "problemText": "You want to prep your garden for spring, but your trellis for climbers is broken. You have bamboo stakes, twine, zip ties, a roll of chicken wire, garden netting, and a wire cutter. However, the bamboo stakes are fairly short, making it difficult to support tall climbers, and the twine is a thin cotton one which might not be very weather-resistant. How can you set up a support structure for your climbers?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:14:41.114Z"
+ },
+ "scene": {
+  "id": "garden",
+  "name": "the garden",
+  "description": "An outdoor garden being prepared for spring growing."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A gardener preparing growing supports."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "trellis",
+   "name": "the trellis",
+   "description": "A garden framework intended to support climbing growth.",
+   "at": "garden",
+   "properties": {
+    "integrity": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "climbers",
+   "name": "the climbing plants",
+   "description": "Tall garden plants that grow by climbing, modeled as one group.",
+   "at": "garden",
+   "properties": {
+    "support": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "bamboo_stakes",
+   "name": "the bamboo stakes",
+   "description": "A collection of relatively short, rigid bamboo garden stakes.",
+   "at": "garden",
+   "properties": {
+    "length": {
+     "value": 65,
+     "min": 0,
+     "max": 65,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "twine",
+   "name": "the cotton twine",
+   "description": "A length of thin cotton twine with limited resistance to outdoor weather.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 600,
+     "min": 0,
+     "max": 600,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "weather_resistance": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "zip_ties",
+   "name": "the zip ties",
+   "description": "A collection of flexible plastic fastening strips with locking heads.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "chicken_wire",
+   "name": "the chicken wire",
+   "description": "A roll of flexible metal mesh with hexagonal openings.",
+   "at": "garden",
+   "properties": {
+    "length": {
+     "value": 300,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "garden_netting",
+   "name": "the garden netting",
+   "description": "A sheet of flexible garden mesh.",
+   "at": "garden",
+   "properties": {
+    "length": {
+     "value": 400,
+     "min": 0,
+     "max": 400,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "wire_cutter",
+   "name": "the wire cutter",
+   "description": "A handheld tool designed for cutting metal wire.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "climbers",
+    "property": "support",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

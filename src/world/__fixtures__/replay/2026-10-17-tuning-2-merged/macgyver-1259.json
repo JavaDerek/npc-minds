@@ -1,0 +1,209 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1259",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1259",
+  "problemText": "You have a broken coffee table, a set of books, a lamp, a deck of cards, a chalk, a blanket, a placemat, a stapler, and a feather duster. The only problem is, the books are softcover and thus cannot maintain balance when stacked together. How can you still set up a place to put your lamp?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.130Z"
+ },
+ "scene": {
+  "id": "furnishing_setting",
+  "name": "the furnishing setting",
+  "description": "The surrounding location is unspecified."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are arranging a usable furnishing setup."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "coffee_table",
+   "name": "the broken coffee table",
+   "description": "The coffee table is broken.",
+   "at": "furnishing_setting",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "integrity": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "books",
+   "name": "the set of softcover books",
+   "description": "The softcover books are modeled as one aggregate set that cannot maintain balance when stacked.",
+   "at": "you",
+   "properties": {
+    "stack_stability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "lamp",
+   "name": "the lamp",
+   "description": "The lamp needs a stable placement.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "stability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "card_deck",
+   "name": "the deck of cards",
+   "description": "The cards are modeled as one aggregate deck with an unspecified count.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 9,
+     "min": 0,
+     "max": 9,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "chalk",
+   "name": "the chalk",
+   "description": "One piece of chalk is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "blanket",
+   "name": "the blanket",
+   "description": "A blanket is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "placemat",
+   "name": "the placemat",
+   "description": "A placemat is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "stapler",
+   "name": "the stapler",
+   "description": "A stapler is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "feather_duster",
+   "name": "the feather duster",
+   "description": "A feather duster is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "item": "lamp",
+    "at": "furnishing_setting"
+   },
+   {
+    "entity": "lamp",
+    "property": "stability",
+    "op": "==",
+    "value": 10
+   }
+  ]
+ }
+}

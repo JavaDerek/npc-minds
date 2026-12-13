@@ -1,0 +1,230 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1726",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1726",
+  "problemText": "You want to do squats with additional load but don't have your weighted vest. You have a backpack with torn sides, bags of rice that could spill, dumbbells that are too heavy to hold while doing squats, empty bottles with no caps to seal them, and fragile ropes. The backpack has a broken latch so it cannot close; hence, the rice bags may spill out during the exercise. How do you create a weighted squat setup?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:06:44.294Z"
+ },
+ "scene": {
+  "id": "exercise_area",
+  "name": "the exercise area",
+  "description": "An open area suitable for performing squats.",
+  "properties": {
+   "weighted_squat_readiness": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 2
+      },
+      {
+       "key": "moderate",
+       "cap": 5
+      },
+      {
+       "key": "major",
+       "cap": 10,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing to exercise with additional weight."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "backpack",
+   "name": "the backpack",
+   "description": "A fabric backpack with sides and a fastening latch.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "side_damage": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "latch_function": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "rice_bags",
+   "name": "the bags of rice",
+   "description": "A collection of bags containing loose rice.",
+   "at": "you",
+   "properties": {
+    "spill_risk": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "dumbbells",
+   "name": "the dumbbells",
+   "description": "A collection of exercise dumbbells too heavy to hold while performing squats.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "bottles",
+   "name": "the bottles",
+   "description": "A collection of uncapped bottles.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fill_level": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "ropes",
+   "name": "the ropes",
+   "description": "A collection of fragile ropes.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "exercise_area",
+    "property": "weighted_squat_readiness",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

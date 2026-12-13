@@ -1,0 +1,225 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1840",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1840",
+  "problemText": "You need to give your stubborn dog his vital medication, but he refuses to take it orally. Sadly, you don't have pill pockets. You do have a bristly hairbrush, a loaf of multigrain bread, a plastic cup with a tight lid, a jar of creamy peanut butter, a dog leash, and a sharp kitchen knife. However, your dog, unfortunately, has a severe allergy to peanut butter. How can you tactfully administer the pill to your dog using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:30:18.924Z"
+ },
+ "scene": {
+  "id": "domestic_area",
+  "name": "the domestic area",
+  "description": "A domestic setting with ordinary household objects."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person responsible for administering medication."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "dog",
+   "name": "the dog",
+   "description": "A dog with a severe allergy to peanut butter.",
+   "at": "domestic_area",
+   "properties": {
+    "medication_received": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "pill_acceptance": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "peanut_allergy_severity": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "medication_pill",
+   "name": "the medication pill",
+   "description": "A pill containing vital medication.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "hairbrush",
+   "name": "the hairbrush",
+   "description": "A hairbrush with bristles.",
+   "at": "domestic_area",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "bread_loaf",
+   "name": "the bread loaf",
+   "description": "A loaf of multigrain bread.",
+   "at": "domestic_area",
+   "properties": {}
+  },
+  {
+   "id": "plastic_cup",
+   "name": "the plastic cup",
+   "description": "A plastic drinking cup.",
+   "at": "domestic_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cup_lid",
+   "name": "the cup lid",
+   "description": "A lid that fits tightly.",
+   "at": "domestic_area",
+   "properties": {
+    "tightness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "peanut_butter_jar",
+   "name": "the peanut butter jar",
+   "description": "A jar containing creamy peanut butter.",
+   "at": "domestic_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "dog_leash",
+   "name": "the dog leash",
+   "description": "A leash intended for a dog.",
+   "at": "domestic_area",
+   "properties": {
+    "length": {
+     "value": 170,
+     "min": 0,
+     "max": 170,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "kitchen_knife",
+   "name": "the kitchen knife",
+   "description": "A kitchen knife with a sharp blade.",
+   "at": "domestic_area",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "dog",
+    "property": "medication_received",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

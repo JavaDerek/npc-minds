@@ -1,0 +1,279 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1613",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1613",
+  "problemText": "You need to display a sign on a high lamp post on a city street, but you don't have a ladder or any suitable adhesive. You do have a broken pencil with no eraser left, a non-sticky Post-it note which can't hold weight by itself, a flimsy broom with uneven bristles, a piece of chewing gum that hardens quickly, a hook-shaped coat hanger made of thin wire, and duct tape that's not sticky due to the scorching heat. How would you manage to place the sign?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2e01e7fe081918cfe622aa6b24aaa, the 'continue' reply)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:52:43.576Z"
+ },
+ "scene": {
+  "id": "city_street",
+  "name": "the city street",
+  "description": "The city street is under scorching heat."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are working in scorching heat without a ladder."
+ },
+ "places": [
+  {
+   "id": "high_post_position",
+   "name": "the high display position",
+   "description": "The display position is beyond unaided reach.",
+   "properties": {
+    "distance": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "street_surface",
+   "name": "the street surface",
+   "description": "The street surface is present.",
+   "at": "city_street",
+   "properties": {}
+  },
+  {
+   "id": "lamp_post",
+   "name": "the high lamp post",
+   "description": "The lamp post is high.",
+   "at": "city_street",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "sign",
+   "name": "the sign",
+   "description": "The sign has not yet been displayed.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "broken_pencil",
+   "name": "the broken pencil",
+   "description": "The pencil is broken and has no eraser left.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "post_it",
+   "name": "the non-sticky Post-it note",
+   "description": "The Post-it note is non-sticky and cannot hold weight by itself.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 7.5,
+     "min": 0,
+     "max": 7.5,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sticky": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "broom",
+   "name": "the flimsy broom",
+   "description": "The broom is flimsy and has uneven bristles.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "strength": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "chewing_gum",
+   "name": "the quickly hardening chewing gum",
+   "description": "The chewing gum hardens quickly.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    },
+    "hardening_time": {
+     "value": 30,
+     "min": 0,
+     "max": 300,
+     "unit": "s"
+    },
+    "hardness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "sticky": {
+     "value": 6,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "coat_hanger",
+   "name": "the hook-shaped wire coat hanger",
+   "description": "The coat hanger is hook-shaped and made of thin wire.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 42,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the heat-affected duct tape",
+   "description": "The duct tape is not sticky because of the scorching heat.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sticky": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "item": "sign",
+    "at": "high_post_position"
+   },
+   {
+    "item": "sign",
+    "joinedTo": "lamp_post",
+    "join": "attached"
+   }
+  ]
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-623",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "623",
+  "problemText": "You need to roll out a dough, but can't find your rolling pin. Available tools include: a dirty wine bottle that you can't clean, a large flashlight, a glass jar full of pickles also can't be cleaned, a long metal pipe with an irregular surface, a bicycle tire pump, and an old newspaper roll. How do you roll the dough with these limitations?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.182Z"
+ },
+ "scene": {
+  "id": "dough_preparation",
+  "name": "the preparation area",
+  "description": "This is the setting for a food-preparation task."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to roll dough and cannot find your rolling pin."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "dough",
+   "name": "the dough",
+   "description": "This dough needs to be rolled out.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "rolling_completion": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wine_bottle",
+   "name": "the dirty wine bottle",
+   "description": "This wine bottle is dirty and cannot be cleaned.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the large flashlight",
+   "description": "This is the available large flashlight.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "pickle_jar",
+   "name": "the glass jar of pickles",
+   "description": "This glass jar is full of pickles and cannot be cleaned.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "metal_pipe",
+   "name": "the long metal pipe",
+   "description": "This long metal pipe has an irregular surface.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bicycle_pump",
+   "name": "the bicycle tire pump",
+   "description": "This is the available bicycle tire pump.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 55,
+     "min": 0,
+     "max": 55,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "newspaper_roll",
+   "name": "the old newspaper roll",
+   "description": "This is the available roll of old newspaper, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "dough",
+    "property": "rolling_completion",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

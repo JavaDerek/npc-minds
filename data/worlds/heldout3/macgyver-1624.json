@@ -1,0 +1,258 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1624",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1624",
+  "problemText": "While camping, you notice your tent has a small but perfectly round hole. You have a thin, translucent plastic bag which has a few small pinhole tears, a metallic thermal blanket that's bulky and doesn’t fold easily, some watery insect repellent, a small, lightweight plastic shovel, a large, heavy-duty flashlight, and a short strip of duct tape with a dirty, hence less adhesive, backside. How would you improvisationally fix the hole to prevent water from seeping in during an upcoming heavy rain forecast?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:58:04.665Z"
+ },
+ "scene": {
+  "id": "campsite",
+  "name": "the campsite",
+  "description": "An outdoor camping area exposed to the weather."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person camping outdoors."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "tent",
+   "name": "the tent",
+   "description": "A fabric camping tent providing shelter from the weather.",
+   "at": "campsite",
+   "properties": {
+    "hole_opening": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "hole_roundness": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "plastic_bag",
+   "name": "the plastic bag",
+   "description": "A thin, translucent plastic bag.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "tears": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "thermal_blanket",
+   "name": "the thermal blanket",
+   "description": "A bulky metallic thermal blanket made from material that does not fold easily.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 210,
+     "min": 0,
+     "max": 210,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "rigidity": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "insect_repellent",
+   "name": "the insect repellent",
+   "description": "A quantity of watery insect repellent.",
+   "at": "you",
+   "properties": {
+    "viscosity": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "plastic_shovel",
+   "name": "the plastic shovel",
+   "description": "A small, lightweight plastic shovel.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A large, heavy-duty flashlight.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "A short strip of duct tape with an adhesive backside.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "stickiness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "dirtiness": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "tent",
+    "property": "hole_opening",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

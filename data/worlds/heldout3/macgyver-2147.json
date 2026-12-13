@@ -1,0 +1,303 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-2147",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "2147",
+  "problemText": "You have a vintage table lamp with a broken switch and a delicate glass base that can't be touched due to your slightly perforated rubber gloves, making you susceptible to an electric shock. Among your belongings is a resistant piece of wire, rigid rubber gloves with small holes, rust-resistant pliers, a stick of fragrant mint gum, thin and easily torn aluminum foil, and a fully charged cell phone. How can you safely turn on the lamp without touching the switch or disrupting the glass base?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:06:44.294Z"
+ },
+ "scene": {
+  "id": "lamp_area",
+  "name": "the lamp area",
+  "description": "An indoor area containing a vintage electrical table lamp."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person working with an electrical household appliance."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "table_lamp",
+   "name": "the table lamp",
+   "description": "A vintage electrical table lamp.",
+   "at": "lamp_area",
+   "properties": {
+    "safe_illumination": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "lamp_switch",
+   "name": "the lamp switch",
+   "description": "An electrical on-off switch.",
+   "at": "lamp_area",
+   "properties": {
+    "functionality": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "direct_contact": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "glass_base",
+   "name": "the glass base",
+   "description": "A delicate glass supporting base.",
+   "at": "lamp_area",
+   "properties": {
+    "disturbance": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wire",
+   "name": "the wire",
+   "description": "A resistant piece of wire.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_gloves",
+   "name": "the rubber gloves",
+   "description": "A pair of rigid rubber gloves.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "perforation": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "pliers",
+   "name": "the pliers",
+   "description": "A rust-resistant pair of metal pliers.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "mint_gum",
+   "name": "the mint gum",
+   "description": "A stick of fragrant mint-flavored chewing gum.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 7,
+     "min": 0,
+     "max": 7,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "aluminum_foil",
+   "name": "the aluminum foil",
+   "description": "A thin sheet of aluminum foil that tears easily.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cell_phone",
+   "name": "the cell phone",
+   "description": "A portable rechargeable cell phone.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "battery_charge": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "percent"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "table_lamp",
+    "property": "safe_illumination",
+    "op": ">=",
+    "value": 8
+   },
+   {
+    "entity": "lamp_switch",
+    "property": "direct_contact",
+    "op": "==",
+    "value": 0
+   },
+   {
+    "entity": "glass_base",
+    "property": "disturbance",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

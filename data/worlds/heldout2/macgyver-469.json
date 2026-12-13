@@ -1,0 +1,257 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-469",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "469",
+  "problemText": " You accidentally dropped a glass in your kitchen, and small shards are scattered on the floor. Your vacuum cleaner is out of order. Tools available to you include a lint roller, a wet cloth, a pair of tongs, a sticky tape, and a broom with broken bristles. However, the glass was shattered into extremely fine pieces that are too small to be picked up by the sticky tape. How do you clean up the glass shards using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 488f7bd0b7e1",
+  "at": "2026-10-19T00:50:27.873Z"
+ },
+ "scene": {
+  "id": "kitchen",
+  "name": "the kitchen",
+  "description": "A kitchen with a floor."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person in the kitchen."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "kitchen_floor",
+   "name": "the kitchen floor",
+   "description": "A kitchen floor.",
+   "at": "kitchen",
+   "properties": {
+    "glass_debris": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "fragment_size": {
+     "value": 0.3,
+     "min": 0,
+     "max": 0.3,
+     "unit": "mm"
+    }
+   }
+  },
+  {
+   "id": "vacuum_cleaner",
+   "name": "the vacuum cleaner",
+   "description": "A vacuum cleaner.",
+   "at": "kitchen",
+   "properties": {
+    "functionality": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "lint_roller",
+   "name": "the lint roller",
+   "description": "A lint roller.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "wet_cloth",
+   "name": "the wet cloth",
+   "description": "A cleaning cloth.",
+   "at": "you",
+   "properties": {
+    "wetness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "tongs",
+   "name": "the tongs",
+   "description": "A pair of tongs.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "sticky_tape",
+   "name": "the sticky tape",
+   "description": "A roll of sticky tape.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 1000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fine_shard_pickup": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "broom",
+   "name": "the broom",
+   "description": "A broom with bristles.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 130,
+     "min": 0,
+     "max": 130,
+     "unit": "cm"
+    },
+    "bristle_integrity": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "kitchen_floor",
+    "property": "glass_debris",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,277 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1923",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1923",
+  "problemText": "You need to paint a room but don't have a paintbrush. You have a long stick that is bamboo-made, lightweight and flexible, it becomes flimsy and is not able to hold the weight of the roller when it is saturated with paint. Besides, you have a circular coffee filter, a roller without a handle having a small hole for attaching to the handle, a metallic clothes hanger, a plastic straw, and duct tape. The duct tape, slightly old and dusty, has lost its adhesiveness and is not sticky enough to hold them together. How will you paint the room?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:58:04.665Z"
+ },
+ "scene": {
+  "id": "room",
+  "name": "the room",
+  "description": "An interior room with walls to be painted."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person undertaking an interior painting task."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "room_walls",
+   "name": "the room walls",
+   "description": "The interior wall surfaces of the room, modeled as one item.",
+   "at": "room",
+   "properties": {
+    "paint_coverage": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "bamboo_stick",
+   "name": "the bamboo stick",
+   "description": "A long, lightweight, flexible stick made from bamboo.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "load_support": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "coffee_filter",
+   "name": "the coffee filter",
+   "description": "A circular coffee filter made from porous material.",
+   "at": "you",
+   "properties": {
+    "diameter": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paint_roller",
+   "name": "the paint roller",
+   "description": "A cylindrical paint roller with a small hole for attaching a handle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "attachment_hole_diameter": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "clothes_hanger",
+   "name": "the clothes hanger",
+   "description": "A metallic clothes hanger.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_straw",
+   "name": "the plastic straw",
+   "description": "A hollow plastic drinking straw.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "A length of duct tape with an adhesive surface.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "stickiness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "dustiness": {
+     "value": 6,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "paint",
+   "name": "the paint",
+   "description": "Paint intended for coating interior surfaces.",
+   "at": "room",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "room_walls",
+    "property": "paint_coverage",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

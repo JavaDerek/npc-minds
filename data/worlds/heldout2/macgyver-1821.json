@@ -1,0 +1,378 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1821",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1821",
+  "problemText": "Your boat is drifting dangerously close to sharp rocks and the engine has failed. On board you have a large, thin plastic bag, a broken glass bottle with sharp edges, a surfboard with a long crack along its middle, a 10ft piece of medium-thickness rope that's worn out at ends, a wooden paddle with a loose handle that wobbles when moved, and a large, deflated inflatable ring with a slow leak. There's a persistent wind pushing you towards the rocks. How can you steer clear of the rocks?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:30:18.924Z"
+ },
+ "scene": {
+  "id": "rocky_water",
+  "name": "the rocky water",
+  "description": "A stretch of water near sharp rocks, with persistent wind blowing toward the rocks."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person aboard a boat."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "boat",
+   "name": "the boat",
+   "description": "A watercraft carrying a person and equipment.",
+   "at": "rocky_water",
+   "properties": {
+    "rock_collision_risk": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "engine",
+   "name": "the engine",
+   "description": "A boat engine.",
+   "at": "rocky_water",
+   "properties": {
+    "functionality": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "plastic_bag",
+   "name": "the plastic bag",
+   "description": "A large bag made of thin plastic.",
+   "at": "rocky_water",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "glass_bottle",
+   "name": "the glass bottle",
+   "description": "A glass bottle with sharp broken edges.",
+   "at": "rocky_water",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "integrity": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "surfboard",
+   "name": "the surfboard",
+   "description": "A surfboard.",
+   "at": "rocky_water",
+   "properties": {
+    "length": {
+     "value": 240,
+     "min": 0,
+     "max": 240,
+     "unit": "cm"
+    },
+    "damage": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "rope",
+   "name": "the rope",
+   "description": "A medium-thickness rope measuring ten feet.",
+   "at": "rocky_water",
+   "properties": {
+    "length": {
+     "value": 304.8,
+     "min": 0,
+     "max": 304.8,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "end_wear": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wooden_paddle",
+   "name": "the wooden paddle",
+   "description": "A wooden paddle with a handle.",
+   "at": "rocky_water",
+   "properties": {
+    "length": {
+     "value": 140,
+     "min": 0,
+     "max": 140,
+     "unit": "cm"
+    },
+    "handle_tightness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "inflatable_ring",
+   "name": "the inflatable ring",
+   "description": "A large inflatable flotation ring.",
+   "at": "rocky_water",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "inflation": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "leak": {
+     "value": 5,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "sharp_rocks",
+   "name": "the sharp rocks",
+   "description": "A group of sharp rocks in the water.",
+   "at": "rocky_water",
+   "properties": {
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "boat",
+    "property": "rock_collision_risk",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

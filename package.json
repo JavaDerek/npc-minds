@@ -1,0 +1,42 @@
+{
+  "name": "npc-minds",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The repeatable open-world NPC pattern on run-dmcp: the world is data the engine holds, the NPC plans in prose and acts one step at a time, a stronger model referees each step in closed keys, and code reads the outcome from state. Belongs to no game.",
+  "license": "MIT",
+  "author": "Derek Ferguson",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit",
+    "draw-heldout": "tsx src/heldout/drawCli.ts",
+    "draw-set": "tsx src/heldout/drawSetCli.ts",
+    "author": "tsx src/author/authorCli.ts",
+    "play": "tsx src/cli/playCli.ts",
+    "lab": "tsx src/lab/labCli.ts",
+    "score": "tsx src/score/scoreCli.ts",
+    "audit-packet": "tsx src/audit/auditCli.ts",
+    "paste": "tsx src/author/pasteCli.ts",
+    "check-worlds": "tsx src/world/checkCli.ts",
+    "audit-worlds": "tsx src/audit/chairCli.ts",
+    "build-referee-set": "tsx src/refereeSet/buildCli.ts",
+    "score-referee": "tsx src/refereeSet/scoreCli.ts"
+  },
+  "dependencies": {
+    "run-dmcp": "0.11.0",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "@types/better-sqlite3": "9.6.0",
+    "@types/node": "22.20.2",
+    "eslint": "9.39.5",
+    "tsx": "4.23.13",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.70.0",
+    "vitest": "4.1.11"
+  }
+}

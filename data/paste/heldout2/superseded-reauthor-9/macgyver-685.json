@@ -1,0 +1,231 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-685",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "685",
+  "problemText": "You accidentally spilled wine on the hotel's white carpet. Available tools: a disposable coffee filter, white vinegar, a hairdryer, a spoon, a dish soap bottle, toothpaste, a cotton towel, and a coffee pot. Unfortunately, the vinegar is too diluted, and the material of the carpet doesn't absorb liquids well. How can you clean the wine stain using only these tools?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:20:17.195Z"
+ },
+ "scene": {
+  "id": "hotel_room",
+  "name": "the hotel room",
+  "description": "An interior room in a hotel."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are staying in a hotel room and need to clean a carpet."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "white_carpet",
+   "name": "the white carpet",
+   "description": "A white hotel carpet made from a material with limited liquid absorption.",
+   "at": "hotel_room",
+   "properties": {
+    "length": {
+     "value": 250,
+     "min": 0,
+     "max": 250,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "wine_stain": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "liquid_absorption": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "coffee_filter",
+   "name": "the coffee filter",
+   "description": "A disposable coffee filter.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "white_vinegar",
+   "name": "the white vinegar",
+   "description": "A quantity of white vinegar.",
+   "at": "you",
+   "properties": {
+    "concentration": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hairdryer",
+   "name": "the hairdryer",
+   "description": "An electric hairdryer.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "spoon",
+   "name": "the spoon",
+   "description": "A handheld spoon.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "dish_soap_bottle",
+   "name": "the dish soap bottle",
+   "description": "A bottle containing dish soap.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "toothpaste",
+   "name": "the toothpaste",
+   "description": "A quantity of toothpaste.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "cotton_towel",
+   "name": "the cotton towel",
+   "description": "A towel made from cotton fabric.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 65,
+     "min": 0,
+     "max": 65,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "coffee_pot",
+   "name": "the coffee pot",
+   "description": "A coffee pot with an interior that can hold liquid.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "white_carpet",
+    "property": "wine_stain",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

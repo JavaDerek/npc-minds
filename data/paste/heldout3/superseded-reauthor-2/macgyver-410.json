@@ -1,0 +1,200 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-410",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "410",
+  "problemText": " Your wooden bed frame sports a conspicuous scratch that you wish to make less obvious. Tools available: a purse, a drinking glass, a post-it pad, a tube of clear glue, a bag of rubber bands, and a tube of lip balm. Unfortunately, the clear glue tube is dried up and can’t be used. How can you make the scratch less apparent using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:52:10.163Z"
+ },
+ "scene": {
+  "id": "bedroom",
+  "name": "the bedroom",
+  "description": "A bedroom containing furniture and personal belongings."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person working with household belongings."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "bed_frame",
+   "name": "the wooden bed frame",
+   "description": "A bed frame made from wood.",
+   "at": "bedroom",
+   "properties": {
+    "scratch_visibility": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "purse",
+   "name": "the purse",
+   "description": "A purse for carrying personal belongings.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "drinking_glass",
+   "name": "the drinking glass",
+   "description": "A drinking glass with an open interior.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "height": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "post_it_pad",
+   "name": "the post-it pad",
+   "description": "A pad of small adhesive-backed paper notes.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "clear_glue",
+   "name": "the tube of clear glue",
+   "description": "A tube containing clear glue.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "flowability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "rubber_bands",
+   "name": "the bag of rubber bands",
+   "description": "A bag containing a group of elastic rubber bands, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "lip_balm",
+   "name": "the tube of lip balm",
+   "description": "A tube of lip balm.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "bed_frame",
+    "property": "scratch_visibility",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

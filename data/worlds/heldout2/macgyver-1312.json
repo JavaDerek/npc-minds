@@ -1,0 +1,274 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1312",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1312",
+  "problemText": "You're having a picnic in the dining room and accidentally knock over a bottle of mustard, causing a large sticky mess on the floor. The only items available are a napkin, a spatula, a plastic fork, a piece of bread, a stack of paper plates, and a sponge that is soaked in a soapy solution. How can you effectively clean up the mustard spill without leaving any residue behind using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:21:43.372Z"
+ },
+ "scene": {
+  "id": "dining_room",
+  "name": "the dining room",
+  "description": "A dining room being used for a picnic."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are having a picnic."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "floor",
+   "name": "the floor",
+   "description": "The dining room floor.",
+   "at": "dining_room",
+   "properties": {
+    "mustard_residue": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "mustard_bottle",
+   "name": "the mustard bottle",
+   "description": "A bottle that holds mustard.",
+   "at": "dining_room",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "uprightness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "napkin",
+   "name": "the napkin",
+   "description": "A single napkin.",
+   "at": "dining_room",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "spatula",
+   "name": "the spatula",
+   "description": "A handheld kitchen spatula.",
+   "at": "dining_room",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_fork",
+   "name": "the plastic fork",
+   "description": "A fork made of plastic.",
+   "at": "dining_room",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bread",
+   "name": "the piece of bread",
+   "description": "A single piece of bread.",
+   "at": "dining_room",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paper_plates",
+   "name": "the stack of paper plates",
+   "description": "A stack of paper plates modeled as one item.",
+   "at": "dining_room",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sponge",
+   "name": "the sponge",
+   "description": "A soft, porous sponge.",
+   "at": "dining_room",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "wetness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "soapy_solution",
+   "name": "the soapy solution",
+   "description": "A liquid soap solution contained within the sponge.",
+   "at": "dining_room",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "floor",
+    "property": "mustard_residue",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

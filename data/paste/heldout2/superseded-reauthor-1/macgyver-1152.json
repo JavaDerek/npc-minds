@@ -1,0 +1,240 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1152",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1152",
+  "problemText": "Your soup is too hot but you don't have a fan. You have a paper plate, a cotton swab, a sponge, a napkin, a straw, a serving spoon, a fork, and ice cubes made from fruit juice. How can you cool down the soup without altering the taste?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 82db53f08461",
+  "at": "2026-10-18T23:19:27.767Z"
+ },
+ "scene": {
+  "id": "eating_area",
+  "name": "the eating area",
+  "description": "An area where you have soup that is too hot to eat comfortably. No fan is available."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You have hot soup and several everyday items available."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "soup",
+   "name": "the soup",
+   "description": "A serving of soup whose original taste is to be preserved.",
+   "at": "eating_area",
+   "properties": {
+    "temperature": {
+     "value": 80,
+     "min": 0,
+     "max": 100,
+     "unit": "C",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 8
+       },
+       {
+        "key": "moderate",
+        "cap": 20
+       },
+       {
+        "key": "major",
+        "cap": 40,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "taste_change": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "paper_plate",
+   "name": "the paper plate",
+   "description": "A disposable plate made of paper.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cotton_swab",
+   "name": "the cotton swab",
+   "description": "A small cotton swab.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "sponge",
+   "name": "the sponge",
+   "description": "A soft, absorbent sponge.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "napkin",
+   "name": "the napkin",
+   "description": "An ordinary napkin.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "straw",
+   "name": "the straw",
+   "description": "A hollow drinking straw.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "serving_spoon",
+   "name": "the serving spoon",
+   "description": "A large serving spoon.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "fork",
+   "name": "the fork",
+   "description": "An ordinary eating fork.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "fruit_juice_ice_cubes",
+   "name": "the fruit juice ice cubes",
+   "description": "A group of ice cubes made from frozen fruit juice, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "temperature": {
+     "value": -5,
+     "min": -20,
+     "max": 20,
+     "unit": "C"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "soup",
+    "property": "temperature",
+    "op": "<=",
+    "value": 45
+   },
+   {
+    "entity": "soup",
+    "property": "taste_change",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

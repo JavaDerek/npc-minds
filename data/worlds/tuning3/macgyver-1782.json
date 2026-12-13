@@ -1,0 +1,211 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1782",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1782",
+  "problemText": "During a beach picnic, you need to slice watermelon for kids but accidentally find that you have forgotten the knife. You have a thin and sharp seashell, a heavy wooden spatula, an unopened soda can, a thick plastic comb with wide teeth, a plastic credit card that is warped from the heat, and a spacious plastic bucket. Unfortunately, the credit card you have is not a standard plastic one but made of paper as it is a temporary card. How can you slice the watermelon?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:15:34.458Z"
+ },
+ "scene": {
+  "id": "beach_picnic",
+  "name": "the beach picnic",
+  "description": "A beach where a picnic is taking place."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing watermelon slices for children."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "watermelon",
+   "name": "the watermelon",
+   "description": "A watermelon intended for serving at the picnic.",
+   "at": "beach_picnic",
+   "properties": {
+    "slicing_progress": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "seashell",
+   "name": "the seashell",
+   "description": "A thin seashell with a sharp edge.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "wooden_spatula",
+   "name": "the wooden spatula",
+   "description": "A heavy wooden spatula.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "soda_can",
+   "name": "the soda can",
+   "description": "A can containing soda.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "seal_integrity": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "plastic_comb",
+   "name": "the plastic comb",
+   "description": "A thick plastic comb with widely spaced teeth.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "credit_card",
+   "name": "the credit card",
+   "description": "A temporary credit card made of paper rather than standard plastic.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8.5,
+     "min": 0,
+     "max": 8.5,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "warping": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "plastic_bucket",
+   "name": "the plastic bucket",
+   "description": "A spacious plastic bucket.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "watermelon",
+    "property": "slicing_progress",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

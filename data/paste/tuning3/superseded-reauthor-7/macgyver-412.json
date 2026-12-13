@@ -1,0 +1,200 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-412",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "412",
+  "problemText": " Your watering can has gone missing, and your garden plants need to be watered. Tools available to you include a drinking straw, a teapot, a ladle with a short handle, a heavy bucket filled with water, and a colander. How can you water the garden using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:03:41.351Z"
+ },
+ "scene": {
+  "id": "garden",
+  "name": "the garden",
+  "description": "An outdoor garden with plants that require watering."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are a person tending a garden."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "garden_plants",
+   "name": "the garden plants",
+   "description": "A group of plants growing in the garden, modeled as one item.",
+   "at": "garden",
+   "properties": {
+    "hydration": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "drinking_straw",
+   "name": "the drinking straw",
+   "description": "A narrow drinking straw.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "teapot",
+   "name": "the teapot",
+   "description": "A teapot designed to hold and pour liquids.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "ladle",
+   "name": "the ladle",
+   "description": "A ladle with a short handle and a bowl-shaped scoop.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bucket",
+   "name": "the bucket",
+   "description": "A heavy bucket intended for carrying liquids.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "mass": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "kg"
+    },
+    "fill": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "water",
+   "name": "the water",
+   "description": "Water contained in the bucket.",
+   "at": "you",
+   "properties": {
+    "volume": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "L"
+    }
+   }
+  },
+  {
+   "id": "colander",
+   "name": "the colander",
+   "description": "A perforated kitchen colander used for draining liquids.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "garden_plants",
+    "property": "hydration",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

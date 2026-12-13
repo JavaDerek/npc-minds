@@ -1,0 +1,183 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-739",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "739",
+  "problemText": "Your diving goggles are fogging up and you don't have any defogging spray. You have hand soap, a beach towel, a shower cap, and a squirt water gun. The hand soap bottle is empty and the goggles are scratched. How can you prevent your goggles from fogging up?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:21:13.034Z"
+ },
+ "scene": {
+  "id": "diving_area",
+  "name": "the diving area",
+  "description": "An area where a person is preparing to use diving goggles."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing to use diving goggles."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "diving_goggles",
+   "name": "the diving goggles",
+   "description": "A pair of diving goggles with transparent lenses.",
+   "at": "you",
+   "properties": {
+    "fogging": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "scratches": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hand_soap_bottle",
+   "name": "the hand soap bottle",
+   "description": "A bottle intended to contain liquid hand soap.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "soap_fill": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "beach_towel",
+   "name": "the beach towel",
+   "description": "A beach towel.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "shower_cap",
+   "name": "the shower cap",
+   "description": "A flexible shower cap.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "water_gun",
+   "name": "the water gun",
+   "description": "A handheld squirt water gun.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "diving_goggles",
+    "property": "fogging",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

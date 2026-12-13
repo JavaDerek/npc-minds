@@ -1,0 +1,8 @@
+Some of those worlds did not pass the engine's validator. For each problem below, here is the validator's message. Reply with ONE JSON object and nothing else, keyed by these problem ids only, each value the corrected world object for that problem. Change only what the message requires.
+
+PROBLEM 658: Error: world: rug.length: min 180 must be below max 180
+PROBLEM 832: Error: world: aluminum_foil.length: min 45 must be below max 45
+PROBLEM 1312: Error: world: napkin.length: min 30 must be below max 30
+PROBLEM 1463: Error: world: upper_tree.distance: min 140 must be below max 140
+PROBLEM 1655: Error: world: garden_trowel.length: min 30 must be below max 30
+PROBLEM 1727: Error: world: broomstick.length: min 140 must be below max 140

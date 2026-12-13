@@ -1,0 +1,98 @@
+{
+ "about": "Which ChatGPT chat holds which batch (retry packets go into the SAME chat). Model label GPT-6.1 Sol Max, Chat mode, High.",
+ "chatA_heldout3": {
+  "url": "https://chatgpt.com/c/6ad5844e-32cc-83ea-9caf-d33fb9a3c395",
+  "batches": [
+   "heldout3/1",
+   "heldout3/2",
+   "heldout3/3"
+  ]
+ },
+ "chatB_tuning2": {
+  "url": "https://chatgpt.com/c/6ad58461-c82c-83e8-b398-6350419212b9",
+  "batches": [
+   "tuning2/1",
+   "tuning2/2",
+   "tuning2/3"
+  ]
+ },
+ "chatC_tuning2": {
+  "url": "https://chatgpt.com/c/6ad58471-b200-83ea-a0e7-85df9e9400a6",
+  "batches": [
+   "tuning2/4",
+   "tuning2/5",
+   "tuning2/6"
+  ]
+ },
+ "chatD_tuning2": {
+  "url": "https://chatgpt.com/c/6ad58488-20e0-83e9-afa1-07b202af1f54",
+  "batches": [
+   "tuning2/7",
+   "tuning2/8"
+  ]
+ },
+ "chatE_heldout3": {
+  "url": "https://chatgpt.com/c/6ad5875b-5754-83e9-b48e-8defe8eff5b8",
+  "batches": [
+   "heldout3/4"
+  ],
+  "note": "fresh chat, held-out content only"
+ },
+ "reauthor_round1": {
+  "heldout3/reauthor-1": {
+   "url": "https://chatgpt.com/c/6ad58a13-6518-83e9-a847-4e8bb2ab810f",
+   "status": "collected"
+  },
+  "heldout3/reauthor-2": {
+   "url": "https://chatgpt.com/c/6ad58a2a-c2f0-83e9-825b-ad56af50a88a",
+   "status": "collected"
+  },
+  "tuning2/reauthor-1": {
+   "url": "https://chatgpt.com/c/6ad58a42-6294-83e9-8b5d-c2759a92f85d",
+   "status": "collected"
+  },
+  "tuning2/reauthor-2": {
+   "url": "https://chatgpt.com/c/6ad58a5a-fad8-83e9-ab92-21157c5a3811",
+   "status": "collected"
+  },
+  "tuning2/reauthor-3": {
+   "url": "https://chatgpt.com/c/6ad58cd8-f410-83e9-924b-a8a6dc9d5ef8",
+   "status": "collected"
+  },
+  "tuning2/reauthor-4": {
+   "url": "https://chatgpt.com/c/6ad58cf4-70a4-83ea-81e0-08af2362805f",
+   "status": "collected"
+  }
+ },
+ "reauthor_round2": {
+  "heldout3/reauthor-3": {
+   "url": "https://chatgpt.com/c/6ad58df3-8a98-83e8-a0e5-26079401151f",
+   "status": "collected"
+  },
+  "tuning2/reauthor-5": {
+   "url": "https://chatgpt.com/c/6ad59142-2a38-83ea-bb56-e14cc45f2d1a",
+   "status": "collected"
+  },
+  "tuning2/reauthor-6": {
+   "url": "https://chatgpt.com/c/6ad5915b-1af4-83ea-b199-1069d48a4dda",
+   "status": "collected"
+  }
+ },
+ "reauthor_round3": {
+  "heldout3/reauthor-4": {
+   "url": "https://chatgpt.com/c/6ad591f2-01c0-83e8-89a8-2e08d8a1a904",
+   "status": "collected",
+   "note": "heldout3 LAST round (3 of 3)"
+  },
+  "tuning2/reauthor-7": {
+   "url": "https://chatgpt.com/c/6ad59685-de7c-83e9-a025-49be00f12087",
+   "status": "collected",
+   "note": "tuning2 LAST round"
+  },
+  "tuning2/reauthor-8": {
+   "url": "https://chatgpt.com/c/6ad5969e-d1ec-83e9-bc24-8e558b2a14d0",
+   "status": "collected",
+   "note": "tuning2 LAST round"
+  }
+ }
+}

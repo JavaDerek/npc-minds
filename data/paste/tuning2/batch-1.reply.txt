@@ -1,0 +1,988 @@
+```
+
+{
+  "1980": {
+    "scene": {
+      "id": "home_room",
+      "name": "the home room",
+      "description": "A room in a home used for keeping clothing and personal belongings."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person preparing to store winter clothing accessories."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "closet",
+        "name": "the small closet",
+        "description": "A small enclosed storage space with limited capacity.",
+        "at": "home_room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "winter_accessory_storage": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "leather_gloves",
+        "name": "the leather gloves",
+        "description": "A pair of gloves made of leather.",
+        "at": "home_room",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "woolen_hats",
+        "name": "the woolen hats",
+        "description": "A collection of soft winter hats made of wool.",
+        "at": "home_room",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "bandana",
+        "name": "the blue and white bandana",
+        "description": "A square cloth bandana with blue and white coloring.",
+        "at": "home_room",
+        "properties": {
+          "length": {
+            "value": 55,
+            "min": 0,
+            "max": 55,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "silk_tie",
+        "name": "the red silk formal tie",
+        "description": "A long, narrow formal necktie made of red silk.",
+        "at": "home_room",
+        "properties": {
+          "length": {
+            "value": 145,
+            "min": 0,
+            "max": 145,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "string_roll",
+        "name": "the roll of resilient string",
+        "description": "A roll containing a long length of resilient, flexible string.",
+        "at": "home_room",
+        "properties": {
+          "length": {
+            "value": 8,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "cardboard_box",
+        "name": "the small cardboard box",
+        "description": "A small container made of cardboard.",
+        "at": "home_room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "binder_clips",
+        "name": "the binder clips",
+        "description": "A collection of sturdy metal binder clips with spring-loaded gripping jaws.",
+        "at": "home_room",
+        "properties": {}
+      },
+      {
+        "id": "mailing_tubes",
+        "name": "the postal mailing tubes",
+        "description": "A group of long, cylindrical postal tubes with narrow interior openings.",
+        "at": "home_room",
+        "properties": {
+          "length": {
+            "value": 75,
+            "min": 0,
+            "max": 75,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "closet",
+          "property": "winter_accessory_storage",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1052": {
+    "scene": {
+      "id": "science_fair_area",
+      "name": "the science fair area",
+      "description": "An indoor presentation area for a science fair project about sound waves.",
+      "properties": {
+        "demonstrated_sound_amplification": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {"key": "minor", "cap": 3},
+              {"key": "moderate", "cap": 6},
+              {"key": "major", "cap": 10, "requiresConfirmation": true}
+            ]
+          }
+        }
+      }
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A science fair presenter preparing a demonstration about sound waves."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "cardboard_tube",
+        "name": "the cardboard tube",
+        "description": "A cylindrical, hollow tube made of cardboard.",
+        "at": "science_fair_area",
+        "properties": {
+          "length": {
+            "value": 35,
+            "min": 0,
+            "max": 35,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "paper_plate",
+        "name": "the paper plate",
+        "description": "A lightweight, shallow disposable plate made of paper.",
+        "at": "science_fair_area",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "coffee_cup",
+        "name": "the coffee cup",
+        "description": "An empty coffee cup with an opening at the top and a hole through its bottom.",
+        "at": "science_fair_area",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "bluetooth_phone",
+        "name": "the Bluetooth phone",
+        "description": "A mobile phone with Bluetooth capability and stored music.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "stopper",
+        "name": "the stopper",
+        "description": "A small stopper intended to close an opening.",
+        "at": "science_fair_area",
+        "properties": {}
+      },
+      {
+        "id": "flashlight",
+        "name": "the flashlight",
+        "description": "A handheld, battery-powered electric light.",
+        "at": "science_fair_area",
+        "properties": {
+          "length": {
+            "value": 15,
+            "min": 0,
+            "max": 15,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "tinfoil_roll",
+        "name": "the roll of tinfoil",
+        "description": "A roll of thin, flexible metallic foil.",
+        "at": "science_fair_area",
+        "properties": {
+          "length": {
+            "value": 10,
+            "min": 0,
+            "max": 300,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "science_fair_area",
+          "property": "demonstrated_sound_amplification",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "2100": {
+    "scene": {
+      "id": "garden",
+      "name": "the garden",
+      "description": "A garden area where young plants are being cultivated."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A gardener caring for sensitive young plants."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "seedlings",
+        "name": "the sensitive seedlings",
+        "description": "A group of young, sensitive growing plants.",
+        "at": "garden",
+        "properties": {
+          "greenhouse_effect": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "wooden_tray",
+        "name": "the wooden serving tray",
+        "description": "A large, plain serving tray made of wood.",
+        "at": "garden",
+        "properties": {}
+      },
+      {
+        "id": "garden_hose",
+        "name": "the garden hose",
+        "description": "A long, flexible garden hose arranged in a winding shape.",
+        "at": "garden",
+        "properties": {
+          "length": {
+            "value": 300,
+            "min": 0,
+            "max": 300,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "plastic_sheet",
+        "name": "the clear plastic sheet",
+        "description": "A large sheet of thick, transparent plastic.",
+        "at": "garden",
+        "properties": {
+          "length": {
+            "value": 180,
+            "min": 0,
+            "max": 180,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "watering_can",
+        "name": "the watering can",
+        "description": "A portable garden watering container with a handle and pouring spout.",
+        "at": "garden",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "water_level": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "sponge_pile",
+        "name": "the pile of sponges",
+        "description": "A collection of unused, absorbent sponges.",
+        "at": "garden",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "plastic_cups",
+        "name": "the clear plastic cups",
+        "description": "A collection of transparent plastic drinking cups with additional holes.",
+        "at": "garden",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "seedlings",
+          "property": "greenhouse_effect",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "551": {
+    "scene": {
+      "id": "cabin",
+      "name": "the cabin",
+      "description": "The interior of a cabin containing household furniture."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person attempting a household furniture repair."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "chair",
+        "name": "the chair",
+        "description": "A freestanding piece of furniture with a seat and supporting legs.",
+        "at": "cabin",
+        "properties": {}
+      },
+      {
+        "id": "chair_leg",
+        "name": "the chair leg",
+        "description": "A structural furniture leg designed to support a seat.",
+        "at": "cabin",
+        "properties": {
+          "attachment_security": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "pen",
+        "name": "the pen",
+        "description": "A handheld writing instrument with a narrow, rigid body.",
+        "at": "cabin",
+        "properties": {
+          "length": {
+            "value": 14,
+            "min": 0,
+            "max": 14,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "duct_tape",
+        "name": "the duct tape",
+        "description": "A roll of flexible, fabric-reinforced tape.",
+        "at": "cabin",
+        "properties": {
+          "length": {
+            "value": 9,
+            "min": 0,
+            "max": 600,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "adhesion": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "post_it_notes",
+        "name": "the stacks of Post-it notes",
+        "description": "A few stacks of small, removable adhesive paper notes.",
+        "at": "cabin",
+        "properties": {}
+      },
+      {
+        "id": "office_stamps",
+        "name": "the office stamps",
+        "description": "A collection of handheld office stamping devices.",
+        "at": "cabin",
+        "properties": {}
+      },
+      {
+        "id": "rubber_bands",
+        "name": "the rubber bands",
+        "description": "A collection of small, stretchable elastic loops.",
+        "at": "cabin",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 0,
+            "max": 36,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "chair_leg",
+          "property": "attachment_security",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "706": {
+    "scene": {
+      "id": "library",
+      "name": "the library",
+      "description": "An indoor library space containing furniture and computer equipment."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person responsible for relocating computer equipment."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "computer",
+        "name": "the computer",
+        "description": "A piece of computer equipment housed in a rigid enclosure.",
+        "at": "library",
+        "properties": {
+          "safe_relocation": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "library_floor",
+        "name": "the library floor",
+        "description": "The interior walking surface of a library.",
+        "at": "library",
+        "properties": {
+          "unevenness": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "small_ramps",
+        "name": "the small ramps",
+        "description": "A series of small sloped transitions in the walking surface.",
+        "at": "library",
+        "properties": {
+          "rolling_suitability": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bungee_cords",
+        "name": "the bungee cords",
+        "description": "A collection of elastic fastening cords.",
+        "at": "library",
+        "properties": {
+          "length": {
+            "value": 85,
+            "min": 0,
+            "max": 140,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "skateboard",
+        "name": "the skateboard",
+        "description": "A narrow, rigid riding board fitted with small wheels.",
+        "at": "library",
+        "properties": {
+          "length": {
+            "value": 80,
+            "min": 0,
+            "max": 80,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "bubble_wrap",
+        "name": "the bubble wrap",
+        "description": "A flexible sheet of plastic packaging material containing sealed air bubbles.",
+        "at": "library",
+        "properties": {
+          "length": {
+            "value": 100,
+            "min": 0,
+            "max": 100,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "thick_rug",
+        "name": "the thick rug",
+        "description": "A thick, flexible textile floor covering.",
+        "at": "library",
+        "properties": {
+          "length": {
+            "value": 200,
+            "min": 0,
+            "max": 200,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "coat_rack",
+        "name": "the coat rack",
+        "description": "A freestanding upright structure with hooks for hanging clothing.",
+        "at": "library",
+        "properties": {
+          "length": {
+            "value": 170,
+            "min": 0,
+            "max": 170,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "computer",
+          "property": "safe_relocation",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "2049": {
+    "scene": {
+      "id": "room",
+      "name": "the room",
+      "description": "An indoor room with a wooden entrance door."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person attempting to repair the door hardware of a room."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "wooden_door",
+        "name": "the wooden door",
+        "description": "A hinged interior door made of wood.",
+        "at": "room",
+        "properties": {
+          "closure_reliability": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "brass_hinges",
+        "name": "the brass hinges",
+        "description": "A set of metal door hinges made of brass.",
+        "at": "room",
+        "properties": {
+          "tightness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hinge_screws",
+        "name": "the hinge screws",
+        "description": "A collection of metal fastening screws for door hardware.",
+        "at": "room",
+        "properties": {
+          "tightness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "glue_bottle",
+        "name": "the bottle of adhesive glue",
+        "description": "A bottle containing multi-purpose adhesive glue.",
+        "at": "room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "rubber_band",
+        "name": "the long rubber band",
+        "description": "A long, stretchable loop made of elastic rubber.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 40,
+            "min": 0,
+            "max": 90,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "plastic_knife",
+        "name": "the disposable plastic knife",
+        "description": "A lightweight, disposable eating knife made of plastic.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 16,
+            "min": 0,
+            "max": 16,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "wedging_ability": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 10, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "copper_penny",
+        "name": "the copper penny",
+        "description": "A small, round, flat copper-colored coin.",
+        "at": "room",
+        "properties": {}
+      },
+      {
+        "id": "popsicle_stick",
+        "name": "the flattened popsicle stick",
+        "description": "A thin, flat wooden craft stick.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 11,
+            "min": 0,
+            "max": 11,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "soap_bar",
+        "name": "the white bar of soap",
+        "description": "A regular-sized solid bar of white soap.",
+        "at": "room",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "wooden_door",
+          "property": "closure_reliability",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+
+```

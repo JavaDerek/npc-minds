@@ -1,0 +1,226 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1737",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1737",
+  "problemText": "Halfway through your passionate speech, the lights in the old auditorium go out, plunging the room into darkness. You have a sturdy, adjustable-height tripod stand, a chilled, half-full bottle of water, a pocket-sized LED flashlight, a flathead screwdriver, a vintage tungsten extra bulb, and a roll of duct tape. However, the flashlight, despite sporting a new set of batteries, is not powerful enough to sufficiently light up the room. How could you arrange the light to continue speaking while ensuring that the audience can still see you?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:59:49.037Z"
+ },
+ "scene": {
+  "id": "auditorium",
+  "name": "the old auditorium",
+  "description": "An old auditorium with a speaking area and seating for an audience.",
+  "properties": {
+   "speaker_visibility": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 2
+      },
+      {
+       "key": "moderate",
+       "cap": 5
+      },
+      {
+       "key": "major",
+       "cap": 9,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A public speaker delivering a speech."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "auditorium_lights",
+   "name": "the auditorium lights",
+   "description": "The installed electric lighting of an auditorium.",
+   "at": "auditorium",
+   "properties": {
+    "brightness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "audience",
+   "name": "the audience",
+   "description": "A group of people attending a speech.",
+   "at": "auditorium",
+   "properties": {}
+  },
+  {
+   "id": "tripod_stand",
+   "name": "the tripod stand",
+   "description": "A sturdy tripod stand with an adjustable height.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 90,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "rigidity": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "water_bottle",
+   "name": "the bottle of water",
+   "description": "A portable bottle containing drinking water.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 21,
+     "min": 0,
+     "max": 21,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fill_level": {
+     "value": 5,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "temperature": {
+     "value": 8,
+     "min": 0,
+     "max": 100,
+     "unit": "C"
+    }
+   }
+  },
+  {
+   "id": "led_flashlight",
+   "name": "the LED flashlight",
+   "description": "A pocket-sized LED flashlight containing a new set of batteries.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 11,
+     "min": 0,
+     "max": 11,
+     "unit": "cm"
+    },
+    "light_output": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "battery_charge": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "flathead_screwdriver",
+   "name": "the flathead screwdriver",
+   "description": "A hand tool with a flat screwdriver tip.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "tungsten_bulb",
+   "name": "the tungsten bulb",
+   "description": "A spare vintage tungsten incandescent light bulb.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "duct_tape",
+   "name": "the roll of duct tape",
+   "description": "A roll of flexible adhesive duct tape.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sticky": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "auditorium",
+    "property": "speaker_visibility",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

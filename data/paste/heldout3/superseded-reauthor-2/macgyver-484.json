@@ -1,0 +1,299 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-484",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "484",
+  "problemText": " You need to start a campfire during your hike, but you've lost your matches and lighter. Tools available: a magnifying glass, a metal water bottle, a hiking mat, a compass, a chocolate bar, a rain jacket, twigs, a camping stove, dry leaves, aluminum foil, a flashlight, and a dry cloth. Unfortunately, it's a cloudy day, so there's not enough sunlight to start a fire with a magnifying glass. How do you start a campfire using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:58:04.665Z"
+ },
+ "scene": {
+  "id": "hiking_area",
+  "name": "the hiking area",
+  "description": "An outdoor location along a hiking route beneath cloudy skies.",
+  "properties": {
+   "campfire_burning": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 3
+      },
+      {
+       "key": "moderate",
+       "cap": 6
+      },
+      {
+       "key": "major",
+       "cap": 10,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person hiking outdoors."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "magnifying_glass",
+   "name": "the magnifying glass",
+   "description": "A handheld magnifying glass with a transparent lens.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "lens_diameter": {
+     "value": 7,
+     "min": 0,
+     "max": 7,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "metal_water_bottle",
+   "name": "the metal water bottle",
+   "description": "A reusable metal water bottle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hiking_mat",
+   "name": "the hiking mat",
+   "description": "A portable mat for outdoor use.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "compass",
+   "name": "the compass",
+   "description": "A handheld compass for determining direction.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "chocolate_bar",
+   "name": "the chocolate bar",
+   "description": "A bar of chocolate.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "rain_jacket",
+   "name": "the rain jacket",
+   "description": "A wearable rain jacket.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 75,
+     "min": 0,
+     "max": 75,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "twigs",
+   "name": "the twigs",
+   "description": "A group of small woody twigs modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "camping_stove",
+   "name": "the camping stove",
+   "description": "A portable stove designed for cooking outdoors.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "dry_leaves",
+   "name": "the leaves",
+   "description": "A group of fallen leaves modeled as one item.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "wetness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "aluminum_foil",
+   "name": "the aluminum foil",
+   "description": "A sheet of thin aluminum foil.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A portable handheld flashlight.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "dry_cloth",
+   "name": "the cloth",
+   "description": "A piece of flexible fabric cloth.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "wetness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "hiking_area",
+    "property": "campfire_burning",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

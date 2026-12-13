@@ -1,0 +1,217 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-535",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "535",
+  "problemText": " Your necklace has tangled into a very tight knot, and the hotel does not provide any tools for untangling. Available tools include a shampoo, a fork, a safety pin, a pen, a hair brush, a toothpick, a hair dryer, a credit card and hand cream. Constraint: The necklace is made of very fine and delicate chain, so using a safety pin or credit card may damage it. How do you untangle it using just these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:52:39.134Z"
+ },
+ "scene": {
+  "id": "hotel_room",
+  "name": "the hotel room",
+  "description": "An indoor guest room in a hotel."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A hotel guest with personal belongings."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "necklace",
+   "name": "the necklace",
+   "description": "A necklace made from a very fine and delicate chain.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "knot_tightness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "shampoo",
+   "name": "the shampoo",
+   "description": "A quantity of liquid hair-cleaning shampoo.",
+   "at": "hotel_room",
+   "properties": {}
+  },
+  {
+   "id": "fork",
+   "name": "the fork",
+   "description": "A dining utensil with a handle and several tines.",
+   "at": "hotel_room",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "safety_pin",
+   "name": "the safety pin",
+   "description": "A small pointed metal fastening pin with a clasp.",
+   "at": "hotel_room",
+   "properties": {
+    "length": {
+     "value": 3,
+     "min": 0,
+     "max": 3,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pen",
+   "name": "the pen",
+   "description": "A handheld writing instrument.",
+   "at": "hotel_room",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "hair_brush",
+   "name": "the hair brush",
+   "description": "A hair grooming brush with bristles and a handle.",
+   "at": "hotel_room",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "toothpick",
+   "name": "the toothpick",
+   "description": "A small, slender pointed toothpick.",
+   "at": "hotel_room",
+   "properties": {
+    "length": {
+     "value": 6,
+     "min": 0,
+     "max": 6,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hair_dryer",
+   "name": "the hair dryer",
+   "description": "An electric handheld hair-drying appliance.",
+   "at": "hotel_room",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "credit_card",
+   "name": "the credit card",
+   "description": "A thin, rigid plastic payment card.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8.6,
+     "min": 0,
+     "max": 8.6,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hand_cream",
+   "name": "the hand cream",
+   "description": "A creamy skin-moisturizing substance.",
+   "at": "hotel_room",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "necklace",
+    "property": "knot_tightness",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

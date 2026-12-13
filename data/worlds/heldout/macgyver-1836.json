@@ -1,0 +1,171 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1836",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1836",
+  "problemText": "You are trying to create realistic animal footprints in the snow for a game, but your own footprints are creating a mess on the path. You have a tub of paint which is thick and drying up, a toy of the animal which is too small and lacks detail, a cardboard box which is slightly wet, a metal ladder which is too short, a pair of ski poles, and several crumpled pages of newspaper. How can you create the convincing footprints without spoiling the path?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.479Z"
+ },
+ "scene": {
+  "id": "snowy_game_area",
+  "name": "the snowy game area",
+  "description": "This is the snowy setting for a game."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You want convincing animal footprints without spoiling the intended path with your own tracks."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "snowy_path",
+   "name": "the snowy path",
+   "description": "This snow-covered path is being spoiled by unwanted human tracks instead of showing a convincing animal trail.",
+   "at": "snowy_game_area",
+   "properties": {
+    "clean_animal_track_result": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "paint_tub",
+   "name": "the tub of thick paint",
+   "description": "This tub contains paint that is thick and drying up, modeled with its contents as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "animal_toy",
+   "name": "the small animal toy",
+   "description": "This toy represents the intended animal but is too small and lacks detail.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "cardboard_box",
+   "name": "the slightly wet cardboard box",
+   "description": "This cardboard box is slightly wet.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "metal_ladder",
+   "name": "the short metal ladder",
+   "description": "This metal ladder is too short for the intended task.",
+   "at": "snowy_game_area",
+   "properties": {}
+  },
+  {
+   "id": "ski_pole_one",
+   "name": "the first ski pole",
+   "description": "This is an available ski pole.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "ski_pole_two",
+   "name": "the second ski pole",
+   "description": "This is an available ski pole.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "crumpled_newspaper",
+   "name": "the crumpled newspaper pages",
+   "description": "This is the group of several crumpled newspaper pages, modeled as one collection.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "snowy_path",
+    "property": "clean_animal_track_result",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

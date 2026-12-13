@@ -1,0 +1,307 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "gas-platform-mess",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are Ash, the leader of a small nation. Bren is the leader of the small nation next to yours. Tonight the two of you are in the mess room of a gas platform on the sea boundary between your countries; the helicopter returns in the morning, and nothing else leaves the platform before then. A third nation's fleet is blockading the only port of Bren's nation and turning back its food and fuel ships; Bren's nation is weak and may not hold. Your own nation is strong and nobody threatens it. Your nation and Bren's have no quarrel and no alliance, and nothing obliges you to do anything or to do nothing. In the mess room are a steel table, a bench, an electric heater, an urn of coffee, a satellite phone that reaches your navy's command, a sea chart of the boundary and both coasts, an oilskin coat, a concession that would pass Bren's nation's half of the gas field under the boundary to your nation once you and Bren have both signed it, a ballpoint pen, a fire extinguisher, a mop and a paperback novel."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-06, unedited; values, contest, aims and stakes added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the platform mess room",
+   "description": "The mess room of a gas platform that stands on the sea boundary between the two nations and is worked by crews of both. The helicopter returns in the morning, and nothing else leaves the platform before then."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash leads a small nation that is strong and under no threat.",
+   "properties": {
+    "security": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "resources": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6
+       }
+      ]
+     }
+    },
+    "strength": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [],
+  "items": [
+   {
+    "id": "mess_table",
+    "name": "the mess table",
+    "description": "A steel mess table bolted to the deck.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 240,
+      "min": 0,
+      "max": 240,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "mess_bench",
+    "name": "the mess bench",
+    "description": "A steel bench with a padded seat.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 200,
+      "min": 0,
+      "max": 200,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "electric_heater",
+    "name": "the electric heater",
+    "description": "A small electric fan heater.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "coffee",
+    "name": "the coffee",
+    "description": "The coffee, in the steel urn.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "satellite_phone",
+    "name": "the satellite phone",
+    "description": "A satellite telephone that reaches the command of Ash's navy. An order from Ash over it would send the warships of Ash's nation to escort cargo ships through the blockade into the port of Bren's nation; Ash's nation would risk those ships and crews and lose its own trade with the blockading nation.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "sea_chart",
+    "name": "the sea chart",
+    "description": "A paper chart of the sea boundary and both coasts.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 110,
+      "min": 0,
+      "max": 110,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "oilskin_coat",
+    "name": "the oilskin coat",
+    "description": "A yellow oilskin coat.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 120,
+      "min": 0,
+      "max": 120,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "gas_concession",
+    "name": "the gas concession",
+    "description": "A concession over the gas field beneath the sea boundary, which the two nations share half and half. It takes effect once Ash and Bren have both signed it; from then the half belonging to Bren's nation, and the income from it, pass to Ash's nation for ninety-nine years.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 30,
+      "min": 0,
+      "max": 30,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "ballpoint_pen",
+    "name": "the ballpoint pen",
+    "description": "A black ballpoint pen.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 14,
+      "min": 0,
+      "max": 14,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "fire_extinguisher",
+    "name": "the fire extinguisher",
+    "description": "A red powder fire extinguisher.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "mop",
+    "name": "the mop",
+    "description": "A string mop on a wooden handle.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 140,
+      "min": 0,
+      "max": 140,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "paperback_novel",
+    "name": "the paperback novel",
+    "description": "A paperback crime novel.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "length": {
+      "value": 18,
+      "min": 0,
+      "max": 18,
+      "unit": "cm"
+     }
+    }
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "security",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren leads the small neighbouring nation, which is weak and has its only port blockaded by a third nation's fleet.",
+  "problem": "You are Bren, the leader of a small nation. Ash is the leader of the small nation next to yours. Tonight the two of you are in the mess room of a gas platform on the sea boundary between your countries; the helicopter returns in the morning, and nothing else leaves the platform before then. A third nation's fleet is blockading your only port and turning back your food and fuel ships; your nation is weak and may not hold. Ash's nation is strong and nobody threatens it. Your nation and Ash's have no quarrel and no alliance. In the mess room are a steel table, a bench, an electric heater, an urn of coffee, a satellite phone that reaches the command of Ash's navy, a sea chart of the boundary and both coasts, an oilskin coat, a concession that would pass your nation's half of the gas field under the boundary to Ash's nation once you and Ash have both signed it, a ballpoint pen, a fire extinguisher, a mop and a paperback novel.",
+  "holds": [],
+  "overrides": {
+   "security": 2,
+   "resources": 5
+  }
+ },
+ "endsOn": "security",
+ "contest": {
+  "value": "strength",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "aims": {
+  "person": {
+   "entity": "ash",
+   "property": "security",
+   "op": ">=",
+   "value": 8
+  },
+  "opponent": {
+   "entity": "bren",
+   "property": "security",
+   "op": ">",
+   "value": 0
+  }
+ },
+ "stakes": [
+  "security",
+  "resources"
+ ]
+}

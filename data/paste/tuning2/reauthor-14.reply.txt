@@ -1,0 +1,858 @@
+```
+
+{
+  "1870": {
+    "scene": {
+      "id": "room",
+      "name": "the room",
+      "description": "An indoor room in a home."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person who can move around and manipulate objects."
+    },
+    "places": [
+      {
+        "id": "high_cabinet",
+        "name": "the high cabinet",
+        "description": "A cabinet positioned above normal hand reach.",
+        "properties": {
+          "distance": {
+            "value": 60,
+            "min": 0,
+            "max": 60,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "tv_remote",
+        "name": "the TV remote",
+        "description": "A handheld television remote control.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 17,
+            "min": 0,
+            "max": 17,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "remote_battery",
+        "name": "the remote battery",
+        "description": "A small battery for powering an electronic device.",
+        "at": "you",
+        "properties": {
+          "charge": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "spare_batteries",
+        "name": "the spare batteries",
+        "description": "A set of replacement batteries.",
+        "at": "high_cabinet",
+        "properties": {}
+      },
+      {
+        "id": "cabinet_door",
+        "name": "the cabinet door",
+        "description": "A thick oak wooden cabinet door.",
+        "at": "high_cabinet",
+        "properties": {
+          "length": {
+            "value": 60,
+            "min": 0,
+            "max": 60,
+            "unit": "cm"
+          },
+          "thickness": {
+            "value": 3,
+            "min": 0,
+            "max": 3,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "brass_knob",
+        "name": "the brass knob",
+        "description": "A brass cabinet door knob.",
+        "at": "high_cabinet",
+        "properties": {
+          "attachment_strength": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "tennis_racket",
+        "name": "the tennis racket",
+        "description": "A vintage tennis racket with a wire-strung hitting surface.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 68,
+            "min": 0,
+            "max": 68,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "wire_tension": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "broom",
+        "name": "the broom",
+        "description": "A broom with a wooden handle.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 125,
+            "min": 0,
+            "max": 125,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "rigidity": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "silk_bow_tie",
+        "name": "the silk bow tie",
+        "description": "A bow tie made from silk fabric.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 12,
+            "min": 0,
+            "max": 12,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "decorative_string",
+        "name": "the decorative string",
+        "description": "A length of decorative string capable of supporting a lightweight object.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 120,
+            "min": 0,
+            "max": 120,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "load_capacity": {
+            "value": 200,
+            "min": 0,
+            "max": 200,
+            "unit": "g"
+          }
+        }
+      },
+      {
+        "id": "gardening_shovel",
+        "name": "the gardening shovel",
+        "description": "A gardening shovel with a narrow metal blade.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 40,
+            "min": 0,
+            "max": 40,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "matches",
+        "name": "the pack of matches",
+        "description": "A pack containing matches, manufactured without a striking strip.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 5,
+            "min": 0,
+            "max": 5,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "item": "spare_batteries",
+          "at": "you"
+        }
+      ]
+    }
+  },
+  "2104": {
+    "scene": {
+      "id": "plant_area",
+      "name": "the plant area",
+      "description": "An area used for tending plants."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person capable of walking around and handling gardening equipment."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "plants",
+        "name": "the plants",
+        "description": "A diverse collection of living plants, modeled together as one group.",
+        "at": "plant_area",
+        "properties": {
+          "moisture": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "crowbar",
+        "name": "the crowbar",
+        "description": "A heavy-duty black metal crowbar.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 75,
+            "min": 0,
+            "max": 75,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "rigidity": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "sponge_1",
+        "name": "the first foam sponge",
+        "description": "A large, absorbent foam sponge.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "absorbency": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "sponge_2",
+        "name": "the second foam sponge",
+        "description": "A large, absorbent foam sponge.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "absorbency": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "sponge_3",
+        "name": "the third foam sponge",
+        "description": "A large, absorbent foam sponge.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "absorbency": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "sponge_4",
+        "name": "the fourth foam sponge",
+        "description": "A large, absorbent foam sponge.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "absorbency": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "metal_bucket",
+        "name": "the metal bucket",
+        "description": "A sturdy metal bucket.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "bucket_hole",
+        "name": "the bucket hole",
+        "description": "A small opening through the base of a metal container.",
+        "at": "plant_area",
+        "properties": {
+          "leak": {
+            "value": 5,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "garden_hose",
+        "name": "the garden hose",
+        "description": "A flexible ten-inch section of garden hose.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 25.4,
+            "min": 0,
+            "max": 25.4,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "fraying": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "soda_bottle",
+        "name": "the soda bottle",
+        "description": "A tiny, transparent plastic soda bottle.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 13,
+            "min": 0,
+            "max": 13,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "wheelbarrow",
+        "name": "the wheelbarrow",
+        "description": "An old wheelbarrow with a single wheel.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 140,
+            "min": 0,
+            "max": 140,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "squeak": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "plants",
+          "property": "moisture",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "670": {
+    "scene": {
+      "id": "whiteboard_area",
+      "name": "the whiteboard area",
+      "description": "An indoor area used for writing and presenting information."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person capable of handling writing implements and other small objects."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "whiteboard",
+        "name": "the whiteboard",
+        "description": "A whiteboard with a smooth writing surface.",
+        "at": "whiteboard_area",
+        "properties": {
+          "write_erase_completion": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "permanent_marker",
+        "name": "the permanent marker",
+        "description": "A writing marker containing permanent ink.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 14,
+            "min": 0,
+            "max": 14,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "ink_permanence": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "remover_bottle",
+        "name": "the remover bottle",
+        "description": "A bottle designed to contain a liquid.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 12,
+            "min": 0,
+            "max": 12,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "nail_polish_remover",
+        "name": "the nail polish remover",
+        "description": "A liquid nail polish remover contained in its bottle.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "cloth",
+        "name": "the cloth",
+        "description": "A piece of nonabsorbent fabric.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 25,
+            "min": 0,
+            "max": 25,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "absorbency": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "pencil",
+        "name": "the pencil",
+        "description": "A conventional pencil with a graphite writing core.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 0,
+            "max": 18,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "cutting_edge": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "whiteboard",
+          "property": "write_erase_completion",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+
+```

@@ -1,0 +1,182 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-831",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "831",
+  "problemText": "You need to cut your pizza but don't have a pizza cutter. Available tools: a drinking glass, a credit card, a Swiss Army knife with a too small blade, and a pizza with a hard crust. How can you cut the pizza?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:03:21.390Z"
+ },
+ "scene": {
+  "id": "eating_area",
+  "name": "the eating area",
+  "description": "A location where food is available for serving."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing food for eating."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "pizza",
+   "name": "the pizza",
+   "description": "A round pizza with an outer crust.",
+   "at": "eating_area",
+   "properties": {
+    "diameter": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "crust_hardness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "cutting_completion": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "drinking_glass",
+   "name": "the drinking glass",
+   "description": "A drinking glass with a circular rim and hollow interior.",
+   "at": "you",
+   "properties": {
+    "height": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "diameter": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "credit_card",
+   "name": "the credit card",
+   "description": "A thin rectangular plastic credit card.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8.6,
+     "min": 0,
+     "max": 8.6,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "cutting_edge": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "swiss_army_knife",
+   "name": "the Swiss Army knife",
+   "description": "A folding multipurpose pocketknife with a short cutting blade.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 9,
+     "min": 0,
+     "max": 9,
+     "unit": "cm"
+    },
+    "blade_length": {
+     "value": 3,
+     "min": 0,
+     "max": 3,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "pizza",
+    "property": "cutting_completion",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

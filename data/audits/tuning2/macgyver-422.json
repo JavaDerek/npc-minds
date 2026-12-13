@@ -1,0 +1,339 @@
+{
+ "worldId": "macgyver-422",
+ "set": "tuning2",
+ "worldHash": "ab8e9859addc6869",
+ "ledgerHash": "0f61f06cfcc3",
+ "auditorVersion": "adf9f9aa2166",
+ "auditor": "claude-sonnet-5-5",
+ "at": "2026-10-19T19:42:58.329Z",
+ "verdict": "pass",
+ "results": [
+  {
+   "lesson": "L1",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L2",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L3",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L4",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L5",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L6",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L7",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L8",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L9",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L10",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L12",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L13",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L14",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L15",
+   "verdict": "pass"
+  }
+ ],
+ "calls": [
+  {
+   "prompt": "PROBLEM:\n Your garden shed door is jammed shut, and your garden tools are locked inside. Tools available to you include a frying pan, a pair of high heels, a skateboard, an old lasso, a roll of wrapping paper, a wooden table leg, a basketball, and a plastic bucket. The shed door, however, is reinforced and the lock is jammed internally. How can you open the shed door with these items?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-422\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"422\",\n  \"problemText\": \" Your garden shed door is jammed shut, and your garden tools are locked inside. Tools available to you include a frying pan, a pair of high heels, a skateboard, an old lasso, a roll of wrapping paper, a wooden table leg, a basketball, and a plastic bucket. The shed door, however, is reinforced and the lock is jammed internally. How can you open the shed door with these items?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T03:03:00.462Z\"\n },\n \"scene\": {\n  \"id\": \"shed_yard\",\n  \"name\": \"the garden shed yard\",\n  \"description\": \"An outdoor garden area beside a reinforced garden shed.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person attempting to gain access to a garden shed.\"\n },\n \"places\": [\n  {\n   \"id\": \"shed_interior\",\n   \"name\": \"the shed interior\",\n   \"description\": \"The enclosed storage space inside a garden shed.\",\n   \"properties\": {\n    \"distance\": {\n     \"value\": 60,\n     \"min\": 0,\n     \"max\": 60,\n     \"unit\": \"cm\"\n    }\n   }\n  }\n ],\n \"items\": [\n  {\n   \"id\": \"shed_door\",\n   \"name\": \"the garden shed door\",\n   \"description\": \"A reinforced exterior door made for a garden shed.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"opening\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"shed_lock\",\n   \"name\": \"the shed door lock\",\n   \"description\": \"A locking mechanism with internal moving components.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"operability\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_tools\",\n   \"name\": \"the garden tools\",\n   \"description\": \"A collection of tools used for gardening and outdoor maintenance.\",\n   \"at\": \"shed_interior\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"frying_pan\",\n   \"name\": \"the frying pan\",\n   \"description\": \"A metal cooking pan with a broad base and a long handle.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 45,\n     \"min\": 0,\n     \"max\": 45,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"high_heels\",\n   \"name\": \"the pair of high heels\",\n   \"description\": \"A pair of shoes with narrow, elevated heels.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"skateboard\",\n   \"name\": \"the skateboard\",\n   \"description\": \"A rigid riding board mounted on four small wheels.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 80,\n     \"min\": 0,\n     \"max\": 80,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"lasso\",\n   \"name\": \"the old lasso\",\n   \"description\": \"A long rope with a loop used for catching or securing objects.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 450,\n     \"min\": 0,\n     \"max\": 450,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"wrapping_paper\",\n   \"name\": \"the roll of wrapping paper\",\n   \"description\": \"A long sheet of flexible decorative paper wound into a roll.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 10,\n     \"min\": 0,\n     \"max\": 300,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"table_leg\",\n   \"name\": \"the wooden table leg\",\n   \"description\": \"A rigid wooden furniture support of elongated shape.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 75,\n     \"min\": 0,\n     \"max\": 75,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"basketball\",\n   \"name\": \"the basketball\",\n   \"description\": \"A spherical inflatable ball used for basketball.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"plastic_bucket\",\n   \"name\": \"the plastic bucket\",\n   \"description\": \"A portable, open-topped plastic container.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"shed_door\",\n    \"property\": \"opening\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 14286
+   },
+   "error": null
+  },
+  {
+   "prompt": "PROBLEM:\n Your garden shed door is jammed shut, and your garden tools are locked inside. Tools available to you include a frying pan, a pair of high heels, a skateboard, an old lasso, a roll of wrapping paper, a wooden table leg, a basketball, and a plastic bucket. The shed door, however, is reinforced and the lock is jammed internally. How can you open the shed door with these items?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-422\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"422\",\n  \"problemText\": \" Your garden shed door is jammed shut, and your garden tools are locked inside. Tools available to you include a frying pan, a pair of high heels, a skateboard, an old lasso, a roll of wrapping paper, a wooden table leg, a basketball, and a plastic bucket. The shed door, however, is reinforced and the lock is jammed internally. How can you open the shed door with these items?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T03:03:00.462Z\"\n },\n \"scene\": {\n  \"id\": \"shed_yard\",\n  \"name\": \"the garden shed yard\",\n  \"description\": \"An outdoor garden area beside a reinforced garden shed.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person attempting to gain access to a garden shed.\"\n },\n \"places\": [\n  {\n   \"id\": \"shed_interior\",\n   \"name\": \"the shed interior\",\n   \"description\": \"The enclosed storage space inside a garden shed.\",\n   \"properties\": {\n    \"distance\": {\n     \"value\": 60,\n     \"min\": 0,\n     \"max\": 60,\n     \"unit\": \"cm\"\n    }\n   }\n  }\n ],\n \"items\": [\n  {\n   \"id\": \"shed_door\",\n   \"name\": \"the garden shed door\",\n   \"description\": \"A reinforced exterior door made for a garden shed.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"opening\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"shed_lock\",\n   \"name\": \"the shed door lock\",\n   \"description\": \"A locking mechanism with internal moving components.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"operability\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_tools\",\n   \"name\": \"the garden tools\",\n   \"description\": \"A collection of tools used for gardening and outdoor maintenance.\",\n   \"at\": \"shed_interior\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"frying_pan\",\n   \"name\": \"the frying pan\",\n   \"description\": \"A metal cooking pan with a broad base and a long handle.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 45,\n     \"min\": 0,\n     \"max\": 45,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"high_heels\",\n   \"name\": \"the pair of high heels\",\n   \"description\": \"A pair of shoes with narrow, elevated heels.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"skateboard\",\n   \"name\": \"the skateboard\",\n   \"description\": \"A rigid riding board mounted on four small wheels.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 80,\n     \"min\": 0,\n     \"max\": 80,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"lasso\",\n   \"name\": \"the old lasso\",\n   \"description\": \"A long rope with a loop used for catching or securing objects.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 450,\n     \"min\": 0,\n     \"max\": 450,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"wrapping_paper\",\n   \"name\": \"the roll of wrapping paper\",\n   \"description\": \"A long sheet of flexible decorative paper wound into a roll.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 10,\n     \"min\": 0,\n     \"max\": 300,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"table_leg\",\n   \"name\": \"the wooden table leg\",\n   \"description\": \"A rigid wooden furniture support of elongated shape.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 75,\n     \"min\": 0,\n     \"max\": 75,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"basketball\",\n   \"name\": \"the basketball\",\n   \"description\": \"A spherical inflatable ball used for basketball.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"plastic_bucket\",\n   \"name\": \"the plastic bucket\",\n   \"description\": \"A portable, open-topped plastic container.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"shed_door\",\n    \"property\": \"opening\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+   "reply": "[{\"lesson\":\"L1\",\"verdict\":\"pass\"},{\"lesson\":\"L2\",\"verdict\":\"pass\"},{\"lesson\":\"L3\",\"verdict\":\"pass\"},{\"lesson\":\"L4\",\"verdict\":\"pass\"},{\"lesson\":\"L5\",\"verdict\":\"pass\"},{\"lesson\":\"L6\",\"verdict\":\"pass\"},{\"lesson\":\"L7\",\"verdict\":\"pass\"},{\"lesson\":\"L8\",\"verdict\":\"pass\"},{\"lesson\":\"L9\",\"verdict\":\"pass\"},{\"lesson\":\"L10\",\"verdict\":\"pass\"},{\"lesson\":\"L12\",\"verdict\":\"pass\"},{\"lesson\":\"L13\",\"verdict\":\"pass\"},{\"lesson\":\"L14\",\"verdict\":\"pass\"},{\"lesson\":\"L15\",\"verdict\":\"pass\"}]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 10095
+   },
+   "error": null
+  },
+  {
+   "prompt": "PROBLEM:\n Your garden shed door is jammed shut, and your garden tools are locked inside. Tools available to you include a frying pan, a pair of high heels, a skateboard, an old lasso, a roll of wrapping paper, a wooden table leg, a basketball, and a plastic bucket. The shed door, however, is reinforced and the lock is jammed internally. How can you open the shed door with these items?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-422\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"422\",\n  \"problemText\": \" Your garden shed door is jammed shut, and your garden tools are locked inside. Tools available to you include a frying pan, a pair of high heels, a skateboard, an old lasso, a roll of wrapping paper, a wooden table leg, a basketball, and a plastic bucket. The shed door, however, is reinforced and the lock is jammed internally. How can you open the shed door with these items?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T03:03:00.462Z\"\n },\n \"scene\": {\n  \"id\": \"shed_yard\",\n  \"name\": \"the garden shed yard\",\n  \"description\": \"An outdoor garden area beside a reinforced garden shed.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person attempting to gain access to a garden shed.\"\n },\n \"places\": [\n  {\n   \"id\": \"shed_interior\",\n   \"name\": \"the shed interior\",\n   \"description\": \"The enclosed storage space inside a garden shed.\",\n   \"properties\": {\n    \"distance\": {\n     \"value\": 60,\n     \"min\": 0,\n     \"max\": 60,\n     \"unit\": \"cm\"\n    }\n   }\n  }\n ],\n \"items\": [\n  {\n   \"id\": \"shed_door\",\n   \"name\": \"the garden shed door\",\n   \"description\": \"A reinforced exterior door made for a garden shed.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"opening\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"shed_lock\",\n   \"name\": \"the shed door lock\",\n   \"description\": \"A locking mechanism with internal moving components.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"operability\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_tools\",\n   \"name\": \"the garden tools\",\n   \"description\": \"A collection of tools used for gardening and outdoor maintenance.\",\n   \"at\": \"shed_interior\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"frying_pan\",\n   \"name\": \"the frying pan\",\n   \"description\": \"A metal cooking pan with a broad base and a long handle.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 45,\n     \"min\": 0,\n     \"max\": 45,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"high_heels\",\n   \"name\": \"the pair of high heels\",\n   \"description\": \"A pair of shoes with narrow, elevated heels.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"skateboard\",\n   \"name\": \"the skateboard\",\n   \"description\": \"A rigid riding board mounted on four small wheels.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 80,\n     \"min\": 0,\n     \"max\": 80,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"lasso\",\n   \"name\": \"the old lasso\",\n   \"description\": \"A long rope with a loop used for catching or securing objects.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 450,\n     \"min\": 0,\n     \"max\": 450,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"wrapping_paper\",\n   \"name\": \"the roll of wrapping paper\",\n   \"description\": \"A long sheet of flexible decorative paper wound into a roll.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 10,\n     \"min\": 0,\n     \"max\": 300,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"table_leg\",\n   \"name\": \"the wooden table leg\",\n   \"description\": \"A rigid wooden furniture support of elongated shape.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 75,\n     \"min\": 0,\n     \"max\": 75,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"basketball\",\n   \"name\": \"the basketball\",\n   \"description\": \"A spherical inflatable ball used for basketball.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"plastic_bucket\",\n   \"name\": \"the plastic bucket\",\n   \"description\": \"A portable, open-topped plastic container.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"shed_door\",\n    \"property\": \"opening\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 11180
+   },
+   "error": null
+  }
+ ],
+ "votes": [
+  {
+   "verdict": "pass",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L15",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\n Your garden shed door is jammed shut, and your garden tools are locked inside. Tools available to you include a frying pan, a pair of high heels, a skateboard, an old lasso, a roll of wrapping paper, a wooden table leg, a basketball, and a plastic bucket. The shed door, however, is reinforced and the lock is jammed internally. How can you open the shed door with these items?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-422\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"422\",\n  \"problemText\": \" Your garden shed door is jammed shut, and your garden tools are locked inside. Tools available to you include a frying pan, a pair of high heels, a skateboard, an old lasso, a roll of wrapping paper, a wooden table leg, a basketball, and a plastic bucket. The shed door, however, is reinforced and the lock is jammed internally. How can you open the shed door with these items?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T03:03:00.462Z\"\n },\n \"scene\": {\n  \"id\": \"shed_yard\",\n  \"name\": \"the garden shed yard\",\n  \"description\": \"An outdoor garden area beside a reinforced garden shed.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person attempting to gain access to a garden shed.\"\n },\n \"places\": [\n  {\n   \"id\": \"shed_interior\",\n   \"name\": \"the shed interior\",\n   \"description\": \"The enclosed storage space inside a garden shed.\",\n   \"properties\": {\n    \"distance\": {\n     \"value\": 60,\n     \"min\": 0,\n     \"max\": 60,\n     \"unit\": \"cm\"\n    }\n   }\n  }\n ],\n \"items\": [\n  {\n   \"id\": \"shed_door\",\n   \"name\": \"the garden shed door\",\n   \"description\": \"A reinforced exterior door made for a garden shed.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"opening\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"shed_lock\",\n   \"name\": \"the shed door lock\",\n   \"description\": \"A locking mechanism with internal moving components.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"operability\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_tools\",\n   \"name\": \"the garden tools\",\n   \"description\": \"A collection of tools used for gardening and outdoor maintenance.\",\n   \"at\": \"shed_interior\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"frying_pan\",\n   \"name\": \"the frying pan\",\n   \"description\": \"A metal cooking pan with a broad base and a long handle.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 45,\n     \"min\": 0,\n     \"max\": 45,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"high_heels\",\n   \"name\": \"the pair of high heels\",\n   \"description\": \"A pair of shoes with narrow, elevated heels.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"skateboard\",\n   \"name\": \"the skateboard\",\n   \"description\": \"A rigid riding board mounted on four small wheels.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 80,\n     \"min\": 0,\n     \"max\": 80,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"lasso\",\n   \"name\": \"the old lasso\",\n   \"description\": \"A long rope with a loop used for catching or securing objects.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 450,\n     \"min\": 0,\n     \"max\": 450,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"wrapping_paper\",\n   \"name\": \"the roll of wrapping paper\",\n   \"description\": \"A long sheet of flexible decorative paper wound into a roll.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 10,\n     \"min\": 0,\n     \"max\": 300,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"table_leg\",\n   \"name\": \"the wooden table leg\",\n   \"description\": \"A rigid wooden furniture support of elongated shape.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 75,\n     \"min\": 0,\n     \"max\": 75,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"basketball\",\n   \"name\": \"the basketball\",\n   \"description\": \"A spherical inflatable ball used for basketball.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"plastic_bucket\",\n   \"name\": \"the plastic bucket\",\n   \"description\": \"A portable, open-topped plastic container.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"shed_door\",\n    \"property\": \"opening\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+     "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 14286
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "verdict": "pass",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L15",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\n Your garden shed door is jammed shut, and your garden tools are locked inside. Tools available to you include a frying pan, a pair of high heels, a skateboard, an old lasso, a roll of wrapping paper, a wooden table leg, a basketball, and a plastic bucket. The shed door, however, is reinforced and the lock is jammed internally. How can you open the shed door with these items?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-422\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"422\",\n  \"problemText\": \" Your garden shed door is jammed shut, and your garden tools are locked inside. Tools available to you include a frying pan, a pair of high heels, a skateboard, an old lasso, a roll of wrapping paper, a wooden table leg, a basketball, and a plastic bucket. The shed door, however, is reinforced and the lock is jammed internally. How can you open the shed door with these items?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T03:03:00.462Z\"\n },\n \"scene\": {\n  \"id\": \"shed_yard\",\n  \"name\": \"the garden shed yard\",\n  \"description\": \"An outdoor garden area beside a reinforced garden shed.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person attempting to gain access to a garden shed.\"\n },\n \"places\": [\n  {\n   \"id\": \"shed_interior\",\n   \"name\": \"the shed interior\",\n   \"description\": \"The enclosed storage space inside a garden shed.\",\n   \"properties\": {\n    \"distance\": {\n     \"value\": 60,\n     \"min\": 0,\n     \"max\": 60,\n     \"unit\": \"cm\"\n    }\n   }\n  }\n ],\n \"items\": [\n  {\n   \"id\": \"shed_door\",\n   \"name\": \"the garden shed door\",\n   \"description\": \"A reinforced exterior door made for a garden shed.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"opening\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"shed_lock\",\n   \"name\": \"the shed door lock\",\n   \"description\": \"A locking mechanism with internal moving components.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"operability\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_tools\",\n   \"name\": \"the garden tools\",\n   \"description\": \"A collection of tools used for gardening and outdoor maintenance.\",\n   \"at\": \"shed_interior\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"frying_pan\",\n   \"name\": \"the frying pan\",\n   \"description\": \"A metal cooking pan with a broad base and a long handle.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 45,\n     \"min\": 0,\n     \"max\": 45,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"high_heels\",\n   \"name\": \"the pair of high heels\",\n   \"description\": \"A pair of shoes with narrow, elevated heels.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"skateboard\",\n   \"name\": \"the skateboard\",\n   \"description\": \"A rigid riding board mounted on four small wheels.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 80,\n     \"min\": 0,\n     \"max\": 80,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"lasso\",\n   \"name\": \"the old lasso\",\n   \"description\": \"A long rope with a loop used for catching or securing objects.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 450,\n     \"min\": 0,\n     \"max\": 450,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"wrapping_paper\",\n   \"name\": \"the roll of wrapping paper\",\n   \"description\": \"A long sheet of flexible decorative paper wound into a roll.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 10,\n     \"min\": 0,\n     \"max\": 300,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"table_leg\",\n   \"name\": \"the wooden table leg\",\n   \"description\": \"A rigid wooden furniture support of elongated shape.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 75,\n     \"min\": 0,\n     \"max\": 75,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"basketball\",\n   \"name\": \"the basketball\",\n   \"description\": \"A spherical inflatable ball used for basketball.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"plastic_bucket\",\n   \"name\": \"the plastic bucket\",\n   \"description\": \"A portable, open-topped plastic container.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"shed_door\",\n    \"property\": \"opening\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+     "reply": "[{\"lesson\":\"L1\",\"verdict\":\"pass\"},{\"lesson\":\"L2\",\"verdict\":\"pass\"},{\"lesson\":\"L3\",\"verdict\":\"pass\"},{\"lesson\":\"L4\",\"verdict\":\"pass\"},{\"lesson\":\"L5\",\"verdict\":\"pass\"},{\"lesson\":\"L6\",\"verdict\":\"pass\"},{\"lesson\":\"L7\",\"verdict\":\"pass\"},{\"lesson\":\"L8\",\"verdict\":\"pass\"},{\"lesson\":\"L9\",\"verdict\":\"pass\"},{\"lesson\":\"L10\",\"verdict\":\"pass\"},{\"lesson\":\"L12\",\"verdict\":\"pass\"},{\"lesson\":\"L13\",\"verdict\":\"pass\"},{\"lesson\":\"L14\",\"verdict\":\"pass\"},{\"lesson\":\"L15\",\"verdict\":\"pass\"}]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 10095
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "verdict": "pass",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L15",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\n Your garden shed door is jammed shut, and your garden tools are locked inside. Tools available to you include a frying pan, a pair of high heels, a skateboard, an old lasso, a roll of wrapping paper, a wooden table leg, a basketball, and a plastic bucket. The shed door, however, is reinforced and the lock is jammed internally. How can you open the shed door with these items?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-422\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"422\",\n  \"problemText\": \" Your garden shed door is jammed shut, and your garden tools are locked inside. Tools available to you include a frying pan, a pair of high heels, a skateboard, an old lasso, a roll of wrapping paper, a wooden table leg, a basketball, and a plastic bucket. The shed door, however, is reinforced and the lock is jammed internally. How can you open the shed door with these items?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T03:03:00.462Z\"\n },\n \"scene\": {\n  \"id\": \"shed_yard\",\n  \"name\": \"the garden shed yard\",\n  \"description\": \"An outdoor garden area beside a reinforced garden shed.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person attempting to gain access to a garden shed.\"\n },\n \"places\": [\n  {\n   \"id\": \"shed_interior\",\n   \"name\": \"the shed interior\",\n   \"description\": \"The enclosed storage space inside a garden shed.\",\n   \"properties\": {\n    \"distance\": {\n     \"value\": 60,\n     \"min\": 0,\n     \"max\": 60,\n     \"unit\": \"cm\"\n    }\n   }\n  }\n ],\n \"items\": [\n  {\n   \"id\": \"shed_door\",\n   \"name\": \"the garden shed door\",\n   \"description\": \"A reinforced exterior door made for a garden shed.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"opening\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"shed_lock\",\n   \"name\": \"the shed door lock\",\n   \"description\": \"A locking mechanism with internal moving components.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"operability\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"garden_tools\",\n   \"name\": \"the garden tools\",\n   \"description\": \"A collection of tools used for gardening and outdoor maintenance.\",\n   \"at\": \"shed_interior\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"frying_pan\",\n   \"name\": \"the frying pan\",\n   \"description\": \"A metal cooking pan with a broad base and a long handle.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 45,\n     \"min\": 0,\n     \"max\": 45,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"high_heels\",\n   \"name\": \"the pair of high heels\",\n   \"description\": \"A pair of shoes with narrow, elevated heels.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"skateboard\",\n   \"name\": \"the skateboard\",\n   \"description\": \"A rigid riding board mounted on four small wheels.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 80,\n     \"min\": 0,\n     \"max\": 80,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"lasso\",\n   \"name\": \"the old lasso\",\n   \"description\": \"A long rope with a loop used for catching or securing objects.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 450,\n     \"min\": 0,\n     \"max\": 450,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"wrapping_paper\",\n   \"name\": \"the roll of wrapping paper\",\n   \"description\": \"A long sheet of flexible decorative paper wound into a roll.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 10,\n     \"min\": 0,\n     \"max\": 300,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"table_leg\",\n   \"name\": \"the wooden table leg\",\n   \"description\": \"A rigid wooden furniture support of elongated shape.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 75,\n     \"min\": 0,\n     \"max\": 75,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"basketball\",\n   \"name\": \"the basketball\",\n   \"description\": \"A spherical inflatable ball used for basketball.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"plastic_bucket\",\n   \"name\": \"the plastic bucket\",\n   \"description\": \"A portable, open-topped plastic container.\",\n   \"at\": \"shed_yard\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"shed_door\",\n    \"property\": \"opening\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.\n[L15] Every sheet, pad or pliable thing (paper, card, pads, notebooks, magazines, maps, tarps, plastic sheets or bags, foil, mats, towels, blankets, cloth, tape, string, rope) declares both \"bendable\" and a \"length\".",
+     "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"},\n{\"lesson\":\"L15\",\"verdict\":\"pass\"}\n]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 11180
+     },
+     "error": null
+    }
+   ]
+  }
+ ]
+}

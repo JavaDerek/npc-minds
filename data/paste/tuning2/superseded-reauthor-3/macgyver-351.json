@@ -1,0 +1,192 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-351",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "351",
+  "problemText": "Your cat has climbed up a high tree and refuses to come down, and you don't have a ladder. Tools available include an air horn, a ball of yarn, a football, a tall, fragile broomstick, a thick blanket, and a flashlight. Your cat isn't easily amused by yarn and the broomstick can't withstand much weight or reach your cat. How will you help your cat come down using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:57:14.756Z"
+ },
+ "scene": {
+  "id": "yard",
+  "name": "the yard",
+  "description": "An outdoor area containing a tall tree."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A cat owner trying to retrieve a pet."
+ },
+ "places": [
+  {
+   "id": "upper_tree_branches",
+   "name": "the upper tree branches",
+   "description": "Branches high in a tall tree, beyond normal hand reach.",
+   "properties": {
+    "distance": {
+     "value": 250,
+     "min": 0,
+     "max": 250,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "cat",
+   "name": "the cat",
+   "description": "A domestic pet cat capable of climbing and moving independently.",
+   "at": "upper_tree_branches",
+   "properties": {
+    "willingness_to_descend": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "interest_in_yarn": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "air_horn",
+   "name": "the air horn",
+   "description": "A portable device that produces a loud sound when activated.",
+   "at": "yard",
+   "properties": {}
+  },
+  {
+   "id": "yarn_ball",
+   "name": "the ball of yarn",
+   "description": "A continuous strand of flexible yarn wound into a ball.",
+   "at": "yard",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "football",
+   "name": "the football",
+   "description": "An inflated sporting ball with an elongated oval shape.",
+   "at": "yard",
+   "properties": {}
+  },
+  {
+   "id": "broomstick",
+   "name": "the broomstick",
+   "description": "A tall, slender, fragile wooden pole with limited load-bearing strength.",
+   "at": "yard",
+   "properties": {
+    "length": {
+     "value": 160,
+     "min": 0,
+     "max": 160,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "blanket",
+   "name": "the thick blanket",
+   "description": "A large, thick, flexible fabric blanket.",
+   "at": "yard",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A portable battery-powered light.",
+   "at": "yard",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "item": "cat",
+    "at": "yard"
+   }
+  ]
+ }
+}

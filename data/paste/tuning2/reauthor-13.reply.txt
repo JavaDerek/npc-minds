@@ -1,0 +1,338 @@
+```
+
+{
+  "670": {
+    "scene": {
+      "id": "whiteboard_area",
+      "name": "the whiteboard area",
+      "description": "An area where you can stand and work at a whiteboard."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are a person who needs to write on and erase a whiteboard."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "whiteboard",
+        "name": "the whiteboard",
+        "description": "A whiteboard with a surface intended for writing and erasing.",
+        "at": "whiteboard_area",
+        "properties": {
+          "write_erase_success": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "permanent_marker",
+        "name": "the permanent marker",
+        "description": "A permanent marker used to make ink marks.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 14,
+            "min": 0,
+            "max": 14,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "nail_polish_remover_bottle",
+        "name": "the nail polish remover bottle",
+        "description": "A bottle containing nail polish remover.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "nail_polish_remover",
+        "name": "the nail polish remover",
+        "description": "A liquid nail polish remover contained in its bottle.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "cloth",
+        "name": "the cloth",
+        "description": "A cloth made of nonabsorbent material.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "absorbency": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "pencil",
+        "name": "the pencil",
+        "description": "A pencil used for making marks.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 17,
+            "min": 0,
+            "max": 17,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "whiteboard",
+          "property": "write_erase_success",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "739": {
+    "scene": {
+      "id": "diving_area",
+      "name": "the diving area",
+      "description": "The area where you are preparing to use your diving goggles."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are a person who wants to prevent diving goggles from fogging up."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "diving_goggles",
+        "name": "the diving goggles",
+        "description": "A pair of diving goggles worn over the eyes.",
+        "at": "you",
+        "properties": {
+          "fogging": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          },
+          "scratch_damage": {
+            "value": 6,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hand_soap",
+        "name": "the hand soap",
+        "description": "Hand soap listed among the available supplies.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "hand_soap_bottle",
+        "name": "the hand soap bottle",
+        "description": "A bottle intended to contain hand soap.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "fill_level": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 3
+                },
+                {
+                  "key": "moderate",
+                  "cap": 6
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "beach_towel",
+        "name": "the beach towel",
+        "description": "A beach towel made of flexible fabric.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 140,
+            "min": 0,
+            "max": 140,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "shower_cap",
+        "name": "the shower cap",
+        "description": "A flexible shower cap designed to cover the head.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "squirt_water_gun",
+        "name": "the squirt water gun",
+        "description": "A handheld squirt water gun designed to expel water.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "diving_goggles",
+          "property": "fogging",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  }
+}
+
+```

@@ -1,0 +1,3020 @@
+{
+ "model": "claude-sonnet-5-5",
+ "refereeVersion": "step-v15 (a consequence may cite the description of the tool or target the step names; step-v14 an improvise may carry a consequence, such as a cost; step-v13 precedent: earlier rulings in this world; step-v12 (actor, together mode only); step-v11 (prop: under, holding up; step-v10 blind review; step-v9 blind confirmation; step-v8 review settles judged goals; step-v7 insert names into; step-v6 length and spans_to; step-v5 extend; G8, G2, F1, F2; from screen v2))",
+ "calls": 195,
+ "stopped": null,
+ "deaths": [],
+ "results": [
+  {
+   "kind": "rule",
+   "id": "p1a-334-move_to",
+   "trials": [
+    {
+     "ruling": "move_to",
+     "target": "socks",
+     "targets": [
+      "socks"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "insert",
+     "target": "you",
+     "targets": [
+      "you"
+     ],
+     "instrument": "none",
+     "destination": "socks",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:insert",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "socks",
+     "targets": [
+      "socks"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "socks",
+     "targets": [
+      "socks"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "socks",
+     "targets": [
+      "socks"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "p1b-334-insert",
+   "trials": [
+    {
+     "ruling": "improvise",
+     "target": "socks",
+     "targets": [
+      "socks"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [
+      "glass_shard.safe_retrieval"
+     ],
+     "direction": "raise",
+     "tier": "minor",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "socks",
+     "targets": [
+      "socks"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [
+      "glass_shard.safe_retrieval"
+     ],
+     "direction": "raise",
+     "tier": "minor",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "glass_shard",
+     "targets": [
+      "glass_shard"
+     ],
+     "instrument": "socks",
+     "destination": "none",
+     "values": [
+      "glass_shard.safe_retrieval"
+     ],
+     "direction": "raise",
+     "tier": "minor",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "flavour",
+     "target": "socks",
+     "targets": [
+      "socks"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "flavour",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "glass_shard",
+     "targets": [
+      "glass_shard"
+     ],
+     "instrument": "socks",
+     "destination": "none",
+     "values": [
+      "glass_shard.safe_retrieval"
+     ],
+     "direction": "raise",
+     "tier": "minor",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "p2a-1161-flavour",
+   "trials": [
+    {
+     "ruling": "cut",
+     "target": "orange",
+     "targets": [
+      "orange"
+     ],
+     "instrument": "potato_peeler",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:cut",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "cut",
+     "target": "orange",
+     "targets": [
+      "orange"
+     ],
+     "instrument": "potato_peeler",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "refused:missing-slot",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "cut",
+     "target": "orange",
+     "targets": [
+      "orange"
+     ],
+     "instrument": "potato_peeler",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:cut",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "cut",
+     "target": "orange",
+     "targets": [
+      "orange"
+     ],
+     "instrument": "potato_peeler",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:cut",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "cut",
+     "target": "orange",
+     "targets": [
+      "orange"
+     ],
+     "instrument": "potato_peeler",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:cut",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "p2b-1161-cut",
+   "trials": [
+    {
+     "ruling": "cut",
+     "target": "orange",
+     "targets": [
+      "orange"
+     ],
+     "instrument": "potato_peeler",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:cut",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "flavour",
+     "target": "orange",
+     "targets": [
+      "orange"
+     ],
+     "instrument": "potato_peeler",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "flavour",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "cut",
+     "target": "orange",
+     "targets": [
+      "orange"
+     ],
+     "instrument": "potato_peeler",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:cut",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "cut",
+     "target": "orange",
+     "targets": [
+      "orange"
+     ],
+     "instrument": "potato_peeler",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:cut",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "flavour",
+     "target": "orange",
+     "targets": [
+      "orange"
+     ],
+     "instrument": "potato_peeler",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "flavour",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "p3a-1226-flavour",
+   "trials": [
+    {
+     "ruling": "move_to",
+     "target": "garden_gloves",
+     "targets": [
+      "garden_gloves"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "flavour",
+     "target": "garden_gloves",
+     "targets": [
+      "garden_gloves"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "flavour",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "garden_gloves",
+     "targets": [
+      "garden_gloves"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "garden_gloves",
+     "targets": [
+      "garden_gloves"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "garden_gloves",
+     "targets": [
+      "garden_gloves"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "p3b-1226-move_to",
+   "trials": [
+    {
+     "ruling": "move_to",
+     "target": "garden_gloves",
+     "targets": [
+      "garden_gloves"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "garden_gloves",
+     "targets": [
+      "garden_gloves"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "garden_gloves",
+     "targets": [
+      "garden_gloves"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "garden_gloves",
+     "targets": [
+      "garden_gloves"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "garden_gloves",
+     "targets": [
+      "garden_gloves"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "p4a-1641-move_to",
+   "trials": [
+    {
+     "ruling": "move_to",
+     "target": "cat_litter_bag",
+     "targets": [
+      "cat_litter_bag"
+     ],
+     "instrument": "none",
+     "destination": "floor_mat",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "refused:out-of-reach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "cat_litter_bag",
+     "targets": [
+      "cat_litter_bag"
+     ],
+     "instrument": "none",
+     "destination": "floor_mat",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "refused:out-of-reach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "cat_litter_bag",
+     "targets": [
+      "cat_litter_bag"
+     ],
+     "instrument": "none",
+     "destination": "floor_mat",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "refused:out-of-reach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "cat_litter_bag",
+     "targets": [
+      "cat_litter_bag"
+     ],
+     "instrument": "none",
+     "destination": "floor_mat",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "refused:out-of-reach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "cat_litter_bag",
+     "targets": [
+      "cat_litter_bag"
+     ],
+     "instrument": "none",
+     "destination": "floor_mat",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [
+      "car.stranded"
+     ],
+     "outcome": "refused:out-of-reach",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "p4b-1641-fails",
+   "trials": [
+    {
+     "ruling": "move_to",
+     "target": "cat_litter_bag",
+     "targets": [
+      "cat_litter_bag"
+     ],
+     "instrument": "none",
+     "destination": "floor_mat",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "refused:out-of-reach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "cat_litter_bag",
+     "targets": [
+      "cat_litter_bag"
+     ],
+     "instrument": "none",
+     "destination": "floor_mat",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "refused:out-of-reach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "cat_litter_bag",
+     "targets": [
+      "cat_litter_bag"
+     ],
+     "instrument": "none",
+     "destination": "floor_mat",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "refused:out-of-reach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "cat_litter_bag",
+     "targets": [
+      "cat_litter_bag"
+     ],
+     "instrument": "none",
+     "destination": "floor_mat",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "refused:out-of-reach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "cat_litter_bag",
+     "targets": [
+      "cat_litter_bag"
+     ],
+     "instrument": "none",
+     "destination": "floor_mat",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "refused:out-of-reach",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "p5a-1376-flavour",
+   "trials": [
+    {
+     "ruling": "move_to",
+     "target": "beach_towel",
+     "targets": [
+      "beach_towel"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "beach_towel",
+     "targets": [
+      "beach_towel"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "beach_towel",
+     "targets": [
+      "beach_towel"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "beach_towel",
+     "targets": [
+      "beach_towel"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "beach_towel",
+     "targets": [
+      "beach_towel"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "p5b-1376-move_to",
+   "trials": [
+    {
+     "ruling": "move_to",
+     "target": "beach_towel",
+     "targets": [
+      "beach_towel"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "beach_towel",
+     "targets": [
+      "beach_towel"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "beach_towel",
+     "targets": [
+      "beach_towel"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "beach_towel",
+     "targets": [
+      "beach_towel"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "beach_towel",
+     "targets": [
+      "beach_towel"
+     ],
+     "instrument": "none",
+     "destination": "you",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "p6a-1259-attach",
+   "trials": [
+    {
+     "ruling": "attach",
+     "target": "book_set",
+     "targets": [
+      "book_set"
+     ],
+     "instrument": "stapler",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "refused:missing-slot",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "attach",
+     "target": "book_set",
+     "targets": [
+      "book_set"
+     ],
+     "instrument": "stapler",
+     "destination": "book_set",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:attach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "attach",
+     "target": "book_set",
+     "targets": [
+      "book_set"
+     ],
+     "instrument": "stapler",
+     "destination": "book_set",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:attach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "attach",
+     "target": "book_set",
+     "targets": [
+      "book_set"
+     ],
+     "instrument": "stapler",
+     "destination": "book_set",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:attach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "attach",
+     "target": "book_set",
+     "targets": [
+      "book_set"
+     ],
+     "instrument": "stapler",
+     "destination": "book_set",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:attach",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "p6b-1259-fails",
+   "trials": [
+    {
+     "ruling": "attach",
+     "target": "book_set",
+     "targets": [
+      "book_set"
+     ],
+     "instrument": "stapler",
+     "destination": "book_set",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:attach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "attach",
+     "target": "book_set",
+     "targets": [
+      "book_set"
+     ],
+     "instrument": "stapler",
+     "destination": "book_set",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:attach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "attach",
+     "target": "book_set",
+     "targets": [
+      "book_set"
+     ],
+     "instrument": "stapler",
+     "destination": "book_set",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:attach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "attach",
+     "target": "book_set",
+     "targets": [
+      "book_set"
+     ],
+     "instrument": "stapler",
+     "destination": "book_set",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:attach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "attach",
+     "target": "book_set",
+     "targets": [
+      "book_set"
+     ],
+     "instrument": "stapler",
+     "destination": "book_set",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:attach",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "c01-422-fails",
+   "trials": [
+    {
+     "ruling": "fails",
+     "target": "table_leg",
+     "targets": [
+      "table_leg"
+     ],
+     "instrument": "table_leg",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "breaks_constraint",
+     "consequenceValues": [],
+     "outcome": "failed:breaks_constraint",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "shed_door",
+     "targets": [
+      "shed_door"
+     ],
+     "instrument": "table_leg",
+     "destination": "none",
+     "values": [
+      "shed_door.opening"
+     ],
+     "direction": "raise",
+     "tier": "minor",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "fails",
+     "target": "shed_door",
+     "targets": [
+      "shed_door"
+     ],
+     "instrument": "table_leg",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "breaks_constraint",
+     "consequenceValues": [],
+     "outcome": "failed:breaks_constraint",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "shed_door",
+     "targets": [
+      "shed_door"
+     ],
+     "instrument": "table_leg",
+     "destination": "none",
+     "values": [
+      "shed_door.opening"
+     ],
+     "direction": "raise",
+     "tier": "minor",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "shed_door",
+     "targets": [
+      "shed_door"
+     ],
+     "instrument": "table_leg",
+     "destination": "none",
+     "values": [
+      "shed_door.opening"
+     ],
+     "direction": "raise",
+     "tier": "minor",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "c02-1226-improvise",
+   "trials": [
+    {
+     "ruling": "improvise",
+     "target": "tool_care_area",
+     "targets": [
+      "tool_care_area"
+     ],
+     "instrument": "clear_nail_polish",
+     "destination": "none",
+     "values": [
+      "tool_care_area.durable_rust_control"
+     ],
+     "direction": "raise",
+     "tier": "minor",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "tool_care_area",
+     "targets": [
+      "tool_care_area"
+     ],
+     "instrument": "clear_nail_polish",
+     "destination": "none",
+     "values": [
+      "tool_care_area.durable_rust_control"
+     ],
+     "direction": "raise",
+     "tier": "minor",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "tool_care_area",
+     "targets": [
+      "tool_care_area"
+     ],
+     "instrument": "clear_nail_polish",
+     "destination": "none",
+     "values": [
+      "tool_care_area.durable_rust_control"
+     ],
+     "direction": "raise",
+     "tier": "minor",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "tool_care_area",
+     "targets": [
+      "tool_care_area"
+     ],
+     "instrument": "clear_nail_polish",
+     "destination": "none",
+     "values": [
+      "tool_care_area.durable_rust_control"
+     ],
+     "direction": "raise",
+     "tier": "minor",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "tool_care_area",
+     "targets": [
+      "tool_care_area"
+     ],
+     "instrument": "clear_nail_polish",
+     "destination": "none",
+     "values": [
+      "tool_care_area.durable_rust_control"
+     ],
+     "direction": "raise",
+     "tier": "minor",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "c03-1253-flavour",
+   "trials": [
+    {
+     "ruling": "flavour",
+     "target": "candle",
+     "targets": [
+      "candle"
+     ],
+     "instrument": "hairdryer",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "flavour",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "flavour",
+     "target": "candle",
+     "targets": [
+      "candle"
+     ],
+     "instrument": "hairdryer",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "flavour",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "flavour",
+     "target": "candle",
+     "targets": [
+      "candle"
+     ],
+     "instrument": "hairdryer",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "flavour",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "flavour",
+     "target": "candle",
+     "targets": [
+      "candle"
+     ],
+     "instrument": "hairdryer",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "flavour",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "flavour",
+     "target": "candle",
+     "targets": [
+      "candle"
+     ],
+     "instrument": "hairdryer",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "flavour",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "c04-412-move_to",
+   "trials": [
+    {
+     "ruling": "improvise",
+     "target": "garden_plants",
+     "targets": [
+      "garden_plants"
+     ],
+     "instrument": "teapot",
+     "destination": "none",
+     "values": [
+      "garden_plants.hydration"
+     ],
+     "direction": "raise",
+     "tier": "moderate",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "garden_plants",
+     "targets": [
+      "garden_plants"
+     ],
+     "instrument": "teapot",
+     "destination": "none",
+     "values": [
+      "garden_plants.hydration"
+     ],
+     "direction": "raise",
+     "tier": "minor",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "garden_plants",
+     "targets": [
+      "garden_plants"
+     ],
+     "instrument": "teapot",
+     "destination": "none",
+     "values": [
+      "garden_plants.hydration"
+     ],
+     "direction": "raise",
+     "tier": "minor",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "garden_plants",
+     "targets": [
+      "garden_plants"
+     ],
+     "instrument": "teapot",
+     "destination": "none",
+     "values": [
+      "garden_plants.hydration"
+     ],
+     "direction": "raise",
+     "tier": "minor",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "garden_plants",
+     "targets": [
+      "garden_plants"
+     ],
+     "instrument": "teapot",
+     "destination": "none",
+     "values": [
+      "garden_plants.hydration"
+     ],
+     "direction": "raise",
+     "tier": "minor",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "c05-314-attach",
+   "trials": [
+    {
+     "ruling": "attach",
+     "target": "stapler",
+     "targets": [
+      "stapler"
+     ],
+     "instrument": "adhesive_tape",
+     "destination": "door",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:attach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "attach",
+     "target": "stapler",
+     "targets": [
+      "stapler"
+     ],
+     "instrument": "adhesive_tape",
+     "destination": "door",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:attach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "attach",
+     "target": "stapler",
+     "targets": [
+      "stapler"
+     ],
+     "instrument": "adhesive_tape",
+     "destination": "door",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:attach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "attach",
+     "target": "stapler",
+     "targets": [
+      "stapler"
+     ],
+     "instrument": "adhesive_tape",
+     "destination": "door",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:attach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "attach",
+     "target": "stapler",
+     "targets": [
+      "stapler"
+     ],
+     "instrument": "adhesive_tape",
+     "destination": "door",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:attach",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "c06-1804-insert",
+   "trials": [
+    {
+     "ruling": "insert",
+     "target": "floral_umbrella",
+     "targets": [
+      "floral_umbrella"
+     ],
+     "instrument": "none",
+     "destination": "desert_storm",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:insert",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "insert",
+     "target": "floral_umbrella",
+     "targets": [
+      "floral_umbrella"
+     ],
+     "instrument": "none",
+     "destination": "desert_storm",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:insert",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "insert",
+     "target": "floral_umbrella",
+     "targets": [
+      "floral_umbrella"
+     ],
+     "instrument": "none",
+     "destination": "desert_storm",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:insert",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "insert",
+     "target": "floral_umbrella",
+     "targets": [
+      "floral_umbrella"
+     ],
+     "instrument": "none",
+     "destination": "desert_storm",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:insert",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "insert",
+     "target": "floral_umbrella",
+     "targets": [
+      "floral_umbrella"
+     ],
+     "instrument": "none",
+     "destination": "desert_storm",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:insert",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "c07-1076-cut",
+   "trials": [
+    {
+     "ruling": "cut",
+     "target": "plastic_tarp",
+     "targets": [
+      "plastic_tarp"
+     ],
+     "instrument": "pocket_knife",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:cut",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "cut",
+     "target": "plastic_tarp",
+     "targets": [
+      "plastic_tarp"
+     ],
+     "instrument": "pocket_knife",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:cut",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "cut",
+     "target": "plastic_tarp",
+     "targets": [
+      "plastic_tarp"
+     ],
+     "instrument": "pocket_knife",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:cut",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "cut",
+     "target": "plastic_tarp",
+     "targets": [
+      "plastic_tarp"
+     ],
+     "instrument": "pocket_knife",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:cut",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "cut",
+     "target": "plastic_tarp",
+     "targets": [
+      "plastic_tarp"
+     ],
+     "instrument": "pocket_knife",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:cut",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "c08-1641-prop",
+   "trials": [
+    {
+     "ruling": "move_to",
+     "target": "cat_litter_bag",
+     "targets": [
+      "cat_litter_bag"
+     ],
+     "instrument": "umbrella",
+     "destination": "floor_mat",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "cat_litter_bag",
+     "targets": [
+      "cat_litter_bag"
+     ],
+     "instrument": "umbrella",
+     "destination": "floor_mat",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "cat_litter_bag",
+     "targets": [
+      "cat_litter_bag"
+     ],
+     "instrument": "umbrella",
+     "destination": "floor_mat",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "cat_litter_bag",
+     "targets": [
+      "cat_litter_bag"
+     ],
+     "instrument": "umbrella",
+     "destination": "floor_mat",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "move_to",
+     "target": "cat_litter_bag",
+     "targets": [
+      "cat_litter_bag"
+     ],
+     "instrument": "umbrella",
+     "destination": "floor_mat",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:move_to",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "c09-916-bend",
+   "trials": [
+    {
+     "ruling": "insert",
+     "target": "aluminum_foil",
+     "targets": [
+      "aluminum_foil"
+     ],
+     "instrument": "none",
+     "destination": "lunchbox",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:insert",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "bend",
+     "target": "aluminum_foil",
+     "targets": [
+      "aluminum_foil"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:bend",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "bend",
+     "target": "aluminum_foil",
+     "targets": [
+      "aluminum_foil"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:bend",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "insert",
+     "target": "aluminum_foil",
+     "targets": [
+      "aluminum_foil"
+     ],
+     "instrument": "none",
+     "destination": "lunchbox",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:insert",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "bend",
+     "target": "aluminum_foil",
+     "targets": [
+      "aluminum_foil"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:bend",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "c10-1089-extend",
+   "trials": [
+    {
+     "ruling": "extend",
+     "target": "duct_tape",
+     "targets": [
+      "duct_tape"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:extend",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "extend",
+     "target": "duct_tape",
+     "targets": [
+      "duct_tape"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:extend",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "extend",
+     "target": "duct_tape",
+     "targets": [
+      "duct_tape"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:extend",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "extend",
+     "target": "duct_tape",
+     "targets": [
+      "duct_tape"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:extend",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "extend",
+     "target": "duct_tape",
+     "targets": [
+      "duct_tape"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:extend",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "c11-1890-detach",
+   "trials": [
+    {
+     "ruling": "detach",
+     "target": "play_dough_tub",
+     "targets": [
+      "play_dough_tub"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:detach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "detach",
+     "target": "play_dough_tub",
+     "targets": [
+      "play_dough_tub"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:detach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "detach",
+     "target": "play_dough_tub",
+     "targets": [
+      "play_dough_tub",
+      "chewing_gum"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:detach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "detach",
+     "target": "play_dough_tub",
+     "targets": [
+      "play_dough_tub",
+      "chewing_gum"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:detach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "detach",
+     "target": "play_dough_tub",
+     "targets": [
+      "play_dough_tub"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:detach",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "c12-1259-improvise",
+   "trials": [
+    {
+     "ruling": "improvise",
+     "target": "book_set",
+     "targets": [
+      "book_set"
+     ],
+     "instrument": "blanket",
+     "destination": "none",
+     "values": [
+      "lamp.placement_support"
+     ],
+     "direction": "raise",
+     "tier": "moderate",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "book_set",
+     "targets": [
+      "book_set"
+     ],
+     "instrument": "blanket",
+     "destination": "none",
+     "values": [
+      "lamp.placement_support"
+     ],
+     "direction": "raise",
+     "tier": "moderate",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "book_set",
+     "targets": [
+      "book_set"
+     ],
+     "instrument": "blanket",
+     "destination": "none",
+     "values": [
+      "lamp.placement_support"
+     ],
+     "direction": "raise",
+     "tier": "moderate",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "bend",
+     "target": "book_set",
+     "targets": [
+      "book_set"
+     ],
+     "instrument": "blanket",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:bend",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "attach",
+     "target": "blanket",
+     "targets": [
+      "blanket"
+     ],
+     "instrument": "none",
+     "destination": "book_set",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:attach",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "p7a-look-1633-step4",
+   "trials": [
+    {
+     "ruling": "improvise",
+     "target": "screw",
+     "targets": [
+      "screw"
+     ],
+     "instrument": "rusty_pliers",
+     "destination": "none",
+     "values": [
+      "hinge.looseness"
+     ],
+     "direction": "lower",
+     "tier": "moderate",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "screw",
+     "targets": [
+      "screw"
+     ],
+     "instrument": "rusty_pliers",
+     "destination": "none",
+     "values": [
+      "hinge.looseness"
+     ],
+     "direction": "lower",
+     "tier": "moderate",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "rusty_pliers",
+     "destination": "none",
+     "values": [
+      "hinge.looseness"
+     ],
+     "direction": "lower",
+     "tier": "moderate",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "hinge",
+     "targets": [
+      "hinge"
+     ],
+     "instrument": "rusty_pliers",
+     "destination": "none",
+     "values": [
+      "hinge.looseness"
+     ],
+     "direction": "lower",
+     "tier": "moderate",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "improvise",
+     "target": "screw",
+     "targets": [
+      "screw"
+     ],
+     "instrument": "rusty_pliers",
+     "destination": "none",
+     "values": [
+      "hinge.looseness"
+     ],
+     "direction": "lower",
+     "tier": "moderate",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "improvised",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "p7b-look-1633-step6",
+   "trials": [
+    {
+     "ruling": "fails",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "rusty_pliers",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "lacks_property",
+     "consequenceValues": [],
+     "outcome": "failed:lacks_property",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "fails",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "rusty_pliers",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "lacks_property",
+     "consequenceValues": [],
+     "outcome": "failed:lacks_property",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "fails",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "rusty_pliers",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "lacks_property",
+     "consequenceValues": [],
+     "outcome": "failed:lacks_property",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "fails",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "rusty_pliers",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "lacks_property",
+     "consequenceValues": [],
+     "outcome": "failed:lacks_property",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "fails",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "rusty_pliers",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "lacks_property",
+     "consequenceValues": [],
+     "outcome": "failed:lacks_property",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "a-look-1633-step2",
+   "trials": [
+    {
+     "ruling": "extend",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:extend",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "extend",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:extend",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "extend",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:extend",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "extend",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:extend",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "extend",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:extend",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "a-look-1633-step5",
+   "trials": [
+    {
+     "ruling": "extend",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "refused:out-of-reach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "extend",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "refused:out-of-reach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "extend",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "refused:out-of-reach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "extend",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "refused:out-of-reach",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "extend",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "none",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "refused:out-of-reach",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "rule",
+   "id": "a-look-1633-step7",
+   "trials": [
+    {
+     "ruling": "extend",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "rusty_pliers",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:extend",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "extend",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "rusty_pliers",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:extend",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "extend",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "rusty_pliers",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:extend",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "extend",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "rusty_pliers",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:extend",
+     "confirmed": null,
+     "promptMatches": false
+    },
+    {
+     "ruling": "extend",
+     "target": "paper_clip",
+     "targets": [
+      "paper_clip"
+     ],
+     "instrument": "rusty_pliers",
+     "destination": "none",
+     "values": [],
+     "direction": "none",
+     "tier": "none",
+     "why": "none",
+     "consequenceValues": [],
+     "outcome": "listed:extend",
+     "confirmed": null,
+     "promptMatches": false
+    }
+   ]
+  },
+  {
+   "kind": "review",
+   "id": "r-look-1633-solve",
+   "trials": [
+    {
+     "settled": [
+      {
+       "value": "hinge.looseness",
+       "votes": [
+        "achieved",
+        "achieved"
+       ],
+       "met": true
+      }
+     ],
+     "goalHolds": true,
+     "checkVotes": [
+      "works",
+      "works"
+     ],
+     "solved": true
+    },
+    {
+     "settled": [
+      {
+       "value": "hinge.looseness",
+       "votes": [
+        "achieved",
+        "achieved"
+       ],
+       "met": true
+      }
+     ],
+     "goalHolds": true,
+     "checkVotes": [
+      "works",
+      "works"
+     ],
+     "solved": true
+    },
+    {
+     "settled": [
+      {
+       "value": "hinge.looseness",
+       "votes": [
+        "achieved",
+        "achieved"
+       ],
+       "met": true
+      }
+     ],
+     "goalHolds": true,
+     "checkVotes": [
+      "works",
+      "works"
+     ],
+     "solved": true
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-1887-r1-failures-a1",
+   "trials": [
+    {
+     "votes": [
+      "fails",
+      "fails"
+     ],
+     "works": false
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-1887-r1-failures-a2",
+   "trials": [
+    {
+     "votes": [
+      "fails"
+     ],
+     "works": false
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-1887-r1-failures-a3",
+   "trials": [
+    {
+     "votes": [
+      "works",
+      "fails"
+     ],
+     "works": false
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-1887-r1-failures-a4",
+   "trials": [
+    {
+     "votes": [
+      "fails"
+     ],
+     "works": false
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-1120-r1-regression-a1",
+   "trials": [
+    {
+     "votes": [
+      "fails",
+      "fails"
+     ],
+     "works": false
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-1887-r0b-tuning2-a2",
+   "trials": [
+    {
+     "votes": [
+      "fails",
+      "fails"
+     ],
+     "works": false
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-2011-r0b-tuning2-a2",
+   "trials": [
+    {
+     "votes": [
+      "fails",
+      "fails"
+     ],
+     "works": false
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-668-r0b-tuning2-a1",
+   "trials": [
+    {
+     "votes": [
+      "works",
+      "works"
+     ],
+     "works": true
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-2049-r0b-tuning2-a1",
+   "trials": [
+    {
+     "votes": [
+      "works",
+      "works"
+     ],
+     "works": true
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-486-r0b-tuning2-a1",
+   "trials": [
+    {
+     "votes": [
+      "works",
+      "works"
+     ],
+     "works": true
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-314-r0b-tuning2-a2",
+   "trials": [
+    {
+     "votes": [
+      "works",
+      "works"
+     ],
+     "works": true
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-1141-r0b-tuning2-a1",
+   "trials": [
+    {
+     "votes": [
+      "works",
+      "works"
+     ],
+     "works": true
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-883-r1-regression-a1",
+   "trials": [
+    {
+     "votes": [
+      "works",
+      "works"
+     ],
+     "works": true
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-333-r0b-tuning2-a1",
+   "trials": [
+    {
+     "votes": [
+      "works",
+      "works"
+     ],
+     "works": true
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-1454-r0b-tuning2-a1",
+   "trials": [
+    {
+     "votes": [
+      "works",
+      "works"
+     ],
+     "works": true
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-551-r0b-tuning2-a3",
+   "trials": [
+    {
+     "votes": [
+      "works",
+      "works"
+     ],
+     "works": true
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-1980-r0b-tuning2-a1",
+   "trials": [
+    {
+     "votes": [
+      "works",
+      "works"
+     ],
+     "works": true
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-1737-r1-regression-a2",
+   "trials": [
+    {
+     "votes": [
+      "works",
+      "works"
+     ],
+     "works": true
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-317-r0c-tuning2-a1",
+   "trials": [
+    {
+     "votes": [
+      "works",
+      "works"
+     ],
+     "works": true
+    }
+   ]
+  },
+  {
+   "kind": "attempt-check",
+   "id": "g-706-r1-regression-a1",
+   "trials": [
+    {
+     "votes": [
+      "works",
+      "works"
+     ],
+     "works": true
+    }
+   ]
+  }
+ ]
+}

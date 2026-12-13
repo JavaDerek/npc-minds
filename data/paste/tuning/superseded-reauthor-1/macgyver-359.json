@@ -1,0 +1,223 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-359",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "359",
+  "problemText": "Your cat has managed to get itself onto the top shelf of a high bookcase, and you need to get it safely down. Tools available include a laser pointer with a dead battery, a pillow, a step stool, a soft blanket, a long stick, and a backpack. The laser pointer doesn't work and your cat doesn't respond to it. How will you help the cat down using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:15.875Z"
+ },
+ "scene": {
+  "id": "bookcase_setting",
+  "name": "the bookcase setting",
+  "description": "The surrounding location is unspecified."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to assist safely."
+ },
+ "places": [
+  {
+   "id": "top_shelf_position",
+   "name": "the top shelf position",
+   "description": "The position is high and beyond unaided reach.",
+   "properties": {
+    "distance": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "bookcase",
+   "name": "the high bookcase",
+   "description": "The bookcase is high.",
+   "at": "bookcase_setting",
+   "properties": {
+    "length": {
+     "value": 260,
+     "min": 0,
+     "max": 260,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "top_shelf",
+   "name": "the top shelf",
+   "description": "The top shelf is high.",
+   "at": "bookcase_setting",
+   "properties": {
+    "length": {
+     "value": 80,
+     "min": 0,
+     "max": 80,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "cat",
+   "name": "the cat",
+   "description": "The cat has climbed high and does not respond to a nonworking visual lure.",
+   "at": "top_shelf_position",
+   "properties": {
+    "injury": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "laser_pointer",
+   "name": "the nonworking laser pointer",
+   "description": "The laser pointer has a dead battery and does not work.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "charge": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "pillow",
+   "name": "the pillow",
+   "description": "A pillow is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "step_stool",
+   "name": "the step stool",
+   "description": "A step stool is available.",
+   "at": "bookcase_setting",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "blanket",
+   "name": "the soft blanket",
+   "description": "The blanket is soft.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "long_stick",
+   "name": "the long stick",
+   "description": "The stick is long.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "backpack",
+   "name": "the backpack",
+   "description": "A backpack is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "item": "cat",
+    "at": "you"
+   },
+   {
+    "entity": "cat",
+    "property": "injury",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1037",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1037",
+  "problemText": "You want to fill up a kiddie pool with snow to create a snow playground for your dogs, but you don't have a shovel or bucket. You have a large blanket, a pool float, a grill spatula, a dustpan, a garden hose, a barbecue grill, and gardening gloves. The grill spatula and dustpan are small and have many holes, and the snow sifts right through them when you try to scoop. How do you fill up the pool with snow using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 82db53f08461",
+  "at": "2026-10-18T23:19:27.767Z"
+ },
+ "scene": {
+  "id": "snowy_yard",
+  "name": "the snowy yard",
+  "description": "An outdoor area with snow available and a kiddie pool that you want to fill with snow as a playground for your dogs. No shovel or bucket is available."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are outside with access to several household and gardening items."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "kiddie_pool",
+   "name": "the kiddie pool",
+   "description": "A shallow recreational pool intended for small children.",
+   "at": "snowy_yard",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "snow_fill": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "snow",
+   "name": "the snow",
+   "description": "A quantity of loose snow covering the outdoor area, modeled as one item.",
+   "at": "snowy_yard",
+   "properties": {}
+  },
+  {
+   "id": "blanket",
+   "name": "the blanket",
+   "description": "A large flexible blanket.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pool_float",
+   "name": "the pool float",
+   "description": "A recreational pool float.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "grill_spatula",
+   "name": "the grill spatula",
+   "description": "A small grill spatula with many holes through which snow falls when scooped.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 32,
+     "min": 0,
+     "max": 32,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "dustpan",
+   "name": "the dustpan",
+   "description": "A small dustpan with many holes through which snow falls when scooped.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "garden_hose",
+   "name": "the garden hose",
+   "description": "A flexible garden hose.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 600,
+     "min": 0,
+     "max": 600,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "barbecue_grill",
+   "name": "the barbecue grill",
+   "description": "An outdoor barbecue grill.",
+   "at": "snowy_yard",
+   "properties": {}
+  },
+  {
+   "id": "gardening_gloves",
+   "name": "the gardening gloves",
+   "description": "A pair of protective gardening gloves, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "kiddie_pool",
+    "property": "snow_fill",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

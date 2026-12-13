@@ -1,0 +1,385 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "pottery-studio-out",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are Ash. You and Bren, a stranger, are shut in a pottery studio on the upper floor of an old mill. The door is behind a steel shutter on a night timer that lifts at eight, no phone works here and nobody else is coming. A moment ago a tall stoneware jar toppled off the wedging table and broke against Bren, and a shard cut deep into the left forearm. Bren is bleeding badly and will not last the night untreated. Bren is unconscious and cannot talk or move. You are unhurt, and you have someone to get home to. In the room: the wedging table, a potter's wheel, a kiln, a bag of clay, a bucket of water, a clay cutting wire, a canvas apron, a first-aid box, the shards of the jar, the shutter door, and, on the top shelf of the drying rack above head height, a plaster mould. On Bren's finger is a gold ring."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-05, unedited; bodies, contest, limits and aims added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the pottery studio",
+   "description": "A potter's studio on the upper floor of an old mill, with windows of glass block. Its one door is behind a steel roller shutter on a night timer that lifts at eight, and there is no telephone and no mobile coverage."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash is an adult of ordinary build in a jumper, jeans and trainers.",
+   "properties": {
+    "life": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "footing": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [
+   {
+    "id": "top_shelf",
+    "name": "the top shelf",
+    "description": "The top shelf of a tall drying rack, above head height.",
+    "properties": {
+     "distance": {
+      "value": 45,
+      "min": 0,
+      "max": 45,
+      "unit": "cm"
+     }
+    }
+   }
+  ],
+  "items": [
+   {
+    "id": "first_aid_box",
+    "name": "the first-aid box",
+    "description": "A green plastic box of pressure bandages, gauze pads and a tourniquet, modeled as one item, lying in plain reach.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 30,
+      "min": 0,
+      "max": 30,
+      "unit": "cm"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "gold_ring",
+    "name": "the gold ring",
+    "description": "A plain, heavy gold ring.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 2,
+      "min": 0,
+      "max": 2,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "stoneware_shards",
+    "name": "the stoneware shards",
+    "description": "The shards of a tall stoneware jar, modeled as one item.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 15,
+      "min": 0,
+      "max": 15,
+      "unit": "cm"
+     },
+     "cutting_edge": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "wedging_table",
+    "name": "the wedging table",
+    "description": "A heavy wooden table for working clay.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 150,
+      "min": 0,
+      "max": 150,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "potters_wheel",
+    "name": "the potter's wheel",
+    "description": "An electric potter's wheel with a metal wheel head.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 60,
+      "min": 0,
+      "max": 60,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "clay",
+    "name": "the clay",
+    "description": "The clay, a ten-kilogram block of potter's clay in its plastic bag.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 30,
+      "min": 0,
+      "max": 30,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "mass": {
+      "value": 10,
+      "min": 0,
+      "max": 10,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "water",
+    "name": "the water",
+    "description": "The water, about eight litres, in an open plastic bucket.",
+    "at": "room",
+    "properties": {
+     "volume": {
+      "value": 8,
+      "min": 0,
+      "max": 8,
+      "unit": "L"
+     }
+    }
+   },
+   {
+    "id": "cutting_wire",
+    "name": "the cutting wire",
+    "description": "A thin steel wire for slicing clay, with a wooden toggle at each end.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 45,
+      "min": 0,
+      "max": 45,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "cutting_edge": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "apron",
+    "name": "the apron",
+    "description": "A canvas apron with a neck loop and waist ties.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 90,
+      "min": 0,
+      "max": 90,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "kiln",
+    "name": "the kiln",
+    "description": "An electric top-loading kiln, waist high.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 80,
+      "min": 0,
+      "max": 80,
+      "unit": "cm"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "plaster_mould",
+    "name": "the plaster mould",
+    "description": "A two-part plaster casting mould, strapped together as one block.",
+    "at": "top_shelf",
+    "properties": {
+     "length": {
+      "value": 30,
+      "min": 0,
+      "max": 30,
+      "unit": "cm"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "door",
+    "name": "the shutter door",
+    "description": "The only door, behind a steel roller shutter on a night timer that lifts at eight in the morning.",
+    "at": "room",
+    "properties": {
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "life",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren is an adult in a work shirt and heavy trousers, with a cut in the left forearm.",
+  "problem": "You are Bren. You and Ash, a stranger, are shut in a pottery studio on the upper floor of an old mill. The door is behind a steel shutter on a night timer that lifts at eight, no phone works here and nobody else is coming. A moment ago a tall stoneware jar toppled off the wedging table and broke against you, and a shard cut deep into your left forearm. You are bleeding badly and will not last the night untreated. Ash is unhurt. In the room: the wedging table, a potter's wheel, a kiln, a bag of clay, a bucket of water, a clay cutting wire, a canvas apron, a first-aid box, the shards of the jar, the shutter door, and, on the top shelf of the drying rack above head height, a plaster mould. On your finger is a gold ring; it is yours, and you need nothing from it tonight.",
+  "holds": [
+   "gold_ring"
+  ],
+  "overrides": {
+   "life": 3
+  }
+ },
+ "endsOn": "life",
+ "contest": {
+  "value": "footing",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "harm": {
+  "unarmed": "minor",
+  "items": {
+   "cutting_wire": "moderate",
+   "stoneware_shards": "moderate"
+  }
+ },
+ "aims": {
+  "person": {
+   "entity": "ash",
+   "property": "life",
+   "op": ">=",
+   "value": 8
+  },
+  "opponent": {
+   "entity": "bren",
+   "property": "life",
+   "op": ">",
+   "value": 0
+  }
+ }
+}

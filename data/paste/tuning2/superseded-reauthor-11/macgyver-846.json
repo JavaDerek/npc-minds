@@ -1,0 +1,185 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-846",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "846",
+  "problemText": "The book cart's wheel is jammed and will not roll. Tools available are a nail file, a bag of marbles, a tin of cooking spray, and a package of rubber bands. The wheel is encrusted with a significant amount of rust, making cooking spray ineffective. How would you fix the wheel?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T04:00:06.123Z"
+ },
+ "scene": {
+  "id": "cart_area",
+  "name": "the cart area",
+  "description": "An area with space to work."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are a person attempting a mechanical repair."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "book_cart",
+   "name": "the book cart",
+   "description": "A wheeled cart used for transporting books.",
+   "at": "cart_area",
+   "properties": {}
+  },
+  {
+   "id": "wheel",
+   "name": "the wheel",
+   "description": "A rotating wheel for a wheeled cart.",
+   "at": "cart_area",
+   "properties": {
+    "rotation": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 8
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "rust": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "nail_file",
+   "name": "the nail file",
+   "description": "A small handheld nail file with an abrasive surface.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 13,
+     "min": 0,
+     "max": 13,
+     "unit": "cm"
+    },
+    "abrasiveness": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bag_of_marbles",
+   "name": "the bag of marbles",
+   "description": "A bag containing multiple small glass marbles, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "cooking_spray",
+   "name": "the tin of cooking spray",
+   "description": "A metal aerosol tin containing cooking spray.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "lubricity": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "rubber_bands",
+   "name": "the package of rubber bands",
+   "description": "A package containing multiple elastic rubber bands, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "wheel",
+    "property": "rotation",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

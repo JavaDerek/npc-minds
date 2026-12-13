@@ -1,0 +1,295 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-914",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "914",
+  "problemText": "The raining water makes it way into your apartment through the two ends - ground and the bottom of your door. The tools available are a packet of cotton balls, a plastic bag, a magazine, a rubber floor mat, a lunchbox, a pair of rubber gloves, a roll of aluminum foil, and a roll of tapes. The mat may slip due to the slippery ground. How can you stop the rainwater leaking using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:36:46.670Z"
+ },
+ "scene": {
+  "id": "apartment_entrance",
+  "name": "the apartment entrance",
+  "description": "The entrance area of an apartment."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person able to handle objects in the immediate surroundings."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "door",
+   "name": "the apartment door",
+   "description": "An exterior entrance door with a lower edge near ground level.",
+   "at": "apartment_entrance",
+   "properties": {
+    "rainwater_leak": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "ground",
+   "name": "the ground",
+   "description": "The ground surface at the apartment entrance.",
+   "at": "apartment_entrance",
+   "properties": {
+    "slipperiness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "cotton_balls",
+   "name": "the packet of cotton balls",
+   "description": "A packet containing multiple soft cotton balls, modeled as one item.",
+   "at": "apartment_entrance",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_bag",
+   "name": "the plastic bag",
+   "description": "A lightweight flexible bag made of plastic.",
+   "at": "apartment_entrance",
+   "properties": {
+    "length": {
+     "value": 38,
+     "min": 0,
+     "max": 38,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "magazine",
+   "name": "the magazine",
+   "description": "A bound publication made from printed paper sheets.",
+   "at": "apartment_entrance",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_floor_mat",
+   "name": "the rubber floor mat",
+   "description": "A flexible rectangular mat made of rubber.",
+   "at": "apartment_entrance",
+   "properties": {
+    "length": {
+     "value": 65,
+     "min": 0,
+     "max": 65,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "slip_risk": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "lunchbox",
+   "name": "the lunchbox",
+   "description": "A portable container intended to hold food.",
+   "at": "apartment_entrance",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_gloves",
+   "name": "the pair of rubber gloves",
+   "description": "Two flexible protective rubber gloves, modeled as one item.",
+   "at": "apartment_entrance",
+   "properties": {
+    "length": {
+     "value": 27,
+     "min": 0,
+     "max": 27,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "aluminum_foil",
+   "name": "the roll of aluminum foil",
+   "description": "A roll of thin flexible aluminum sheet material.",
+   "at": "apartment_entrance",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 600,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "tape",
+   "name": "the roll of tape",
+   "description": "A roll of flexible adhesive-backed tape.",
+   "at": "apartment_entrance",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "door",
+    "property": "rainwater_leak",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

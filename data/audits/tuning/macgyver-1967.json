@@ -1,0 +1,77 @@
+{
+ "worldId": "macgyver-1967",
+ "set": "tuning",
+ "worldHash": "79f5ddc897285af5",
+ "ledgerHash": "3c0b4917da2e",
+ "auditorVersion": "85e9f6210fc6",
+ "auditor": "claude-sonnet-5-5",
+ "at": "2026-10-19T00:11:29.844Z",
+ "verdict": "fail",
+ "results": [
+  {
+   "lesson": "L1",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L2",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L3",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L4",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L5",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L6",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L7",
+   "verdict": "fail",
+   "quote": "the occupied ceramic bowl"
+  },
+  {
+   "lesson": "L8",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L9",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L10",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L12",
+   "verdict": "fail",
+   "quote": "The ceramic bowl is already occupied by fruit."
+  },
+  {
+   "lesson": "L13",
+   "verdict": "pass"
+  }
+ ],
+ "calls": [
+  {
+   "prompt": "PROBLEM:\nYou need to cool a bottle of champagne quickly for a last-minute celebration, but you don't have any ice. However, you do have some rock salt, a hole-free plastic bag, a freezer crammed with food, a dry sponge, paper towels which are thin, and a ceramic bowl filled with fruits. Paradoxically, the freezer is ice-filled but doesn't have enough space for the champagne bottle, the bowl is already occupied, and the sponge, even when soaked in cold water, cannot be refrigerated due to its large size. What could you do?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-1967\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"1967\",\n  \"problemText\": \"You need to cool a bottle of champagne quickly for a last-minute celebration, but you don't have any ice. However, you do have some rock salt, a hole-free plastic bag, a freezer crammed with food, a dry sponge, paper towels which are thin, and a ceramic bowl filled with fruits. Paradoxically, the freezer is ice-filled but doesn't have enough space for the champagne bottle, the bowl is already occupied, and the sponge, even when soaked in cold water, cannot be refrigerated due to its large size. What could you do?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)\",\n  \"promptVersion\": \"draft-2 (2026-10-16)\",\n  \"at\": \"2026-10-17T02:27:16.382Z\"\n },\n \"scene\": {\n  \"id\": \"celebration_setting\",\n  \"name\": \"the celebration setting\",\n  \"description\": \"A last-minute celebration is being prepared.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You have little preparation time.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"champagne_bottle\",\n   \"name\": \"the champagne bottle\",\n   \"description\": \"The champagne bottle needs rapid cooling.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"temperature\": {\n     \"value\": 22,\n     \"min\": -20,\n     \"max\": 50,\n     \"unit\": \"degC\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 10\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 40,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"rock_salt\",\n   \"name\": \"the rock salt\",\n   \"description\": \"The rock salt is modeled as one aggregate quantity.\",\n   \"at\": \"you\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"plastic_bag\",\n   \"name\": \"the hole-free plastic bag\",\n   \"description\": \"The plastic bag has no holes.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 40,\n     \"min\": 0,\n     \"max\": 40,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"freezer\",\n   \"name\": \"the crammed freezer\",\n   \"description\": \"The freezer is crammed, ice-filled and lacks room for a large addition.\",\n   \"at\": \"celebration_setting\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 80,\n     \"min\": 0,\n     \"max\": 80,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"free_space\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 200,\n     \"unit\": \"L\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 10\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 50\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 200,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"stored_food\",\n   \"name\": \"the stored food\",\n   \"description\": \"The stored food is modeled as one aggregate quantity of unspecified composition.\",\n   \"at\": \"celebration_setting\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"ice\",\n   \"name\": \"the freezer ice\",\n   \"description\": \"The freezer ice is modeled as one aggregate quantity.\",\n   \"at\": \"celebration_setting\",\n   \"properties\": {\n    \"temperature\": {\n     \"value\": -18,\n     \"min\": -30,\n     \"max\": 10,\n     \"unit\": \"degC\"\n    }\n   }\n  },\n  {\n   \"id\": \"sponge\",\n   \"name\": \"the large dry sponge\",\n   \"description\": \"The dry sponge is too large for refrigeration even when soaked.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"wetness\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\"\n    }\n   }\n  },\n  {\n   \"id\": \"paper_towels\",\n   \"name\": \"the thin paper towels\",\n   \"description\": \"The thin paper towels are modeled as one aggregate quantity with an unspecified count.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"ceramic_bowl\",\n   \"name\": \"the occupied ceramic bowl\",\n   \"description\": \"The ceramic bowl is already occupied by fruit.\",\n   \"at\": \"celebration_setting\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 25,\n     \"min\": 0,\n     \"max\": 25,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"fill\": {\n     \"value\": 10,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 5\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"champagne_bottle\",\n    \"property\": \"temperature\",\n    \"op\": \"<=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, broken, wet, loose, unlit, intended); such a condition is an improvisable value instead.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, broken, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; a tree, wall or shelf with a part out of reach is that place alone, not also an item at the scene.",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"fail\",\"quote\":\"the occupied ceramic bowl\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"fail\",\"quote\":\"The ceramic bowl is already occupied by fruit.\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 11857
+   },
+   "error": null
+  }
+ ]
+}

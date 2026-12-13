@@ -1,0 +1,171 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1655",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1655",
+  "problemText": "1655   Your garden crops are at risk of damage from an impending heavy downpour with no ready-made protective structure. In your arsenal, you have a very damp bag of compost, a garden trowel with a rickety handle, a mildewed king-sized bedsheet, a watering can without a sprinkler cap, a set of dimming string lights, and garden stakes that have seen better days. The stakes are sturdy but are too short to create an adequate protective cover when draped with the bedsheet. How do you erect a protective cover on time?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 82db53f08461",
+  "at": "2026-10-18T23:31:34.363Z"
+ },
+ "scene": {
+  "id": "garden",
+  "name": "the garden",
+  "description": "A garden containing crops threatened by an impending heavy downpour. No ready-made protective structure is available. The compost is very damp, the trowel handle is rickety, the bedsheet is mildewed, the string lights are dimming, and the sturdy garden stakes are too short to support an adequate cover when draped with the bedsheet."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are in the garden with several gardening and household supplies."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "garden_crops",
+   "name": "the garden crops",
+   "description": "A group of growing garden crops, modeled as one item.",
+   "at": "garden",
+   "properties": {
+    "rain_protection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "compost_bag",
+   "name": "the compost bag",
+   "description": "A bag containing garden compost.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "garden_trowel",
+   "name": "the garden trowel",
+   "description": "A handheld garden trowel.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "bedsheet",
+   "name": "the bedsheet",
+   "description": "A king-sized fabric bedsheet.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 260,
+     "min": 0,
+     "max": 260,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "watering_can",
+   "name": "the watering can",
+   "description": "A garden watering can without a sprinkler cap.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "string_lights",
+   "name": "the string lights",
+   "description": "A set of electric string lights, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "garden_stakes",
+   "name": "the garden stakes",
+   "description": "A group of sturdy garden stakes, modeled as one item with length representing an individual stake.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 55,
+     "min": 0,
+     "max": 55,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "garden_crops",
+    "property": "rain_protection",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "worldId": "macgyver-630",
+ "set": "tuning",
+ "worldHash": "6ad076cb6fded6b5",
+ "ledgerHash": "3c0b4917da2e",
+ "auditorVersion": "85e9f6210fc6",
+ "auditor": "claude-sonnet-5-5",
+ "at": "2026-10-19T00:11:57.080Z",
+ "verdict": "fail",
+ "results": [
+  {
+   "lesson": "L1",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L2",
+   "verdict": "fail",
+   "quote": "apple_interior"
+  },
+  {
+   "lesson": "L3",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L4",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L5",
+   "verdict": "fail",
+   "quote": "head_width"
+  },
+  {
+   "lesson": "L6",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L7",
+   "verdict": "fail",
+   "quote": "The apple has not been cored."
+  },
+  {
+   "lesson": "L8",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L9",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L10",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L12",
+   "verdict": "fail",
+   "quote": "The core has not been removed."
+  },
+  {
+   "lesson": "L13",
+   "verdict": "fail",
+   "quote": "apple_interior"
+  }
+ ],
+ "calls": [
+  {
+   "prompt": "PROBLEM:\nYou need to core an apple but don't have an apple corer. Tools available include: a cupcake corer, a screwdriver with a head too large to make a small core, a thin strong straw, an old key, a small funnel, and a too shallow melon baller. What can you use to core the apple?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-630\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"630\",\n  \"problemText\": \"You need to core an apple but don't have an apple corer. Tools available include: a cupcake corer, a screwdriver with a head too large to make a small core, a thin strong straw, an old key, a small funnel, and a too shallow melon baller. What can you use to core the apple?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2d215836c819191db4c7b18bbc2fc)\",\n  \"promptVersion\": \"draft-2 (2026-10-16)\",\n  \"at\": \"2026-10-17T01:41:05.607Z\"\n },\n \"scene\": {\n  \"id\": \"preparation_setting\",\n  \"name\": \"the preparation setting\",\n  \"description\": \"A food preparation task is taking place at an otherwise unspecified location.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You need to perform a coring task.\"\n },\n \"places\": [\n  {\n   \"id\": \"apple_interior\",\n   \"name\": \"the apple interior\",\n   \"description\": \"The interior is initially enclosed.\",\n   \"properties\": {\n    \"distance\": {\n     \"value\": 3,\n     \"min\": 0,\n     \"max\": 3,\n     \"unit\": \"cm\"\n    }\n   }\n  }\n ],\n \"items\": [\n  {\n   \"id\": \"apple\",\n   \"name\": \"the apple\",\n   \"description\": \"The apple has not been cored.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 8,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"apple_core\",\n   \"name\": \"the apple core\",\n   \"description\": \"The core has not been removed.\",\n   \"at\": \"apple_interior\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 6,\n     \"min\": 0,\n     \"max\": 6,\n     \"unit\": \"cm\"\n    },\n    \"diameter\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 2,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"cupcake_corer\",\n   \"name\": \"the cupcake corer\",\n   \"description\": \"A cupcake corer is available.\",\n   \"at\": \"preparation_setting\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 8,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"cutting_edge\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"screwdriver\",\n   \"name\": \"the screwdriver\",\n   \"description\": \"The screwdriver has an oversized head.\",\n   \"at\": \"preparation_setting\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 20,\n     \"min\": 0,\n     \"max\": 20,\n     \"unit\": \"cm\"\n    },\n    \"head_width\": {\n     \"value\": 3,\n     \"min\": 0,\n     \"max\": 3,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"straw\",\n   \"name\": \"the straw\",\n   \"description\": \"The straw is thin and strong.\",\n   \"at\": \"preparation_setting\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 20,\n     \"min\": 0,\n     \"max\": 20,\n     \"unit\": \"cm\"\n    },\n    \"diameter\": {\n     \"value\": 0.5,\n     \"min\": 0,\n     \"max\": 0.5,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"strength\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\"\n    }\n   }\n  },\n  {\n   \"id\": \"old_key\",\n   \"name\": \"the old key\",\n   \"description\": \"The key is old.\",\n   \"at\": \"preparation_setting\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 6,\n     \"min\": 0,\n     \"max\": 6,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"small_funnel\",\n   \"name\": \"the small funnel\",\n   \"description\": \"The funnel is small.\",\n   \"at\": \"preparation_setting\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 6,\n     \"min\": 0,\n     \"max\": 6,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"melon_baller\",\n   \"name\": \"the melon baller\",\n   \"description\": \"The melon baller is too shallow.\",\n   \"at\": \"preparation_setting\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 15,\n     \"min\": 0,\n     \"max\": 15,\n     \"unit\": \"cm\"\n    },\n    \"bowl_depth\": {\n     \"value\": 0.5,\n     \"min\": 0,\n     \"max\": 0.5,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"cutting_edge\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"any\": [\n   {\n    \"item\": \"apple_core\",\n    \"at\": \"you\"\n   },\n   {\n    \"item\": \"apple_core\",\n    \"at\": \"preparation_setting\"\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, broken, wet, loose, unlit, intended); such a condition is an improvisable value instead.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, broken, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; a tree, wall or shelf with a part out of reach is that place alone, not also an item at the scene.",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"fail\",\"quote\":\"apple_interior\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"fail\",\"quote\":\"head_width\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"fail\",\"quote\":\"The apple has not been cored.\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"fail\",\"quote\":\"The core has not been removed.\"},\n{\"lesson\":\"L13\",\"verdict\":\"fail\",\"quote\":\"apple_interior\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 18180
+   },
+   "error": null
+  }
+ ]
+}

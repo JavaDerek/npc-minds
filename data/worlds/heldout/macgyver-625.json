@@ -1,0 +1,218 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-625",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "625",
+  "problemText": "You have a corked wine bottle but no corkscrew. Tools available include: a too short pair of paperclips, a hammer with a broken head, a screw that is too short to reach the cork, a plastic bag, a pen, a frying pan, and a hair straightener. With these conditions, how will you open the bottle?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.479Z"
+ },
+ "scene": {
+  "id": "wine_opening",
+  "name": "the opening area",
+  "description": "This is the setting for opening a sealed drink."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You need to open a corked wine bottle and have no corkscrew."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "wine_bottle",
+   "name": "the corked wine bottle",
+   "description": "This wine bottle is corked and needs to be opened.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "contents_access": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "cork",
+   "name": "the cork",
+   "description": "This is the fitted wine cork.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 4.5,
+     "min": 0,
+     "max": 4.5,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "paperclip_one",
+   "name": "the first short paperclip",
+   "description": "This paperclip is too short for the stated opening task.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paperclip_two",
+   "name": "the second short paperclip",
+   "description": "This paperclip is too short for the stated opening task.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hammer",
+   "name": "the broken-headed hammer",
+   "description": "This hammer has a broken head.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "short_screw",
+   "name": "the short screw",
+   "description": "This screw is too short to reach the required depth.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "plastic_bag",
+   "name": "the plastic bag",
+   "description": "This is the available plastic bag.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pen",
+   "name": "the pen",
+   "description": "This is the available pen.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "frying_pan",
+   "name": "the frying pan",
+   "description": "This is the available frying pan.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hair_straightener",
+   "name": "the hair straightener",
+   "description": "This is the available hair straightener.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 26,
+     "min": 0,
+     "max": 26,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "wine_bottle",
+    "property": "contents_access",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

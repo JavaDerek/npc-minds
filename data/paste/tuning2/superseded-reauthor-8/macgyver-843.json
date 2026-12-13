@@ -1,0 +1,172 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-843",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "843",
+  "problemText": "Recently, your desk at the library has begun to wobble interrupting your workflow. You have a stack of old magazines, an unused yoga mat, a roll of packing tape, and a small box of screws at your disposal. However, the stack of old magazines is not thick enough to stop the desk from wobbling. How will you stabilize your desk with these tools?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T04:00:06.123Z"
+ },
+ "scene": {
+  "id": "library_desk_area",
+  "name": "the library desk area",
+  "description": "A work area inside a library."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are a person working at a library."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "desk",
+   "name": "the desk",
+   "description": "A desk used for reading and work.",
+   "at": "library_desk_area",
+   "properties": {
+    "wobble": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 7
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "magazine_stack",
+   "name": "the stack of old magazines",
+   "description": "A stack of old paper magazines, modeled as one item.",
+   "at": "library_desk_area",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "thickness": {
+     "value": 1.5,
+     "min": 0,
+     "max": 12,
+     "unit": "cm",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 12,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "yoga_mat",
+   "name": "the yoga mat",
+   "description": "An unused flexible yoga mat.",
+   "at": "library_desk_area",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "packing_tape",
+   "name": "the roll of packing tape",
+   "description": "A roll of adhesive packing tape.",
+   "at": "library_desk_area",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 5000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sticky": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "box_of_screws",
+   "name": "the small box of screws",
+   "description": "A small box containing multiple screws, modeled as one item.",
+   "at": "library_desk_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "desk",
+    "property": "wobble",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

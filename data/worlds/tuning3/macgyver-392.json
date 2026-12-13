@@ -1,0 +1,300 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-392",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "392",
+  "problemText": " A screw has fallen out of your living room wall clock, and it's now loose and wobbling. You have a disposable plastic knife, a pair of chopsticks, tweezers, a broken pen, a banana, a credit card, a door stopper, a toothpick, a paper clip, and a stripped screw head. How do you secure the wall clock back in place?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:36:46.670Z"
+ },
+ "scene": {
+  "id": "living_room",
+  "name": "the living room",
+  "description": "A living room in a home."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person who can handle and manipulate nearby objects."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "wall_clock",
+   "name": "the wall clock",
+   "description": "A clock designed to hang on a wall.",
+   "at": "living_room",
+   "properties": {
+    "stability": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wall",
+   "name": "the living room wall",
+   "description": "A vertical interior wall.",
+   "at": "living_room",
+   "properties": {}
+  },
+  {
+   "id": "screw",
+   "name": "the screw",
+   "description": "A small threaded metal fastener.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 3,
+     "min": 0,
+     "max": 3,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "plastic_knife",
+   "name": "the disposable plastic knife",
+   "description": "A lightweight disposable eating utensil made of plastic.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 16,
+     "min": 0,
+     "max": 16,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "chopsticks",
+   "name": "the pair of chopsticks",
+   "description": "A pair of slender eating sticks, modeled as one item.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "tweezers",
+   "name": "the tweezers",
+   "description": "A small two-armed gripping instrument.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 11,
+     "min": 0,
+     "max": 11,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "pen",
+   "name": "the pen",
+   "description": "A handheld writing instrument.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    },
+    "damage": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "banana",
+   "name": "the banana",
+   "description": "A banana fruit with a peel.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 19,
+     "min": 0,
+     "max": 19,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "credit_card",
+   "name": "the credit card",
+   "description": "A thin rectangular plastic payment card.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 8.6,
+     "min": 0,
+     "max": 8.6,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "door_stopper",
+   "name": "the door stopper",
+   "description": "An object intended to keep a door from moving.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 11,
+     "min": 0,
+     "max": 11,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "toothpick",
+   "name": "the toothpick",
+   "description": "A small slender pointed stick.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 6.5,
+     "min": 0,
+     "max": 6.5,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "paper_clip",
+   "name": "the paper clip",
+   "description": "A small bent metal wire fastener.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 3.3,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "screw_head",
+   "name": "the screw head",
+   "description": "The head portion of a metal screw.",
+   "at": "living_room",
+   "properties": {
+    "damage": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "wall_clock",
+    "property": "stability",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

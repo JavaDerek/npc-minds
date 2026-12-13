@@ -1,0 +1,291 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1326",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1326",
+  "problemText": "You are stuck on a deserted island and desperately need to catch fish for survival. The available items are a few safety pins, a long stick, a plastic water bottle, a hammer, a thin and fragile piece of string, a roll of duct tape, a spoilt radio, and half of a swimsuit. The string is thin and fragile, and may snap under any significant weight. How can you fashion a makeshift fishing rod and bait to catch fish?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2e01e7fe081918cfe622aa6b24aaa, the 'continue' reply)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:52:43.326Z"
+ },
+ "scene": {
+  "id": "deserted_island",
+  "name": "the deserted island",
+  "description": "The island is deserted."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are stranded and need food for survival."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "safety_pins",
+   "name": "the few safety pins",
+   "description": "The few safety pins are modeled as one aggregate group with an unspecified count.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "long_stick",
+   "name": "the long stick",
+   "description": "The stick is long.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "water_bottle",
+   "name": "the plastic water bottle",
+   "description": "The water bottle is plastic.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hammer",
+   "name": "the hammer",
+   "description": "A hammer is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "fragile_string",
+   "name": "the thin fragile string",
+   "description": "The string is thin and fragile and may snap under any significant weight.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "breaking_load": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "N"
+    }
+   }
+  },
+  {
+   "id": "duct_tape_roll",
+   "name": "the roll of duct tape",
+   "description": "The duct tape is modeled as one roll.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 1000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "radio",
+   "name": "the spoilt radio",
+   "description": "The radio is spoilt and nonworking.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "function": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "half_swimsuit",
+   "name": "the half swimsuit",
+   "description": "Exactly half of a swimsuit is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "fish",
+   "name": "the uncaught fish",
+   "description": "The fish are modeled as one uncaught aggregate group of unspecified species and count.",
+   "at": "deserted_island",
+   "properties": {
+    "caught": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "fishing_rod",
+   "name": "the makeshift fishing rod",
+   "description": "The makeshift fishing rod has not yet been fashioned.",
+   "at": "deserted_island",
+   "properties": {
+    "readiness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "bait",
+   "name": "the intended bait",
+   "description": "The bait has not yet been prepared.",
+   "at": "deserted_island",
+   "properties": {
+    "readiness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "fishing_rod",
+    "property": "readiness",
+    "op": "==",
+    "value": 10
+   },
+   {
+    "entity": "bait",
+    "property": "readiness",
+    "op": "==",
+    "value": 10
+   },
+   {
+    "entity": "fish",
+    "property": "caught",
+    "op": ">",
+    "value": 0
+   }
+  ]
+ }
+}

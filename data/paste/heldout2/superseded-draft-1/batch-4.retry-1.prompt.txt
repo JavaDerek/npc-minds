@@ -1,0 +1,7 @@
+Some of those worlds did not pass the engine's validator. For each problem below, here is the validator's message. Reply with ONE JSON object and nothing else, keyed by these problem ids only, each value the corrected world object for that problem. Change only what the message requires.
+
+PROBLEM 506: Error: world: pantyhose.length: min 90 must be below max 90
+PROBLEM 746: Error: world: top_shelf.distance: min 135 must be below max 135
+PROBLEM 1419: Error: world: beach_towel.length: min 160 must be below max 160
+PROBLEM 1745: Error: world: first_wine_bottle.length: min 30 must be below max 30
+PROBLEM 1917: Error: world: tweezers.length: min 11 must be below max 11

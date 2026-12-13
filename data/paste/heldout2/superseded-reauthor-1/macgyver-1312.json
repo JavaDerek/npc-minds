@@ -1,0 +1,179 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1312",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1312",
+  "problemText": "You're having a picnic in the dining room and accidentally knock over a bottle of mustard, causing a large sticky mess on the floor. The only items available are a napkin, a spatula, a plastic fork, a piece of bread, a stack of paper plates, and a sponge that is soaked in a soapy solution. How can you effectively clean up the mustard spill without leaving any residue behind using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 82db53f08461",
+  "at": "2026-10-18T23:31:34.363Z"
+ },
+ "scene": {
+  "id": "dining_room",
+  "name": "the dining room",
+  "description": "A dining room where you are having an indoor picnic. A bottle of mustard has been accidentally knocked over, leaving a large sticky spill on the floor."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are in the dining room with several everyday items available for handling the spill."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "dining_room_floor",
+   "name": "the dining room floor",
+   "description": "The floor of the dining room.",
+   "at": "dining_room",
+   "properties": {
+    "mustard_residue": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "mustard_bottle",
+   "name": "the mustard bottle",
+   "description": "A bottle used to contain mustard.",
+   "at": "dining_room",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "mustard_spill",
+   "name": "the mustard spill",
+   "description": "A large quantity of sticky mustard, modeled as one item.",
+   "at": "dining_room",
+   "properties": {}
+  },
+  {
+   "id": "napkin",
+   "name": "the napkin",
+   "description": "An ordinary napkin.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "spatula",
+   "name": "the spatula",
+   "description": "A handheld spatula.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_fork",
+   "name": "the plastic fork",
+   "description": "A disposable fork made of plastic.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "bread",
+   "name": "the bread",
+   "description": "A piece of bread.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "paper_plates",
+   "name": "the paper plates",
+   "description": "A stack of disposable paper plates, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sponge",
+   "name": "the sponge",
+   "description": "An absorbent sponge soaked in a soapy solution.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "dining_room_floor",
+    "property": "mustard_residue",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

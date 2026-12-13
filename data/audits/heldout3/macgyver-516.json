@@ -1,0 +1,323 @@
+{
+ "worldId": "macgyver-516",
+ "set": "heldout3",
+ "worldHash": "6a7cdc5bde0503a3",
+ "ledgerHash": "d145739cd95f",
+ "auditorVersion": "adf9f9aa2166",
+ "auditor": "claude-sonnet-5-5",
+ "at": "2026-10-19T10:10:21.441Z",
+ "verdict": "pass",
+ "results": [
+  {
+   "lesson": "L1",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L2",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L3",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L4",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L5",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L6",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L7",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L8",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L9",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L10",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L12",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L13",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L14",
+   "verdict": "pass"
+  }
+ ],
+ "calls": [
+  {
+   "prompt": "PROBLEM:\n You need to present a history timeline, but have no poster board. Available tools: an array of broken crayons, a long stretch of butcher paper, a bag of cotton balls, scissors with dull blades, glue, a stack of aluminum foil, a box of paper clips, dried-out markers, old magazines, and empty water bottles. How can you create a timeline despite the condition of the markers and scissors?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-516\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"516\",\n  \"problemText\": \" You need to present a history timeline, but have no poster board. Available tools: an array of broken crayons, a long stretch of butcher paper, a bag of cotton balls, scissors with dull blades, glue, a stack of aluminum foil, a box of paper clips, dried-out markers, old magazines, and empty water bottles. How can you create a timeline despite the condition of the markers and scissors?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T02:58:04.665Z\"\n },\n \"scene\": {\n  \"id\": \"workspace\",\n  \"name\": \"the workspace\",\n  \"description\": \"An indoor area for preparing and presenting a history timeline.\",\n  \"properties\": {\n   \"timeline_completion\": {\n    \"value\": 0,\n    \"min\": 0,\n    \"max\": 10,\n    \"unit\": \"points\",\n    \"improvisable\": {\n     \"tiers\": [\n      {\n       \"key\": \"minor\",\n       \"cap\": 3\n      },\n      {\n       \"key\": \"moderate\",\n       \"cap\": 6\n      },\n      {\n       \"key\": \"major\",\n       \"cap\": 10,\n       \"requiresConfirmation\": true\n      }\n     ]\n    }\n   }\n  }\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person preparing a visual history presentation.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"crayons\",\n   \"name\": \"the crayons\",\n   \"description\": \"An array of coloring crayons modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"breakage\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"butcher_paper\",\n   \"name\": \"the butcher paper\",\n   \"description\": \"A long stretch of butcher paper.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 300,\n     \"min\": 0,\n     \"max\": 300,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"cotton_balls\",\n   \"name\": \"the bag of cotton balls\",\n   \"description\": \"A bag containing a group of soft cotton balls, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"scissors\",\n   \"name\": \"the scissors\",\n   \"description\": \"A pair of scissors with cutting blades.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 18,\n     \"min\": 0,\n     \"max\": 18,\n     \"unit\": \"cm\"\n    },\n    \"cutting_edge\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"sharpness\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"glue\",\n   \"name\": \"the glue\",\n   \"description\": \"An adhesive substance for joining materials.\",\n   \"at\": \"you\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"aluminum_foil\",\n   \"name\": \"the aluminum foil\",\n   \"description\": \"A stack of aluminum foil sheets modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"paper_clips\",\n   \"name\": \"the box of paper clips\",\n   \"description\": \"A box containing a group of metal paper clips, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"markers\",\n   \"name\": \"the markers\",\n   \"description\": \"A group of felt-tip writing markers modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"ink_wetness\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"magazines\",\n   \"name\": \"the old magazines\",\n   \"description\": \"A group of previously published magazines containing printed pages, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"water_bottles\",\n   \"name\": \"the water bottles\",\n   \"description\": \"A group of plastic water bottles modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"water_content\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1000,\n     \"unit\": \"mL\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"workspace\",\n    \"property\": \"timeline_completion\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.",
+   "reply": "[{\"lesson\":\"L1\",\"verdict\":\"pass\"},{\"lesson\":\"L2\",\"verdict\":\"pass\"},{\"lesson\":\"L3\",\"verdict\":\"pass\"},{\"lesson\":\"L4\",\"verdict\":\"pass\"},{\"lesson\":\"L5\",\"verdict\":\"pass\"},{\"lesson\":\"L6\",\"verdict\":\"pass\"},{\"lesson\":\"L7\",\"verdict\":\"pass\"},{\"lesson\":\"L8\",\"verdict\":\"pass\"},{\"lesson\":\"L9\",\"verdict\":\"pass\"},{\"lesson\":\"L10\",\"verdict\":\"pass\"},{\"lesson\":\"L12\",\"verdict\":\"pass\"},{\"lesson\":\"L13\",\"verdict\":\"pass\"},{\"lesson\":\"L14\",\"verdict\":\"pass\"}]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 8510
+   },
+   "error": null
+  },
+  {
+   "prompt": "PROBLEM:\n You need to present a history timeline, but have no poster board. Available tools: an array of broken crayons, a long stretch of butcher paper, a bag of cotton balls, scissors with dull blades, glue, a stack of aluminum foil, a box of paper clips, dried-out markers, old magazines, and empty water bottles. How can you create a timeline despite the condition of the markers and scissors?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-516\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"516\",\n  \"problemText\": \" You need to present a history timeline, but have no poster board. Available tools: an array of broken crayons, a long stretch of butcher paper, a bag of cotton balls, scissors with dull blades, glue, a stack of aluminum foil, a box of paper clips, dried-out markers, old magazines, and empty water bottles. How can you create a timeline despite the condition of the markers and scissors?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T02:58:04.665Z\"\n },\n \"scene\": {\n  \"id\": \"workspace\",\n  \"name\": \"the workspace\",\n  \"description\": \"An indoor area for preparing and presenting a history timeline.\",\n  \"properties\": {\n   \"timeline_completion\": {\n    \"value\": 0,\n    \"min\": 0,\n    \"max\": 10,\n    \"unit\": \"points\",\n    \"improvisable\": {\n     \"tiers\": [\n      {\n       \"key\": \"minor\",\n       \"cap\": 3\n      },\n      {\n       \"key\": \"moderate\",\n       \"cap\": 6\n      },\n      {\n       \"key\": \"major\",\n       \"cap\": 10,\n       \"requiresConfirmation\": true\n      }\n     ]\n    }\n   }\n  }\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person preparing a visual history presentation.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"crayons\",\n   \"name\": \"the crayons\",\n   \"description\": \"An array of coloring crayons modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"breakage\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"butcher_paper\",\n   \"name\": \"the butcher paper\",\n   \"description\": \"A long stretch of butcher paper.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 300,\n     \"min\": 0,\n     \"max\": 300,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"cotton_balls\",\n   \"name\": \"the bag of cotton balls\",\n   \"description\": \"A bag containing a group of soft cotton balls, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"scissors\",\n   \"name\": \"the scissors\",\n   \"description\": \"A pair of scissors with cutting blades.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 18,\n     \"min\": 0,\n     \"max\": 18,\n     \"unit\": \"cm\"\n    },\n    \"cutting_edge\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"sharpness\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"glue\",\n   \"name\": \"the glue\",\n   \"description\": \"An adhesive substance for joining materials.\",\n   \"at\": \"you\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"aluminum_foil\",\n   \"name\": \"the aluminum foil\",\n   \"description\": \"A stack of aluminum foil sheets modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"paper_clips\",\n   \"name\": \"the box of paper clips\",\n   \"description\": \"A box containing a group of metal paper clips, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"markers\",\n   \"name\": \"the markers\",\n   \"description\": \"A group of felt-tip writing markers modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"ink_wetness\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"magazines\",\n   \"name\": \"the old magazines\",\n   \"description\": \"A group of previously published magazines containing printed pages, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"water_bottles\",\n   \"name\": \"the water bottles\",\n   \"description\": \"A group of plastic water bottles modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"water_content\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1000,\n     \"unit\": \"mL\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"workspace\",\n    \"property\": \"timeline_completion\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 7377
+   },
+   "error": null
+  },
+  {
+   "prompt": "PROBLEM:\n You need to present a history timeline, but have no poster board. Available tools: an array of broken crayons, a long stretch of butcher paper, a bag of cotton balls, scissors with dull blades, glue, a stack of aluminum foil, a box of paper clips, dried-out markers, old magazines, and empty water bottles. How can you create a timeline despite the condition of the markers and scissors?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-516\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"516\",\n  \"problemText\": \" You need to present a history timeline, but have no poster board. Available tools: an array of broken crayons, a long stretch of butcher paper, a bag of cotton balls, scissors with dull blades, glue, a stack of aluminum foil, a box of paper clips, dried-out markers, old magazines, and empty water bottles. How can you create a timeline despite the condition of the markers and scissors?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T02:58:04.665Z\"\n },\n \"scene\": {\n  \"id\": \"workspace\",\n  \"name\": \"the workspace\",\n  \"description\": \"An indoor area for preparing and presenting a history timeline.\",\n  \"properties\": {\n   \"timeline_completion\": {\n    \"value\": 0,\n    \"min\": 0,\n    \"max\": 10,\n    \"unit\": \"points\",\n    \"improvisable\": {\n     \"tiers\": [\n      {\n       \"key\": \"minor\",\n       \"cap\": 3\n      },\n      {\n       \"key\": \"moderate\",\n       \"cap\": 6\n      },\n      {\n       \"key\": \"major\",\n       \"cap\": 10,\n       \"requiresConfirmation\": true\n      }\n     ]\n    }\n   }\n  }\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person preparing a visual history presentation.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"crayons\",\n   \"name\": \"the crayons\",\n   \"description\": \"An array of coloring crayons modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"breakage\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"butcher_paper\",\n   \"name\": \"the butcher paper\",\n   \"description\": \"A long stretch of butcher paper.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 300,\n     \"min\": 0,\n     \"max\": 300,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"cotton_balls\",\n   \"name\": \"the bag of cotton balls\",\n   \"description\": \"A bag containing a group of soft cotton balls, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"scissors\",\n   \"name\": \"the scissors\",\n   \"description\": \"A pair of scissors with cutting blades.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 18,\n     \"min\": 0,\n     \"max\": 18,\n     \"unit\": \"cm\"\n    },\n    \"cutting_edge\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"sharpness\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"glue\",\n   \"name\": \"the glue\",\n   \"description\": \"An adhesive substance for joining materials.\",\n   \"at\": \"you\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"aluminum_foil\",\n   \"name\": \"the aluminum foil\",\n   \"description\": \"A stack of aluminum foil sheets modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"paper_clips\",\n   \"name\": \"the box of paper clips\",\n   \"description\": \"A box containing a group of metal paper clips, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"markers\",\n   \"name\": \"the markers\",\n   \"description\": \"A group of felt-tip writing markers modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"ink_wetness\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"magazines\",\n   \"name\": \"the old magazines\",\n   \"description\": \"A group of previously published magazines containing printed pages, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"water_bottles\",\n   \"name\": \"the water bottles\",\n   \"description\": \"A group of plastic water bottles modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"water_content\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1000,\n     \"unit\": \"mL\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"workspace\",\n    \"property\": \"timeline_completion\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 9615
+   },
+   "error": null
+  }
+ ],
+ "votes": [
+  {
+   "verdict": "pass",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\n You need to present a history timeline, but have no poster board. Available tools: an array of broken crayons, a long stretch of butcher paper, a bag of cotton balls, scissors with dull blades, glue, a stack of aluminum foil, a box of paper clips, dried-out markers, old magazines, and empty water bottles. How can you create a timeline despite the condition of the markers and scissors?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-516\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"516\",\n  \"problemText\": \" You need to present a history timeline, but have no poster board. Available tools: an array of broken crayons, a long stretch of butcher paper, a bag of cotton balls, scissors with dull blades, glue, a stack of aluminum foil, a box of paper clips, dried-out markers, old magazines, and empty water bottles. How can you create a timeline despite the condition of the markers and scissors?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T02:58:04.665Z\"\n },\n \"scene\": {\n  \"id\": \"workspace\",\n  \"name\": \"the workspace\",\n  \"description\": \"An indoor area for preparing and presenting a history timeline.\",\n  \"properties\": {\n   \"timeline_completion\": {\n    \"value\": 0,\n    \"min\": 0,\n    \"max\": 10,\n    \"unit\": \"points\",\n    \"improvisable\": {\n     \"tiers\": [\n      {\n       \"key\": \"minor\",\n       \"cap\": 3\n      },\n      {\n       \"key\": \"moderate\",\n       \"cap\": 6\n      },\n      {\n       \"key\": \"major\",\n       \"cap\": 10,\n       \"requiresConfirmation\": true\n      }\n     ]\n    }\n   }\n  }\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person preparing a visual history presentation.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"crayons\",\n   \"name\": \"the crayons\",\n   \"description\": \"An array of coloring crayons modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"breakage\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"butcher_paper\",\n   \"name\": \"the butcher paper\",\n   \"description\": \"A long stretch of butcher paper.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 300,\n     \"min\": 0,\n     \"max\": 300,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"cotton_balls\",\n   \"name\": \"the bag of cotton balls\",\n   \"description\": \"A bag containing a group of soft cotton balls, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"scissors\",\n   \"name\": \"the scissors\",\n   \"description\": \"A pair of scissors with cutting blades.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 18,\n     \"min\": 0,\n     \"max\": 18,\n     \"unit\": \"cm\"\n    },\n    \"cutting_edge\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"sharpness\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"glue\",\n   \"name\": \"the glue\",\n   \"description\": \"An adhesive substance for joining materials.\",\n   \"at\": \"you\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"aluminum_foil\",\n   \"name\": \"the aluminum foil\",\n   \"description\": \"A stack of aluminum foil sheets modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"paper_clips\",\n   \"name\": \"the box of paper clips\",\n   \"description\": \"A box containing a group of metal paper clips, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"markers\",\n   \"name\": \"the markers\",\n   \"description\": \"A group of felt-tip writing markers modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"ink_wetness\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"magazines\",\n   \"name\": \"the old magazines\",\n   \"description\": \"A group of previously published magazines containing printed pages, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"water_bottles\",\n   \"name\": \"the water bottles\",\n   \"description\": \"A group of plastic water bottles modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"water_content\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1000,\n     \"unit\": \"mL\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"workspace\",\n    \"property\": \"timeline_completion\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.",
+     "reply": "[{\"lesson\":\"L1\",\"verdict\":\"pass\"},{\"lesson\":\"L2\",\"verdict\":\"pass\"},{\"lesson\":\"L3\",\"verdict\":\"pass\"},{\"lesson\":\"L4\",\"verdict\":\"pass\"},{\"lesson\":\"L5\",\"verdict\":\"pass\"},{\"lesson\":\"L6\",\"verdict\":\"pass\"},{\"lesson\":\"L7\",\"verdict\":\"pass\"},{\"lesson\":\"L8\",\"verdict\":\"pass\"},{\"lesson\":\"L9\",\"verdict\":\"pass\"},{\"lesson\":\"L10\",\"verdict\":\"pass\"},{\"lesson\":\"L12\",\"verdict\":\"pass\"},{\"lesson\":\"L13\",\"verdict\":\"pass\"},{\"lesson\":\"L14\",\"verdict\":\"pass\"}]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 8510
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "verdict": "pass",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\n You need to present a history timeline, but have no poster board. Available tools: an array of broken crayons, a long stretch of butcher paper, a bag of cotton balls, scissors with dull blades, glue, a stack of aluminum foil, a box of paper clips, dried-out markers, old magazines, and empty water bottles. How can you create a timeline despite the condition of the markers and scissors?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-516\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"516\",\n  \"problemText\": \" You need to present a history timeline, but have no poster board. Available tools: an array of broken crayons, a long stretch of butcher paper, a bag of cotton balls, scissors with dull blades, glue, a stack of aluminum foil, a box of paper clips, dried-out markers, old magazines, and empty water bottles. How can you create a timeline despite the condition of the markers and scissors?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T02:58:04.665Z\"\n },\n \"scene\": {\n  \"id\": \"workspace\",\n  \"name\": \"the workspace\",\n  \"description\": \"An indoor area for preparing and presenting a history timeline.\",\n  \"properties\": {\n   \"timeline_completion\": {\n    \"value\": 0,\n    \"min\": 0,\n    \"max\": 10,\n    \"unit\": \"points\",\n    \"improvisable\": {\n     \"tiers\": [\n      {\n       \"key\": \"minor\",\n       \"cap\": 3\n      },\n      {\n       \"key\": \"moderate\",\n       \"cap\": 6\n      },\n      {\n       \"key\": \"major\",\n       \"cap\": 10,\n       \"requiresConfirmation\": true\n      }\n     ]\n    }\n   }\n  }\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person preparing a visual history presentation.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"crayons\",\n   \"name\": \"the crayons\",\n   \"description\": \"An array of coloring crayons modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"breakage\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"butcher_paper\",\n   \"name\": \"the butcher paper\",\n   \"description\": \"A long stretch of butcher paper.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 300,\n     \"min\": 0,\n     \"max\": 300,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"cotton_balls\",\n   \"name\": \"the bag of cotton balls\",\n   \"description\": \"A bag containing a group of soft cotton balls, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"scissors\",\n   \"name\": \"the scissors\",\n   \"description\": \"A pair of scissors with cutting blades.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 18,\n     \"min\": 0,\n     \"max\": 18,\n     \"unit\": \"cm\"\n    },\n    \"cutting_edge\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"sharpness\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"glue\",\n   \"name\": \"the glue\",\n   \"description\": \"An adhesive substance for joining materials.\",\n   \"at\": \"you\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"aluminum_foil\",\n   \"name\": \"the aluminum foil\",\n   \"description\": \"A stack of aluminum foil sheets modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"paper_clips\",\n   \"name\": \"the box of paper clips\",\n   \"description\": \"A box containing a group of metal paper clips, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"markers\",\n   \"name\": \"the markers\",\n   \"description\": \"A group of felt-tip writing markers modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"ink_wetness\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"magazines\",\n   \"name\": \"the old magazines\",\n   \"description\": \"A group of previously published magazines containing printed pages, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"water_bottles\",\n   \"name\": \"the water bottles\",\n   \"description\": \"A group of plastic water bottles modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"water_content\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1000,\n     \"unit\": \"mL\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"workspace\",\n    \"property\": \"timeline_completion\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.",
+     "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"}\n]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 7377
+     },
+     "error": null
+    }
+   ]
+  },
+  {
+   "verdict": "pass",
+   "results": [
+    {
+     "lesson": "L1",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L2",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L3",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L4",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L5",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L6",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L7",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L8",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L9",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L10",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L12",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L13",
+     "verdict": "pass"
+    },
+    {
+     "lesson": "L14",
+     "verdict": "pass"
+    }
+   ],
+   "calls": [
+    {
+     "prompt": "PROBLEM:\n You need to present a history timeline, but have no poster board. Available tools: an array of broken crayons, a long stretch of butcher paper, a bag of cotton balls, scissors with dull blades, glue, a stack of aluminum foil, a box of paper clips, dried-out markers, old magazines, and empty water bottles. How can you create a timeline despite the condition of the markers and scissors?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-516\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"516\",\n  \"problemText\": \" You need to present a history timeline, but have no poster board. Available tools: an array of broken crayons, a long stretch of butcher paper, a bag of cotton balls, scissors with dull blades, glue, a stack of aluminum foil, a box of paper clips, dried-out markers, old magazines, and empty water bottles. How can you create a timeline despite the condition of the markers and scissors?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:GPT-6.1 Sol Max\",\n  \"promptVersion\": \"draft-4 (2026-10-18) ledger 9765fd16c5a7\",\n  \"at\": \"2026-10-19T02:58:04.665Z\"\n },\n \"scene\": {\n  \"id\": \"workspace\",\n  \"name\": \"the workspace\",\n  \"description\": \"An indoor area for preparing and presenting a history timeline.\",\n  \"properties\": {\n   \"timeline_completion\": {\n    \"value\": 0,\n    \"min\": 0,\n    \"max\": 10,\n    \"unit\": \"points\",\n    \"improvisable\": {\n     \"tiers\": [\n      {\n       \"key\": \"minor\",\n       \"cap\": 3\n      },\n      {\n       \"key\": \"moderate\",\n       \"cap\": 6\n      },\n      {\n       \"key\": \"major\",\n       \"cap\": 10,\n       \"requiresConfirmation\": true\n      }\n     ]\n    }\n   }\n  }\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"A person preparing a visual history presentation.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"crayons\",\n   \"name\": \"the crayons\",\n   \"description\": \"An array of coloring crayons modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"breakage\": {\n     \"value\": 8,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"butcher_paper\",\n   \"name\": \"the butcher paper\",\n   \"description\": \"A long stretch of butcher paper.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 300,\n     \"min\": 0,\n     \"max\": 300,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"cotton_balls\",\n   \"name\": \"the bag of cotton balls\",\n   \"description\": \"A bag containing a group of soft cotton balls, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"scissors\",\n   \"name\": \"the scissors\",\n   \"description\": \"A pair of scissors with cutting blades.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 18,\n     \"min\": 0,\n     \"max\": 18,\n     \"unit\": \"cm\"\n    },\n    \"cutting_edge\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"sharpness\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"glue\",\n   \"name\": \"the glue\",\n   \"description\": \"An adhesive substance for joining materials.\",\n   \"at\": \"you\",\n   \"properties\": {}\n  },\n  {\n   \"id\": \"aluminum_foil\",\n   \"name\": \"the aluminum foil\",\n   \"description\": \"A stack of aluminum foil sheets modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 30,\n     \"min\": 0,\n     \"max\": 30,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"paper_clips\",\n   \"name\": \"the box of paper clips\",\n   \"description\": \"A box containing a group of metal paper clips, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"markers\",\n   \"name\": \"the markers\",\n   \"description\": \"A group of felt-tip writing markers modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"ink_wetness\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 3\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 6\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"magazines\",\n   \"name\": \"the old magazines\",\n   \"description\": \"A group of previously published magazines containing printed pages, modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"water_bottles\",\n   \"name\": \"the water bottles\",\n   \"description\": \"A group of plastic water bottles modeled as one item.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    },\n    \"water_content\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 1000,\n     \"unit\": \"mL\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"workspace\",\n    \"property\": \"timeline_completion\",\n    \"op\": \">=\",\n    \"value\": 8\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number. A length or a distance is not such a number: moving, joining and lengthening things are how the world closes it.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, wet, loose, unlit, not yet lit); such a condition is an improvisable value instead. A thing's purpose (for a dog, intended for display) and a fact no act could undo (a broken bottle's sharp edges, a lid's tight fit) are not conditions.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one. A thing's purpose and a fact no act could undo are not conditions.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; the same thing is never both an item at the scene and a place beyond reach (a tree and its upper branches are one thing). Two things, one fixed to the other (hooks on a wall), are two entries, not a duplicate.\n[L14] Every substance the problem has the person pour, scoop, spread or apply (water, oil, soap, sand, glue) is declared as an item of its own, not only as a property of its container (a seal, a fill level) and not left implied; a spill or stain already on a surface is a property of that surface.",
+     "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"pass\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"pass\"},\n{\"lesson\":\"L8\",\"verdict\":\"pass\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"pass\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"},\n{\"lesson\":\"L14\",\"verdict\":\"pass\"}\n]",
+     "meta": {
+      "cliModels": [
+       "claude-haiku-4-5-20251001",
+       "claude-sonnet-5-5"
+      ],
+      "attempt": 1,
+      "ms": 9615
+     },
+     "error": null
+    }
+   ]
+  }
+ ]
+}

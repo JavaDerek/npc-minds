@@ -1,0 +1,231 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1719",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1719",
+  "problemText": "You need to get your cardio workout done but you're stuck indoors in a room with limited square footage. You have a set of high-sided, sturdy laundry baskets, but they're the collapsible type and cannot support the weight of the long-handled broom you have, which is also fragile and as such, cannot be leaned on. You also have a bulky coffee table book, a pair of heavy-duty gardening gloves that limit dexterity, a delicate china mug, and a tall house plant in a heavy, brittle pot. How can you setup an effective indoor cardio workout?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:22:28.987Z"
+ },
+ "scene": {
+  "id": "indoor_room",
+  "name": "the indoor room",
+  "description": "An indoor room with limited square footage and little space for physical activity.",
+  "properties": {
+   "cardio_workout_effectiveness": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 2
+      },
+      {
+       "key": "moderate",
+       "cap": 5
+      },
+      {
+       "key": "major",
+       "cap": 8,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person who needs to complete a cardio workout while remaining indoors."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "laundry_baskets",
+   "name": "the laundry baskets",
+   "description": "A set of sturdy, high-sided, collapsible laundry baskets modeled together as one item.",
+   "at": "indoor_room",
+   "properties": {
+    "length": {
+     "value": 55,
+     "min": 0,
+     "max": 55,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "load_support": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "broom",
+   "name": "the broom",
+   "description": "A broom with a long handle, intended for sweeping.",
+   "at": "indoor_room",
+   "properties": {
+    "length": {
+     "value": 140,
+     "min": 0,
+     "max": 140,
+     "unit": "cm"
+    },
+    "structural_strength": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "coffee_table_book",
+   "name": "the coffee table book",
+   "description": "A large, bulky book intended for display or reading.",
+   "at": "indoor_room",
+   "properties": {
+    "length": {
+     "value": 34,
+     "min": 0,
+     "max": 34,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "gardening_gloves",
+   "name": "the gardening gloves",
+   "description": "A pair of heavy-duty gardening gloves that restrict fine finger movement, modeled together as one item.",
+   "at": "indoor_room",
+   "properties": {
+    "length": {
+     "value": 27,
+     "min": 0,
+     "max": 27,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "china_mug",
+   "name": "the china mug",
+   "description": "A delicate drinking mug made of china.",
+   "at": "indoor_room",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "house_plant",
+   "name": "the house plant",
+   "description": "A tall indoor decorative plant.",
+   "at": "indoor_room",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plant_pot",
+   "name": "the plant pot",
+   "description": "A heavy, brittle container for a house plant.",
+   "at": "indoor_room",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "indoor_room",
+    "property": "cardio_workout_effectiveness",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

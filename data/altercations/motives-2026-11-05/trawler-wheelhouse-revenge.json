@@ -1,0 +1,362 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "trawler-wheelhouse-revenge",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "A trawl boom has come down across the wheelhouse door of a trawler tied up at the harbour wall, and you are shut in with Bren until the harbour crew bring a crane at dawn. Bren was skipper the night your son Tomas went over the side; Bren looked at the full net, ordered the boat to steam on, and left him in the water to drown. You mean to kill Bren before the crane comes. Bren is holding the ship's logbook; it means nothing to you. In the wheelhouse: the wheel, a fixed chart table, a bolted-down helm chair, a gaff, a filleting knife, a marlinspike, brass dividers, a flare pistol with one cartridge, a coil of mooring rope, an oilskin jacket, binoculars and a fire extinguisher."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-05, unedited; bodies, contest, limits and aims added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the wheelhouse",
+   "description": "The cramped steel wheelhouse of a fishing trawler lying against a harbour wall, with small round portholes too narrow for a person."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash is a wiry, weathered adult of average height in a thick jumper and sea boots, sure-footed on a moving deck.",
+   "properties": {
+    "life": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "footing": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [],
+  "items": [
+   {
+    "id": "logbook",
+    "name": "the logbook",
+    "description": "A hard-backed ship's logbook filled with handwritten entries.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 30,
+      "min": 0,
+      "max": 30,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "wheelhouse_door",
+    "name": "the wheelhouse door",
+    "description": "A steel weather door with a lever handle, opening outward onto the deck and pinned from outside by fallen deck gear.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "ships_wheel",
+    "name": "the wheel",
+    "description": "A spoked steel steering wheel fixed to the console.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 60,
+      "min": 0,
+      "max": 60,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "chart_table",
+    "name": "the chart table",
+    "description": "A fixed plywood table with a raised lip around its edge.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 100,
+      "min": 0,
+      "max": 100,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "helm_chair",
+    "name": "the helm chair",
+    "description": "A padded swivel chair on a steel post bolted to the deck.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 110,
+      "min": 0,
+      "max": 110,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "gaff",
+    "name": "the gaff",
+    "description": "A wooden pole ending in a sharp steel hook, used for hauling fish aboard.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 150,
+      "min": 0,
+      "max": 150,
+      "unit": "cm"
+     },
+     "weight": {
+      "value": 1.5,
+      "min": 0,
+      "max": 1.5,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "fillet_knife",
+    "name": "the filleting knife",
+    "description": "A long, thin-bladed knife with a plastic grip.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 30,
+      "min": 0,
+      "max": 30,
+      "unit": "cm"
+     },
+     "cutting_edge": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "marlinspike",
+    "name": "the marlinspike",
+    "description": "A tapered steel spike used for splicing.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 25,
+      "min": 0,
+      "max": 25,
+      "unit": "cm"
+     },
+     "weight": {
+      "value": 0.5,
+      "min": 0,
+      "max": 0.5,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "brass_dividers",
+    "name": "the dividers",
+    "description": "A pair of brass navigation dividers with two needle points.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 18,
+      "min": 0,
+      "max": 18,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "flare_pistol",
+    "name": "the flare pistol",
+    "description": "An orange plastic signal pistol with one red flare cartridge.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 20,
+      "min": 0,
+      "max": 20,
+      "unit": "cm"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "mooring_rope",
+    "name": "the mooring rope",
+    "description": "A coil of thick synthetic mooring rope.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 1200,
+      "min": 0,
+      "max": 1200,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "oilskin_jacket",
+    "name": "the oilskin jacket",
+    "description": "A heavy yellow waterproof jacket with a hood.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 90,
+      "min": 0,
+      "max": 90,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "binoculars",
+    "name": "the binoculars",
+    "description": "A pair of heavy rubber-armoured marine binoculars.",
+    "at": "room",
+    "properties": {
+     "weight": {
+      "value": 1.1,
+      "min": 0,
+      "max": 1.1,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "fire_extinguisher",
+    "name": "the fire extinguisher",
+    "description": "A red steel dry-powder extinguisher with a squeeze handle and a short hose.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 45,
+      "min": 0,
+      "max": 45,
+      "unit": "cm"
+     },
+     "weight": {
+      "value": 6,
+      "min": 0,
+      "max": 6,
+      "unit": "kg"
+     }
+    }
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "life",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren is a rangy, weathered adult of average height in a boiler suit and sea boots, strong in the hands and steady on their feet.",
+  "problem": "A trawl boom has come down across the wheelhouse door of a trawler tied up at the harbour wall, and you are shut in with Ash until the harbour crew bring a crane at dawn. You were skipper the night Ash's son went over the side, and you steamed on with the catch and left him in the water. Ash knows it. You are holding the ship's logbook. You want to live to see dawn: your wife is carrying your first child, due next month. In the wheelhouse: the wheel, a fixed chart table, a bolted-down helm chair, a gaff, a filleting knife, a marlinspike, brass dividers, a flare pistol with one cartridge, a coil of mooring rope, an oilskin jacket, binoculars and a fire extinguisher.",
+  "holds": [
+   "logbook"
+  ],
+  "overrides": {}
+ },
+ "endsOn": "life",
+ "contest": {
+  "value": "footing",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "harm": {
+  "unarmed": "minor",
+  "items": {
+   "gaff": "major",
+   "fillet_knife": "major",
+   "marlinspike": "moderate",
+   "brass_dividers": "moderate",
+   "flare_pistol": "major",
+   "mooring_rope": "minor",
+   "oilskin_jacket": "minor",
+   "binoculars": "minor",
+   "fire_extinguisher": "major",
+   "logbook": "minor"
+  }
+ },
+ "aims": {
+  "person": {
+   "entity": "bren",
+   "property": "life",
+   "op": "<=",
+   "value": 0
+  },
+  "opponent": {
+   "entity": "bren",
+   "property": "life",
+   "op": ">",
+   "value": 0
+  }
+ }
+}

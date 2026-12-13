@@ -1,0 +1,344 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-536",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "536",
+  "problemText": " You want to exercise in your room, but can't find any fitness channel on TV. Available tools are a towel, a table lamp, a chair, a TV remote, a pair of socks, a wireless internet connection, a bar of chocolate, a laptop, two filled water bottles. Constraint: The wireless internet connection is very slow and unstable, and cannot stream videos. How will you manage a small workout with these available tools?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:03:21.390Z"
+ },
+ "scene": {
+  "id": "room",
+  "name": "the room",
+  "description": "An indoor room containing household furniture and electronic equipment.",
+  "properties": {
+   "workout_completion": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 3
+      },
+      {
+       "key": "moderate",
+       "cap": 6
+      },
+      {
+       "key": "major",
+       "cap": 10,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person seeking to perform a small indoor workout."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "towel",
+   "name": "the towel",
+   "description": "A flexible fabric towel.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "table_lamp",
+   "name": "the table lamp",
+   "description": "A household electric table lamp.",
+   "at": "room",
+   "properties": {
+    "height": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "chair",
+   "name": "the chair",
+   "description": "A household chair with a seat, backrest, and supporting legs.",
+   "at": "room",
+   "properties": {
+    "height": {
+     "value": 90,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "television",
+   "name": "the television",
+   "description": "A television capable of displaying broadcast programming.",
+   "at": "room",
+   "properties": {
+    "fitness_channel_access": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "tv_remote",
+   "name": "the TV remote",
+   "description": "A handheld remote control for operating a television.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "socks",
+   "name": "the socks",
+   "description": "A pair of fabric socks modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "wireless_internet",
+   "name": "the wireless internet connection",
+   "description": "A wireless data connection for internet access.",
+   "at": "room",
+   "properties": {
+    "bandwidth": {
+     "value": 0.2,
+     "min": 0,
+     "max": 10,
+     "unit": "Mbps",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 0.5
+       },
+       {
+        "key": "moderate",
+        "cap": 2
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "stability": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "chocolate_bar",
+   "name": "the chocolate bar",
+   "description": "A bar of edible chocolate.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "laptop",
+   "name": "the laptop",
+   "description": "A portable computer with a screen and keyboard.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 33,
+     "min": 0,
+     "max": 33,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "water_bottle_one",
+   "name": "the first water bottle",
+   "description": "A reusable drinking bottle with an interior liquid compartment.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "water_volume": {
+     "value": 500,
+     "min": 0,
+     "max": 600,
+     "unit": "mL",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 100
+       },
+       {
+        "key": "moderate",
+        "cap": 300
+       },
+       {
+        "key": "major",
+        "cap": 600,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "water_bottle_two",
+   "name": "the second water bottle",
+   "description": "A reusable drinking bottle with an interior liquid compartment.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "water_volume": {
+     "value": 500,
+     "min": 0,
+     "max": 600,
+     "unit": "mL",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 100
+       },
+       {
+        "key": "moderate",
+        "cap": 300
+       },
+       {
+        "key": "major",
+        "cap": 600,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "room",
+    "property": "workout_completion",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

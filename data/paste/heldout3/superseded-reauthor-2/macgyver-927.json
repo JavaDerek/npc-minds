@@ -1,0 +1,204 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-927",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "927",
+  "problemText": "You want to hang a picture frame wire across a wall but do not have any nails. Tools available: a pair of earbuds, thumbtacks, a lunch box, a clothes hanger, sticky tape, a ruler, a ping pong ball, a pencil. The wall is made of a hard metal material, not allowing thumbtacks to be pinned directly into it. How would you hang the wire using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:03:21.390Z"
+ },
+ "scene": {
+  "id": "room",
+  "name": "the room",
+  "description": "An indoor area containing a metal wall."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person arranging objects for display."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "wall",
+   "name": "the wall",
+   "description": "A hard metal wall that cannot be directly penetrated by ordinary thumbtacks.",
+   "at": "room",
+   "properties": {}
+  },
+  {
+   "id": "picture_frame_wire",
+   "name": "the picture frame wire",
+   "description": "A flexible length of wire intended for picture hanging.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hanging_security": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "earbuds",
+   "name": "the earbuds",
+   "description": "A pair of personal audio earbuds modeled as one item.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "thumbtacks",
+   "name": "the thumbtacks",
+   "description": "A group of small thumbtacks with pointed metal pins, modeled as one item.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "lunch_box",
+   "name": "the lunch box",
+   "description": "A portable lunch box with an interior storage compartment.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "clothes_hanger",
+   "name": "the clothes hanger",
+   "description": "A clothes hanger used for supporting garments.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 42,
+     "min": 0,
+     "max": 42,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "sticky_tape",
+   "name": "the sticky tape",
+   "description": "A flexible strip of adhesive tape.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 100,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "stickiness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "ruler",
+   "name": "the ruler",
+   "description": "A straight ruler marked with measurement graduations.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "ping_pong_ball",
+   "name": "the ping pong ball",
+   "description": "A small lightweight spherical ping pong ball.",
+   "at": "you",
+   "properties": {
+    "diameter": {
+     "value": 4,
+     "min": 0,
+     "max": 4,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "pencil",
+   "name": "the pencil",
+   "description": "A wooden writing pencil with a pointed graphite tip.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "picture_frame_wire",
+    "property": "hanging_security",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1402",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1402",
+  "problemText": "You’re setting up your mahogany dining table with a sleek finish for thanksgiving but realize you’re short of one crystal candlestick holder. You have a bottle of red wine vinegar, a chalkboard eraser, a pile of bamboo chopsticks, a leftover greasy pepperoni pizza box, a silk napkin, a worn-out vegetable peeler, one toothpick, an aluminum grater, and an overcooked potato that crumbles easily. However, the potato is so overcooked it's nearly liquified and cannot hold its shape. How will you prop up your thick wax cinnamon-scented candle?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max (combined re-author, pasted by Derek)",
+  "promptVersion": "draft-3 (2026-10-17) ledger cd8732c60000",
+  "at": "2026-10-18T01:58:37.182Z"
+ },
+ "scene": {
+  "id": "dining_area",
+  "name": "the dining area",
+  "description": "This is the setting for Thanksgiving preparations."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are preparing for Thanksgiving and are short of one crystal candlestick holder."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "dining_table",
+   "name": "the dining table",
+   "description": "This mahogany dining table has a sleek finish.",
+   "at": "dining_area",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "vinegar_bottle",
+   "name": "the bottle of red wine vinegar",
+   "description": "This bottle contains red wine vinegar.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "chalkboard_eraser",
+   "name": "the chalkboard eraser",
+   "description": "This is the available chalkboard eraser.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "chopstick_pile",
+   "name": "the pile of bamboo chopsticks",
+   "description": "This is the available pile of bamboo chopsticks, modeled as one collection.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "pizza_box",
+   "name": "the greasy pizza box",
+   "description": "This leftover pepperoni pizza box is greasy.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "silk_napkin",
+   "name": "the silk napkin",
+   "description": "This is the available silk napkin.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "vegetable_peeler",
+   "name": "the worn vegetable peeler",
+   "description": "This vegetable peeler is worn out.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "toothpick",
+   "name": "the toothpick",
+   "description": "This is the single available toothpick.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 6.5,
+     "min": 0,
+     "max": 6.5,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "aluminum_grater",
+   "name": "the aluminum grater",
+   "description": "This grater is made of aluminum.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "overcooked_potato",
+   "name": "the overcooked potato",
+   "description": "This potato is so overcooked that it crumbles easily, is nearly liquefied, and cannot hold its shape.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "wax_candle",
+   "name": "the cinnamon-scented candle",
+   "description": "This thick wax candle is cinnamon-scented and needs to be propped upright.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "upright_support": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "wax_candle",
+    "property": "upright_support",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

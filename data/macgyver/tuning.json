@@ -1,0 +1,103 @@
+{
+ "description": "TUNING set: the 24 solvable unconventional problems the 2026-10-15 screen ran (screen.py sample(), seed 20261015). Build and tune against these only.",
+ "seed": 20261015,
+ "sourceSha256": "sha256:e201bd3c7057582b7a0330c65551c9387ef224e440a1579029478aea37782f24",
+ "problems": [
+  {
+   "id": "1402",
+   "problem": "You’re setting up your mahogany dining table with a sleek finish for thanksgiving but realize you’re short of one crystal candlestick holder. You have a bottle of red wine vinegar, a chalkboard eraser, a pile of bamboo chopsticks, a leftover greasy pepperoni pizza box, a silk napkin, a worn-out vegetable peeler, one toothpick, an aluminum grater, and an overcooked potato that crumbles easily. However, the potato is so overcooked it's nearly liquified and cannot hold its shape. How will you prop up your thick wax cinnamon-scented candle?"
+  },
+  {
+   "id": "652",
+   "problem": "2. The window in your bedroom has jammed and won't open, and it's getting stuffy. Your tools: a shoehorn, a sturdy hairbrush, a squirt bottle of water, a bottle of olive oil, a roll of duct tape, a butter knife, a bookmark, and a pair of rubber gloves. The window is a sliding type, and the hairbrush handle can't fit into the gap. What is the solution?"
+  },
+  {
+   "id": "630",
+   "problem": "You need to core an apple but don't have an apple corer. Tools available include: a cupcake corer, a screwdriver with a head too large to make a small core, a thin strong straw, an old key, a small funnel, and a too shallow melon baller. What can you use to core the apple?"
+  },
+  {
+   "id": "1376",
+   "problem": "During a beach cleanup, you encounter a damaged sandcastle that needs to be repaired. However, you don't have any tools or building materials typically used for sandcastles. The only items you have are a pair of sunglasses, a plastic cup, a frisbee, a small inflatable toy, a beach towel, and a seashell. The cup has a hole in the bottom making it unfit for molding purposes. How can you creatively repair the sandcastle using these items?"
+  },
+  {
+   "id": "1226",
+   "problem": "You have a set of garden tools that have become rusty. You have garden gloves, a scrub brush, some clear nail polish, a can of WD-40, pruning shears, a rake, and steel wool. The rust covers a large area of the tools, and the WD-40 can is nearly empty. How would you adjust your rust removal method to prevent further rusting?"
+  },
+  {
+   "id": "429",
+   "problem": " You need to create a new pathway in your garden to make it easier to reach your flower beds. Tools available to you include a pile of old newspapers, a roll of masking tape, a hair dryer, a stapler, a bag of clothespins, an empty paint can, a can of shaving cream, and a fishing net, an old toothbrush, a jar of tomato sauce, a roll of aluminum foil, and a handful of bubble wrap. However, the garden ground is too wet, making the newspapers soggy instantly and unable to stay in place. How to create a new pathway using only these items?"
+  },
+  {
+   "id": "1627",
+   "problem": "To start a fire, all you have is an ancient battery that barely holds a charge, some dry grass that's barely enough to form a small pile, a watch with a plastic band, a hardback encyclopedia, a MINI-size chocolate wrapper made out of thin aluminum tin foil, and a soap bar that's quite moist. However, you realize that your lighter isn’t working and the closest thing resembling tinder is your book. How are you going to start the fire now?"
+  },
+  {
+   "id": "1633",
+   "problem": "A kitchen wall hinge has come loose and you do not have a screwdriver. You do have a plastic fork, a small and worn penny, a pair of rusty pliers, a thick paper clip, a blunt butter knife, and a heavy iron frying pan. However, the hinge screw is a deep-set Philips-head, which cannot be operated with a straight edge like a butter knife, and has a tiny slotted end that is smaller than the diameter of the penny. How can you fix the hinge?"
+  },
+  {
+   "id": "359",
+   "problem": "Your cat has managed to get itself onto the top shelf of a high bookcase, and you need to get it safely down. Tools available include a laser pointer with a dead battery, a pillow, a step stool, a soft blanket, a long stick, and a backpack. The laser pointer doesn't work and your cat doesn't respond to it. How will you help the cat down using only these items?"
+  },
+  {
+   "id": "344",
+   "problem": " You have a door in the office that needs to be propped open. The doorstop has been misplaced and you cannot find anything traditionally used to stop a door. You have a clipboard, a desk lamp, a stapler, a coat hanger, a binder, a magazine, a trash bin, highlighter, a paperweight. But the paperweight shape and material prevent it from holding the door. It's round and made of glass. How can this be solved?"
+  },
+  {
+   "id": "1902",
+   "problem": "You need to crack an egg but you have to do it one handed, due to a temporary wrist injury. All you have are a spatula, a grater, a butter knife, a ladle, and a lemon squeezer. However, the ladle has a small handle difficult to grip, the butter knife is very dull and round-edged, making it unsuitable for cracking an egg, and the grater has small holes unsuitable for the egg. How do you go about it?"
+  },
+  {
+   "id": "623",
+   "problem": "You need to roll out a dough, but can't find your rolling pin. Available tools include: a dirty wine bottle that you can't clean, a large flashlight, a glass jar full of pickles also can't be cleaned, a long metal pipe with an irregular surface, a bicycle tire pump, and an old newspaper roll. How do you roll the dough with these limitations?"
+  },
+  {
+   "id": "915",
+   "problem": "You have to walk through a soaked field but your only pair of shoes has holes in them. A hula hoop, a frisbee, a pair of rubber gloves, a water bottle, two plastic bags, plastic wrap, and duct tape are all available when you need to step onto a soaked field, but your only pair of shoes has holes in them. Your shoes are too large to be covered by the rubber gloves. How do you waterproof your shoes using just these items?"
+  },
+  {
+   "id": "1641",
+   "problem": "You are alone on a silent, snowy road, and your car is stuck in a ditch with 2 feet of snow. You have a dim flashlight with dwindling battery, a pair of gloves soaked and freezing, a torn umbrella, a bag of hardened clumping cat litter, a box of stale granola bars, and a tattered floor mat. How are you going to get your car out of this predicament?"
+  },
+  {
+   "id": "1180",
+   "problem": "Your sink faucet continues to drip water and you can't find the wrench. You have a paperclip, a zip tie, a bicycle inner tube, a pair of pliers, rubber bands, and a toothpick. However, the zip tie is too small to fit around the faucet. How will you stop the drip?"
+  },
+  {
+   "id": "1804",
+   "problem": "You are stuck in a desert storm, and you need to create an emergency shelter. You have a small floral-patterned umbrella, a long but frail stick, a pair of blunt-end scissors, a hollow can, a bunch of small, round rocks, and a thin, fragile emergency blanket that tears easily. However, the blanket is not sufficient to provide shelter against the escalating wind and sand particles. How will you create your shelter?"
+  },
+  {
+   "id": "1259",
+   "problem": "You have a broken coffee table, a set of books, a lamp, a deck of cards, a chalk, a blanket, a placemat, a stapler, and a feather duster. The only problem is, the books are softcover and thus cannot maintain balance when stacked together. How can you still set up a place to put your lamp?"
+  },
+  {
+   "id": "2095",
+   "problem": "A young cherry tomato plant in your vegetable garden is struggling in the summer heat. Your watering can has mysteriously gone missing, but you still have water access via a twenty-foot garden hose, a 3-gallon metal bucket with a wooden handle, a pile of wheat straw by the garden shed, a rectangular five-gallon jug of water, a carbon steel spade that's been handed down for generations, and a transparent thin non-waterproof plastic bag. How do you quench your tomato plant's thirst and keep it healthy?"
+  },
+  {
+   "id": "1890",
+   "problem": "Your bed springs are making a noise and you think a small marble-sized object is stuck inside. All you have is a dim torch, a brittle, thin pop stick, a piece of stale chewing gum, a heavy, metal spoon, a play dough tub almost empty, and a rusty, worn-out screwdriver. However, the bed frame is too narrow to fit the pop stick down to extract the object. How do you solve this problem?"
+  },
+  {
+   "id": "1967",
+   "problem": "You need to cool a bottle of champagne quickly for a last-minute celebration, but you don't have any ice. However, you do have some rock salt, a hole-free plastic bag, a freezer crammed with food, a dry sponge, paper towels which are thin, and a ceramic bowl filled with fruits. Paradoxically, the freezer is ice-filled but doesn't have enough space for the champagne bottle, the bowl is already occupied, and the sponge, even when soaked in cold water, cannot be refrigerated due to its large size. What could you do?"
+  },
+  {
+   "id": "1583",
+   "problem": "You notice your short-stemmed flowers are being invaded by small aphids. You don't have any pesticide, but you have a shallow plastic tray that's brittle due to exposure to the sun, cloves of garlic that are somehow sprouting, a handful of finely powdered eggshells, a decorative roll of silk string, a spray bottle with a loose pump, and some concentrated dish soap. Unfortunately, the nozzle of your spray bottle isn't working properly, and you can only drip the solution out. How can you protect your plants without harming them?"
+  },
+  {
+   "id": "1850",
+   "problem": "You need to protect your fruit crop from birds, but you have no bird netting. The available items are pruning shears with a loose bolt, a watering can, a hammer with a chipped head, some thin string, a large blue tarp made of heavy-duty polyethylene, and bamboo stakes that are light and not very sturdy. The blue tarp is too heavy to suspend above the trees, and the bamboo stakes are too flimsy to support such weight. How can you cleverly protect your fruit trees?"
+  },
+  {
+   "id": "1827",
+   "problem": "A hockey match is about to take place near your house, but the heavy snowfall last night has entirely enveloped the street hockey net in a thick layer of snow. At your disposal is a rusty wheelbarrow, several medium-sized cardboard boxes with a large company logo, a moth-eaten old woolen blanket, a roll of weather-resistant string, a broom with a cracked handle and half the bristles missing, and a battery-operated leaf blower with a flat battery. How can you clear the net using these materials?"
+  },
+  {
+   "id": "1253",
+   "problem": "There's a small leak at the bottom of your ceramic living room vase. You have a tea bag, some old newspapers, a hairdryer, a feather duster, a tiny clay piece, a spoon, clear nail polish, and a candle. But the nail polish is already dry and unusable. How would you fix the leak?"
+  }
+ ]
+}

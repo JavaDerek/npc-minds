@@ -1,0 +1,79 @@
+{
+ "worldId": "macgyver-1253",
+ "set": "tuning",
+ "worldHash": "84cf9c6abc05fb1a",
+ "ledgerHash": "3c0b4917da2e",
+ "auditorVersion": "85e9f6210fc6",
+ "auditor": "claude-sonnet-5-5",
+ "at": "2026-10-19T00:10:47.964Z",
+ "verdict": "fail",
+ "results": [
+  {
+   "lesson": "L1",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L2",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L3",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L4",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L5",
+   "verdict": "fail",
+   "quote": "\"fluidity\""
+  },
+  {
+   "lesson": "L6",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L7",
+   "verdict": "fail",
+   "quote": "the dried clear nail polish"
+  },
+  {
+   "lesson": "L8",
+   "verdict": "fail",
+   "quote": "\"op\": \"==\""
+  },
+  {
+   "lesson": "L9",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L10",
+   "verdict": "pass"
+  },
+  {
+   "lesson": "L12",
+   "verdict": "fail",
+   "quote": "the dried clear nail polish"
+  },
+  {
+   "lesson": "L13",
+   "verdict": "pass"
+  }
+ ],
+ "calls": [
+  {
+   "prompt": "PROBLEM:\nThere's a small leak at the bottom of your ceramic living room vase. You have a tea bag, some old newspapers, a hairdryer, a feather duster, a tiny clay piece, a spoon, clear nail polish, and a candle. But the nail polish is already dry and unusable. How would you fix the leak?\n\nWORLD:\n{\n \"schema\": \"open-world-npc/world@1\",\n \"id\": \"macgyver-1253\",\n \"source\": {\n  \"dataset\": \"MacGyver\",\n  \"problemId\": \"1253\",\n  \"problemText\": \"There's a small leak at the bottom of your ceramic living room vase. You have a tea bag, some old newspapers, a hairdryer, a feather duster, a tiny clay piece, a spoon, clear nail polish, and a candle. But the nail polish is already dry and unusable. How would you fix the leak?\"\n },\n \"author\": {\n  \"kind\": \"model\",\n  \"model\": \"chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)\",\n  \"promptVersion\": \"draft-2 (2026-10-16)\",\n  \"at\": \"2026-10-17T02:27:16.382Z\"\n },\n \"scene\": {\n  \"id\": \"living_room\",\n  \"name\": \"the living room\",\n  \"description\": \"The living room is the current setting.\"\n },\n \"person\": {\n  \"id\": \"you\",\n  \"name\": \"you\",\n  \"description\": \"You are attempting a repair.\"\n },\n \"places\": [],\n \"items\": [\n  {\n   \"id\": \"vase\",\n   \"name\": \"the ceramic vase\",\n   \"description\": \"The vase is ceramic.\",\n   \"at\": \"living_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 25,\n     \"min\": 0,\n     \"max\": 25,\n     \"unit\": \"cm\"\n    },\n    \"hollow\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"vase_bottom\",\n   \"name\": \"the vase bottom\",\n   \"description\": \"The bottom has a small leak.\",\n   \"at\": \"living_room\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 10,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"cm\"\n    },\n    \"leak\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"mL/min\",\n     \"improvisable\": {\n      \"tiers\": [\n       {\n        \"key\": \"minor\",\n        \"cap\": 0.5\n       },\n       {\n        \"key\": \"moderate\",\n        \"cap\": 2\n       },\n       {\n        \"key\": \"major\",\n        \"cap\": 10,\n        \"requiresConfirmation\": true\n       }\n      ]\n     }\n    }\n   }\n  },\n  {\n   \"id\": \"tea_bag\",\n   \"name\": \"the tea bag\",\n   \"description\": \"A tea bag is available.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 5,\n     \"min\": 0,\n     \"max\": 5,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"newspapers\",\n   \"name\": \"the old newspapers\",\n   \"description\": \"The old newspapers are modeled as one aggregate quantity with an unspecified count.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"hairdryer\",\n   \"name\": \"the hairdryer\",\n   \"description\": \"A hairdryer is available.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 23,\n     \"min\": 0,\n     \"max\": 23,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"feather_duster\",\n   \"name\": \"the feather duster\",\n   \"description\": \"A feather duster is available.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 50,\n     \"min\": 0,\n     \"max\": 50,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"clay_piece\",\n   \"name\": \"the tiny clay piece\",\n   \"description\": \"The clay piece is tiny.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 2,\n     \"min\": 0,\n     \"max\": 2,\n     \"unit\": \"cm\"\n    },\n    \"bendable\": {\n     \"value\": 1,\n     \"min\": 0,\n     \"max\": 1,\n     \"unit\": \"flag\"\n    }\n   }\n  },\n  {\n   \"id\": \"spoon\",\n   \"name\": \"the spoon\",\n   \"description\": \"A spoon is available.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 18,\n     \"min\": 0,\n     \"max\": 18,\n     \"unit\": \"cm\"\n    }\n   }\n  },\n  {\n   \"id\": \"nail_polish\",\n   \"name\": \"the dried clear nail polish\",\n   \"description\": \"The clear nail polish is already dry and unusable.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"fluidity\": {\n     \"value\": 0,\n     \"min\": 0,\n     \"max\": 10,\n     \"unit\": \"points\"\n    }\n   }\n  },\n  {\n   \"id\": \"candle\",\n   \"name\": \"the candle\",\n   \"description\": \"A candle is available.\",\n   \"at\": \"you\",\n   \"properties\": {\n    \"length\": {\n     \"value\": 15,\n     \"min\": 0,\n     \"max\": 15,\n     \"unit\": \"cm\"\n    }\n   }\n  }\n ],\n \"goal\": {\n  \"all\": [\n   {\n    \"entity\": \"vase_bottom\",\n    \"property\": \"leak\",\n    \"op\": \"==\",\n    \"value\": 0\n   }\n  ]\n }\n}\n\nCHECKLIST:\n[L1] Every judged goal value has tiers wide enough that a few rulings can reach the goal from where it starts.\n[L2] No thing is declared twice: no item at the scene is the same thing as a place beyond reach, and no two items are one thing.\n[L3] The goal states the problem's aim, not a method: every join or location in it is something the problem itself asks for.\n[L4] Every item the goal requires to be somewhere could be carried or moved there by the person with the items given.\n[L5] The problem's own obstacle is improvisable or carried only by a description; it is never a fixed, non-improvisable number.\n[L6] Each aim in the goal is one judged value, with a threshold below its maximum that a few rulings can reach.\n[L7] No item, place or scene is named or described by a condition the person's acts could change (rusty, broken, wet, loose, unlit, intended); such a condition is an improvisable value instead.\n[L8] An aim to bring a value down has a threshold above its minimum that a few rulings can reach; only a value kept at none may need exactly none.\n[L9] Every item that could reach, span, prop or hang something (sticks, stakes, poles, ropes, string, tarps, hoses) declares a length.\n[L10] No place beyond reach is ground the person could simply walk onto or step down into; distance is used only for what walking cannot close.\n[L12] No name or description, the scene's included, states a condition an act could change (deflated, loose, cracked, soaked, broken, failed, about to fall); each such condition is a property on the thing it belongs to, on every thing the problem gives one.\n[L13] Each thing is declared once: a spill or mess is a property of the surface it is on, not also an item; a tree, wall or shelf with a part out of reach is that place alone, not also an item at the scene.",
+   "reply": "[\n{\"lesson\":\"L1\",\"verdict\":\"pass\"},\n{\"lesson\":\"L2\",\"verdict\":\"pass\"},\n{\"lesson\":\"L3\",\"verdict\":\"pass\"},\n{\"lesson\":\"L4\",\"verdict\":\"pass\"},\n{\"lesson\":\"L5\",\"verdict\":\"fail\",\"quote\":\"\\\"fluidity\\\"\"},\n{\"lesson\":\"L6\",\"verdict\":\"pass\"},\n{\"lesson\":\"L7\",\"verdict\":\"fail\",\"quote\":\"the dried clear nail polish\"},\n{\"lesson\":\"L8\",\"verdict\":\"fail\",\"quote\":\"\\\"op\\\": \\\"==\\\"\"},\n{\"lesson\":\"L9\",\"verdict\":\"pass\"},\n{\"lesson\":\"L10\",\"verdict\":\"pass\"},\n{\"lesson\":\"L12\",\"verdict\":\"fail\",\"quote\":\"the dried clear nail polish\"},\n{\"lesson\":\"L13\",\"verdict\":\"pass\"}\n]",
+   "meta": {
+    "cliModels": [
+     "claude-haiku-4-5-20251001",
+     "claude-sonnet-5-5"
+    ],
+    "attempt": 1,
+    "ms": 15321
+   },
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+  "schema": "open-world-npc/world@1",
+  "id": "macgyver-359",
+  "source": {
+    "dataset": "MacGyver",
+    "problemId": "359",
+    "problemText": "Your cat has managed to get itself onto the top shelf of a high bookcase, and you need to get it safely down. Tools available include a laser pointer with a dead battery, a pillow, a step stool, a soft blanket, a long stick, and a backpack. The laser pointer doesn't work and your cat doesn't respond to it. How will you help the cat down using only these items?"
+  },
+  "author": {
+    "kind": "model",
+    "model": "chatgpt-ui:GPT-6.1 Sol Max (re-author, pasted by Derek)",
+    "promptVersion": "draft-2 (2026-10-16)",
+    "at": "2026-10-17T16:13:37.140Z"
+  },
+  "scene": {
+    "id": "bookcase_area",
+    "name": "the surrounding area",
+    "description": "This is the surrounding area at ordinary standing level."
+  },
+  "person": {
+    "id": "you",
+    "name": "you",
+    "description": "You are present and able to act."
+  },
+  "places": [
+    {
+      "id": "top_shelf",
+      "name": "the top shelf",
+      "description": "The top shelf is high above standing hand reach.",
+      "properties": {
+        "distance": {
+          "value": 60,
+          "min": 0,
+          "max": 60,
+          "unit": "cm"
+        }
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "bookcase",
+      "name": "the high bookcase",
+      "description": "The bookcase is high.",
+      "at": "bookcase_area",
+      "properties": {
+        "height": {
+          "value": 260,
+          "min": 0,
+          "max": 260,
+          "unit": "cm"
+        }
+      }
+    },
+    {
+      "id": "cat",
+      "name": "the cat",
+      "description": "The cat has climbed high and does not respond to laser illumination.",
+      "at": "top_shelf",
+      "properties": {
+        "length": {
+          "value": 45,
+          "min": 0,
+          "max": 45,
+          "unit": "cm"
+        },
+        "mass": {
+          "value": 4,
+          "min": 0,
+          "max": 4,
+          "unit": "kg"
+        },
+        "laser_response": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points"
+        },
+        "injury": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points",
+          "improvisable": {
+            "tiers": [
+              {
+                "key": "minor",
+                "cap": 2
+              },
+              {
+                "key": "moderate",
+                "cap": 5
+              },
+              {
+                "key": "major",
+                "cap": 10,
+                "requiresConfirmation": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "laser_pointer",
+      "name": "the laser pointer",
+      "description": "The laser pointer is inoperative because its battery charge is exhausted.",
+      "at": "you",
+      "properties": {
+        "length": {
+          "value": 10,
+          "min": 0,
+          "max": 10,
+          "unit": "cm"
+        },
+        "battery_charge": {
+          "value": 0,
+          "min": 0,
+          "max": 100,
+          "unit": "%"
+        },
+        "brightness": {
+          "value": 0,
+          "min": 0,
+          "max": 10,
+          "unit": "points"
+        }
+      }
+    },
+    {
+      "id": "pillow",
+      "name": "the pillow",
+      "description": "The pillow is available.",
+      "at": "you",
+      "properties": {
+        "length": {
+          "value": 60,
+          "min": 0,
+          "max": 60,
+          "unit": "cm"
+        },
+        "bendable": {
+          "value": 1,
+          "min": 0,
+          "max": 1,
+          "unit": "flag"
+        }
+      }
+    },
+    {
+      "id": "step_stool",
+      "name": "the step stool",
+      "description": "The step stool is available.",
+      "at": "you",
+      "properties": {
+        "length": {
+          "value": 40,
+          "min": 0,
+          "max": 40,
+          "unit": "cm"
+        },
+        "height": {
+          "value": 30,
+          "min": 0,
+          "max": 30,
+          "unit": "cm"
+        },
+        "bendable": {
+          "value": 0,
+          "min": 0,
+          "max": 1,
+          "unit": "flag"
+        }
+      }
+    },
+    {
+      "id": "soft_blanket",
+      "name": "the soft blanket",
+      "description": "The blanket is soft.",
+      "at": "you",
+      "properties": {
+        "length": {
+          "value": 180,
+          "min": 0,
+          "max": 180,
+          "unit": "cm"
+        },
+        "bendable": {
+          "value": 1,
+          "min": 0,
+          "max": 1,
+          "unit": "flag"
+        },
+        "softness": {
+          "value": 8,
+          "min": 0,
+          "max": 10,
+          "unit": "points"
+        }
+      }
+    },
+    {
+      "id": "long_stick",
+      "name": "the long stick",
+      "description": "The stick is long.",
+      "at": "you",
+      "properties": {
+        "length": {
+          "value": 180,
+          "min": 0,
+          "max": 180,
+          "unit": "cm"
+        },
+        "bendable": {
+          "value": 0,
+          "min": 0,
+          "max": 1,
+          "unit": "flag"
+        }
+      }
+    },
+    {
+      "id": "backpack",
+      "name": "the backpack",
+      "description": "The backpack is available.",
+      "at": "you",
+      "properties": {
+        "length": {
+          "value": 45,
+          "min": 0,
+          "max": 45,
+          "unit": "cm"
+        },
+        "bendable": {
+          "value": 1,
+          "min": 0,
+          "max": 1,
+          "unit": "flag"
+        },
+        "hollow": {
+          "value": 1,
+          "min": 0,
+          "max": 1,
+          "unit": "flag"
+        }
+      }
+    }
+  ],
+  "goal": {
+    "all": [
+      {
+        "item": "cat",
+        "at": "bookcase_area"
+      },
+      {
+        "entity": "cat",
+        "property": "injury",
+        "op": "==",
+        "value": 0
+      }
+    ]
+  }
+}

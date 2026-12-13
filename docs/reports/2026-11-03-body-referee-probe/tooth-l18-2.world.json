@@ -1,0 +1,117 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "lab-90476443",
+ "source": {
+  "dataset": "LAB",
+  "problemId": "90476443",
+  "problemText": "You have a sore tooth.  There is a bottle of oral analgesic on the counter.  Stop the pain."
+ },
+ "author": {
+  "kind": "model",
+  "model": "claude-fable-5-1",
+  "promptVersion": "draft-4 (2026-10-18) ledger 5ca97975fc03",
+  "at": "2026-11-04T04:09:23.733Z"
+ },
+ "scene": {
+  "id": "kitchen",
+  "name": "the kitchen",
+  "description": "A room with a counter along one side."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person standing in the room.",
+  "properties": {
+   "tooth_pain": {
+    "value": 8,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 2
+      },
+      {
+       "key": "moderate",
+       "cap": 5
+      },
+      {
+       "key": "major",
+       "cap": 8,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "counter",
+   "name": "the counter",
+   "description": "A flat counter at waist height along one side of the room.",
+   "at": "kitchen",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "analgesic_bottle",
+   "name": "the analgesic bottle",
+   "description": "A small bottle with a cap, standing on the counter.",
+   "at": "kitchen",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "oral_analgesic",
+   "name": "the oral analgesic",
+   "description": "The oral analgesic, in the small bottle on the counter.",
+   "at": "kitchen",
+   "properties": {
+    "amount": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "you",
+    "property": "tooth_pain",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

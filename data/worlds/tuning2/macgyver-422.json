@@ -1,0 +1,231 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-422",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "422",
+  "problemText": " Your garden shed door is jammed shut, and your garden tools are locked inside. Tools available to you include a frying pan, a pair of high heels, a skateboard, an old lasso, a roll of wrapping paper, a wooden table leg, a basketball, and a plastic bucket. The shed door, however, is reinforced and the lock is jammed internally. How can you open the shed door with these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:03:00.462Z"
+ },
+ "scene": {
+  "id": "shed_yard",
+  "name": "the garden shed yard",
+  "description": "An outdoor garden area beside a reinforced garden shed."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person attempting to gain access to a garden shed."
+ },
+ "places": [
+  {
+   "id": "shed_interior",
+   "name": "the shed interior",
+   "description": "The enclosed storage space inside a garden shed.",
+   "properties": {
+    "distance": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "shed_door",
+   "name": "the garden shed door",
+   "description": "A reinforced exterior door made for a garden shed.",
+   "at": "shed_yard",
+   "properties": {
+    "opening": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "shed_lock",
+   "name": "the shed door lock",
+   "description": "A locking mechanism with internal moving components.",
+   "at": "shed_yard",
+   "properties": {
+    "operability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "garden_tools",
+   "name": "the garden tools",
+   "description": "A collection of tools used for gardening and outdoor maintenance.",
+   "at": "shed_interior",
+   "properties": {}
+  },
+  {
+   "id": "frying_pan",
+   "name": "the frying pan",
+   "description": "A metal cooking pan with a broad base and a long handle.",
+   "at": "shed_yard",
+   "properties": {
+    "length": {
+     "value": 45,
+     "min": 0,
+     "max": 45,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "high_heels",
+   "name": "the pair of high heels",
+   "description": "A pair of shoes with narrow, elevated heels.",
+   "at": "shed_yard",
+   "properties": {}
+  },
+  {
+   "id": "skateboard",
+   "name": "the skateboard",
+   "description": "A rigid riding board mounted on four small wheels.",
+   "at": "shed_yard",
+   "properties": {
+    "length": {
+     "value": 80,
+     "min": 0,
+     "max": 80,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "lasso",
+   "name": "the old lasso",
+   "description": "A long rope with a loop used for catching or securing objects.",
+   "at": "shed_yard",
+   "properties": {
+    "length": {
+     "value": 450,
+     "min": 0,
+     "max": 450,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "wrapping_paper",
+   "name": "the roll of wrapping paper",
+   "description": "A long sheet of flexible decorative paper wound into a roll.",
+   "at": "shed_yard",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "table_leg",
+   "name": "the wooden table leg",
+   "description": "A rigid wooden furniture support of elongated shape.",
+   "at": "shed_yard",
+   "properties": {
+    "length": {
+     "value": 75,
+     "min": 0,
+     "max": 75,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "basketball",
+   "name": "the basketball",
+   "description": "A spherical inflatable ball used for basketball.",
+   "at": "shed_yard",
+   "properties": {}
+  },
+  {
+   "id": "plastic_bucket",
+   "name": "the plastic bucket",
+   "description": "A portable, open-topped plastic container.",
+   "at": "shed_yard",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "shed_door",
+    "property": "opening",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

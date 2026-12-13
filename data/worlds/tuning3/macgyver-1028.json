@@ -1,0 +1,255 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1028",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1028",
+  "problemText": "During a fishing trip, your fishing net has torn and you need to fix it. You only have a nylon windbreaker, a box of water resistant matches, an old rain jacket, a reel of kite string which is frayed and tangled, a field guide book to identify birds, some barbecue skewers, and a tube of sunblock. How can you repair the net?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:41:22.805Z"
+ },
+ "scene": {
+  "id": "fishing_area",
+  "name": "the fishing area",
+  "description": "An outdoor location where you are on a fishing trip."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are a person on a fishing trip."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "fishing_net",
+   "name": "the fishing net",
+   "description": "A flexible net used for catching fish.",
+   "at": "fishing_area",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "damage": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "nylon_windbreaker",
+   "name": "the nylon windbreaker",
+   "description": "A lightweight outer garment made from nylon fabric.",
+   "at": "fishing_area",
+   "properties": {
+    "length": {
+     "value": 75,
+     "min": 0,
+     "max": 75,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "water_resistant_matches",
+   "name": "the box of water-resistant matches",
+   "description": "A box containing matches designed to resist moisture.",
+   "at": "fishing_area",
+   "properties": {}
+  },
+  {
+   "id": "rain_jacket",
+   "name": "the rain jacket",
+   "description": "An old outer garment designed to protect against rain.",
+   "at": "fishing_area",
+   "properties": {
+    "length": {
+     "value": 80,
+     "min": 0,
+     "max": 80,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "kite_string_reel",
+   "name": "the reel of kite string",
+   "description": "A reel carrying a supply of kite string.",
+   "at": "fishing_area",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 2000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fraying": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "tangling": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "field_guide",
+   "name": "the field guide",
+   "description": "A book containing information for identifying birds.",
+   "at": "fishing_area",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "barbecue_skewers",
+   "name": "the barbecue skewers",
+   "description": "A collection of slender, rigid skewers used in barbecue cooking, modeled as one bundle.",
+   "at": "fishing_area",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "sunblock_tube",
+   "name": "the tube of sunblock",
+   "description": "A squeezable tube for dispensing skin protection lotion.",
+   "at": "fishing_area",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "sunblock",
+   "name": "the sunblock",
+   "description": "A lotion for protecting skin from sunlight, supplied in a tube.",
+   "at": "fishing_area",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "fishing_net",
+    "property": "damage",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

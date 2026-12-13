@@ -1,0 +1,265 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-2100",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "2100",
+  "problemText": "To boost the growth of your sensitive seedlings, you need to create a mini-greenhouse effect but don't have a glass dome. However, you do have a large, plain wooden serving tray, a snaking garden hose, a clear and thick plastic sheet, a filled watering can, a pile of unused absorbent sponges, and several clear plastic cups (with extra holes). How do you manage it?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:20:52.852Z"
+ },
+ "scene": {
+  "id": "seedling_area",
+  "name": "the seedling growing area",
+  "description": "A gardening area where sensitive seedlings are growing."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A gardener seeking to establish a mini-greenhouse effect for sensitive seedlings without a glass dome."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "seedlings",
+   "name": "the seedlings",
+   "description": "A group of young, environmentally sensitive plants.",
+   "at": "seedling_area",
+   "properties": {
+    "greenhouse_effect": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wooden_tray",
+   "name": "the wooden serving tray",
+   "description": "A large, plain wooden serving tray.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "garden_hose",
+   "name": "the garden hose",
+   "description": "A long garden hose with a snaking form.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 800,
+     "min": 0,
+     "max": 800,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_sheet",
+   "name": "the plastic sheet",
+   "description": "A clear sheet of thick plastic.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "transparency": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "watering_can",
+   "name": "the watering can",
+   "description": "A garden watering can.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fill_level": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "water",
+   "name": "the water",
+   "description": "Water contained in a watering can.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "sponges",
+   "name": "the pile of sponges",
+   "description": "A pile of absorbent sponges.",
+   "at": "you",
+   "properties": {
+    "absorbency": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "wetness": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "plastic_cups",
+   "name": "the plastic cups",
+   "description": "Several clear plastic cups with extra holes.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "transparency": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "opening": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "seedlings",
+    "property": "greenhouse_effect",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,765 @@
+```
+
+{
+  "1607": {
+    "scene": {
+      "id": "letter_writing_area",
+      "name": "the letter writing area",
+      "description": "An area where you are preparing a handwritten letter."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person who needs to produce a legible handwritten letter."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "paper",
+        "name": "the paper",
+        "description": "A sheet of faded blue paper.",
+        "at": "you",
+        "properties": {
+          "legibility": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "ink_pen",
+        "name": "the ink pen",
+        "description": "A renowned-brand ink pen.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 14, "min": 0, "max": 14, "unit": "cm"},
+          "ink_level": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "paperclip",
+        "name": "the paperclip",
+        "description": "A single twisted metal paperclip.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "twisting": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "colored_pencil",
+        "name": "the colored pencil",
+        "description": "A soft pastel pink colored pencil.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 17, "min": 0, "max": 17, "unit": "cm"},
+          "mark_darkness": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "candle",
+        "name": "the candle",
+        "description": "A slow-burning candle.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "ballpoint_pen",
+        "name": "the ballpoint pen",
+        "description": "A ballpoint writing pen.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 14, "min": 0, "max": 14, "unit": "cm"},
+          "ink_level": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "plastic_ruler",
+        "name": "the plastic ruler",
+        "description": "A plastic measuring ruler.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "bending": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "sharpener",
+        "name": "the sharpener",
+        "description": "A hand-cranked pencil sharpener.",
+        "at": "you",
+        "properties": {
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "paper", "property": "legibility", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "1498": {
+    "scene": {
+      "id": "hair_care_area",
+      "name": "the hair care area",
+      "description": "An area where you are tending to your hair."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person who needs to remove hair product build-up."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "hair",
+        "name": "the hair",
+        "description": "The hair on your head.",
+        "at": "you",
+        "properties": {
+          "product_buildup": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hair_straightener",
+        "name": "the hair straightener",
+        "description": "An electric hair straightening tool.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 27, "min": 0, "max": 27, "unit": "cm"}
+        }
+      },
+      {
+        "id": "regular_shampoo",
+        "name": "the regular shampoo",
+        "description": "Regular hair shampoo in its container, approaching its expiry date.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "measuring_spoon",
+        "name": "the measuring spoon",
+        "description": "A large tablespoon-sized measuring spoon.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 16, "min": 0, "max": 16, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "comb",
+        "name": "the comb",
+        "description": "A comb for grooming hair.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"}
+        }
+      },
+      {
+        "id": "baking_soda",
+        "name": "the baking soda",
+        "description": "Baking soda that has been exposed to moisture.",
+        "at": "you",
+        "properties": {
+          "solidification": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "hair", "property": "product_buildup", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "1622": {
+    "scene": {
+      "id": "sidewalk_area",
+      "name": "the sidewalk area",
+      "description": "An outdoor area beside a sidewalk whose width needs to be measured."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person who needs to determine the width of a sidewalk accurately."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "sidewalk",
+        "name": "the sidewalk",
+        "description": "A pedestrian sidewalk with a width to be measured.",
+        "at": "sidewalk_area",
+        "properties": {
+          "measurement_accuracy": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "shoe",
+        "name": "the shoe",
+        "description": "A shoe with a curved front.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "iphone",
+        "name": "the iPhone",
+        "description": "An iPhone mobile telephone.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"}
+        }
+      },
+      {
+        "id": "phone_case",
+        "name": "the phone case",
+        "description": "A bulky rubber protective phone case.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 16, "min": 0, "max": 16, "unit": "cm"},
+          "edge_obstruction": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "pen",
+        "name": "the pen",
+        "description": "A writing pen that has become unusually short through extensive use.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 9, "min": 0, "max": 9, "unit": "cm"}
+        }
+      },
+      {
+        "id": "credit_card",
+        "name": "the credit card",
+        "description": "A credit card.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 8.5, "min": 0, "max": 8.5, "unit": "cm"},
+          "corner_integrity": {
+            "value": 5,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bandana",
+        "name": "the bandana",
+        "description": "A fabric bandana.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 50, "min": 0, "max": 50, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "wrinkling": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "water_bottle",
+        "name": "the water bottle",
+        "description": "A cylindrical bottle.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 24, "min": 0, "max": 24, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "water",
+        "name": "the water",
+        "description": "Drinking water contained in its bottle.",
+        "at": "you",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "sidewalk", "property": "measurement_accuracy", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "412": {
+    "scene": {
+      "id": "garden",
+      "name": "the garden",
+      "description": "An outdoor garden containing plants that need watering."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person who needs to water garden plants."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "garden_plants",
+        "name": "the garden plants",
+        "description": "A group of garden plants.",
+        "at": "garden",
+        "properties": {
+          "hydration": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "drinking_straw",
+        "name": "the drinking straw",
+        "description": "A drinking straw.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "teapot",
+        "name": "the teapot",
+        "description": "A teapot.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "ladle",
+        "name": "the ladle",
+        "description": "A ladle with a short handle.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 23, "min": 0, "max": 23, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "bucket",
+        "name": "the bucket",
+        "description": "A heavy bucket.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "fullness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "water",
+        "name": "the water",
+        "description": "Water contained in the heavy bucket.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "colander",
+        "name": "the colander",
+        "description": "A perforated kitchen colander.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "garden_plants", "property": "hydration", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "795": {
+    "scene": {
+      "id": "pool_area",
+      "name": "the pool area",
+      "description": "An area beside a swimming pool with a deep end."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person who needs to clean the floor of a swimming pool."
+    },
+    "places": [
+      {
+        "id": "pool_floor",
+        "name": "the pool floor",
+        "description": "The submerged floor of the swimming pool, including its deep end.",
+        "properties": {
+          "distance": {"value": 165, "min": 0, "max": 165, "unit": "cm"},
+          "debris": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "pool_vacuum",
+        "name": "the pool vacuum",
+        "description": "A vacuum cleaner intended for cleaning swimming pools.",
+        "at": "pool_area",
+        "properties": {
+          "functionality": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "mop",
+        "name": "the mop",
+        "description": "A cleaning mop with a short handle.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 105, "min": 0, "max": 105, "unit": "cm"}
+        }
+      },
+      {
+        "id": "dustpan",
+        "name": "the dustpan",
+        "description": "A household dustpan.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"}
+        }
+      },
+      {
+        "id": "brush",
+        "name": "the brush",
+        "description": "A cleaning brush.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"}
+        }
+      },
+      {
+        "id": "fishing_net",
+        "name": "the fishing net",
+        "description": "A collapsible fishing net.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 65, "min": 0, "max": 120, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "tongs",
+        "name": "the tongs",
+        "description": "A pair of gripping tongs.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "pool_floor", "property": "debris", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "1782": {
+    "scene": {
+      "id": "beach_picnic",
+      "name": "the beach picnic",
+      "description": "A beach where a picnic is taking place."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person preparing watermelon slices for children."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "watermelon",
+        "name": "the watermelon",
+        "description": "A watermelon intended for serving at the picnic.",
+        "at": "beach_picnic",
+        "properties": {
+          "slicing_progress": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "seashell",
+        "name": "the seashell",
+        "description": "A thin seashell with a sharp edge.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 8, "min": 0, "max": 8, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "wooden_spatula",
+        "name": "the wooden spatula",
+        "description": "A heavy wooden spatula.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      },
+      {
+        "id": "soda_can",
+        "name": "the soda can",
+        "description": "A can containing soda.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "seal_integrity": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "plastic_comb",
+        "name": "the plastic comb",
+        "description": "A thick plastic comb with widely spaced teeth.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"}
+        }
+      },
+      {
+        "id": "credit_card",
+        "name": "the credit card",
+        "description": "A temporary credit card made of paper rather than standard plastic.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 8.5, "min": 0, "max": 8.5, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "warping": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 3},
+                {"key": "moderate", "cap": 6},
+                {"key": "major", "cap": 9, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "plastic_bucket",
+        "name": "the plastic bucket",
+        "description": "A spacious plastic bucket.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "watermelon", "property": "slicing_progress", "op": ">=", "value": 8}
+      ]
+    }
+  }
+}
+
+```

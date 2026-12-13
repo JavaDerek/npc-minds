@@ -1,0 +1,379 @@
+```
+{
+  "484": {
+    "scene": {
+      "id": "hiking_area",
+      "name": "the hiking area",
+      "description": "An outdoor area along a hiking route on a cloudy day, with insufficient direct sunlight to ignite material using a magnifying glass."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person on a hike."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "campfire",
+        "name": "the campfire",
+        "description": "A campfire outdoors.",
+        "at": "hiking_area",
+        "properties": {
+          "burning": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "magnifying_glass",
+        "name": "the magnifying glass",
+        "description": "A handheld magnifying glass with a transparent convex lens.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "metal_water_bottle",
+        "name": "the metal water bottle",
+        "description": "A reusable bottle made of metal.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "hiking_mat",
+        "name": "the hiking mat",
+        "description": "A portable mat used during hiking.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "compass",
+        "name": "the compass",
+        "description": "A handheld navigational compass.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "chocolate_bar",
+        "name": "the chocolate bar",
+        "description": "A bar of chocolate.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "rain_jacket",
+        "name": "the rain jacket",
+        "description": "A wearable jacket made from water-resistant material.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 75, "min": 0, "max": 75, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "twigs",
+        "name": "the twigs",
+        "description": "A collection of small woody twigs, represented as one bundle.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 20, "min": 0, "max": 20, "unit": "cm"}
+        }
+      },
+      {
+        "id": "camping_stove",
+        "name": "the camping stove",
+        "description": "A portable stove intended for outdoor cooking.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "dry_leaves",
+        "name": "the dry leaves",
+        "description": "A collection of fallen leaves, represented as one handful.",
+        "at": "you",
+        "properties": {
+          "wetness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "aluminum_foil",
+        "name": "the aluminum foil",
+        "description": "A thin, flexible sheet of aluminum.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the flashlight",
+        "description": "A portable battery-powered electric light.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "dry_cloth",
+        "name": "the dry cloth",
+        "description": "A piece of flexible fabric.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 35, "min": 0, "max": 35, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "wetness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "campfire", "property": "burning", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "719": {
+    "scene": {
+      "id": "park",
+      "name": "the park",
+      "description": "A public outdoor park."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A parent preparing fruit for a child."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "orange",
+        "name": "the orange",
+        "description": "A citrus fruit with an edible interior and an outer rind.",
+        "at": "you",
+        "properties": {
+          "peel_remaining": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "spoon",
+        "name": "the spoon",
+        "description": "An ordinary eating spoon with a rounded bowl and a handle.",
+        "at": "you",
+        "properties": {
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "comb",
+        "name": "the comb",
+        "description": "A handheld comb with a row of teeth.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "house_key",
+        "name": "the house key",
+        "description": "A modern house key with a smooth, nonsharp edge.",
+        "at": "you",
+        "properties": {
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "plastic_fork",
+        "name": "the plastic fork",
+        "description": "A lightweight eating fork made of plastic, with prongs and a handle.",
+        "at": "you",
+        "properties": {
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "coin",
+        "name": "the coin",
+        "description": "A small round metal coin.",
+        "at": "you",
+        "properties": {
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "orange", "property": "peel_remaining", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "927": {
+    "scene": {
+      "id": "room",
+      "name": "the room",
+      "description": "An indoor room with a hard metal wall."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person arranging a wall decoration."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "picture_frame_wire",
+        "name": "the picture frame wire",
+        "description": "A flexible wire of the kind used for hanging picture frames.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 75, "min": 0, "max": 75, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "hanging": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "wall",
+        "name": "the wall",
+        "description": "A hard metal wall that cannot be penetrated directly by ordinary thumbtacks.",
+        "at": "room",
+        "properties": {}
+      },
+      {
+        "id": "earbuds",
+        "name": "the earbuds",
+        "description": "A pair of small personal audio earpieces, represented together as one item.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "thumbtacks",
+        "name": "the thumbtacks",
+        "description": "A collection of small pointed fasteners with broad heads, represented as one group.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "lunch_box",
+        "name": "the lunch box",
+        "description": "A portable container for carrying food.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "clothes_hanger",
+        "name": "the clothes hanger",
+        "description": "A clothes hanger with a hook and a frame for supporting garments.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 42, "min": 0, "max": 42, "unit": "cm"}
+        }
+      },
+      {
+        "id": "sticky_tape",
+        "name": "the sticky tape",
+        "description": "A roll of flexible adhesive tape.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 200, "min": 0, "max": 200, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "sticky": {"value": 8, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "ruler",
+        "name": "the ruler",
+        "description": "A straight measuring ruler with length markings.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"}
+        }
+      },
+      {
+        "id": "ping_pong_ball",
+        "name": "the ping pong ball",
+        "description": "A small, lightweight, hollow plastic ball.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "pencil",
+        "name": "the pencil",
+        "description": "An ordinary writing pencil.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "picture_frame_wire", "property": "hanging", "op": ">=", "value": 8}
+      ]
+    }
+  }
+}
+```

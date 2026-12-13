@@ -1,0 +1,266 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1614",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1614",
+  "problemText": "A crushed soda can has rolled underneath a deep park bench firmly bolted to the concrete and you can't reach it with your hand due to the narrow gap. You possess a crumpled thin aluminum sheet, chewing gum which isn't sticky enough due to its age, a flexible 24-inch ruler made of soft plastic, a tiny water bottle cap, a teaspoon, and a roll of plastic wrap which tears easily. How do you retrieve your soda can?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.635Z"
+ },
+ "scene": {
+  "id": "park",
+  "name": "the park",
+  "description": "The park is the current setting."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You cannot reach the target by hand."
+ },
+ "places": [
+  {
+   "id": "under_bench",
+   "name": "the deep space underneath",
+   "description": "The deep space is accessible through a narrow entrance.",
+   "properties": {
+    "distance": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "park_bench",
+   "name": "the deep park bench",
+   "description": "The deep park bench is firmly bolted in place.",
+   "at": "park",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "depth": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "fixed": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "concrete_surface",
+   "name": "the concrete surface",
+   "description": "The ground surface is concrete.",
+   "at": "park",
+   "properties": {}
+  },
+  {
+   "id": "bench_gap",
+   "name": "the narrow gap",
+   "description": "The gap is too narrow for unaided hand access.",
+   "at": "park",
+   "properties": {
+    "height": {
+     "value": 3,
+     "min": 0,
+     "max": 3,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "soda_can",
+   "name": "the crushed soda can",
+   "description": "The soda can is crushed.",
+   "at": "under_bench",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "height": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "aluminum_sheet",
+   "name": "the crumpled thin aluminum sheet",
+   "description": "The thin aluminum sheet is crumpled.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 5,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "chewing_gum",
+   "name": "the aged chewing gum",
+   "description": "The chewing gum is insufficiently sticky because of its age.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    },
+    "sticky": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "plastic_ruler",
+   "name": "the flexible twenty-four-inch ruler",
+   "description": "The twenty-four-inch ruler is made of soft, flexible plastic.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60.96,
+     "min": 0,
+     "max": 60.96,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "rigidity": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "bottle_cap",
+   "name": "the tiny water bottle cap",
+   "description": "The water bottle cap is tiny.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 1.5,
+     "min": 0,
+     "max": 1.5,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "teaspoon",
+   "name": "the teaspoon",
+   "description": "A teaspoon is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "plastic_wrap_roll",
+   "name": "the fragile plastic wrap roll",
+   "description": "The easily torn plastic wrap is modeled as one roll.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "strength": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "item": "soda_can",
+    "at": "you"
+   }
+  ]
+ }
+}

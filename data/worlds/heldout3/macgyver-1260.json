@@ -1,0 +1,205 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1260",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1260",
+  "problemText": "You have a shredded pillow, a hanger, a safety pin, old T-shirts, a paintbrush, a needle, no thread, a measuring spoon, shoelaces, and a pillowcase. But the shoelaces are too thick to fit through the eye of the needle. How can you mend the pillow?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:39:00.907Z"
+ },
+ "scene": {
+  "id": "repair_area",
+  "name": "the repair area",
+  "description": "An area where a household textile repair is being attempted."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are trying to mend a pillow using the available belongings."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "pillow",
+   "name": "the pillow",
+   "description": "A pillow.",
+   "at": "repair_area",
+   "properties": {
+    "damage": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hanger",
+   "name": "the hanger",
+   "description": "A clothes hanger.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 42,
+     "min": 0,
+     "max": 42,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "safety_pin",
+   "name": "the safety pin",
+   "description": "A fastening pin with a pointed end and a clasp.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 4,
+     "min": 0,
+     "max": 4,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "old_tshirts",
+   "name": "the old T-shirts",
+   "description": "Several old fabric T-shirts, represented together as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 70,
+     "min": 0,
+     "max": 70,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paintbrush",
+   "name": "the paintbrush",
+   "description": "A handheld paintbrush.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "needle",
+   "name": "the needle",
+   "description": "A sewing needle with a narrow eye.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 4,
+     "min": 0,
+     "max": 4,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "measuring_spoon",
+   "name": "the measuring spoon",
+   "description": "A small spoon used to measure quantities.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "shoelaces",
+   "name": "the shoelaces",
+   "description": "A pair of thick shoelaces, represented together as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 90,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pillowcase",
+   "name": "the pillowcase",
+   "description": "A fabric pillowcase.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 70,
+     "min": 0,
+     "max": 70,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "pillow",
+    "property": "damage",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

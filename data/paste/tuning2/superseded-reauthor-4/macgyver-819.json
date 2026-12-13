@@ -1,0 +1,136 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-819",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "819",
+  "problemText": "You're meeting friends for a picnic in the park. When you arrive, you notice you forgot your bottle opener. You need to open bottles of root beer. Available tools: a spoon, car key, a wooden coaster, a belt with a metal buckle. The metal buckle is round and lacks sharp or distinct edges. How can you open the bottles?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:55:47.583Z"
+ },
+ "scene": {
+  "id": "park",
+  "name": "the park",
+  "description": "You are in a park for a picnic with friends."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are meeting friends for a picnic and need to open bottles of root beer."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "root_beer_bottles",
+   "name": "the root beer bottles",
+   "description": "Several bottles containing root beer and fitted with metal bottle caps, modeled as one collection.",
+   "at": "park",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "opening": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "spoon",
+   "name": "the spoon",
+   "description": "An ordinary handheld eating spoon.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 16,
+     "min": 0,
+     "max": 16,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "car_key",
+   "name": "the car key",
+   "description": "A small metal car key.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 7,
+     "min": 0,
+     "max": 7,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "wooden_coaster",
+   "name": "the wooden coaster",
+   "description": "A flat wooden coaster used beneath a drink.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "belt",
+   "name": "the belt",
+   "description": "A flexible belt with a round metal buckle that lacks sharp or distinct edges.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 105,
+     "min": 0,
+     "max": 105,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "buckle_edge_definition": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "root_beer_bottles",
+    "property": "opening",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

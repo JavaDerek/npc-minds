@@ -1,0 +1,191 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1454",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1454",
+  "problemText": "You have tempered glass bottles for recycling, which are resistant to being crushed. Your tools include a plastic cutting board that's slightly warped, a wooden mallet, a metal bowl, a thick cloth, and a rolling pin with a loose handle. With no glass crusher available, how will you handle this task?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:51:07.977Z"
+ },
+ "scene": {
+  "id": "recycling_area",
+  "name": "the recycling area",
+  "description": "You are in an area with glass bottles intended for recycling and several household items."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are trying to reduce the bulk of tempered glass bottles for recycling without a glass crusher."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "glass_bottles",
+   "name": "the tempered glass bottles",
+   "description": "A collection of tempered glass bottles intended for recycling. The glass is resistant to crushing, and the bottles are modeled as one collection.",
+   "at": "recycling_area",
+   "properties": {
+    "crushing": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "cutting_board",
+   "name": "the plastic cutting board",
+   "description": "A plastic cutting board.",
+   "at": "recycling_area",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    },
+    "warping": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "wooden_mallet",
+   "name": "the wooden mallet",
+   "description": "A handheld wooden mallet.",
+   "at": "recycling_area",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "metal_bowl",
+   "name": "the metal bowl",
+   "description": "A bowl made from metal.",
+   "at": "recycling_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "thick_cloth",
+   "name": "the thick cloth",
+   "description": "A flexible piece of thick cloth.",
+   "at": "recycling_area",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rolling_pin",
+   "name": "the rolling pin",
+   "description": "A rolling pin with a handle.",
+   "at": "recycling_area",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "handle_looseness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "glass_bottles",
+    "property": "crushing",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

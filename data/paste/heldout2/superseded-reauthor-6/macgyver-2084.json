@@ -1,0 +1,271 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-2084",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "2084",
+  "problemText": "You are looking to interior decorate and decide to hook a Moroccan carpet onto high wall hooks to form an artistic statement piece. However, you don't have a ladder to reach the wall hooks. Your available items include a red toolbox housing a couple of chisels, screwdrivers and a hammer, a 3-meter long dressing gown rope, a plastic mop bucket, a heavy, leather-bound encyclopedia, a roll of silver-grey duct tape, and a synthetic broom with a fiberglass handle. However, the fiberglass surface of the broom is unusually slick and is thwarting your efforts by not letting the rope hold onto it securely. How would you manage to hang the Cambridge blue carpet onto those wall hooks?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:20:17.195Z"
+ },
+ "scene": {
+  "id": "interior_room",
+  "name": "the interior room",
+  "description": "An interior room being decorated with an artistic statement piece."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are decorating an interior room."
+ },
+ "places": [
+  {
+   "id": "wall_hooks",
+   "name": "the wall hooks",
+   "description": "High hooks mounted on an interior wall, beyond direct hand reach.",
+   "properties": {
+    "distance": {
+     "value": 85,
+     "min": 0,
+     "max": 85,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "carpet",
+   "name": "the Cambridge blue Moroccan carpet",
+   "description": "A Moroccan carpet colored Cambridge blue, intended as an artistic wall hanging.",
+   "at": "interior_room",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "toolbox",
+   "name": "the toolbox",
+   "description": "A red toolbox used for holding hand tools.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "chisel_one",
+   "name": "the first chisel",
+   "description": "A hand chisel with a cutting edge.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "chisel_two",
+   "name": "the second chisel",
+   "description": "A second hand chisel with a cutting edge.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "screwdriver_one",
+   "name": "the first screwdriver",
+   "description": "A hand screwdriver.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "screwdriver_two",
+   "name": "the second screwdriver",
+   "description": "A second hand screwdriver.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "hammer",
+   "name": "the hammer",
+   "description": "A hand hammer with a rigid handle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 32,
+     "min": 0,
+     "max": 32,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "dressing_gown_rope",
+   "name": "the dressing gown rope",
+   "description": "A flexible dressing gown rope three meters long.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 300,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "mop_bucket",
+   "name": "the mop bucket",
+   "description": "A plastic mop bucket.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "encyclopedia",
+   "name": "the encyclopedia",
+   "description": "A heavy, leather-bound encyclopedia.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "A roll of silver-grey duct tape.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 1000,
+     "min": 0,
+     "max": 1000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "broom",
+   "name": "the broom",
+   "description": "A synthetic broom with a fiberglass handle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 140,
+     "min": 0,
+     "max": 140,
+     "unit": "cm"
+    },
+    "surface_grip": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "item": "carpet",
+    "at": "wall_hooks"
+   }
+  ]
+ }
+}

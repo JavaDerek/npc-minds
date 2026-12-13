@@ -1,0 +1,245 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1641",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1641",
+  "problemText": "You are alone on a silent, snowy road, and your car is stuck in a ditch with 2 feet of snow. You have a dim flashlight with dwindling battery, a pair of gloves soaked and freezing, a torn umbrella, a bag of hardened clumping cat litter, a box of stale granola bars, and a tattered floor mat. How are you going to get your car out of this predicament?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.130Z"
+ },
+ "scene": {
+  "id": "snowy_roadside",
+  "name": "the snowy roadside",
+  "description": "The roadside is silent and snowy."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are alone."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "road",
+   "name": "the snowy road",
+   "description": "The road is snowy.",
+   "at": "snowy_roadside",
+   "properties": {}
+  },
+  {
+   "id": "ditch",
+   "name": "the snow-filled ditch",
+   "description": "The ditch contains two feet of snow.",
+   "at": "snowy_roadside",
+   "properties": {
+    "snow_depth": {
+     "value": 60.96,
+     "min": 0,
+     "max": 100,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "car",
+   "name": "the stuck car",
+   "description": "The car is stuck off the roadway in deep snow.",
+   "at": "snowy_roadside",
+   "properties": {
+    "length": {
+     "value": 450,
+     "min": 0,
+     "max": 450,
+     "unit": "cm"
+    },
+    "stranded": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the dim flashlight",
+   "description": "The flashlight is dim and has a dwindling battery.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "brightness": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "charge": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "gloves",
+   "name": "the soaked gloves",
+   "description": "The soaked, freezing gloves are modeled as one pair.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "wetness": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "temperature": {
+     "value": 0,
+     "min": -30,
+     "max": 50,
+     "unit": "degC"
+    }
+   }
+  },
+  {
+   "id": "umbrella",
+   "name": "the torn umbrella",
+   "description": "The umbrella is torn.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 90,
+     "min": 0,
+     "max": 90,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "cat_litter_bag",
+   "name": "the bag of hardened cat litter",
+   "description": "The hardened clumping cat litter is modeled as one bagged aggregate quantity.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hardness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "granola_box",
+   "name": "the box of stale granola bars",
+   "description": "The stale granola bars are modeled as one boxed aggregate with an unspecified count.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "floor_mat",
+   "name": "the tattered floor mat",
+   "description": "The floor mat is tattered.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "item": "car",
+    "joinedTo": "road",
+    "join": "on"
+   },
+   {
+    "entity": "car",
+    "property": "stranded",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

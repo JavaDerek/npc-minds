@@ -1,0 +1,344 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-334",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "334",
+  "problemText": " A shard of glass is lodged in your extra firm type mattress, causing no deformation visible when pressed with a credit card. You have a credit card, a bicycle helmet, a toothpaste tube, a small notebook, a toy car, an eyeglass repair kit, a clothes hanger, a sewing needle, a pair of socks, a bottle of lotion, and a band-aid. How can you safely locate and remove the glass shard?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:57:09.920Z"
+ },
+ "scene": {
+  "id": "mattress_area",
+  "name": "the mattress area",
+  "description": "An area beside your mattress where you can examine and handle objects."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person who can examine and manipulate nearby objects."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "mattress",
+   "name": "the mattress",
+   "description": "A mattress of an extra-firm type.",
+   "at": "mattress_area",
+   "properties": {
+    "firmness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "visible_deformation": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "glass_shard",
+   "name": "the glass shard",
+   "description": "A fragment of glass with a potentially sharp edge.",
+   "at": "mattress_area",
+   "properties": {
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "embeddedness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "safe_retrieval": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "credit_card",
+   "name": "the credit card",
+   "description": "A flat plastic credit card.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8.6,
+     "min": 0,
+     "max": 8.6,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bicycle_helmet",
+   "name": "the bicycle helmet",
+   "description": "A protective bicycle helmet.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "toothpaste_tube",
+   "name": "the toothpaste tube",
+   "description": "A squeezable tube for toothpaste.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "toothpaste",
+   "name": "the toothpaste",
+   "description": "Toothpaste contained in its tube.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "small_notebook",
+   "name": "the small notebook",
+   "description": "A small notebook with paper pages.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "toy_car",
+   "name": "the toy car",
+   "description": "A small toy car with wheels.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 9,
+     "min": 0,
+     "max": 9,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "eyeglass_repair_kit",
+   "name": "the eyeglass repair kit",
+   "description": "A small kit for repairing eyeglasses, modeled as one item.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "clothes_hanger",
+   "name": "the clothes hanger",
+   "description": "A hanger for clothing.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 42,
+     "min": 0,
+     "max": 42,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "sewing_needle",
+   "name": "the sewing needle",
+   "description": "A thin, pointed sewing needle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 4,
+     "min": 0,
+     "max": 4,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "socks",
+   "name": "the pair of socks",
+   "description": "A pair of socks modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "lotion_bottle",
+   "name": "the lotion bottle",
+   "description": "A bottle for holding lotion.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "lotion",
+   "name": "the lotion",
+   "description": "Lotion contained in its bottle.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "band_aid",
+   "name": "the band-aid",
+   "description": "A small adhesive bandage.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 7.5,
+     "min": 0,
+     "max": 7.5,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "sticky": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "glass_shard",
+    "property": "safe_retrieval",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

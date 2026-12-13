@@ -1,0 +1,233 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1257",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1257",
+  "problemText": "In your bedroom, the power is out but you only have a mirror, a picture frame, matches, a solar panel, a radio, some post-its, a pencil, a flashlight with no batteries, and a glass. Unfortunately, it’s nighttime with no access to direct sunlight. How can you illuminate the room without electricity?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:04:13.114Z"
+ },
+ "scene": {
+  "id": "bedroom",
+  "name": "the bedroom",
+  "description": "A residential bedroom at nighttime with no direct sunlight.",
+  "properties": {
+   "brightness": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 3
+      },
+      {
+       "key": "moderate",
+       "cap": 6
+      },
+      {
+       "key": "major",
+       "cap": 10,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   },
+   "electrical_power": {
+    "value": 0,
+    "min": 0,
+    "max": 10,
+    "unit": "points",
+    "improvisable": {
+     "tiers": [
+      {
+       "key": "minor",
+       "cap": 3
+      },
+      {
+       "key": "moderate",
+       "cap": 6
+      },
+      {
+       "key": "major",
+       "cap": 10,
+       "requiresConfirmation": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person seeking to illuminate a bedroom without electricity."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "mirror",
+   "name": "the mirror",
+   "description": "A flat reflective mirror.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "picture_frame",
+   "name": "the picture frame",
+   "description": "A rigid frame intended for displaying a picture.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "matches",
+   "name": "the matches",
+   "description": "A collection of friction-ignition matches modeled as one supply.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "solar_panel",
+   "name": "the solar panel",
+   "description": "A flat photovoltaic panel designed to convert light into electrical energy.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "radio",
+   "name": "the radio",
+   "description": "A portable radio receiver.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "post_its",
+   "name": "the post-its",
+   "description": "A collection of small adhesive-backed paper notes modeled as one stack.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 8,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pencil",
+   "name": "the pencil",
+   "description": "A conventional wooden writing pencil.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A handheld battery-powered flashlight.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 16,
+     "min": 0,
+     "max": 16,
+     "unit": "cm"
+    },
+    "battery_power": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "glass",
+   "name": "the glass",
+   "description": "A transparent drinking glass.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "bedroom",
+    "property": "brightness",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

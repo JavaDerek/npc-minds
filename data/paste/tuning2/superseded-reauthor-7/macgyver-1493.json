@@ -1,0 +1,179 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1493",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1493",
+  "problemText": "You notice lice in your child’s hair, but don’t have any lice shampoo or treatment available. You have a hair curler, a shower cap (which is made of thin, fragile material), vinegar, a hairdryer, olive oil (that is nearly empty), and a fine-tooth comb. Unfortunately, your child is allergic to vinegar and neither the hair curler nor the hairdryer will help in this situation. How can you treat lice?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:59:49.037Z"
+ },
+ "scene": {
+  "id": "hair_care_area",
+  "name": "the hair care area",
+  "description": "An area where a person can examine and attend to a child's hair."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A parent attending to a child's hair."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "child",
+   "name": "the child",
+   "description": "A young child.",
+   "at": "hair_care_area",
+   "properties": {
+    "vinegar_allergy": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "child_hair",
+   "name": "the child's hair",
+   "description": "Human scalp hair.",
+   "at": "hair_care_area",
+   "properties": {
+    "lice_infestation": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "lice",
+   "name": "the lice",
+   "description": "A group of small parasitic insects.",
+   "at": "hair_care_area",
+   "properties": {}
+  },
+  {
+   "id": "hair_curler",
+   "name": "the hair curler",
+   "description": "A hair-styling appliance that is ineffective for the stated treatment situation.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "shower_cap",
+   "name": "the shower cap",
+   "description": "A shower cap made of thin, fragile material.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "material_strength": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "vinegar",
+   "name": "the vinegar",
+   "description": "A supply of liquid vinegar.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "hairdryer",
+   "name": "the hairdryer",
+   "description": "An electric appliance for blowing heated air that is ineffective for the stated treatment situation.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "olive_oil",
+   "name": "the olive oil",
+   "description": "A supply of olive oil.",
+   "at": "you",
+   "properties": {
+    "remaining_quantity": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "fine_tooth_comb",
+   "name": "the fine-tooth comb",
+   "description": "A comb with closely spaced teeth.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "child_hair",
+    "property": "lice_infestation",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-469",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "469",
+  "problemText": " You accidentally dropped a glass in your kitchen, and small shards are scattered on the floor. Your vacuum cleaner is out of order. Tools available to you include a lint roller, a wet cloth, a pair of tongs, a sticky tape, and a broom with broken bristles. However, the glass was shattered into extremely fine pieces that are too small to be picked up by the sticky tape. How do you clean up the glass shards using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 82db53f08461",
+  "at": "2026-10-18T23:27:32.781Z"
+ },
+ "scene": {
+  "id": "kitchen",
+  "name": "the kitchen",
+  "description": "A kitchen where a dropped drinking glass has shattered, scattering extremely fine glass fragments across the floor. The vacuum cleaner is out of order, the broom has broken bristles, and the fragments are too small to be picked up using the available sticky tape."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are in the kitchen with several available cleaning tools."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "kitchen_floor",
+   "name": "the kitchen floor",
+   "description": "The floor of the kitchen.",
+   "at": "kitchen",
+   "properties": {
+    "glass_contamination": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "glass_shards",
+   "name": "the glass shards",
+   "description": "Extremely fine fragments of a shattered drinking glass, modeled together as one item.",
+   "at": "kitchen",
+   "properties": {
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "vacuum_cleaner",
+   "name": "the vacuum cleaner",
+   "description": "A household vacuum cleaner.",
+   "at": "kitchen",
+   "properties": {
+    "operability": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "lint_roller",
+   "name": "the lint roller",
+   "description": "A handheld lint roller with an adhesive rolling surface.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "wet_cloth",
+   "name": "the wet cloth",
+   "description": "A cloth dampened with water.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "tongs",
+   "name": "the tongs",
+   "description": "A pair of gripping tongs, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "sticky_tape",
+   "name": "the sticky tape",
+   "description": "A supply of adhesive tape.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "broom",
+   "name": "the broom",
+   "description": "A household broom with broken bristles.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 130,
+     "min": 0,
+     "max": 130,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "kitchen_floor",
+    "property": "glass_contamination",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

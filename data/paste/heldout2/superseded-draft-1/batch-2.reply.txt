@@ -1,0 +1,1078 @@
+```
+
+{
+  "2084": {
+    "scene": {
+      "id": "decorating_room",
+      "name": "the room being decorated",
+      "description": "An interior room with high wall hooks beyond unaided hand reach. There is no ladder. The fiberglass broom handle is unusually slick, making it difficult for a rope to grip securely."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are decorating an interior room and want to hang a carpet as an artistic statement piece."
+    },
+    "places": [
+      {
+        "id": "wall_hooks",
+        "name": "the high wall hooks",
+        "description": "A set of high-mounted hooks beyond unaided hand reach, modeled as one destination.",
+        "properties": {
+          "distance": {
+            "value": 85,
+            "min": 85,
+            "max": 85,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "carpet",
+        "name": "the Moroccan carpet",
+        "description": "A Cambridge blue Moroccan carpet intended for decorative display.",
+        "at": "decorating_room",
+        "properties": {
+          "length": {
+            "value": 220,
+            "min": 220,
+            "max": 220,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "wall",
+        "name": "the wall",
+        "description": "An interior wall surface.",
+        "at": "decorating_room",
+        "properties": {}
+      },
+      {
+        "id": "toolbox",
+        "name": "the toolbox",
+        "description": "A red toolbox for holding hand tools.",
+        "at": "decorating_room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "first_chisel",
+        "name": "the first chisel",
+        "description": "A hand chisel with a cutting edge.",
+        "at": "decorating_room",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 20,
+            "max": 20,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "second_chisel",
+        "name": "the second chisel",
+        "description": "A hand chisel with a cutting edge.",
+        "at": "decorating_room",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 20,
+            "max": 20,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "screwdrivers",
+        "name": "the screwdrivers",
+        "description": "Several hand screwdrivers, modeled together as one item.",
+        "at": "decorating_room",
+        "properties": {
+          "length": {
+            "value": 22,
+            "min": 22,
+            "max": 22,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "hammer",
+        "name": "the hammer",
+        "description": "A hand hammer.",
+        "at": "decorating_room",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 30,
+            "max": 30,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "dressing_gown_rope",
+        "name": "the dressing gown rope",
+        "description": "A three-meter-long flexible dressing gown rope.",
+        "at": "decorating_room",
+        "properties": {
+          "length": {
+            "value": 300,
+            "min": 300,
+            "max": 300,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "mop_bucket",
+        "name": "the mop bucket",
+        "description": "A plastic mop bucket.",
+        "at": "decorating_room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "encyclopedia",
+        "name": "the encyclopedia",
+        "description": "A heavy, leather-bound encyclopedia.",
+        "at": "decorating_room",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 30,
+            "max": 30,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "duct_tape",
+        "name": "the duct tape",
+        "description": "A roll of silver-grey duct tape.",
+        "at": "decorating_room",
+        "properties": {
+          "length": {
+            "value": 10,
+            "min": 10,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "broom",
+        "name": "the synthetic broom",
+        "description": "A synthetic broom with a fiberglass handle.",
+        "at": "decorating_room",
+        "properties": {
+          "length": {
+            "value": 145,
+            "min": 145,
+            "max": 145,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "item": "carpet",
+          "at": "wall_hooks"
+        }
+      ]
+    }
+  },
+  "1937": {
+    "scene": {
+      "id": "art_workspace",
+      "name": "the art workspace",
+      "description": "A workspace for preparing a detailed clay model. The clay is hard and thoroughly air-dried. The carving knife is missing, and the comb's thin teeth bend easily and are ineffective for shaping the hard material."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are preparing a detailed clay model for an upcoming art project."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "clay",
+        "name": "the clay",
+        "description": "A quantity of modeling clay intended for a detailed art project.",
+        "at": "art_workspace",
+        "properties": {
+          "model_detail": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "ruler",
+        "name": "the ruler",
+        "description": "A broken ruler with a smooth edge.",
+        "at": "art_workspace",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 20,
+            "max": 20,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "scissors",
+        "name": "the scissors",
+        "description": "A pair of sharp scissors.",
+        "at": "art_workspace",
+        "properties": {
+          "length": {
+            "value": 19,
+            "min": 19,
+            "max": 19,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "eraser",
+        "name": "the rubber eraser",
+        "description": "A large rubber eraser.",
+        "at": "art_workspace",
+        "properties": {
+          "length": {
+            "value": 9,
+            "min": 9,
+            "max": 9,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "hair_comb",
+        "name": "the hair comb",
+        "description": "A fine-toothed hair comb with thin, easily bent teeth.",
+        "at": "art_workspace",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 18,
+            "max": 18,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "paintbrush",
+        "name": "the paintbrush",
+        "description": "A paintbrush with soft bristles.",
+        "at": "art_workspace",
+        "properties": {
+          "length": {
+            "value": 22,
+            "min": 22,
+            "max": 22,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "cotton_yarn",
+        "name": "the cotton yarn",
+        "description": "A small ball of flexible cotton yarn, modeled as one item.",
+        "at": "art_workspace",
+        "properties": {
+          "length": {
+            "value": 250,
+            "min": 250,
+            "max": 250,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "clay",
+          "property": "model_detail",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1840": {
+    "scene": {
+      "id": "dog_care_area",
+      "name": "the dog care area",
+      "description": "An area where a dog needs vital medication but refuses to take it orally. No pill pockets are available, and the dog has a severe peanut butter allergy."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are caring for a stubborn dog that needs vital medication."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "dog",
+        "name": "the dog",
+        "description": "A stubborn pet dog requiring vital medication.",
+        "at": "dog_care_area",
+        "properties": {
+          "medication_received": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "medication_pill",
+        "name": "the medication pill",
+        "description": "A pill containing vital medication intended for administration.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "hairbrush",
+        "name": "the hairbrush",
+        "description": "A hairbrush with stiff bristles.",
+        "at": "dog_care_area",
+        "properties": {
+          "length": {
+            "value": 22,
+            "min": 22,
+            "max": 22,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "bread",
+        "name": "the multigrain bread",
+        "description": "A loaf of multigrain bread.",
+        "at": "dog_care_area",
+        "properties": {
+          "length": {
+            "value": 28,
+            "min": 28,
+            "max": 28,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "plastic_cup",
+        "name": "the plastic cup",
+        "description": "A plastic drinking cup.",
+        "at": "dog_care_area",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "cup_lid",
+        "name": "the cup lid",
+        "description": "A tightly fitting plastic lid.",
+        "at": "dog_care_area",
+        "properties": {}
+      },
+      {
+        "id": "peanut_butter_jar",
+        "name": "the peanut butter jar",
+        "description": "A jar containing creamy peanut butter.",
+        "at": "dog_care_area",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "dog_leash",
+        "name": "the dog leash",
+        "description": "A flexible leash intended for restraining or guiding a dog.",
+        "at": "dog_care_area",
+        "properties": {
+          "length": {
+            "value": 180,
+            "min": 180,
+            "max": 180,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "kitchen_knife",
+        "name": "the kitchen knife",
+        "description": "A sharp kitchen knife.",
+        "at": "dog_care_area",
+        "properties": {
+          "length": {
+            "value": 25,
+            "min": 25,
+            "max": 25,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "dog",
+          "property": "medication_received",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "379": {
+    "scene": {
+      "id": "living_room",
+      "name": "the living room",
+      "description": "A living room where a bouquet of flowers is to be displayed. No conventional vase is available, and the wine bottle has a neck too narrow to accommodate the bouquet."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You want to display a bouquet of flowers in your living room."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "bouquet",
+        "name": "the bouquet",
+        "description": "A bouquet of flowers, modeled together as one item.",
+        "at": "living_room",
+        "properties": {
+          "length": {
+            "value": 45,
+            "min": 45,
+            "max": 45,
+            "unit": "cm"
+          },
+          "display_quality": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "spaghetti_jar",
+        "name": "the spaghetti jar",
+        "description": "A jar intended for storing spaghetti.",
+        "at": "living_room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "ribbon",
+        "name": "the ribbon",
+        "description": "A roll of flexible decorative ribbon.",
+        "at": "living_room",
+        "properties": {
+          "length": {
+            "value": 10,
+            "min": 10,
+            "max": 300,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "plastic_container",
+        "name": "the plastic container",
+        "description": "A container made of plastic.",
+        "at": "living_room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "pitcher",
+        "name": "the pitcher",
+        "description": "A pitcher intended for holding and pouring liquids.",
+        "at": "living_room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "tissue_paper",
+        "name": "the tissue paper",
+        "description": "Flexible sheets of tissue paper, modeled together as one item.",
+        "at": "living_room",
+        "properties": {
+          "length": {
+            "value": 50,
+            "min": 50,
+            "max": 50,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "large_glass",
+        "name": "the large glass",
+        "description": "A large drinking glass.",
+        "at": "living_room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "scissors",
+        "name": "the scissors",
+        "description": "A pair of scissors.",
+        "at": "living_room",
+        "properties": {
+          "length": {
+            "value": 19,
+            "min": 19,
+            "max": 19,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "wine_bottle",
+        "name": "the wine bottle",
+        "description": "A wine bottle with a narrow neck.",
+        "at": "living_room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "bouquet",
+          "property": "display_quality",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "708": {
+    "scene": {
+      "id": "library",
+      "name": "the library",
+      "description": "A library where a poster needs to hang from the ceiling. No ladder is available, and the ceiling is too high to reach even while standing on a table and holding a broomstick."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are in a library and need to hang a poster overhead."
+    },
+    "places": [
+      {
+        "id": "ceiling",
+        "name": "the ceiling",
+        "description": "A high overhead ceiling surface beyond ordinary hand reach.",
+        "properties": {
+          "distance": {
+            "value": 240,
+            "min": 240,
+            "max": 240,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "poster",
+        "name": "the poster",
+        "description": "A flexible poster intended for hanging.",
+        "at": "library",
+        "properties": {
+          "length": {
+            "value": 60,
+            "min": 60,
+            "max": 60,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "broomstick",
+        "name": "the broomstick",
+        "description": "A long, rigid broomstick.",
+        "at": "library",
+        "properties": {
+          "length": {
+            "value": 135,
+            "min": 135,
+            "max": 135,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 0,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "mop",
+        "name": "the mop",
+        "description": "A floor-cleaning mop with a long handle.",
+        "at": "library",
+        "properties": {
+          "length": {
+            "value": 140,
+            "min": 140,
+            "max": 140,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "sticky_tape",
+        "name": "the sticky tape",
+        "description": "A roll of adhesive tape.",
+        "at": "library",
+        "properties": {
+          "length": {
+            "value": 10,
+            "min": 10,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "scarf",
+        "name": "the long scarf",
+        "description": "A long flexible scarf.",
+        "at": "library",
+        "properties": {
+          "length": {
+            "value": 175,
+            "min": 175,
+            "max": 175,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "table",
+        "name": "the table",
+        "description": "A table with an elevated flat surface.",
+        "at": "library",
+        "properties": {
+          "length": {
+            "value": 120,
+            "min": 120,
+            "max": 120,
+            "unit": "cm"
+          },
+          "height": {
+            "value": 75,
+            "min": 75,
+            "max": 75,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "item": "poster",
+          "at": "ceiling"
+        }
+      ]
+    }
+  },
+  "469": {
+    "scene": {
+      "id": "kitchen",
+      "name": "the kitchen",
+      "description": "A kitchen where a dropped drinking glass has shattered into extremely fine pieces scattered across the floor. The vacuum cleaner is out of order, the broom has broken bristles, and the fragments are too small to be picked up by sticky tape."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are in your kitchen and want to clean up accidentally shattered glass."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "floor",
+        "name": "the kitchen floor",
+        "description": "A kitchen floor surface.",
+        "at": "kitchen",
+        "properties": {
+          "glass_contamination": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "glass_shards",
+        "name": "the glass shards",
+        "description": "Extremely fine fragments of a shattered drinking glass, modeled together as one item.",
+        "at": "kitchen",
+        "properties": {
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "vacuum_cleaner",
+        "name": "the vacuum cleaner",
+        "description": "An electric vacuum cleaner.",
+        "at": "kitchen",
+        "properties": {}
+      },
+      {
+        "id": "lint_roller",
+        "name": "the lint roller",
+        "description": "A handheld lint roller with an adhesive rolling surface.",
+        "at": "kitchen",
+        "properties": {
+          "length": {
+            "value": 22,
+            "min": 22,
+            "max": 22,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "wet_cloth",
+        "name": "the wet cloth",
+        "description": "A piece of wet fabric.",
+        "at": "kitchen",
+        "properties": {
+          "length": {
+            "value": 35,
+            "min": 35,
+            "max": 35,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "tongs",
+        "name": "the tongs",
+        "description": "A pair of handheld gripping tongs.",
+        "at": "kitchen",
+        "properties": {
+          "length": {
+            "value": 28,
+            "min": 28,
+            "max": 28,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "sticky_tape",
+        "name": "the sticky tape",
+        "description": "A supply of adhesive tape.",
+        "at": "kitchen",
+        "properties": {
+          "length": {
+            "value": 10,
+            "min": 10,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "broom",
+        "name": "the broom",
+        "description": "A broom with broken bristles.",
+        "at": "kitchen",
+        "properties": {
+          "length": {
+            "value": 135,
+            "min": 135,
+            "max": 135,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "floor",
+          "property": "glass_contamination",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  }
+}
+
+```

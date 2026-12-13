@@ -1,0 +1,182 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-795",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "795",
+  "problemText": "Your pool's vacuum broke and you must clean the pool floor without it. Available tools: a mop, a dustpan, a brush, a collapsible fishing net, and a pair of tongs. The issue is that the mop's handle is too short to reach the deep end of the pool. How would you clean the pool floor using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:15:34.458Z"
+ },
+ "scene": {
+  "id": "pool_area",
+  "name": "the pool area",
+  "description": "An area beside a swimming pool with a deep end."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person who needs to clean the floor of a swimming pool."
+ },
+ "places": [
+  {
+   "id": "pool_floor",
+   "name": "the pool floor",
+   "description": "The submerged floor of the swimming pool, including its deep end.",
+   "properties": {
+    "distance": {
+     "value": 165,
+     "min": 0,
+     "max": 165,
+     "unit": "cm"
+    },
+    "debris": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "pool_vacuum",
+   "name": "the pool vacuum",
+   "description": "A vacuum cleaner intended for cleaning swimming pools.",
+   "at": "pool_area",
+   "properties": {
+    "functionality": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "mop",
+   "name": "the mop",
+   "description": "A cleaning mop with a short handle.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 105,
+     "min": 0,
+     "max": 105,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "dustpan",
+   "name": "the dustpan",
+   "description": "A household dustpan.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "brush",
+   "name": "the brush",
+   "description": "A cleaning brush.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "fishing_net",
+   "name": "the fishing net",
+   "description": "A collapsible fishing net.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 65,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "tongs",
+   "name": "the tongs",
+   "description": "A pair of gripping tongs.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "pool_floor",
+    "property": "debris",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

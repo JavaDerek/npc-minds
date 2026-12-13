@@ -1,0 +1,323 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1607",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1607",
+  "problemText": "You need to send a hand-written letter using faded blue paper, but your renowned-brand ink pen has exhausted all its ink. You only have a single twisted paperclip, a pastel pink pencil, a slow-burning candle, a ballpoint pen without ink, a bent plastic ruler, and a hand-cranked sharpener. However, the soft colored pencil fails to produce any dark marks. How do you make the written letter legible amidst these conditions?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:36:30.915Z"
+ },
+ "scene": {
+  "id": "letter_writing_area",
+  "name": "the letter writing area",
+  "description": "A place for preparing a handwritten letter."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person preparing handwritten correspondence."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "blue_paper",
+   "name": "the blue paper",
+   "description": "A sheet of blue paper intended for a handwritten letter.",
+   "at": "letter_writing_area",
+   "properties": {
+    "fading": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "letter_legibility": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "ink_pen",
+   "name": "the branded ink pen",
+   "description": "A writing pen manufactured by a renowned brand.",
+   "at": "letter_writing_area",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    },
+    "ink_remaining": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "paperclip",
+   "name": "the paperclip",
+   "description": "A single small metal wire fastener.",
+   "at": "letter_writing_area",
+   "properties": {
+    "length": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "twistedness": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "pink_pencil",
+   "name": "the pastel pink pencil",
+   "description": "A colored writing pencil made with a soft pastel-pink marking core.",
+   "at": "letter_writing_area",
+   "properties": {
+    "length": {
+     "value": 17,
+     "min": 0,
+     "max": 17,
+     "unit": "cm"
+    },
+    "mark_darkness": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "candle",
+   "name": "the candle",
+   "description": "A wax candle manufactured for a slow burn rate.",
+   "at": "letter_writing_area",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "ballpoint_pen",
+   "name": "the ballpoint pen",
+   "description": "A writing implement with a rolling ball tip.",
+   "at": "letter_writing_area",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    },
+    "ink_remaining": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "plastic_ruler",
+   "name": "the plastic ruler",
+   "description": "A measuring implement made of plastic.",
+   "at": "letter_writing_area",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "curvature": {
+     "value": 7,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hand_cranked_sharpener",
+   "name": "the hand-cranked sharpener",
+   "description": "A manually operated pencil-sharpening device with a crank.",
+   "at": "letter_writing_area",
+   "properties": {
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "blue_paper",
+    "property": "letter_legibility",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

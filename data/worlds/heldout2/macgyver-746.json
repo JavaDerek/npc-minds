@@ -1,0 +1,131 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-746",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "746",
+  "problemText": "You're shopping and a product you really want is on the top shelf, far out of your reach. Tools available: a shopping cart, an umbrella, a broom from the cleaning aisle, and a stack of paper towels. The problem is, the broom has a short handle and would not reach the high shelf. How do you retrieve the item?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:00:49.235Z"
+ },
+ "scene": {
+  "id": "store_aisle",
+  "name": "the store aisle",
+  "description": "A shopping aisle in a retail store with merchandise displayed on shelving."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are a shopper who can walk through the store and handle accessible objects."
+ },
+ "places": [
+  {
+   "id": "top_shelf",
+   "name": "the top shelf",
+   "description": "An elevated retail shelf beyond a standing person's unaided reach.",
+   "properties": {
+    "distance": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "desired_product",
+   "name": "the desired product",
+   "description": "A retail product that the shopper wants to obtain.",
+   "at": "top_shelf",
+   "properties": {}
+  },
+  {
+   "id": "shopping_cart",
+   "name": "the shopping cart",
+   "description": "A wheeled shopping cart used in a retail store.",
+   "at": "store_aisle",
+   "properties": {
+    "length": {
+     "value": 95,
+     "min": 0,
+     "max": 95,
+     "unit": "cm"
+    },
+    "height": {
+     "value": 95,
+     "min": 0,
+     "max": 95,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "umbrella",
+   "name": "the umbrella",
+   "description": "A handheld umbrella.",
+   "at": "store_aisle",
+   "properties": {
+    "length": {
+     "value": 85,
+     "min": 0,
+     "max": 85,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "broom",
+   "name": "the broom",
+   "description": "A cleaning broom with a short handle, insufficient by itself to reach the high shelf.",
+   "at": "store_aisle",
+   "properties": {
+    "length": {
+     "value": 70,
+     "min": 0,
+     "max": 70,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "paper_towels",
+   "name": "the paper towels",
+   "description": "A stack of absorbent paper towels.",
+   "at": "store_aisle",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "item": "desired_product",
+    "at": "you"
+   }
+  ]
+ }
+}

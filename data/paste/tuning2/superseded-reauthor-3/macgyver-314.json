@@ -1,0 +1,116 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-314",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "314",
+  "problemText": " The office door keeps slamming shut on its own, and you don't have a door stopper. You have a roll of adhesive tape, a book, and a stapler. But, the book is a priceless antique and cannot be used as a door stopper. Also, the stapler is a mini size and the adhesive tape is not strong enough to hold the door. How can you keep the door from slamming?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:51:07.977Z"
+ },
+ "scene": {
+  "id": "office",
+  "name": "the office",
+  "description": "You are in an office with a door and several available items."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are trying to prevent an office door from repeatedly slamming shut."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "office_door",
+   "name": "the office door",
+   "description": "A hinged office door.",
+   "at": "office",
+   "properties": {
+    "slamming": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "adhesive_tape",
+   "name": "the adhesive tape",
+   "description": "A roll of adhesive tape with insufficient adhesive strength to hold an office door by itself.",
+   "at": "office",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "adhesive_strength": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "antique_book",
+   "name": "the antique book",
+   "description": "A priceless antique book that cannot be used as a doorstop.",
+   "at": "office",
+   "properties": {}
+  },
+  {
+   "id": "stapler",
+   "name": "the stapler",
+   "description": "A miniature office stapler.",
+   "at": "office",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "office_door",
+    "property": "slamming",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

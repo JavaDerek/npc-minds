@@ -1,0 +1,244 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1943",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1943",
+  "problemText": "You're in a rush and the underpowered iron in your hotel room isn't heating up sufficiently to get rid of the wrinkles in your clothes. You have a hardback reading book, a flat comb, a moderately damp towel, a miniature ceramic hair straightener, a sachet of coffee, and your toiletry kit with you. However, the hair straightener is only palm-sized, and it has a small width heating panel. How can you make your clothes presentable?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:03:41.351Z"
+ },
+ "scene": {
+  "id": "hotel_room",
+  "name": "the hotel room",
+  "description": "A room in a hotel where you are preparing to get dressed."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are a hotel guest in a rush."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "iron",
+   "name": "the iron",
+   "description": "An electric clothes iron provided by the hotel.",
+   "at": "hotel_room",
+   "properties": {
+    "heating": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "clothes",
+   "name": "the clothes",
+   "description": "Your clothes intended for wearing.",
+   "at": "you",
+   "properties": {
+    "wrinkling": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "reading_book",
+   "name": "the reading book",
+   "description": "A hardback book intended for reading.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "flat_comb",
+   "name": "the flat comb",
+   "description": "A flat comb for grooming hair.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "towel",
+   "name": "the towel",
+   "description": "A cloth towel.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 65,
+     "min": 0,
+     "max": 65,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "wetness": {
+     "value": 5,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hair_straightener",
+   "name": "the hair straightener",
+   "description": "A miniature, palm-sized ceramic hair straightener with a narrow heating panel.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "panel_width": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "coffee_sachet",
+   "name": "the coffee sachet",
+   "description": "A small flexible sachet containing coffee.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 9,
+     "min": 0,
+     "max": 9,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "coffee",
+   "name": "the coffee",
+   "description": "Coffee contained in its sachet.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "toiletry_kit",
+   "name": "the toiletry kit",
+   "description": "Your personal toiletry kit.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "clothes",
+    "property": "wrinkling",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

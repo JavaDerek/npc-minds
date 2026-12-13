@@ -1,0 +1,206 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-839",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "839",
+  "problemText": "Writing on the thousands of book pages in the library has now become a daunting task as you don't have a pen. You are left with eyeliner, a watercolor set, a cut-up soda can, and a piece of coal. Unfortunately, the piece of coal is too large and clumsily shaped for precision, and the eyeliner has dried out. What is your strategy to number the pages?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:22:44.387Z"
+ },
+ "scene": {
+  "id": "library",
+  "name": "the library",
+  "description": "A library containing thousands of book pages."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person tasked with numbering book pages."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "book_pages",
+   "name": "the book pages",
+   "description": "A collection of thousands of paper pages in library books, modeled together as one item.",
+   "at": "library",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "numbering_progress": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "eyeliner",
+   "name": "the eyeliner",
+   "description": "An eyeliner cosmetic used to make marks.",
+   "at": "you",
+   "properties": {
+    "dryness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "watercolor_set",
+   "name": "the watercolor set",
+   "description": "A set of watercolor painting supplies.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "watercolor_paints",
+   "name": "the watercolor paints",
+   "description": "Watercolor pigments contained in their painting palette, modeled together as one item.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "soda_can",
+   "name": "the soda can",
+   "description": "A metal soda can.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "integrity": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "coal",
+   "name": "the piece of coal",
+   "description": "A large piece of solid coal.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "handling_precision": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "book_pages",
+    "property": "numbering_progress",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

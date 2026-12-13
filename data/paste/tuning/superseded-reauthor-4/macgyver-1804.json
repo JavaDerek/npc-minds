@@ -1,0 +1,176 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1804",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1804",
+  "problemText": "You are stuck in a desert storm, and you need to create an emergency shelter. You have a small floral-patterned umbrella, a long but frail stick, a pair of blunt-end scissors, a hollow can, a bunch of small, round rocks, and a thin, fragile emergency blanket that tears easily. However, the blanket is not sufficient to provide shelter against the escalating wind and sand particles. How will you create your shelter?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.130Z"
+ },
+ "scene": {
+  "id": "desert",
+  "name": "the stormy desert",
+  "description": "The desert is undergoing an escalating wind and sandstorm."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are stranded in worsening conditions."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "umbrella",
+   "name": "the small floral umbrella",
+   "description": "The umbrella is small and floral-patterned.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "stick",
+   "name": "the long frail stick",
+   "description": "The stick is long but frail.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 120,
+     "min": 0,
+     "max": 120,
+     "unit": "cm"
+    },
+    "strength": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "scissors",
+   "name": "the blunt-end scissors",
+   "description": "The blunt-end scissors are modeled as one paired tool.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "can",
+   "name": "the hollow can",
+   "description": "The can is hollow.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 12,
+     "min": 0,
+     "max": 12,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rocks",
+   "name": "the bunch of small rocks",
+   "description": "The small round rocks are modeled as one aggregate group with an unspecified count.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "emergency_blanket",
+   "name": "the fragile emergency blanket",
+   "description": "The emergency blanket is thin, tears easily and provides insufficient storm protection.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "strength": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "shelter",
+   "name": "the emergency shelter",
+   "description": "The emergency shelter has not yet been created.",
+   "at": "desert",
+   "properties": {
+    "protection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "shelter",
+    "property": "protection",
+    "op": "==",
+    "value": 10
+   }
+  ]
+ }
+}

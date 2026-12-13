@@ -1,0 +1,939 @@
+```
+
+{
+  "1493": {
+    "scene": {
+      "id": "home",
+      "name": "the home",
+      "description": "You are at home with your child and the available household items."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are a parent trying to treat lice in your child's hair without a commercial lice treatment."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "child",
+        "name": "your child",
+        "description": "Your child has an allergy to vinegar.",
+        "at": "home",
+        "properties": {}
+      },
+      {
+        "id": "child_hair",
+        "name": "your child's hair",
+        "description": "The hair on your child's head.",
+        "at": "home",
+        "properties": {
+          "lice_infestation": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 8,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hair_curler",
+        "name": "the hair curler",
+        "description": "A hair curler that is ineffective for the required treatment.",
+        "at": "home",
+        "properties": {
+          "lice_treatment_effectiveness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "shower_cap",
+        "name": "the shower cap",
+        "description": "A shower cap made of thin, fragile material.",
+        "at": "home",
+        "properties": {
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "material_strength": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "vinegar",
+        "name": "the vinegar",
+        "description": "A quantity of vinegar.",
+        "at": "home",
+        "properties": {}
+      },
+      {
+        "id": "hairdryer",
+        "name": "the hairdryer",
+        "description": "An electric hairdryer that is ineffective for the required treatment.",
+        "at": "home",
+        "properties": {
+          "lice_treatment_effectiveness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "olive_oil",
+        "name": "the olive oil",
+        "description": "A supply of olive oil.",
+        "at": "home",
+        "properties": {
+          "remaining_volume": {
+            "value": 5,
+            "min": 0,
+            "max": 250,
+            "unit": "mL",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 5
+                },
+                {
+                  "key": "moderate",
+                  "cap": 20
+                },
+                {
+                  "key": "major",
+                  "cap": 60,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "fine_tooth_comb",
+        "name": "the fine-tooth comb",
+        "description": "A comb with closely spaced teeth.",
+        "at": "home",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 0,
+            "max": 18,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "child_hair",
+          "property": "lice_infestation",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "846": {
+    "scene": {
+      "id": "cart_area",
+      "name": "the book cart area",
+      "description": "You are beside a book cart with several available household items."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are attempting to restore the operation of a book cart wheel."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "book_cart",
+        "name": "the book cart",
+        "description": "A wheeled cart used for transporting books.",
+        "at": "cart_area",
+        "properties": {}
+      },
+      {
+        "id": "cart_wheel",
+        "name": "the cart wheel",
+        "description": "A wheel belonging to the book cart.",
+        "at": "cart_area",
+        "properties": {
+          "rolling_freedom": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          },
+          "rust": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 8,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "nail_file",
+        "name": "the nail file",
+        "description": "A small abrasive tool ordinarily used for filing nails.",
+        "at": "cart_area",
+        "properties": {
+          "length": {
+            "value": 12,
+            "min": 0,
+            "max": 12,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "bag_of_marbles",
+        "name": "the bag of marbles",
+        "description": "A bag containing a collection of small, hard, spherical marbles, modeled together as one item.",
+        "at": "cart_area",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "cooking_spray",
+        "name": "the cooking spray",
+        "description": "A tin of cooking spray whose lubrication is ineffective against the specified rust.",
+        "at": "cart_area",
+        "properties": {
+          "rust_penetration_effectiveness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "rubber_bands",
+        "name": "the rubber bands",
+        "description": "A package of flexible, elastic rubber bands, modeled as one collection.",
+        "at": "cart_area",
+        "properties": {
+          "length": {
+            "value": 8,
+            "min": 0,
+            "max": 22,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "cart_wheel",
+          "property": "rolling_freedom",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1454": {
+    "scene": {
+      "id": "recycling_area",
+      "name": "the recycling area",
+      "description": "You are in an area with glass bottles intended for recycling and several household items."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are trying to reduce the bulk of tempered glass bottles for recycling without a glass crusher."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "glass_bottles",
+        "name": "the tempered glass bottles",
+        "description": "A collection of tempered glass bottles intended for recycling. The glass is resistant to crushing, and the bottles are modeled as one collection.",
+        "at": "recycling_area",
+        "properties": {
+          "crushing": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "cutting_board",
+        "name": "the plastic cutting board",
+        "description": "A plastic cutting board.",
+        "at": "recycling_area",
+        "properties": {
+          "length": {
+            "value": 35,
+            "min": 0,
+            "max": 35,
+            "unit": "cm"
+          },
+          "warping": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 1
+                },
+                {
+                  "key": "moderate",
+                  "cap": 3
+                },
+                {
+                  "key": "major",
+                  "cap": 6,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "wooden_mallet",
+        "name": "the wooden mallet",
+        "description": "A handheld wooden mallet.",
+        "at": "recycling_area",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "metal_bowl",
+        "name": "the metal bowl",
+        "description": "A bowl made from metal.",
+        "at": "recycling_area",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "thick_cloth",
+        "name": "the thick cloth",
+        "description": "A flexible piece of thick cloth.",
+        "at": "recycling_area",
+        "properties": {
+          "length": {
+            "value": 60,
+            "min": 0,
+            "max": 60,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "rolling_pin",
+        "name": "the rolling pin",
+        "description": "A rolling pin with a handle.",
+        "at": "recycling_area",
+        "properties": {
+          "length": {
+            "value": 40,
+            "min": 0,
+            "max": 40,
+            "unit": "cm"
+          },
+          "handle_looseness": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 8,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "glass_bottles",
+          "property": "crushing",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1141": {
+    "scene": {
+      "id": "food_preparation_area",
+      "name": "the food preparation area",
+      "description": "You are in an area with ingredients and utensils available for preparing food."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are preparing cheese and crackers using only the available ingredients and utensils."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "cheese_block",
+        "name": "the block of cheese",
+        "description": "A solid block of cheese.",
+        "at": "food_preparation_area",
+        "properties": {}
+      },
+      {
+        "id": "saltine_crackers",
+        "name": "the saltine crackers",
+        "description": "A collection of saltine crackers, modeled as one item.",
+        "at": "food_preparation_area",
+        "properties": {
+          "cheese_and_crackers_preparation": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bread",
+        "name": "the loaf of bread",
+        "description": "A loaf of bread.",
+        "at": "food_preparation_area",
+        "properties": {}
+      },
+      {
+        "id": "grapes",
+        "name": "the grapes",
+        "description": "A collection of grapes, modeled as one item.",
+        "at": "food_preparation_area",
+        "properties": {}
+      },
+      {
+        "id": "cream_cheese",
+        "name": "the tub of cream cheese",
+        "description": "A tub containing soft cream cheese.",
+        "at": "food_preparation_area",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "cheese_slicer",
+        "name": "the cheese slicer",
+        "description": "A handheld utensil designed to slice cheese.",
+        "at": "food_preparation_area",
+        "properties": {
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "operability": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 9,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "wine_bottle",
+        "name": "the bottle of wine",
+        "description": "A bottle containing wine.",
+        "at": "food_preparation_area",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "butter_knife",
+        "name": "the butter knife",
+        "description": "A blunt-edged table knife ordinarily used for spreading soft foods.",
+        "at": "food_preparation_area",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 0,
+            "max": 18,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "serving_dish",
+        "name": "the serving dish",
+        "description": "A dish intended for presenting food.",
+        "at": "food_preparation_area",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "tray",
+        "name": "the tray",
+        "description": "A flat tray for carrying or presenting items.",
+        "at": "food_preparation_area",
+        "properties": {}
+      },
+      {
+        "id": "wine_opener",
+        "name": "the wine opener",
+        "description": "A handheld tool designed to open wine bottles.",
+        "at": "food_preparation_area",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "saltine_crackers",
+          "property": "cheese_and_crackers_preparation",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "312": {
+    "scene": {
+      "id": "workspace",
+      "name": "the workspace",
+      "description": "You are in a workspace with a laptop and a few available office supplies."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are trying to cool a laptop without a cooling pad or a fan."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "laptop",
+        "name": "the laptop",
+        "description": "A portable computer.",
+        "at": "workspace",
+        "properties": {
+          "overheating": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 8,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "ruler",
+        "name": "the ruler",
+        "description": "A straight ruler used for measuring lengths.",
+        "at": "workspace",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "thermal_paper",
+        "name": "the stack of thermal paper",
+        "description": "A stack of fragile, heat-sensitive paper sheets that change color when exposed to heat, modeled as one item.",
+        "at": "workspace",
+        "properties": {
+          "length": {
+            "value": 28,
+            "min": 0,
+            "max": 28,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "material_strength": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          },
+          "heat_sensitivity": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "scissors",
+        "name": "the scissors",
+        "description": "A pair of handheld scissors.",
+        "at": "workspace",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 0,
+            "max": 18,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "sharpness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 8,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "laptop",
+          "property": "overheating",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "314": {
+    "scene": {
+      "id": "office",
+      "name": "the office",
+      "description": "You are in an office with a door and several available items."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "You are trying to prevent an office door from repeatedly slamming shut."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "office_door",
+        "name": "the office door",
+        "description": "A hinged office door.",
+        "at": "office",
+        "properties": {
+          "slamming": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {
+                  "key": "minor",
+                  "cap": 2
+                },
+                {
+                  "key": "moderate",
+                  "cap": 5
+                },
+                {
+                  "key": "major",
+                  "cap": 8,
+                  "requiresConfirmation": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "adhesive_tape",
+        "name": "the adhesive tape",
+        "description": "A roll of adhesive tape with insufficient adhesive strength to hold an office door by itself.",
+        "at": "office",
+        "properties": {
+          "length": {
+            "value": 8,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "adhesive_strength": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "antique_book",
+        "name": "the antique book",
+        "description": "A priceless antique book that cannot be used as a doorstop.",
+        "at": "office",
+        "properties": {}
+      },
+      {
+        "id": "stapler",
+        "name": "the stapler",
+        "description": "A miniature office stapler.",
+        "at": "office",
+        "properties": {
+          "length": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "office_door",
+          "property": "slamming",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  }
+}
+
+```

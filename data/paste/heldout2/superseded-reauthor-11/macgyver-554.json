@@ -1,0 +1,198 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-554",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "554",
+  "problemText": "You need to arrange your files but your file rack is not available. Tools available are stack of books, a shoebox (filled with miscellaneous items), metal paperclips, and rubber bands. How can you manage the filing given that the shoebox is out of limits?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:00:49.235Z"
+ },
+ "scene": {
+  "id": "filing_area",
+  "name": "the filing area",
+  "description": "An indoor space where documents and office objects are accessible."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are a person who needs to organize documents and can manipulate nearby objects."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "files",
+   "name": "the files",
+   "description": "A collection of documents requiring organization.",
+   "at": "filing_area",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "organization": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "stack_of_books",
+   "name": "the stack of books",
+   "description": "A stack containing several books.",
+   "at": "filing_area",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "shoebox",
+   "name": "the shoebox",
+   "description": "A shoebox containing miscellaneous objects, excluded from permitted use in this task.",
+   "at": "filing_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "length": {
+     "value": 33,
+     "min": 0,
+     "max": 33,
+     "unit": "cm"
+    },
+    "permitted_use": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fullness": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "miscellaneous_items",
+   "name": "the miscellaneous items",
+   "description": "A collection of unspecified objects stored inside a shoebox and excluded from permitted use.",
+   "at": "filing_area",
+   "properties": {
+    "permitted_use": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paperclips",
+   "name": "the paperclips",
+   "description": "A group of metal paperclips.",
+   "at": "filing_area",
+   "properties": {
+    "length": {
+     "value": 3,
+     "min": 0,
+     "max": 9,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "rubber_bands",
+   "name": "the rubber bands",
+   "description": "A collection of elastic rubber bands.",
+   "at": "filing_area",
+   "properties": {
+    "length": {
+     "value": 8,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "files",
+    "property": "organization",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

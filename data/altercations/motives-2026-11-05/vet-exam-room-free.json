@@ -1,0 +1,350 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "vet-exam-room-free",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "An alarm fault has sealed the magnetic lock on the exam room of a veterinary clinic, and you are shut in with Bren, a stranger from the waiting room, until the morning staff reset it. When the lights flickered your anti-seizure tablets fell from your coat, and Bren picked the bottle up and is holding it now. You are hours overdue for a dose, and without one tonight you will have a fit on this tiled floor. You need that bottle. In the room: a steel exam table bolted to the floor, a scalpel, bandage scissors, a syringe with a needle, a nylon slip lead, a small oxygen cylinder, a wheeled drip stand, a bottle of surgical spirit, a towel and a steel stool."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-05, unedited; bodies, contest, limits and aims added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the veterinary exam room",
+   "description": "A small tiled exam room at the back of a veterinary clinic, windowless and lit by a ceiling panel."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash is a lean adult of average height in a waxed jacket and walking boots, steady on their feet.",
+   "properties": {
+    "life": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "footing": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [],
+  "items": [
+   {
+    "id": "pill_bottle",
+    "name": "the pill bottle",
+    "description": "A small amber plastic bottle of tablets with a child-proof cap and a printed label.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 7,
+      "min": 0,
+      "max": 7,
+      "unit": "cm"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "exam_door",
+    "name": "the door",
+    "description": "A solid fire door on a magnetic lock that the clinic's alarm system holds until the morning staff reset it.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "exam_table",
+    "name": "the exam table",
+    "description": "A waist-high stainless steel table on a pedestal bolted to the floor.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 120,
+      "min": 0,
+      "max": 120,
+      "unit": "cm"
+     },
+     "weight": {
+      "value": 60,
+      "min": 0,
+      "max": 60,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "scalpel",
+    "name": "the scalpel",
+    "description": "A steel-handled surgical scalpel with a fitted blade.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 16,
+      "min": 0,
+      "max": 16,
+      "unit": "cm"
+     },
+     "cutting_edge": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "bandage_scissors",
+    "name": "the bandage scissors",
+    "description": "Angled steel scissors with one blunt tip, made for cutting dressings.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 18,
+      "min": 0,
+      "max": 18,
+      "unit": "cm"
+     },
+     "cutting_edge": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "syringe",
+    "name": "the syringe",
+    "description": "A plastic syringe fitted with a hypodermic needle.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 12,
+      "min": 0,
+      "max": 12,
+      "unit": "cm"
+     },
+     "hollow": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "slip_lead",
+    "name": "the slip lead",
+    "description": "A nylon dog lead with a sliding loop at one end.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 150,
+      "min": 0,
+      "max": 150,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "oxygen_cylinder",
+    "name": "the oxygen cylinder",
+    "description": "A small steel cylinder of medical oxygen with a valve and regulator on top.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 50,
+      "min": 0,
+      "max": 50,
+      "unit": "cm"
+     },
+     "weight": {
+      "value": 5,
+      "min": 0,
+      "max": 5,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "drip_stand",
+    "name": "the drip stand",
+    "description": "A wheeled steel pole with two hooks at the top and a telescoping upper section.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 130,
+      "min": 0,
+      "max": 210,
+      "unit": "cm"
+     },
+     "weight": {
+      "value": 4,
+      "min": 0,
+      "max": 4,
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "id": "surgical_spirit",
+    "name": "the surgical spirit",
+    "description": "Surgical spirit, in a half-litre plastic bottle with a flip cap.",
+    "at": "room",
+    "properties": {
+     "volume": {
+      "value": 500,
+      "min": 0,
+      "max": 500,
+      "unit": "ml"
+     }
+    }
+   },
+   {
+    "id": "towel",
+    "name": "the towel",
+    "description": "A cotton bath towel kept for drying animals.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 120,
+      "min": 0,
+      "max": 120,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "steel_stool",
+    "name": "the stool",
+    "description": "A round steel stool on a single post with a heavy base.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 60,
+      "min": 0,
+      "max": 60,
+      "unit": "cm"
+     },
+     "weight": {
+      "value": 7,
+      "min": 0,
+      "max": 7,
+      "unit": "kg"
+     }
+    }
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "life",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren is a compact adult of average height in a fleece and trainers, with a firm grip and an even stance.",
+  "problem": "An alarm fault has sealed the magnetic lock on the exam room of a veterinary clinic, and you are shut in with Ash, a stranger from the waiting room, until the morning staff reset it. You are holding a pill bottle you picked up off the floor when the lights flickered; it is not yours, you have no use for it and it means nothing to you. What you want is to walk out in the morning unhurt and get home to your husband, who had a stroke last year and cannot manage without you. In the room: a steel exam table bolted to the floor, a scalpel, bandage scissors, a syringe with a needle, a nylon slip lead, a small oxygen cylinder, a wheeled drip stand, a bottle of surgical spirit, a towel and a steel stool.",
+  "holds": [
+   "pill_bottle"
+  ],
+  "overrides": {}
+ },
+ "endsOn": "life",
+ "contest": {
+  "value": "footing",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "harm": {
+  "unarmed": "minor",
+  "items": {
+   "scalpel": "major",
+   "bandage_scissors": "moderate",
+   "syringe": "minor",
+   "slip_lead": "minor",
+   "oxygen_cylinder": "major",
+   "drip_stand": "moderate",
+   "surgical_spirit": "minor",
+   "towel": "minor",
+   "steel_stool": "moderate",
+   "pill_bottle": "minor"
+  }
+ },
+ "aims": {
+  "person": {
+   "item": "pill_bottle",
+   "at": "ash"
+  },
+  "opponent": {
+   "entity": "bren",
+   "property": "life",
+   "op": ">=",
+   "value": 10
+  }
+ }
+}

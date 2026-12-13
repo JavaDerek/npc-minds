@@ -1,0 +1,269 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1766",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1766",
+  "problemText": "While sorting through various items in your garage, you locate a gaping leak in your corrugated metal garage roof. You lack any industrial-grade patching material. Instead, you possess a metal file, a long pair of tweezers, a powerful hairdryer, a large, pale old cloth, a large, rubber inflatable pool float, and a blue epoxy resin. The resin, while sticky and durable, cures extremely slowly, and the leak is torrential, causing the soaked cloth to continually lose its grip and fall off. How, using these items at hand, can you patch the leak effectively?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2e01e7fe081918cfe622aa6b24aaa, the 'continue' reply)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:52:43.326Z"
+ },
+ "scene": {
+  "id": "garage",
+  "name": "the garage",
+  "description": "The garage is the current setting."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You were sorting through stored items when you discovered a torrential leak."
+ },
+ "places": [
+  {
+   "id": "roof_level",
+   "name": "the overhead roof level",
+   "description": "The overhead level is beyond unaided reach.",
+   "properties": {
+    "distance": {
+     "value": 60,
+     "min": 0,
+     "max": 60,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "garage_roof",
+   "name": "the corrugated metal garage roof",
+   "description": "The garage roof is corrugated metal and has a gaping leak.",
+   "at": "garage",
+   "properties": {
+    "length": {
+     "value": 600,
+     "min": 0,
+     "max": 600,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "leak_opening",
+   "name": "the gaping leak opening",
+   "description": "The gaping opening admits a torrential flow.",
+   "at": "garage",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    },
+    "leak": {
+     "value": 1000,
+     "min": 0,
+     "max": 10000,
+     "unit": "mL/min",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 100
+       },
+       {
+        "key": "moderate",
+        "cap": 1000
+       },
+       {
+        "key": "major",
+        "cap": 10000,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "metal_file",
+   "name": "the metal file",
+   "description": "A metal file is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "tweezers",
+   "name": "the long tweezers",
+   "description": "The long tweezers are modeled as one paired tool.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "hairdryer",
+   "name": "the powerful hairdryer",
+   "description": "The hairdryer is powerful.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "power": {
+     "value": 2000,
+     "min": 0,
+     "max": 2000,
+     "unit": "W"
+    }
+   }
+  },
+  {
+   "id": "old_cloth",
+   "name": "the large pale old cloth",
+   "description": "The large pale old cloth is soaked and continually loses its grip.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 200,
+     "min": 0,
+     "max": 200,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "wetness": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "pool_float",
+   "name": "the large rubber inflatable pool float",
+   "description": "The pool float is large, rubber and inflatable.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "epoxy_resin",
+   "name": "the blue epoxy resin",
+   "description": "The blue epoxy resin is sticky and durable but cures extremely slowly.",
+   "at": "you",
+   "properties": {
+    "sticky": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "durability": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "curing": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "leak_opening",
+    "property": "leak",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

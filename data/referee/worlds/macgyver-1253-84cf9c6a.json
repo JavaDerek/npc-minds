@@ -1,0 +1,219 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1253",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1253",
+  "problemText": "There's a small leak at the bottom of your ceramic living room vase. You have a tea bag, some old newspapers, a hairdryer, a feather duster, a tiny clay piece, a spoon, clear nail polish, and a candle. But the nail polish is already dry and unusable. How would you fix the leak?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.382Z"
+ },
+ "scene": {
+  "id": "living_room",
+  "name": "the living room",
+  "description": "The living room is the current setting."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are attempting a repair."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "vase",
+   "name": "the ceramic vase",
+   "description": "The vase is ceramic.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "vase_bottom",
+   "name": "the vase bottom",
+   "description": "The bottom has a small leak.",
+   "at": "living_room",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "cm"
+    },
+    "leak": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "mL/min",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 0.5
+       },
+       {
+        "key": "moderate",
+        "cap": 2
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "tea_bag",
+   "name": "the tea bag",
+   "description": "A tea bag is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 5,
+     "min": 0,
+     "max": 5,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "newspapers",
+   "name": "the old newspapers",
+   "description": "The old newspapers are modeled as one aggregate quantity with an unspecified count.",
+   "at": "you",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hairdryer",
+   "name": "the hairdryer",
+   "description": "A hairdryer is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 23,
+     "min": 0,
+     "max": 23,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "feather_duster",
+   "name": "the feather duster",
+   "description": "A feather duster is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "clay_piece",
+   "name": "the tiny clay piece",
+   "description": "The clay piece is tiny.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 2,
+     "min": 0,
+     "max": 2,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "spoon",
+   "name": "the spoon",
+   "description": "A spoon is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "nail_polish",
+   "name": "the dried clear nail polish",
+   "description": "The clear nail polish is already dry and unusable.",
+   "at": "you",
+   "properties": {
+    "fluidity": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "candle",
+   "name": "the candle",
+   "description": "A candle is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 15,
+     "min": 0,
+     "max": 15,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "vase_bottom",
+    "property": "leak",
+    "op": "==",
+    "value": 0
+   }
+  ]
+ }
+}

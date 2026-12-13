@@ -1,0 +1,253 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1862",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1862",
+  "problemText": "You are at the zoo, walking past a towering tree when you notice a fearful small creature huddled at the top. The zoo is short on ladders, and your maximum stretch falls short of reaching the creature. On your person, you carry a flashlight with depleting batteries, a pair of studded hiking boots, a wooden baseball bat of major league standards, a retired firehose, a lightweight climber's backpack, and a small bag of assorted zoological food. The creature, however, is frightened stiff. It stubbornly refuses to move, climb down or attempt to descend in any manner. How can you assist to get it down safely?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T03:03:21.390Z"
+ },
+ "scene": {
+  "id": "zoo",
+  "name": "the zoo",
+  "description": "An outdoor zoo area with a towering tree."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person walking through a zoo."
+ },
+ "places": [
+  {
+   "id": "tree_top",
+   "name": "the top of the tree",
+   "description": "The upper part of a towering tree, far above ordinary standing reach.",
+   "properties": {
+    "distance": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "creature",
+   "name": "the small creature",
+   "description": "A small zoo animal.",
+   "at": "tree_top",
+   "properties": {
+    "fear": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "willingness_to_move": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "safe_descent": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A portable battery-powered flashlight.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 16,
+     "min": 0,
+     "max": 16,
+     "unit": "cm"
+    },
+    "battery_charge": {
+     "value": 3,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "hiking_boots",
+   "name": "the hiking boots",
+   "description": "A pair of studded hiking boots modeled as one item.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "baseball_bat",
+   "name": "the baseball bat",
+   "description": "A wooden baseball bat conforming to major league standards.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 86,
+     "min": 0,
+     "max": 86,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "firehose",
+   "name": "the firehose",
+   "description": "A retired firehose made from flexible reinforced material.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 1500,
+     "min": 0,
+     "max": 1500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "backpack",
+   "name": "the backpack",
+   "description": "A lightweight climber's backpack with an interior storage compartment.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 50,
+     "min": 0,
+     "max": 50,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "zoological_food",
+   "name": "the bag of zoological food",
+   "description": "A small bag containing assorted zoological food, modeled as one item.",
+   "at": "you",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "creature",
+    "property": "safe_descent",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

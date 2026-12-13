@@ -1,0 +1,193 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-351",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "351",
+  "problemText": "Your cat has climbed up a high tree and refuses to come down, and you don't have a ladder. Tools available include an air horn, a ball of yarn, a football, a tall, fragile broomstick, a thick blanket, and a flashlight. Your cat isn't easily amused by yarn and the broomstick can't withstand much weight or reach your cat. How will you help your cat come down using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger d145739cd95f",
+  "at": "2026-10-19T12:21:13.034Z"
+ },
+ "scene": {
+  "id": "tree_area",
+  "name": "the area around the tree",
+  "description": "An outdoor area at the foot of a high tree."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person trying to bring a cat down from a tree."
+ },
+ "places": [
+  {
+   "id": "high_tree",
+   "name": "the high part of the tree",
+   "description": "An elevated part of a high tree beyond unaided hand reach.",
+   "properties": {
+    "distance": {
+     "value": 300,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "cat",
+   "name": "the cat",
+   "description": "A domestic cat.",
+   "at": "high_tree",
+   "properties": {
+    "descent_progress": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "interest_in_yarn": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "air_horn",
+   "name": "the air horn",
+   "description": "A handheld air horn.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "yarn_ball",
+   "name": "the ball of yarn",
+   "description": "A ball of yarn made of a continuous flexible strand.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 1000,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "football",
+   "name": "the football",
+   "description": "A football.",
+   "at": "you",
+   "properties": {}
+  },
+  {
+   "id": "broomstick",
+   "name": "the broomstick",
+   "description": "A tall, fragile broomstick that cannot support much weight.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "weight_capacity": {
+     "value": 0.5,
+     "min": 0,
+     "max": 0.5,
+     "unit": "kg"
+    }
+   }
+  },
+  {
+   "id": "blanket",
+   "name": "the blanket",
+   "description": "A thick blanket.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 180,
+     "min": 0,
+     "max": 180,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "flashlight",
+   "name": "the flashlight",
+   "description": "A handheld flashlight.",
+   "at": "you",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "cat",
+    "property": "descent_progress",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

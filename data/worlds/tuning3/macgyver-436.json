@@ -1,0 +1,268 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-436",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "436",
+  "problemText": "The garden fence is on the verge of collapse, and you need a temporary fix until it can be properly repaired. Tools available to you include a roll of toilet paper that is very thin and disintegrates easily, a chess board, a screwdriver with a broken handle that is too short, a bottle of white-out, a box of matches, a bag of marshmallows, an air freshener, a wire coat hanger, a pot lid, a pair of gardening gloves, a set of watercolor paints, and an old pair of reading glasses. How to prop up the fence temporarily using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:41:22.805Z"
+ },
+ "scene": {
+  "id": "fence_area",
+  "name": "the garden fence area",
+  "description": "An outdoor garden boundary area accessible to a person."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are a person attending to a garden fence."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "garden_fence",
+   "name": "the garden fence",
+   "description": "A standing barrier marking the boundary of a garden.",
+   "at": "fence_area",
+   "properties": {
+    "stability": {
+     "value": 1,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "toilet_paper",
+   "name": "the roll of toilet paper",
+   "description": "A roll of very thin paper material that disintegrates easily.",
+   "at": "fence_area",
+   "properties": {
+    "length": {
+     "value": 10,
+     "min": 0,
+     "max": 2500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fragility": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    }
+   }
+  },
+  {
+   "id": "chess_board",
+   "name": "the chess board",
+   "description": "A rigid board with a checkered playing surface for chess.",
+   "at": "fence_area",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "screwdriver",
+   "name": "the screwdriver",
+   "description": "A short hand tool designed to turn screws.",
+   "at": "fence_area",
+   "properties": {
+    "length": {
+     "value": 13,
+     "min": 0,
+     "max": 13,
+     "unit": "cm"
+    },
+    "handle_integrity": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "white_out_bottle",
+   "name": "the bottle of white-out",
+   "description": "A small bottle designed to hold correction fluid.",
+   "at": "fence_area",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "white_out",
+   "name": "the white-out",
+   "description": "A correction fluid supplied in a bottle.",
+   "at": "fence_area",
+   "properties": {}
+  },
+  {
+   "id": "matches",
+   "name": "the box of matches",
+   "description": "A box containing matches intended for producing a flame.",
+   "at": "fence_area",
+   "properties": {}
+  },
+  {
+   "id": "marshmallows",
+   "name": "the bag of marshmallows",
+   "description": "A bag containing soft marshmallow confections, modeled as one collection.",
+   "at": "fence_area",
+   "properties": {}
+  },
+  {
+   "id": "air_freshener",
+   "name": "the air freshener",
+   "description": "A household product intended to improve the smell of the surrounding air.",
+   "at": "fence_area",
+   "properties": {}
+  },
+  {
+   "id": "wire_coat_hanger",
+   "name": "the wire coat hanger",
+   "description": "A clothing hanger constructed from bendable wire.",
+   "at": "fence_area",
+   "properties": {
+    "length": {
+     "value": 43,
+     "min": 0,
+     "max": 43,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "pot_lid",
+   "name": "the pot lid",
+   "description": "A rigid cover designed to fit over a cooking pot.",
+   "at": "fence_area",
+   "properties": {
+    "length": {
+     "value": 27,
+     "min": 0,
+     "max": 27,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 0,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "gardening_gloves",
+   "name": "the gardening gloves",
+   "description": "A pair of flexible protective gloves intended for garden work, modeled as one item.",
+   "at": "fence_area",
+   "properties": {
+    "length": {
+     "value": 25,
+     "min": 0,
+     "max": 25,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "watercolor_paints",
+   "name": "the set of watercolor paints",
+   "description": "A collection of water-based painting pigments, modeled as one set.",
+   "at": "fence_area",
+   "properties": {}
+  },
+  {
+   "id": "reading_glasses",
+   "name": "the reading glasses",
+   "description": "An old pair of eyeglasses intended to assist with reading, modeled as one item.",
+   "at": "fence_area",
+   "properties": {}
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "garden_fence",
+    "property": "stability",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

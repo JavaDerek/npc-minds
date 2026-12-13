@@ -1,0 +1,237 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-399",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "399",
+  "problemText": " Your bedroom door is locked, and you can't find the key to unlock it from inside. Tools available: a newspaper, a drinking straw, a coat hanger, a piece of chewing gum, a roll of tape, a compass, a bottle of nail polish, a pair of headphones, an old magazine, and few plastic-coated paper clips. How can you unlock the door and get out?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 3c0b4917da2e",
+  "at": "2026-10-19T00:28:25.034Z"
+ },
+ "scene": {
+  "id": "bedroom",
+  "name": "the bedroom",
+  "description": "A bedroom with a door leading out of the room."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person inside a bedroom who wants to unlock the door and leave."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "bedroom_door",
+   "name": "the bedroom door",
+   "description": "A bedroom door fitted with a locking mechanism.",
+   "at": "bedroom",
+   "properties": {
+    "lock_engagement": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 9,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "newspaper",
+   "name": "the newspaper",
+   "description": "A newspaper made of flexible printed paper.",
+   "at": "bedroom",
+   "properties": {
+    "length": {
+     "value": 55,
+     "min": 0,
+     "max": 55,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "drinking_straw",
+   "name": "the drinking straw",
+   "description": "A narrow drinking straw.",
+   "at": "bedroom",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "coat_hanger",
+   "name": "the coat hanger",
+   "description": "A coat hanger for holding clothing.",
+   "at": "bedroom",
+   "properties": {
+    "length": {
+     "value": 42,
+     "min": 0,
+     "max": 42,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "chewing_gum",
+   "name": "the chewing gum",
+   "description": "A piece of chewing gum.",
+   "at": "bedroom",
+   "properties": {
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "tape",
+   "name": "the tape",
+   "description": "A roll of adhesive tape.",
+   "at": "bedroom",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "compass",
+   "name": "the compass",
+   "description": "A compass.",
+   "at": "bedroom",
+   "properties": {}
+  },
+  {
+   "id": "nail_polish",
+   "name": "the nail polish",
+   "description": "A bottle containing nail polish.",
+   "at": "bedroom",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "headphones",
+   "name": "the headphones",
+   "description": "A pair of headphones for listening to audio.",
+   "at": "bedroom",
+   "properties": {}
+  },
+  {
+   "id": "magazine",
+   "name": "the magazine",
+   "description": "An old printed magazine with flexible pages.",
+   "at": "bedroom",
+   "properties": {
+    "length": {
+     "value": 28,
+     "min": 0,
+     "max": 28,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "paper_clips",
+   "name": "the paper clips",
+   "description": "A small group of plastic-coated paper clips.",
+   "at": "bedroom",
+   "properties": {
+    "length": {
+     "value": 3,
+     "min": 0,
+     "max": 3,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "bedroom_door",
+    "property": "lock_engagement",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}

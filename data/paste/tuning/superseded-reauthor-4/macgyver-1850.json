@@ -1,0 +1,217 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-1850",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "1850",
+  "problemText": "You need to protect your fruit crop from birds, but you have no bird netting. The available items are pruning shears with a loose bolt, a watering can, a hammer with a chipped head, some thin string, a large blue tarp made of heavy-duty polyethylene, and bamboo stakes that are light and not very sturdy. The blue tarp is too heavy to suspend above the trees, and the bamboo stakes are too flimsy to support such weight. How can you cleverly protect your fruit trees?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:gpt-6.1-sol-wm (shared link t_6ad2dcdfdef48191b6c8d529cbbf2db7)",
+  "promptVersion": "draft-2 (2026-10-16)",
+  "at": "2026-10-17T02:27:16.382Z"
+ },
+ "scene": {
+  "id": "fruit_garden",
+  "name": "the fruit garden",
+  "description": "The fruit garden is the current setting."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "You are protecting a crop."
+ },
+ "places": [
+  {
+   "id": "overhead_space",
+   "name": "the space above the trees",
+   "description": "The overhead space is high and beyond unaided reach.",
+   "properties": {
+    "distance": {
+     "value": 150,
+     "min": 0,
+     "max": 150,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "fruit_trees",
+   "name": "the fruit trees",
+   "description": "The fruit trees are modeled as one aggregate planting with an unspecified count.",
+   "at": "fruit_garden",
+   "properties": {}
+  },
+  {
+   "id": "fruit_crop",
+   "name": "the fruit crop",
+   "description": "The fruit crop is modeled as one aggregate quantity vulnerable to bird damage.",
+   "at": "fruit_garden",
+   "properties": {
+    "protection": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "birds",
+   "name": "the birds",
+   "description": "The birds are modeled as one aggregate group threatening a crop.",
+   "at": "fruit_garden",
+   "properties": {}
+  },
+  {
+   "id": "pruning_shears",
+   "name": "the pruning shears",
+   "description": "The pruning shears are modeled as one paired tool with a loose bolt.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    },
+    "cutting_edge": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "watering_can",
+   "name": "the watering can",
+   "description": "A watering can is available.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 40,
+     "min": 0,
+     "max": 40,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "hammer",
+   "name": "the chipped hammer",
+   "description": "The hammer has a chipped head.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 30,
+     "min": 0,
+     "max": 30,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "thin_string",
+   "name": "the thin string",
+   "description": "The string is thin.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 300,
+     "min": 0,
+     "max": 300,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "blue_tarp",
+   "name": "the large blue tarp",
+   "description": "The large blue tarp is heavy-duty polyethylene and too heavy for overhead suspension with flimsy supports.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 500,
+     "min": 0,
+     "max": 500,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "mass": {
+     "value": 5,
+     "min": 0,
+     "max": 5,
+     "unit": "kg"
+    }
+   }
+  },
+  {
+   "id": "bamboo_stakes",
+   "name": "the light bamboo stakes",
+   "description": "The light, flimsy bamboo stakes are modeled as one aggregate group with an unspecified count.",
+   "at": "you",
+   "properties": {
+    "strength": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points"
+    },
+    "load_limit": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "kg"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "fruit_crop",
+    "property": "protection",
+    "op": "==",
+    "value": 10
+   }
+  ]
+ }
+}

@@ -1,0 +1,707 @@
+```
+
+{
+  "843": {
+    "scene": {
+      "id": "library",
+      "name": "the library",
+      "description": "A library study area with a workspace."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person working in a library."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "desk",
+        "name": "the desk",
+        "description": "A desk used for studying and working.",
+        "at": "library",
+        "properties": {
+          "wobble": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "magazine_stack",
+        "name": "the stack of magazines",
+        "description": "A stack of old magazines, treated as one collection.",
+        "at": "library",
+        "properties": {
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"},
+          "thickness": {"value": 1.5, "min": 0, "max": 1.5, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "yoga_mat",
+        "name": "the yoga mat",
+        "description": "An unused flexible yoga mat.",
+        "at": "library",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "packing_tape",
+        "name": "the packing tape",
+        "description": "A roll of adhesive packing tape.",
+        "at": "library",
+        "properties": {
+          "length": {"value": 500, "min": 0, "max": 500, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "sticky": {"value": 8, "min": 0, "max": 10, "unit": "points"}
+        }
+      },
+      {
+        "id": "screw_box",
+        "name": "the box of screws",
+        "description": "A small box containing screws, treated as one collection.",
+        "at": "library",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "desk", "property": "wobble", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "668": {
+    "scene": {
+      "id": "dorm_room",
+      "name": "the dorm room",
+      "description": "A student dormitory room with a tiled floor and an entrance."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person staying in a dormitory room."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "door",
+        "name": "the door",
+        "description": "A hinged dormitory entrance door.",
+        "at": "dorm_room",
+        "properties": {
+          "stays_closed": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "door_spring",
+        "name": "the door spring",
+        "description": "A spring mechanism associated with the door.",
+        "at": "dorm_room",
+        "properties": {
+          "function": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "tiled_floor",
+        "name": "the tiled floor",
+        "description": "A hard floor surfaced with tiles.",
+        "at": "dorm_room",
+        "properties": {}
+      },
+      {
+        "id": "shoes",
+        "name": "the pair of shoes",
+        "description": "A pair of wearable shoes, treated as one item.",
+        "at": "dorm_room",
+        "properties": {}
+      },
+      {
+        "id": "textbook",
+        "name": "the textbook",
+        "description": "A heavy academic textbook.",
+        "at": "dorm_room",
+        "properties": {
+          "sliding": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "length": {"value": 28, "min": 0, "max": 28, "unit": "cm"}
+        }
+      },
+      {
+        "id": "bungee_cord",
+        "name": "the bungee cord",
+        "description": "An elastic cord capable of stretching.",
+        "at": "dorm_room",
+        "properties": {
+          "length": {"value": 80, "min": 0, "max": 140, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "gum_pack",
+        "name": "the pack of gum",
+        "description": "A pack containing pieces of chewing gum.",
+        "at": "dorm_room",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "sticky": {"value": 4, "min": 0, "max": 10, "unit": "points"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "door", "property": "stays_closed", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "2168": {
+    "scene": {
+      "id": "tropical_woodland",
+      "name": "the tropical woodland",
+      "description": "An outdoor tropical area experiencing a heavy downpour."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person outdoors during tropical rainfall."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "neighboring_trees",
+        "name": "the neighboring trees",
+        "description": "A collection of trees growing near one another.",
+        "at": "tropical_woodland",
+        "properties": {}
+      },
+      {
+        "id": "tree_branches",
+        "name": "the tree branches",
+        "description": "Thick, sturdy tree branches, represented as one collection.",
+        "at": "tropical_woodland",
+        "properties": {
+          "length": {"value": 180, "min": 0, "max": 180, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"},
+          "shelter_coverage": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hanging_vines",
+        "name": "the hanging vines",
+        "description": "A collection of hanging plant vines.",
+        "at": "tropical_woodland",
+        "properties": {
+          "length": {"value": 200, "min": 0, "max": 200, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"},
+          "dryness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "brittleness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "water_bottle",
+        "name": "the water bottle",
+        "description": "An empty plastic water bottle with a screw cap.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 23, "min": 0, "max": 23, "unit": "cm"},
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "straw_hat",
+        "name": "the straw hat",
+        "description": "A wide-brimmed hat made from straw.",
+        "at": "you",
+        "properties": {
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "umbrella",
+        "name": "the umbrella",
+        "description": "A small handheld umbrella with a metal frame.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 60, "min": 0, "max": 60, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "hand_saw",
+        "name": "the hand saw",
+        "description": "A heavy-duty hand saw made from hardened steel.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 50, "min": 0, "max": 50, "unit": "cm"},
+          "cutting_edge": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "vine",
+        "name": "the vine",
+        "description": "A length of malleable plant vine.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 150, "min": 0, "max": 150, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "brittleness": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "tree_branches", "property": "shelter_coverage", "op": ">=", "value": 8}
+      ]
+    }
+  },
+  "535": {
+    "scene": {
+      "id": "hotel_room",
+      "name": "the hotel room",
+      "description": "An indoor guest room in a hotel."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A hotel guest with personal belongings."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "necklace",
+        "name": "the necklace",
+        "description": "A necklace made from a very fine and delicate chain.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 50, "min": 0, "max": 50, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "knot_tightness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "shampoo",
+        "name": "the shampoo",
+        "description": "A quantity of liquid hair-cleaning shampoo.",
+        "at": "hotel_room",
+        "properties": {}
+      },
+      {
+        "id": "fork",
+        "name": "the fork",
+        "description": "A dining utensil with a handle and several tines.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 18, "min": 0, "max": 18, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "safety_pin",
+        "name": "the safety pin",
+        "description": "A small pointed metal fastening pin with a clasp.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 3, "min": 0, "max": 3, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "pen",
+        "name": "the pen",
+        "description": "A handheld writing instrument.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 14, "min": 0, "max": 14, "unit": "cm"}
+        }
+      },
+      {
+        "id": "hair_brush",
+        "name": "the hair brush",
+        "description": "A hair grooming brush with bristles and a handle.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"}
+        }
+      },
+      {
+        "id": "toothpick",
+        "name": "the toothpick",
+        "description": "A small, slender pointed toothpick.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 6, "min": 0, "max": 6, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "hair_dryer",
+        "name": "the hair dryer",
+        "description": "An electric handheld hair-drying appliance.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"}
+        }
+      },
+      {
+        "id": "credit_card",
+        "name": "the credit card",
+        "description": "A thin, rigid plastic payment card.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 8.6, "min": 0, "max": 8.6, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "hand_cream",
+        "name": "the hand cream",
+        "description": "A creamy skin-moisturizing substance.",
+        "at": "hotel_room",
+        "properties": {}
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "necklace", "property": "knot_tightness", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "1838": {
+    "scene": {
+      "id": "dog_care_area",
+      "name": "the dog care area",
+      "description": "An unspecified area where a person can attend to a pet dog."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person caring for a pet dog."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "dog",
+        "name": "the dog",
+        "description": "A domestic pet dog.",
+        "at": "dog_care_area",
+        "properties": {
+          "flea_load": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "bath_resistance": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "retractable_leash",
+        "name": "the retractable leash",
+        "description": "A retractable dog leash capable of extending up to sixteen feet.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 100, "min": 0, "max": 487.68, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "hairdryer",
+        "name": "the handheld hairdryer",
+        "description": "A handheld electric hairdryer with a cool-air setting.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 22, "min": 0, "max": 22, "unit": "cm"}
+        }
+      },
+      {
+        "id": "microfiber_towel",
+        "name": "the microfiber towel",
+        "description": "A soft, absorbent microfiber towel.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 70, "min": 0, "max": 70, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "apple_cider_vinegar",
+        "name": "the apple cider vinegar",
+        "description": "Apple cider vinegar in a container equipped with a spray nozzle.",
+        "at": "you",
+        "properties": {
+          "hollow": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "dish_soap",
+        "name": "the dish soap",
+        "description": "A quantity of organic dish-cleaning soap.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "fine_toothed_comb",
+        "name": "the fine-toothed comb",
+        "description": "A grooming comb with closely spaced teeth.",
+        "at": "you",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"},
+          "bendable": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "dog", "property": "flea_load", "op": "<=", "value": 2}
+      ]
+    }
+  },
+  "1363": {
+    "scene": {
+      "id": "electronics_lab",
+      "name": "the electronics lab",
+      "description": "An electronics laboratory equipped for working with electrical components."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person assigned to construct an electronic circuit."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "circuit",
+        "name": "the circuit",
+        "description": "An electronic circuit assembly requiring electrical connections and a specified level of resistance.",
+        "at": "electronics_lab",
+        "properties": {
+          "circuit_readiness": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "resistance_adequacy": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "magnifying_glass",
+        "name": "the magnifying glass",
+        "description": "A handheld optical magnifying lens.",
+        "at": "electronics_lab",
+        "properties": {
+          "length": {"value": 15, "min": 0, "max": 15, "unit": "cm"}
+        }
+      },
+      {
+        "id": "capacitor",
+        "name": "the capacitor",
+        "description": "An electronic component that stores electrical charge.",
+        "at": "electronics_lab",
+        "properties": {}
+      },
+      {
+        "id": "soldering_iron",
+        "name": "the soldering iron",
+        "description": "A heated electrical tool used for soldering.",
+        "at": "electronics_lab",
+        "properties": {
+          "length": {"value": 25, "min": 0, "max": 25, "unit": "cm"}
+        }
+      },
+      {
+        "id": "paper_clips",
+        "name": "the paper clips",
+        "description": "A collection of small, bendable metal paper clips, treated as one item.",
+        "at": "electronics_lab",
+        "properties": {
+          "length": {"value": 3, "min": 0, "max": 10, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "multimeter",
+        "name": "the multimeter",
+        "description": "An electronic measuring instrument for electrical quantities.",
+        "at": "electronics_lab",
+        "properties": {}
+      },
+      {
+        "id": "aluminum_foil",
+        "name": "the aluminum foil",
+        "description": "A flexible sheet of thin aluminum metal.",
+        "at": "electronics_lab",
+        "properties": {
+          "length": {"value": 30, "min": 0, "max": 30, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "cutting_edge": {"value": 0, "min": 0, "max": 1, "unit": "flag"}
+        }
+      },
+      {
+        "id": "electrical_tape",
+        "name": "the electrical tape",
+        "description": "A roll of flexible insulating adhesive tape.",
+        "at": "electronics_lab",
+        "properties": {
+          "length": {"value": 500, "min": 0, "max": 500, "unit": "cm"},
+          "bendable": {"value": 1, "min": 0, "max": 1, "unit": "flag"},
+          "sticky": {"value": 8, "min": 0, "max": 10, "unit": "points"}
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {"entity": "circuit", "property": "circuit_readiness", "op": ">=", "value": 8}
+      ]
+    }
+  }
+}
+
+```

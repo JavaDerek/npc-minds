@@ -1,0 +1,205 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-412",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "412",
+  "problemText": " Your watering can has gone missing, and your garden plants need to be watered. Tools available to you include a drinking straw, a teapot, a ladle with a short handle, a heavy bucket filled with water, and a colander. How can you water the garden using these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 0f61f06cfcc3",
+  "at": "2026-10-19T20:22:28.987Z"
+ },
+ "scene": {
+  "id": "garden",
+  "name": "the garden",
+  "description": "An outdoor garden containing plants that require watering."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person responsible for watering garden plants without an available watering can."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "garden_plants",
+   "name": "the garden plants",
+   "description": "A group of plants growing in the garden, modeled together as one item.",
+   "at": "garden",
+   "properties": {
+    "moisture": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "drinking_straw",
+   "name": "the drinking straw",
+   "description": "A narrow tubular drinking straw.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "teapot",
+   "name": "the teapot",
+   "description": "A vessel with a spout, normally used for preparing and serving tea.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 24,
+     "min": 0,
+     "max": 24,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "ladle",
+   "name": "the ladle",
+   "description": "A scooping utensil with a short handle and a bowl-shaped end.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 20,
+     "min": 0,
+     "max": 20,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "bucket",
+   "name": "the bucket",
+   "description": "A heavy bucket designed for carrying liquids.",
+   "at": "garden",
+   "properties": {
+    "length": {
+     "value": 35,
+     "min": 0,
+     "max": 35,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "fill_level": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "water",
+   "name": "the water",
+   "description": "A quantity of water contained in a heavy bucket.",
+   "at": "garden",
+   "properties": {}
+  },
+  {
+   "id": "colander",
+   "name": "the colander",
+   "description": "A perforated kitchen vessel used for draining liquids.",
+   "at": "you",
+   "properties": {
+    "length": {
+     "value": 29,
+     "min": 0,
+     "max": 29,
+     "unit": "cm"
+    },
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "garden_plants",
+    "property": "moisture",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

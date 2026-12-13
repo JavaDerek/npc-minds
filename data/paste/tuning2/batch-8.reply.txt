@@ -1,0 +1,1163 @@
+```
+
+{
+  "2011": {
+    "scene": {
+      "id": "room",
+      "name": "the room",
+      "description": "An indoor space where a painting is to be hung."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person preparing to hang a painting."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "painting",
+        "name": "the painting",
+        "description": "A rectangular piece of artwork three feet high and two feet wide.",
+        "at": "room",
+        "properties": {
+          "length": {
+            "value": 91.44,
+            "min": 0,
+            "max": 91.44,
+            "unit": "cm"
+          },
+          "level_hanging": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "painting_frame",
+        "name": "the painting frame",
+        "description": "A substantial rectangular frame approximately four inches deep.",
+        "at": "room",
+        "properties": {
+          "depth": {
+            "value": 10.16,
+            "min": 0,
+            "max": 10.16,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "wall",
+        "name": "the wall",
+        "description": "A plain white wall without markers or measurement scales.",
+        "at": "room",
+        "properties": {}
+      },
+      {
+        "id": "calculator",
+        "name": "the calculator",
+        "description": "A handheld device for performing arithmetic calculations.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "ruler",
+        "name": "the ruler",
+        "description": "A common ruler twelve inches long.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 30.48,
+            "min": 0,
+            "max": 30.48,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "teaspoon",
+        "name": "the teaspoon",
+        "description": "A small metallic teaspoon.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 14,
+            "min": 0,
+            "max": 14,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "box_cutter",
+        "name": "the box cutter",
+        "description": "A handheld cutting tool with a sharp blade.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 15,
+            "min": 0,
+            "max": 15,
+            "unit": "cm"
+          },
+          "cutting_edge": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "circular_weight",
+        "name": "the circular weight",
+        "description": "A circular weight weighing five pounds.",
+        "at": "you",
+        "properties": {
+          "mass": {
+            "value": 2.268,
+            "min": 0,
+            "max": 2.268,
+            "unit": "kg"
+          }
+        }
+      },
+      {
+        "id": "elastic_string",
+        "name": "the elastic string",
+        "description": "A piece of stretchy elastic string approximately two feet long.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 60.96,
+            "min": 0,
+            "max": 90,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "painting",
+          "property": "level_hanging",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "486": {
+    "scene": {
+      "id": "hiking_trail",
+      "name": "the hiking trail",
+      "description": "An outdoor hiking location during a rainstorm."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A hiker caught outdoors during rainfall."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "backpack",
+        "name": "the backpack",
+        "description": "A hiking backpack without a dedicated rain cover.",
+        "at": "you",
+        "properties": {
+          "rain_protection": {
+            "value": 1,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "air_mattress",
+        "name": "the air mattress",
+        "description": "An inflatable mattress.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 190,
+            "min": 0,
+            "max": 190,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "map",
+        "name": "the map",
+        "description": "A portable hiking map.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 60,
+            "min": 0,
+            "max": 60,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "poncho",
+        "name": "the poncho",
+        "description": "A loose-fitting waterproof garment.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 110,
+            "min": 0,
+            "max": 110,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "towel",
+        "name": "the towel",
+        "description": "A small absorbent towel.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 50,
+            "min": 0,
+            "max": 50,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "trash_bag",
+        "name": "the trash bag",
+        "description": "A large flexible trash bag.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 100,
+            "min": 0,
+            "max": 100,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "hole_severity": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "hiking_pole",
+        "name": "the hiking pole",
+        "description": "A handheld pole used during hiking.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 120,
+            "min": 0,
+            "max": 120,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "umbrella",
+        "name": "the umbrella",
+        "description": "A portable umbrella with a folding canopy.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 85,
+            "min": 0,
+            "max": 85,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "rubber_bands",
+        "name": "the rubber bands",
+        "description": "Several elastic rubber bands, treated as one collection.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 8,
+            "min": 0,
+            "max": 18,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "flashlight",
+        "name": "the flashlight",
+        "description": "A portable electric light.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "waterproof_tape",
+        "name": "the waterproof tape",
+        "description": "A roll of adhesive tape resistant to water.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 500,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "sticky": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "backpack",
+          "property": "rain_protection",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "1961": {
+    "scene": {
+      "id": "restaurant",
+      "name": "the restaurant",
+      "description": "A restaurant where a meal has been served."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A restaurant customer with a meal."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "soup",
+        "name": "the soup",
+        "description": "A serving of hot soup ordered at a restaurant.",
+        "at": "restaurant",
+        "properties": {
+          "temperature": {
+            "value": 65,
+            "min": 0,
+            "max": 100,
+            "unit": "C"
+          },
+          "fly_contamination": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "fly",
+        "name": "the fly",
+        "description": "A small flying insect.",
+        "at": "restaurant",
+        "properties": {}
+      },
+      {
+        "id": "rubber_band",
+        "name": "the rubber band",
+        "description": "A small elastic rubber band.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 8,
+            "min": 0,
+            "max": 16,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "paper_clip",
+        "name": "the paper clip",
+        "description": "An unusually tiny metal paper clip.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 2,
+            "min": 0,
+            "max": 5,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "napkin",
+        "name": "the napkin",
+        "description": "A napkin made from non-absorbent material.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "absorbency": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      },
+      {
+        "id": "toothpick",
+        "name": "the toothpick",
+        "description": "A slender bamboo toothpick that can bend when exposed to hot liquid.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 6,
+            "min": 0,
+            "max": 6,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "fork",
+        "name": "the fork",
+        "description": "A dining utensil with several tines.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 19,
+            "min": 0,
+            "max": 19,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "straw",
+        "name": "the straw",
+        "description": "A hollow drinking straw.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "soup",
+          "property": "fly_contamination",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "865": {
+    "scene": {
+      "id": "garage",
+      "name": "the garage",
+      "description": "A garage containing a fastening that requires adjustment."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person performing a maintenance task in a garage."
+    },
+    "places": [
+      {
+        "id": "hard_to_reach_spot",
+        "name": "the hard-to-reach spot",
+        "description": "A location in the garage beyond ordinary hand reach.",
+        "properties": {
+          "distance": {
+            "value": 25,
+            "min": 0,
+            "max": 25,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "screw",
+        "name": "the screw",
+        "description": "A metal fastening screw with an Allen-style hexagonal socket head.",
+        "at": "hard_to_reach_spot",
+        "properties": {
+          "tightness": {
+            "value": 2,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "zip_tie",
+        "name": "the zip tie",
+        "description": "A plastic cable tie with a locking end.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "rubber_band",
+        "name": "the rubber band",
+        "description": "An elastic rubber band.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 8,
+            "min": 0,
+            "max": 16,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "screwdriver",
+        "name": "the screwdriver",
+        "description": "A short screwdriver with a flat driving tip.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 13,
+            "min": 0,
+            "max": 13,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "chopsticks",
+        "name": "the chopsticks",
+        "description": "A pair of slender chopsticks, treated as one collection.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 23,
+            "min": 0,
+            "max": 23,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "drinking_straw",
+        "name": "the drinking straw",
+        "description": "A hollow plastic drinking straw.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 20,
+            "min": 0,
+            "max": 20,
+            "unit": "cm"
+          },
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "string",
+        "name": "the string",
+        "description": "A length of flexible string.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 75,
+            "min": 0,
+            "max": 75,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "masking_tape",
+        "name": "the masking tape",
+        "description": "A roll of adhesive masking tape.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 500,
+            "min": 0,
+            "max": 500,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "sticky": {
+            "value": 6,
+            "min": 0,
+            "max": 10,
+            "unit": "points"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "screw",
+          "property": "tightness",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  },
+  "541": {
+    "scene": {
+      "id": "hotel_room",
+      "name": "the hotel room",
+      "description": "A carpeted guest room in a hotel."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A hotel guest with access to personal and room supplies."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "carpet",
+        "name": "the carpet",
+        "description": "A carpet covering the hotel room floor.",
+        "at": "hotel_room",
+        "properties": {
+          "red_wine_stain": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bottle_opener",
+        "name": "the bottle opener",
+        "description": "A handheld tool for opening bottles.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {
+            "value": 13,
+            "min": 0,
+            "max": 13,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "plastic_cup",
+        "name": "the plastic cup",
+        "description": "A lightweight drinking cup made of plastic.",
+        "at": "hotel_room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "toothbrush",
+        "name": "the toothbrush",
+        "description": "A handheld toothbrush with a bristled head.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {
+            "value": 18,
+            "min": 0,
+            "max": 18,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "mineral_water_bottle",
+        "name": "the mineral water bottle",
+        "description": "A bottle containing mineral water.",
+        "at": "hotel_room",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "seal_intact": {
+            "value": 10,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "sugar_pack",
+        "name": "the pack of sugar",
+        "description": "A small packet containing granulated sugar.",
+        "at": "hotel_room",
+        "properties": {}
+      },
+      {
+        "id": "bath_towel",
+        "name": "the bath towel",
+        "description": "A white absorbent bath towel.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {
+            "value": 130,
+            "min": 0,
+            "max": 130,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "soap_bar",
+        "name": "the bar of soap",
+        "description": "A solid bar of cleaning soap.",
+        "at": "hotel_room",
+        "properties": {}
+      },
+      {
+        "id": "hair_dryer",
+        "name": "the hair dryer",
+        "description": "An electric handheld appliance that blows heated air.",
+        "at": "hotel_room",
+        "properties": {
+          "length": {
+            "value": 22,
+            "min": 0,
+            "max": 22,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "carpet",
+          "property": "red_wine_stain",
+          "op": "<=",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "1834": {
+    "scene": {
+      "id": "snowy_area",
+      "name": "the snowy area",
+      "description": "An outdoor snow-covered location where an igloo is to be constructed."
+    },
+    "person": {
+      "id": "you",
+      "name": "you",
+      "description": "A person undertaking construction of a snow shelter."
+    },
+    "places": [],
+    "items": [
+      {
+        "id": "igloo",
+        "name": "the igloo",
+        "description": "A dome-shaped shelter constructed from snow.",
+        "at": "snowy_area",
+        "properties": {
+          "safe_entrance": {
+            "value": 0,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          },
+          "stability": {
+            "value": 7,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "snow",
+        "name": "the snow",
+        "description": "A quantity of heavy snow suitable for shaping into solid structures.",
+        "at": "snowy_area",
+        "properties": {
+          "wetness": {
+            "value": 9,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "wooden_spade",
+        "name": "the wooden spade",
+        "description": "A digging spade made from wood.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 100,
+            "min": 0,
+            "max": 100,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "plastic_sheet",
+        "name": "the plastic sheet",
+        "description": "A small, flimsy sheet of transparent plastic.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 60,
+            "min": 0,
+            "max": 60,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      },
+      {
+        "id": "floodlight",
+        "name": "the floodlight",
+        "description": "A portable floodlight producing a weak beam of light.",
+        "at": "you",
+        "properties": {}
+      },
+      {
+        "id": "hammer",
+        "name": "the hammer",
+        "description": "A hammer with a handle and a separate striking head.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 30,
+            "min": 0,
+            "max": 30,
+            "unit": "cm"
+          },
+          "head_looseness": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "cloth_pieces",
+        "name": "the cloth pieces",
+        "description": "Several pieces of old, worn fabric, treated as one collection.",
+        "at": "you",
+        "properties": {
+          "length": {
+            "value": 40,
+            "min": 0,
+            "max": 40,
+            "unit": "cm"
+          },
+          "bendable": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          },
+          "wear": {
+            "value": 8,
+            "min": 0,
+            "max": 10,
+            "unit": "points",
+            "improvisable": {
+              "tiers": [
+                {"key": "minor", "cap": 2},
+                {"key": "moderate", "cap": 5},
+                {"key": "major", "cap": 8, "requiresConfirmation": true}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "watering_can",
+        "name": "the watering can",
+        "description": "A metal watering can without a sprinkler head.",
+        "at": "you",
+        "properties": {
+          "hollow": {
+            "value": 1,
+            "min": 0,
+            "max": 1,
+            "unit": "flag"
+          }
+        }
+      }
+    ],
+    "goal": {
+      "all": [
+        {
+          "entity": "igloo",
+          "property": "safe_entrance",
+          "op": ">=",
+          "value": 8
+        }
+      ]
+    }
+  }
+}
+
+```

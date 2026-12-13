@@ -1,0 +1,167 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-551",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "551",
+  "problemText": "You need to fix the leg of a chair in your cabin which has come loose, but you don't have screws or available tools. You have a pen, duct tape (which lacks adhesive properties), a few stacks of post-it notes, office stamps, and rubber bands. Despite the non-sticky duct tape, how would you fix the chair?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:51:39.941Z"
+ },
+ "scene": {
+  "id": "cabin",
+  "name": "the cabin",
+  "description": "The interior of a cabin containing household furniture."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A person attempting a household furniture repair."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "chair",
+   "name": "the chair",
+   "description": "A freestanding piece of furniture with a seat and supporting legs.",
+   "at": "cabin",
+   "properties": {}
+  },
+  {
+   "id": "chair_leg",
+   "name": "the chair leg",
+   "description": "A structural furniture leg designed to support a seat.",
+   "at": "cabin",
+   "properties": {
+    "attachment_security": {
+     "value": 2,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "pen",
+   "name": "the pen",
+   "description": "A handheld writing instrument with a narrow, rigid body.",
+   "at": "cabin",
+   "properties": {
+    "length": {
+     "value": 14,
+     "min": 0,
+     "max": 14,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "duct_tape",
+   "name": "the duct tape",
+   "description": "A roll of flexible, fabric-reinforced tape.",
+   "at": "cabin",
+   "properties": {
+    "length": {
+     "value": 9,
+     "min": 0,
+     "max": 600,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "adhesion": {
+     "value": 0,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 3
+       },
+       {
+        "key": "moderate",
+        "cap": 6
+       },
+       {
+        "key": "major",
+        "cap": 10,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "post_it_notes",
+   "name": "the stacks of Post-it notes",
+   "description": "A few stacks of small, removable adhesive paper notes.",
+   "at": "cabin",
+   "properties": {}
+  },
+  {
+   "id": "office_stamps",
+   "name": "the office stamps",
+   "description": "A collection of handheld office stamping devices.",
+   "at": "cabin",
+   "properties": {}
+  },
+  {
+   "id": "rubber_bands",
+   "name": "the rubber bands",
+   "description": "A collection of small, stretchable elastic loops.",
+   "at": "cabin",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 36,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "chair_leg",
+    "property": "attachment_security",
+    "op": ">=",
+    "value": 8
+   }
+  ]
+ }
+}

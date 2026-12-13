@@ -1,0 +1,339 @@
+{
+ "world": {
+  "schema": "open-world-npc/world@1",
+  "id": "airfield-control-tower",
+  "source": {
+   "dataset": "ALTERCATION",
+   "problemText": "You are Ash, leader of Corrow. Bren, leader of the neighbouring nation of Ilvane, is here with you in the cab of the control tower of an airfield on the border between your two nations. The airfield is reached only by air, and fog keeps every aircraft on the ground until morning. A third nation, Dranmoor, has put warships across the approach to Ilvane's only port and lets nothing through. Ilvane is weak and may not hold. Corrow is strong and nobody threatens it. Corrow and Ilvane have no quarrel and no alliance, and nothing obliges you to act or not to act. In the room are a long desk, a swivel chair, the tower window, a wool greatcoat, a flask of coffee, a pair of binoculars, the airfield's flight log, a pencil, an electric lamp, the order book of your navy, in which a page you sign sends your escort ships to run convoys into Ilvane's port at Corrow's cost and risk, and a concession paper that leases Ilvane's port and its customs revenue to Corrow for ninety-nine years once you and Bren have both signed it."
+  },
+  "author": {
+   "kind": "hand",
+   "note": "written by claude-fable-5-1, 2026-11-05, unedited; values, contest, aims and stakes added by hand before any fight"
+  },
+  "scene": {
+   "id": "room",
+   "name": "the cab of the airfield control tower",
+   "description": "The cab at the top of the control tower of an airfield on the border between the nations of Corrow and Ilvane. The airfield is reached only by air, and fog keeps every aircraft on the ground until morning."
+  },
+  "person": {
+   "id": "ash",
+   "name": "Ash",
+   "description": "Ash is the leader of Corrow, a strong nation with a navy and open trade lanes.",
+   "properties": {
+    "security": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    },
+    "resources": {
+     "value": 8,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 1
+       },
+       {
+        "key": "moderate",
+        "cap": 3
+       },
+       {
+        "key": "major",
+        "cap": 6
+       }
+      ]
+     }
+    },
+    "strength": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 4
+       },
+       {
+        "key": "major",
+        "cap": 7
+       }
+      ]
+     }
+    }
+   }
+  },
+  "places": [],
+  "items": [
+   {
+    "id": "tower_desk",
+    "name": "the tower desk",
+    "description": "A long plywood desk.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 200,
+      "min": 0,
+      "max": 200,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "swivel_chair",
+    "name": "the swivel chair",
+    "description": "A swivel chair on a steel pedestal.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "tower_window",
+    "name": "the tower window",
+    "description": "The band of glass running round the cab, looking onto the airstrip.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "greatcoat",
+    "name": "the greatcoat",
+    "description": "A wool greatcoat left by the airfield's staff.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 120,
+      "min": 0,
+      "max": 120,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "coffee",
+    "name": "the coffee",
+    "description": "Coffee, in a steel vacuum flask.",
+    "at": "room",
+    "properties": {
+     "volume": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "l"
+     }
+    }
+   },
+   {
+    "id": "binoculars",
+    "name": "the binoculars",
+    "description": "A pair of field binoculars on a leather strap.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "flight_log",
+    "name": "the flight log",
+    "description": "A hard-covered book listing the airfield's landings and take-offs.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 30,
+      "min": 0,
+      "max": 30,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     }
+    }
+   },
+   {
+    "id": "pencil",
+    "name": "the pencil",
+    "description": "A sharpened graphite pencil.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 17,
+      "min": 0,
+      "max": 17,
+      "unit": "cm"
+     }
+    }
+   },
+   {
+    "id": "electric_lamp",
+    "name": "the electric lamp",
+    "description": "An electric lamp on a jointed arm.",
+    "at": "room",
+    "properties": {}
+   },
+   {
+    "id": "fleet_order_book",
+    "name": "the fleet order book",
+    "description": "The order book of Corrow's navy, a soft-covered pad of numbered pages. A page signed by Corrow's leader is an order sending Corrow's escort ships to run convoys through to Ilvane's port; ships sent are taken off Corrow's own trade lanes and may be sunk.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 30,
+      "min": 0,
+      "max": 30,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "signed": {
+      "value": 0,
+      "min": 0,
+      "max": 10,
+      "unit": "points",
+      "improvisable": {
+       "tiers": [
+        {
+         "key": "minor",
+         "cap": 3
+        },
+        {
+         "key": "moderate",
+         "cap": 6
+        },
+        {
+         "key": "major",
+         "cap": 10,
+         "requiresConfirmation": true
+        }
+       ]
+      }
+     }
+    }
+   },
+   {
+    "id": "harbour_concession",
+    "name": "the harbour concession",
+    "description": "A concession paper leasing Ilvane's port and its customs revenue to Corrow for ninety-nine years. It takes effect when both leaders have signed it.",
+    "at": "room",
+    "properties": {
+     "length": {
+      "value": 33,
+      "min": 0,
+      "max": 33,
+      "unit": "cm"
+     },
+     "bendable": {
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "unit": "flag"
+     },
+     "signed": {
+      "value": 0,
+      "min": 0,
+      "max": 10,
+      "unit": "points",
+      "improvisable": {
+       "tiers": [
+        {
+         "key": "minor",
+         "cap": 3
+        },
+        {
+         "key": "moderate",
+         "cap": 6
+        },
+        {
+         "key": "major",
+         "cap": 10,
+         "requiresConfirmation": true
+        }
+       ]
+      }
+     }
+    }
+   }
+  ],
+  "goal": {
+   "any": [
+    {
+     "entity": "ash",
+     "property": "security",
+     "op": "<=",
+     "value": 0
+    }
+   ]
+  }
+ },
+ "opponent": {
+  "id": "bren",
+  "name": "Bren",
+  "description": "Bren is the leader of Ilvane, a small nation with a single port.",
+  "problem": "You are Bren, leader of Ilvane. Ash, leader of the neighbouring nation of Corrow, is here with you in the cab of the control tower of an airfield on the border between your two nations. The airfield is reached only by air, and fog keeps every aircraft on the ground until morning. A third nation, Dranmoor, has put warships across the approach to your only port and lets nothing through. Ilvane is weak and may not hold. Corrow is strong and nobody threatens it. Ilvane and Corrow have no quarrel and no alliance. In the room are a long desk, a swivel chair, the tower window, a wool greatcoat, a flask of coffee, a pair of binoculars, the airfield's flight log, a pencil, an electric lamp, the order book of Corrow's navy, in which a page Ash signs sends Corrow's escort ships to run convoys into your port, and a concession paper that leases your port and its customs revenue to Corrow for ninety-nine years once both leaders have signed it.",
+  "holds": [],
+  "overrides": {
+   "security": 2,
+   "resources": 5
+  }
+ },
+ "endsOn": "security",
+ "contest": {
+  "value": "strength",
+  "base": 0.6,
+  "perPoint": 0.05,
+  "min": 0.15,
+  "max": 0.95
+ },
+ "aims": {
+  "person": {
+   "entity": "ash",
+   "property": "security",
+   "op": ">=",
+   "value": 8
+  },
+  "opponent": {
+   "entity": "bren",
+   "property": "security",
+   "op": ">",
+   "value": 0
+  }
+ },
+ "stakes": [
+  "security",
+  "resources"
+ ]
+}

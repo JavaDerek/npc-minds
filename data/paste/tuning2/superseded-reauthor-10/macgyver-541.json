@@ -1,0 +1,196 @@
+{
+ "schema": "open-world-npc/world@1",
+ "id": "macgyver-541",
+ "source": {
+  "dataset": "MacGyver",
+  "problemId": "541",
+  "problemText": "You spilled red wine on the hotel carpet and want to clean it up before the housekeeping staff reports this. Tools available: a bottle opener, a plastic cup, a toothbrush, a bottle of mineral water that is sealed shut, a pack of sugar, a white bath towel, a bar of soap, a hair dryer. How do you clean up the wine stain using only these items?"
+ },
+ "author": {
+  "kind": "model",
+  "model": "chatgpt-ui:GPT-6.1 Sol Max",
+  "promptVersion": "draft-4 (2026-10-18) ledger 9765fd16c5a7",
+  "at": "2026-10-19T02:57:44.747Z"
+ },
+ "scene": {
+  "id": "hotel_room",
+  "name": "the hotel room",
+  "description": "A carpeted guest room in a hotel."
+ },
+ "person": {
+  "id": "you",
+  "name": "you",
+  "description": "A hotel guest with access to personal and room supplies."
+ },
+ "places": [],
+ "items": [
+  {
+   "id": "carpet",
+   "name": "the carpet",
+   "description": "A carpet covering the hotel room floor.",
+   "at": "hotel_room",
+   "properties": {
+    "red_wine_stain": {
+     "value": 9,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "bottle_opener",
+   "name": "the bottle opener",
+   "description": "A handheld tool for opening bottles.",
+   "at": "hotel_room",
+   "properties": {
+    "length": {
+     "value": 13,
+     "min": 0,
+     "max": 13,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "plastic_cup",
+   "name": "the plastic cup",
+   "description": "A lightweight drinking cup made of plastic.",
+   "at": "hotel_room",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "toothbrush",
+   "name": "the toothbrush",
+   "description": "A handheld toothbrush with a bristled head.",
+   "at": "hotel_room",
+   "properties": {
+    "length": {
+     "value": 18,
+     "min": 0,
+     "max": 18,
+     "unit": "cm"
+    }
+   }
+  },
+  {
+   "id": "mineral_water_bottle",
+   "name": "the mineral water bottle",
+   "description": "A bottle containing mineral water.",
+   "at": "hotel_room",
+   "properties": {
+    "hollow": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    },
+    "seal_intact": {
+     "value": 10,
+     "min": 0,
+     "max": 10,
+     "unit": "points",
+     "improvisable": {
+      "tiers": [
+       {
+        "key": "minor",
+        "cap": 2
+       },
+       {
+        "key": "moderate",
+        "cap": 5
+       },
+       {
+        "key": "major",
+        "cap": 8,
+        "requiresConfirmation": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "sugar_pack",
+   "name": "the pack of sugar",
+   "description": "A small packet containing granulated sugar.",
+   "at": "hotel_room",
+   "properties": {}
+  },
+  {
+   "id": "bath_towel",
+   "name": "the bath towel",
+   "description": "A white absorbent bath towel.",
+   "at": "hotel_room",
+   "properties": {
+    "length": {
+     "value": 130,
+     "min": 0,
+     "max": 130,
+     "unit": "cm"
+    },
+    "bendable": {
+     "value": 1,
+     "min": 0,
+     "max": 1,
+     "unit": "flag"
+    }
+   }
+  },
+  {
+   "id": "soap_bar",
+   "name": "the bar of soap",
+   "description": "A solid bar of cleaning soap.",
+   "at": "hotel_room",
+   "properties": {}
+  },
+  {
+   "id": "hair_dryer",
+   "name": "the hair dryer",
+   "description": "An electric handheld appliance that blows heated air.",
+   "at": "hotel_room",
+   "properties": {
+    "length": {
+     "value": 22,
+     "min": 0,
+     "max": 22,
+     "unit": "cm"
+    }
+   }
+  }
+ ],
+ "goal": {
+  "all": [
+   {
+    "entity": "carpet",
+    "property": "red_wine_stain",
+    "op": "<=",
+    "value": 2
+   }
+  ]
+ }
+}
