@@ -56,6 +56,6 @@ The codebase is TypeScript and imports the published `run-dmcp` package. Do not 
 
 ## History and licence
 
-This repository was published on 2026-12-12 with a fresh history. The reports under `docs/reports/` were written during earlier development and cite commit ids (`code 3d81bcf`) and issue numbers from that history, which is not public; read them as provenance, not as links. Paths written `$OWN_RAW/...` are raw run material kept outside the repository (see [CLAUDE.md](CLAUDE.md), "Data").
+This repository was published on 2026-12-12 with a fresh history. The reports under `docs/reports/` were written during earlier development and cite commit ids (`code 3d81bcf`) from that history, which is not public; read them as provenance, not as links. The issues open at publication were copied across with their numbers kept. Paths written `$OWN_RAW/...` are raw run material kept outside the repository (see [CLAUDE.md](CLAUDE.md), "Data").
 
 The code is under the [MIT licence](LICENSE). The problem text under `data/macgyver/`, and wherever it is quoted in worlds, prompts and audit pages, comes from the MacGyver dataset under the Apache License 2.0; see [data/macgyver/ATTRIBUTION.md](data/macgyver/ATTRIBUTION.md).

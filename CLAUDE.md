@@ -20,8 +20,8 @@ move set and exact rules: a planner searches them under the model's belief about
 
 **This repository is public since 2026-12-12** (GitHub `JavaDerek/npc-minds`), published with a fresh history: one
 starting commit. The development history before that day is kept privately, so a commit id a report cites
-(`code 3d81bcf`) and an issue cited as `npc-minds#N` in anything dated earlier refer to that history, not to
-this repository's. When another repository needs a lesson from here it still keeps its own generalised wording (as
+(`code 3d81bcf`) refers to that history, not to this repository's. The four issues open on that day were copied
+across in order, so `npc-minds#1` to `#4` mean the same issues here. When another repository needs a lesson from here it still keeps its own generalised wording (as
 run-dmcp's `docs/AUTHORING-GUIDE.md` does); none depends on this one. Brink's own repository is private: say what it
 holds, never link into it.
 
