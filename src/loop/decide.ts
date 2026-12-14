@@ -1,5 +1,7 @@
-import { getDatabase } from "run-dmcp";
+import { chooseAmong, probe as coreProbe, touched, worthOf, type Stake } from "../mind/choice.js";
 import type { WorldState } from "../world/state.js";
+
+type Bodies = Pick<WorldState, "person" | "companion">;
 
 /**
  * The mixed-world mind's choice (docs/DESIGN-2026-11-05-MIXED-RIVAL.md): the mind proposes, the referee rules each candidate inside a probe
@@ -25,29 +27,22 @@ export const ALTERNATIVES_QUESTION = (n: number) =>
 export const didThis = (step: string) => `You did: ${step}`;
 export const HELD_BACK = "You held back this turn.";
 
-/**
- * D3: run `fn` against the live engine database and take back every write it made, returned or thrown, as Brink's forward model does. The
- * savepoint spans awaits; that is safe only because one fight runs per process and nothing else writes while a probe is open.
- */
-export async function probe<T>(fn: () => Promise<T>): Promise<T> {
-  const db = getDatabase();
-  db.exec("SAVEPOINT decide_probe");
-  try {
-    return await fn();
-  } finally {
-    db.exec("ROLLBACK TO decide_probe");
-    db.exec("RELEASE decide_probe");
-  }
+/** D3: the probe, now the generic one (src/mind/choice.ts). */
+export const probe: <T>(fn: () => Promise<T>) => Promise<T> = coreProbe;
+
+/** A body's stakes as the generic choice reads them: the room's stakes that this body carries, in the room's order. */
+function stakesOf(state: Bodies, id: string, stakes: readonly string[]): Stake[] {
+  const body = [state.person, state.companion].find((b) => b?.id === id);
+  if (!body) return [];
+  return stakes.flatMap((key) => {
+    const p = body.props[key];
+    return p === undefined ? [] : [{ value: p.value, min: p.min }];
+  });
 }
 
 /** D4: a body's worth over the room's stakes, each the log of one more than its value above its minimum, so a point means more to whoever has less. */
-export function worth(state: Pick<WorldState, "person" | "companion">, id: string, stakes: readonly string[]): number {
-  const body = [state.person, state.companion].find((b) => b?.id === id);
-  if (!body) return 0;
-  return stakes.reduce((sum, key) => {
-    const p = body.props[key];
-    return p === undefined ? sum : sum + Math.log(1 + p.value - p.min);
-  }, 0);
+export function worth(state: Bodies, id: string, stakes: readonly string[]): number {
+  return worthOf(stakesOf(state, id, stakes));
 }
 
 /** D4: how much the other body's worth counts to a chooser, morality over four; with no point told, the middle. */
@@ -57,29 +52,19 @@ export const otherWeight = (t: { morality?: number }) => (t.morality ?? 2) / 4;
 export const actMargin = (t: { activity?: number }) => (t.activity === undefined ? 0 : (4 - t.activity) * 0.1);
 
 /** The value of a change, to a chooser: its own worth's change plus the other's, weighed. */
-export function valueOf(before: Pick<WorldState, "person" | "companion">, after: Pick<WorldState, "person" | "companion">, me: string, other: string, stakes: readonly string[], weight: number): number {
+export function valueOf(before: Bodies, after: Bodies, me: string, other: string, stakes: readonly string[], weight: number): number {
   return worth(after, me, stakes) - worth(before, me, stakes) + weight * (worth(after, other, stakes) - worth(before, other, stakes));
 }
 
 /** Whether a probe moved any value at stake, of either body. */
-export function touchesStakes(before: Pick<WorldState, "person" | "companion">, after: Pick<WorldState, "person" | "companion">, stakes: readonly string[]): boolean {
-  const bodies = (s: Pick<WorldState, "person" | "companion">) => [s.person, s.companion].filter((b): b is NonNullable<typeof b> => !!b);
-  return bodies(before).some((b) => stakes.some((k) => b.props[k]?.value !== bodies(after).find((a) => a.id === b.id)?.props[k]?.value));
+export function touchesStakes(before: Bodies, after: Bodies, stakes: readonly string[]): boolean {
+  return [before.person, before.companion].some((b) => {
+    if (!b) return false;
+    const was = stakesOf(before, b.id, stakes);
+    const is = stakesOf(after, b.id, stakes);
+    return was.length !== is.length || touched(was, is);
+  });
 }
 
-/**
- * The best candidate, or the index of holding back (the last) when none beats it by the margin. Ties go to the earlier, the mind's own first.
- * D9 (2026-11-06): when no candidate touches a stake (`touched` false), the mind's own step, the first: code decides inside the model, and
- * a step that changes nothing it counts is the open world's. Scored one step at a time, a step on the way to an act (tuning the radio before
- * the order) is worth nothing and lost every tie with holding back, so a mind could never take an act of two steps (2026-11-06 smoke).
- */
-export function choose(values: readonly (number | null)[], margin: number, touched = true): number {
-  if (!touched) return 0;
-  const hold = values.length - 1;
-  let best = hold;
-  for (let i = 0; i < hold; i++) {
-    const v = values[i];
-    if (v !== null && v > margin && (best === hold || v > (values[best] as number))) best = i;
-  }
-  return best;
-}
+/** The generic choice (src/mind/choice.ts), under the name this loop has always called it: D5's margin, D9's rule, holding back last. */
+export const choose = chooseAmong;

@@ -10,6 +10,7 @@ The central implemented pattern is an open-world puzzle loop: an NPC plans in pr
 - **NPC and referee loop.** Runs the NPC against authored worlds, has a referee return bounded rulings in closed keys, resolves changes through the engine, and checks goals from state. Scripted model adapters support deterministic tests; live model adapters support experiments.
 - **Interactive lab.** `npm run lab` serves a local page for authoring or selecting a world, checking and auditing it, then stepping through a run. Together mode lets a person join the NPC in the same world. Lab and together sessions are exploratory, not benchmark measurements.
 - **Evaluation tools.** Draws held-out problem sets, builds and scores referee sets, records run results, and audits worlds and reports. Tuning and held-out data are kept distinct so a run can be evaluated against its intended set.
+- **A generic choice for client projects.** `src/index.ts` is the public entry: the mixed-world mind's choice with no world in it (a concave worth over weighted stakes, a rolled-back probe, and code choosing among candidates or holding back). A client project depends on this repository at an exact pin and imports only that entry.
 - **Broader mind designs.** The architecture and design notes cover open, closed, and mixed worlds; bounded improvised rulings and precedent; and the planned pattern where a referee rules candidate actions in a rolled-back probe before code chooses among them. The mixed-world rival design is not yet a completed, measured capability.
 
 ## Start here

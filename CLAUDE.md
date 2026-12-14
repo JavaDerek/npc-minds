@@ -22,7 +22,9 @@ move set and exact rules: a planner searches them under the model's belief about
 starting commit. The development history before that day is kept privately, so a commit id a report cites
 (`code 3d81bcf`) refers to that history, not to this repository's. The four issues open on that day were copied
 across in order, so `npc-minds#1` to `#4` mean the same issues here. When another repository needs a lesson from here it still keeps its own generalised wording (as
-run-dmcp's `docs/AUTHORING-GUIDE.md` does); none depends on this one. Brink's own repository is private: say what it
+run-dmcp's `docs/AUTHORING-GUIDE.md` does). **Client projects depend on this one (owner, 2026-12-14)**: a game or
+simulation that wants these minds imports this repository's public entry, core enhancements to a mind land here, and
+the client keeps only its customisations and overrides ("TypeScript only, published engine only", below). Brink's own repository is private: say what it
 holds, never link into it.
 
 **No private name or path is written here.** Say what a thing is ("the GPU host", "the card's other tenant",
@@ -66,7 +68,17 @@ read order among events at one `t` from the engine's sort.
 Depends on the published `run-dmcp` at an **exact pin** (no caret), never linked, never `file:`, never a
 workspace (the owner's workspace rules, hard rule 1). Import `run-dmcp` (mechanism), never `run-dmcp/server`.
 Patterns may be copied from Brink's repository (not from the archived the-prisoner: its work predates the
-2026-10-15 reset and counts only as lessons); nothing is imported across repositories.
+2026-10-15 reset and counts only as lessons); this repository imports nothing from a game or any other client.
+
+**Clients import this repository (owner, 2026-12-14; before that day nothing was imported across repositories).**
+A client depends on it at an **exact pin**, as this one pins the engine: a commit, until it is published to npm
+(`"private": true` stays until then), never linked, never `file:`. `prepare` builds `dist/` so an install from git at
+a pinned commit is usable. A client imports **only the public entry** (`src/index.ts`, built to `dist/index.js`),
+never a file under it. **Core enhancements to a mind land here; a client holds only its customisations and
+overrides**, so a client that finds itself writing something another world would also need brings it here first. The
+entry holds only what is generic, and a test (`src/mind/__tests__/choice.test.ts`) holds its exact list: adding a
+name is a decision, not a side effect. Nothing here may name a client's world, bodies or values. The first
+generic piece is the mixed-world mind's choice, `src/mind/choice.ts`.
 
 ## TDD is mandatory
 
