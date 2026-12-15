@@ -63,6 +63,11 @@ world from the engine's timeline, never from a second store. So every resolution
 in its `result`: the cited act is a fragment, and resolutions that write nothing share a `t` and tie on random ids. Never
 read order among events at one `t` from the engine's sort.
 
+## Everything on main
+
+All development is on `main`: commit and push there directly. Never create branches or pull requests (owner,
+2026-12-14).
+
 ## TypeScript only, published engine only
 
 Depends on the published `run-dmcp` at an **exact pin** (no caret), never linked, never `file:`, never a
