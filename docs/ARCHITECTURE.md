@@ -51,6 +51,26 @@ warden. Corollaries: irreversibility also binds improvised rulings (a ruling, on
 history, not a draft), and a mind in a timed world needs a horizon long enough for delayed consequences to
 show (Brink: 12 turns; one move of lookahead saw every seizure as worthless).
 
+## 2b. Many minds on a clock: the household (2026-12-21)
+
+The case §2a left open, with no opponent: several minds in one world that does not wait, each choosing an act that takes
+minutes while the others carry on. The first client project found its shape over thirteen live days, and the pieces that
+are not about its own world are here as `household` in the public entry (`src/household/`; `docs/PLAN-2026-12-21-HOUSEHOLD.md`
+has the inventory and the seams):
+
+- **the loop**: whoever is free chooses, one at a time, each seeing what the one before began; with nobody free, time
+  passes to the next moment something is due;
+- **asking again**: a reply that is only a step of an act, or says word for word what the mind said before, is refused
+  once with what was wrong; bounded, so nobody is left choosing;
+- **talk**: a line is to those it names or to the room; only a line that asks something is answered at once; a
+  conversation is capped;
+- **memory**: a mind is told its own acts with how long each took, the one thing most of its day has gone on, and what
+  was said where it was;
+- **the measures**: a day is judged by counts from its records, never by reading prose.
+
+Every one of these is decided by closed answers and comparisons (a label, a number of minutes, a question mark, the
+same words), never by what a sentence means (§1).
+
 ## 3. Findings that should not have to be rediscovered
 
 1. **Plan–act–observe with honest consequences is the mechanism** for open worlds. Feedback added 4–7 solves
@@ -163,6 +183,7 @@ been played.
 | the caller of improvised rulings | here, the open-world loop (`src/loop/run.ts`, `src/loop/together.ts`); the-prisoner was the first, and is archived (2026-10-31) |
 | Brink's soft levers and their magnitudes | Brink's repository, `docs/OPEN-WORLD-RULINGS-DESIGN.md`; takes effect at Brink's Phase 3 |
 | Brink's planner rival and soak | Brink's repository, `src/rivals/planner/`, `scripts/planner-soak.ts` |
+| the household's general pieces (the loop on a clock, asking again, talk, memory, measures) | here since 2026-12-21, `src/household/`, in the public entry as `household`; world mechanics for it are in run-dmcp, and the house itself is the client's |
 | the mixed-world mind (propose → rule in a probe → choose) | not built; its generic part belongs here, tested on a world file with an opponent |
 | mind-seam, mother-of-invention | archived 2026-10-31 (pre-reset work); nothing here depends on them |
 

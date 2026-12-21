@@ -1,6 +1,6 @@
 # npc-minds
 
-**A game-independent TypeScript project for designing and measuring NPC minds.** It explores how language models can propose actions and interpret the open world while code and a referee enforce the rules and read outcomes from persistent world state. It belongs to no particular game and consumes the published [`run-dmcp`](https://www.npmjs.com/package/run-dmcp) package at an exact version pin.
+**A game-independent TypeScript project for designing and measuring NPC minds.** It explores how language models can propose actions and interpret the open world while code and a referee enforce the rules and read outcomes from persistent world state. It belongs to no particular game and builds on the published [`run-dmcp`](https://www.npmjs.com/package/run-dmcp) package, which a client brings as a peer dependency (tested here at an exact version pin).
 
 The central implemented pattern is an open-world puzzle loop: an NPC plans in prose and commits one concrete step; a referee judges that step against the declared world; `run-dmcp` resolves it; then the next observation and goal check come from engine state. This keeps a model's interpretation at the boundary of the rules instead of letting it authoritatively change the scoreboard.
 
@@ -11,6 +11,7 @@ The central implemented pattern is an open-world puzzle loop: an NPC plans in pr
 - **Interactive lab.** `npm run lab` serves a local page for authoring or selecting a world, checking and auditing it, then stepping through a run. Together mode lets a person join the NPC in the same world. Lab and together sessions are exploratory, not benchmark measurements.
 - **Evaluation tools.** Draws held-out problem sets, builds and scores referee sets, records run results, and audits worlds and reports. Tuning and held-out data are kept distinct so a run can be evaluated against its intended set.
 - **A generic choice for client projects.** `src/index.ts` is the public entry: the mixed-world mind's choice with no world in it (a concave worth over weighted stakes, a rolled-back probe, and code choosing among candidates or holding back). A client project depends on this repository at an exact pin and imports only that entry.
+- **The household: many minds on a clock.** `household` in the same entry holds the general pieces for a world that does not wait, with several minds and no opponent: the loop (whoever is free chooses, time passes to the next moment), asking again after a reply that breaks a rule, the seats' words and how replies are read by labels, talk (who a line is to, answering at once, a cap), what a mind is told of its day, and the measures a day is judged by. The world itself stays the client's. See [the household plan](docs/PLAN-2026-12-21-HOUSEHOLD.md).
 - **Broader mind designs.** The architecture and design notes cover open, closed, and mixed worlds; bounded improvised rulings and precedent; and the planned pattern where a referee rules candidate actions in a rolled-back probe before code chooses among them. The mixed-world rival design is not yet a completed, measured capability.
 
 ## Start here

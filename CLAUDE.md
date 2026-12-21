@@ -70,8 +70,10 @@ All development is on `main`: commit and push there directly. Never create branc
 
 ## TypeScript only, published engine only
 
-Depends on the published `run-dmcp` at an **exact pin** (no caret), never linked, never `file:`, never a
-workspace (the owner's workspace rules, hard rule 1). Import `run-dmcp` (mechanism), never `run-dmcp/server`.
+Depends on the published `run-dmcp`, never linked, never `file:`, never a workspace (the owner's workspace rules, hard
+rule 1). Since 0.2.0 (2026-12-21) it is a **peer dependency** (`>=0.11.0 <1.0.0`), so that a client's engine is the only
+one in its process (two engines put `probeSync`'s savepoint on a database the client's world is not in); the **exact
+pin** (no caret) is the `devDependencies` entry, the version every test here runs on. Import `run-dmcp` (mechanism), never `run-dmcp/server`.
 Patterns may be copied from Brink's repository (not from the archived the-prisoner: its work predates the
 2026-10-15 reset and counts only as lessons); this repository imports nothing from a game or any other client.
 
@@ -83,7 +85,11 @@ never a file under it. **Core enhancements to a mind land here; a client holds o
 overrides**, so a client that finds itself writing something another world would also need brings it here first. The
 entry holds only what is generic, and a test (`src/mind/__tests__/choice.test.ts`) holds its exact list: adding a
 name is a decision, not a side effect. Nothing here may name a client's world, bodies or values. The first
-generic piece is the mixed-world mind's choice, `src/mind/choice.ts`.
+generic piece is the mixed-world mind's choice, `src/mind/choice.ts`. The second is `household` (2026-12-21;
+`src/household/`, `docs/PLAN-2026-12-21-HOUSEHOLD.md`): the pieces for many minds in a world on a clock, exported under
+that one name and listed by the same test. **Its texts are frozen**: the seats' words and the memory's lines are word
+for word what a client's kept days were lived with, and that client replays a kept day by giving each recorded reply
+only to the request it first answered. Changing one is a new version of the protocol, decided as one.
 
 ## TDD is mandatory
 
