@@ -1,6 +1,7 @@
 import { mkdtempSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { fixture } from "../../world/__fixtures__/index.js";
 import type { RefereeModel } from "../../referee/transport.js";
@@ -231,7 +232,7 @@ function parseWorldCopy(name: "macgyver-1253"): World {
 
 describe("the committed audit report", () => {
   it("docs/world-audits.md is current: regenerate it with npm run audit-worlds", () => {
-    const root = new URL("../../../", import.meta.url).pathname;
+    const root = fileURLToPath(new URL("../../../", import.meta.url));
     const sets = PROBLEM_SETS.map((s) => ({ set: s, rows: auditRows(root, s, loadStoredWorlds(join(root, "data", "worlds", s)), ledgerHash(AUTHORING_LESSONS)) }));
     expect(readFileSync(join(root, WORLD_AUDITS_REPORT), "utf8")).toBe(renderAuditReport(sets));
   });
