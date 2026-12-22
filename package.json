@@ -1,6 +1,6 @@
 {
   "name": "npc-minds",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "The repeatable open-world NPC pattern on run-dmcp: the world is data the engine holds, the NPC plans in prose and acts one step at a time, a stronger model referees each step in closed keys, and code reads the outcome from state. Belongs to no game.",
   "license": "MIT",
   "author": "Derek Ferguson",
