@@ -1,0 +1,87 @@
+# Publishing npc-minds to npm, with no credential to leak, expire, or forget to rotate.
+# Copied from run-dmcp's release workflow (same flow, same reasons), without its browser client and acceptance tests.
+#
+# npm's trusted-publisher (OIDC) flow: GitHub Actions proves this repository's identity to the registry per run, and
+# the registry issues a short-lived credential scoped to that run. There is no NPM_TOKEN in this file, none in
+# repository secrets, and none on anybody's laptop.
+#
+# ONE-TIME HUMAN SETUP: see "Releasing" in README.md. In short: npm cannot add a trusted publisher to a package that
+# does not exist yet, so the first publish (0.2.0) is done by hand with `npm publish`, then on npmjs.com -> package ->
+# Settings -> Trusted publisher:
+#
+#     publisher:      GitHub Actions
+#     organization:   JavaDerek
+#     repository:     npc-minds
+#     workflow file:  release.yml      <- this file's name; renaming it breaks publishing
+#     environment:    (leave empty)
+#
+# HOW TO RELEASE. Set the version in package.json, commit it, then tag and push the tag; the tag triggers this:
+#
+#     git tag v0.2.1 && git push origin main --tags
+#
+# The tag and package.json must agree; a step below fails the run if they do not, before anything reaches the registry.
+name: Release
+
+on:
+  push:
+    tags: ["v*.*.*"]
+  # For re-running a release whose publish step failed after the gates passed.
+  # It publishes whatever version package.json names on the default branch.
+  workflow_dispatch:
+
+jobs:
+  publish:
+    name: Publish to npm
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+      # The OIDC token this approach rests on. Without it the publish looks for a credential that does not exist.
+      id-token: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          registry-url: "https://registry.npmjs.org"
+
+      # Trusted publishing needs npm 11.5.1 or newer; Node 20 ships npm 10. Pinned to the 11 line, not @latest, which
+      # is npm 12 and refuses the Node 20 this job runs (run-dmcp's first release died on exactly that).
+      - name: Upgrade npm for trusted publishing
+        run: |
+          npm install -g "npm@^11.5.1"
+          npm --version
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: The tag must name the version being published
+        if: github.event_name == 'push'
+        run: |
+          tag="${GITHUB_REF_NAME#v}"
+          pkg="$(node -p "require('./package.json').version")"
+          if [ "$tag" != "$pkg" ]; then
+            echo "::error::tag ${GITHUB_REF_NAME} does not match package.json version ${pkg}"
+            exit 1
+          fi
+          echo "publishing ${pkg} as ${GITHUB_REF_NAME}"
+
+      - name: Run ESLint
+        run: npm run lint
+
+      - name: Type check
+        run: npm run typecheck
+
+      - name: Run tests
+        run: npm run test:run
+
+      - name: Build
+        run: npm run build
+
+      # No NODE_AUTH_TOKEN. The OIDC exchange happens inside npm, and provenance is attached automatically.
+      - name: Publish
+        run: npm publish

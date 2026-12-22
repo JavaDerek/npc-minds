@@ -78,8 +78,8 @@ Patterns may be copied from Brink's repository (not from the archived the-prison
 2026-10-15 reset and counts only as lessons); this repository imports nothing from a game or any other client.
 
 **Clients import this repository (owner, 2026-12-14; before that day nothing was imported across repositories).**
-A client depends on it at an **exact pin**, as this one pins the engine: a commit, until it is published to npm
-(`"private": true` stays until then), never linked, never `file:`. `prepare` builds `dist/` so an install from git at
+A client depends on it at an **exact pin**, as this one pins the engine: a commit before 0.2.0, then the published version (npm, by tag release, since 0.2.0),
+never linked, never `file:`. `prepare` builds `dist/` so an install from git at
 a pinned commit is usable. A client imports **only the public entry** (`src/index.ts`, built to `dist/index.js`),
 never a file under it. **Core enhancements to a mind land here; a client holds only its customisations and
 overrides**, so a client that finds itself writing something another world would also need brings it here first. The

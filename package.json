@@ -1,10 +1,13 @@
 {
   "name": "npc-minds",
   "version": "0.2.0",
-  "private": true,
   "description": "The repeatable open-world NPC pattern on run-dmcp: the world is data the engine holds, the NPC plans in prose and acts one step at a time, a stronger model referees each step in closed keys, and code reads the outcome from state. Belongs to no game.",
   "license": "MIT",
   "author": "Derek Ferguson",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JavaDerek/npc-minds.git"
+  },
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -15,7 +18,11 @@
     }
   },
   "files": [
-    "dist"
+    "dist/",
+    "!dist/**/__tests__/**",
+    "!dist/**/*.test.*",
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsc",
@@ -53,5 +60,12 @@
     "typescript": "5.9.3",
     "typescript-eslint": "8.70.0",
     "vitest": "4.1.11"
-  }
+  },
+  "keywords": [
+    "npc",
+    "llm",
+    "agents",
+    "run-dmcp",
+    "simulation"
+  ]
 }

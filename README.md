@@ -56,6 +56,26 @@ npm run build
 The codebase is TypeScript and imports the published `run-dmcp` package. Do not link it to a neighboring checkout or replace the exact dependency pin with a workspace or local path.
 
 
+## Releasing
+
+npc-minds is published to npm by a tag, as run-dmcp is. `.github/workflows/release.yml` runs on GitHub's hosted runners
+when a `v*.*.*` tag is pushed. It checks that the tag names the version in `package.json`, then runs lint, typecheck,
+the tests and the build, and publishes with npm's trusted publishing (no token anywhere).
+
+**One-time setup for a package that has never been published (0.2.0 is the first).** npm only lets you add a trusted
+publisher to a package that already exists, so the first publish is by hand:
+
+1. From a clean checkout of `main` at the commit to publish: `npm ci && npm run test:run && npm run build`.
+2. `npm login` (your own account, with 2FA), then `npm publish`. The package is unscoped, so it is public. `prepare` builds `dist/`.
+3. On npmjs.com, open the package, then Settings, then Trusted publisher, and add: publisher GitHub Actions, organization
+   `JavaDerek`, repository `npc-minds`, workflow file `release.yml`, environment empty.
+4. Push the tag for the version already published: `git tag v0.2.0 && git push origin v0.2.0`. The workflow runs, finds
+   that 0.2.0 is already on the registry and fails at the publish step; that failure is expected and harmless, and it
+   proves the gates pass. Skip this step if you prefer: the next release is the first one the workflow publishes.
+
+**Every release after that:** set `version` in `package.json`, commit and push to `main`, then
+`git tag vX.Y.Z && git push origin vX.Y.Z`. A client pins the exact version.
+
 ## History and licence
 
 This repository was published on 2026-12-12 with a fresh history. The reports under `docs/reports/` were written during earlier development and cite commit ids (`code 3d81bcf`) from that history, which is not public; read them as provenance, not as links. The issues open at publication were copied across with their numbers kept. Paths written `$OWN_RAW/...` are raw run material kept outside the repository (see [CLAUDE.md](CLAUDE.md), "Data").
