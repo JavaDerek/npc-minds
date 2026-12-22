@@ -77,10 +77,10 @@ export function askAnswer<R extends { say?: string | null }>({ mind, messages, a
  * to weigh, the mind's own first, `most` at most: steps and acts already named are dropped, and an act whose line was said word for word
  * before is kept without the line. Returns the candidates and the seat's reply, for the record.
  */
-export async function otherActs({ mind, asked, acts, who, since, shortest, most = CANDIDATES, temperature, seed }: Omit<Asking, "clock" | "seedOf"> & { asked: Asked<Choice>; shortest: number; most?: number; seed: number }): Promise<{ options: Choice[]; reply: Reply | null }> {
+export async function otherActs({ mind, asked, acts, who, since, shortest, most = CANDIDATES, afterFor, temperature, seed }: Omit<Asking, "clock" | "seedOf"> & { asked: Asked<Choice>; shortest: number; most?: number; afterFor?: string; seed: number }): Promise<{ options: Choice[]; reply: Reply | null }> {
   if (!asked.read) return { options: [], reply: null };
   const options: Choice[] = [asked.read];
-  const reply = await mind({ messages: [...asked.messages, { role: "assistant", content: asked.text }, { role: "user", content: alternativesQuestion(most - 1) }], temperature, seed });
+  const reply = await mind({ messages: [...asked.messages, { role: "assistant", content: asked.text }, { role: "user", content: alternativesQuestion(most - 1, { afterFor }) }], temperature, seed });
   for (const other of readAlternatives(reply.text)) {
     if (options.length < most && !onlyAStep(other, shortest) && !options.some((one) => sameAct(one, other))) options.push(other.say && saidBefore(acts, who, other.say, since) ? { ...other, say: null, to: undefined } : other);
   }

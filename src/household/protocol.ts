@@ -182,10 +182,11 @@ export function toldMessages(system: string, observation: string, { doing, sente
 /**
  * What the mind is asked after it has chosen, where code chooses among candidates (src/mind/choice.ts): other acts it could take instead.
  * Range is asked for, including what the mind would not choose, because the menu is the mind's and the choice is code's.
+ * `afterFor` is a line a client adds after the FOR line (the STEP line, where its world asks the mind whether an alternative is only a step).
  */
-export const alternativesQuestion = (n: number) => `Do not choose yet. Name ${n === 1 ? "one other thing" : `up to ${n} other things`} you could do now instead: real choices open to you here and now, as unlike what you chose and each other as you can, including ones you would not choose yourself. Each is a whole act, as before, never a step. For each, give these lines and nothing else:
+export const alternativesQuestion = (n: number, { afterFor = "" }: { afterFor?: string } = {}) => `Do not choose yet. Name ${n === 1 ? "one other thing" : `up to ${n} other things`} you could do now instead: real choices open to you here and now, as unlike what you chose and each other as you can, including ones you would not choose yourself. Each is a whole act, as before, never a step. For each, give these lines and nothing else:
 DO: the act, as one plain sentence that begins with your name and says where in the house you do it and what with.
-FOR: what it is for, in a few words.
+FOR: what it is for, in a few words.${afterFor ? `\n${afterFor}` : ""}
 MINUTES: how many minutes it takes, as a number, five or more.
 SAY: what you say aloud to whoever is in the room with you, if anything. Leave this line out if you say nothing.
 TO: who you say it to: their names, or "everyone". Leave this line out if you say nothing.`;

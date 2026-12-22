@@ -87,6 +87,8 @@ describe("answering at once: SAY, TO and STOP", () => {
 describe("the other acts a mind could take instead", () => {
   it("asks for one other thing, or up to n", () => {
     expect(alternativesQuestion(1)).toMatch(/^Do not choose yet\. Name one other thing you could do now instead/);
+    expect(alternativesQuestion(2, { afterFor: "STEP: yes or no." })).toContain("FOR: what it is for, in a few words.\nSTEP: yes or no.\nMINUTES:");
+    expect(alternativesQuestion(2)).not.toContain("STEP");
     expect(alternativesQuestion(2)).toMatch(/^Do not choose yet\. Name up to 2 other things you could do now instead/);
   });
   it("reads each act from its DO line on, as a choice is read, with no want; an act that cannot be read is dropped", () => {

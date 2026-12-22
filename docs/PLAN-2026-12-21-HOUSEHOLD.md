@@ -124,4 +124,6 @@ for a client that does not pass them, and no text changed:
   before ("Good morning" said yesterday is not refused today).
 - `when` on `talkLines`: how a line's time is worded (default the clock), so a client can say "yesterday" or the weekday.
 
+- `afterFor` on `alternativesQuestion`: a line a client adds after FOR (its STEP line, #111), so the question stays one text.
+
 The probe counter the client keeps while it weighs candidates stays in the client, around `chooseOverHorizon`.

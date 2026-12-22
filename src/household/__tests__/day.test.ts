@@ -5,7 +5,7 @@
  */
 import { describe, expect, it } from "vitest";
 import {
-  IDLE, askAnswer, askChoice, clock, converse, dayMeasures, doing, hearers, replyMessages, readReply, runOnClock, scriptedSeat, seedFor, talkLines, type Act, type ClockWorld,
+  IDLE, askAnswer, askChoice, otherActs, clock, converse, dayMeasures, doing, hearers, replyMessages, readReply, runOnClock, scriptedSeat, seedFor, talkLines, type Act, type ClockWorld,
 } from "../index.js";
 
 const SHORTEST = 5;
@@ -123,5 +123,22 @@ describe("a choice asked again after a line said before, counting only from a mi
     expect((await asking()).replies).toHaveLength(2);
     expect((await asking(0)).replies).toHaveLength(2);
     expect((await asking(1440)).replies).toHaveLength(1);
+  });
+});
+
+describe("the other acts a mind could take, with a line a client adds to the question after FOR", () => {
+  it("asks the question as it was, or with the line where one is given", async () => {
+    const said = "WANT: Tea.\nDO: Ann makes tea at the counter.\nFOR: tea\nSTEP: no\nMINUTES: 10";
+    const run = async (afterFor?: string) => {
+      const mind = scriptedSeat([said, "DO: Ann reads in the hall.\nFOR: a book\nMINUTES: 30"]);
+      const asked = await askChoice({ mind, observation: "It is morning.", acts: [], who: "ann", shortest: SHORTEST, clock, seedOf: (i) => seedFor(1, 1, i) });
+      const more = await otherActs({ mind, asked, acts: [], who: "ann", shortest: SHORTEST, afterFor, seed: 1 });
+      return { options: more.options.length, question: mind.asked.at(-1)!.messages.at(-1)!.content };
+    };
+    const plain = await run();
+    const stepped = await run("STEP: yes or no.");
+    expect(plain.options).toBe(2);
+    expect(plain.question).not.toContain("STEP");
+    expect(stepped.question).toContain("FOR: what it is for, in a few words.\nSTEP: yes or no.\nMINUTES:");
   });
 });
