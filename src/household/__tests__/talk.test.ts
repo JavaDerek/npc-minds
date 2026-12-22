@@ -14,6 +14,12 @@ describe("a line's words, and whether it was said before", () => {
     expect(saidBefore(acts, "ann", "Not now.")).toBeNull();
     expect(saidBefore(acts, "ann", "...")).toBeNull();
   });
+  it("with a minute to count from, a line said earlier than it is not said before (a client with days in its memory)", () => {
+    const acts = [{ who: "ann", start: 10, say: "Good morning" }, { who: "ann", start: 1450, say: "Good night" }];
+    expect(saidBefore(acts, "ann", "Good morning")).toBe(acts[0]);
+    expect(saidBefore(acts, "ann", "Good morning", 1440)).toBeNull();
+    expect(saidBefore(acts, "ann", "Good night", 1440)).toBe(acts[1]);
+  });
   it("a line asks something only by its question mark", () => {
     expect(asks("Tea?")).toBe(true);
     expect(asks("Tea\uFF1F")).toBe(true);

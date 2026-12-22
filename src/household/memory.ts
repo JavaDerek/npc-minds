@@ -119,17 +119,17 @@ export function talkMemory<A extends Act>(acts: readonly A[], who: string, room:
  * of what is remembered, then the latest HEARD of what is new. A line said to them and not to everyone else (by the speaker's own TO
  * line; `others` is how many other people there are) is marked ", to you", so that what was answered to them stands out.
  */
-export function talkLines(acts: readonly Act[], who: string, { room, nameOf, others }: { room: string | null; nameOf: (id: string) => string; others: number }): string[] {
+export function talkLines(acts: readonly Act[], who: string, { room, nameOf, others, when = (act) => clock(act.start) }: { room: string | null; nameOf: (id: string) => string; others: number; when?: (act: Act) => string }): string[] {
   const { remembered, heard } = talkMemory(acts, who, room);
   const toYou = (act: Act) => (Array.isArray(act.to) && act.to.includes(who) && act.to.length < others ? ", to you" : "");
   const lines: string[] = [];
   if (remembered.length) {
     lines.push("", "What you said before now, and what the others said where you were, the latest last:");
-    for (const act of remembered.slice(-REMEMBERED)) lines.push(`  ${act.who === who ? "You" : `${nameOf(act.who)}${toYou(act)}`}, at ${clock(act.start)}: "${act.say}"`);
+    for (const act of remembered.slice(-REMEMBERED)) lines.push(`  ${act.who === who ? "You" : `${nameOf(act.who)}${toYou(act)}`}, at ${when(act)}: "${act.say}"`);
   }
   if (heard.length) {
     lines.push("", "Said in this room since you last chose:");
-    for (const act of heard.slice(-HEARD)) lines.push(`  ${nameOf(act.who)}${toYou(act)}, at ${clock(act.start)}: "${act.say}"`);
+    for (const act of heard.slice(-HEARD)) lines.push(`  ${nameOf(act.who)}${toYou(act)}, at ${when(act)}: "${act.say}"`);
   }
   return lines;
 }

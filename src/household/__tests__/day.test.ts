@@ -111,3 +111,17 @@ describe("a scripted morning in a household of two", () => {
     expect(dayMeasures(acts).lines).toEqual({ asked: 1, said: 1, stopped: 1 });
   });
 });
+
+describe("a choice asked again after a line said before, counting only from a minute (days in a client's memory)", () => {
+  const said = "WANT: Company.\nDO: Ann sits in the hall.\nFOR: company\nSTEP: no\nMINUTES: 30\nSAY: Good morning\nTO: everyone";
+  const asking = (since?: number) => {
+    const mind = scriptedSeat([said, said]);
+    const acts: Act[] = [{ n: 1, who: "ann", start: 10, end: 20, room: "hall", do: "x", motion: "stand", say: "Good morning" }];
+    return askChoice({ mind, observation: "It is morning.", acts, who: "ann", since, shortest: SHORTEST, clock, seedOf: (i) => seedFor(1, 1, i) });
+  };
+  it("refuses the line once when it was said since, and not when it was said on an earlier day", async () => {
+    expect((await asking()).replies).toHaveLength(2);
+    expect((await asking(0)).replies).toHaveLength(2);
+    expect((await asking(1440)).replies).toHaveLength(1);
+  });
+});

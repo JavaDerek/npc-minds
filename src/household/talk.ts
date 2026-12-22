@@ -21,11 +21,11 @@ export function asks(say: unknown): boolean {
   return /[?\uFF1F]/.test(String(say ?? ""));
 }
 
-/** The record of this person's that `say` repeats word for word, the latest, or null. */
-export function saidBefore<A extends Pick<Act, "who" | "say">>(acts: readonly A[], who: string, say: unknown): A | null {
+/** The record of this person's that `say` repeats word for word, the latest, or null. With `since`, only a line said at that minute or later. */
+export function saidBefore<A extends Pick<Act, "who" | "say" | "start">>(acts: readonly A[], who: string, say: unknown, since = -Infinity): A | null {
   const words = wordsOf(say);
   if (!words) return null;
-  return lastWhere(acts, (act) => act.who === who && Boolean(act.say) && wordsOf(act.say) === words) ?? null;
+  return lastWhere(acts, (act) => act.who === who && Boolean(act.say) && act.start >= since && wordsOf(act.say) === words) ?? null;
 }
 
 /**

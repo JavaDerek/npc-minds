@@ -102,7 +102,7 @@ exact pin moves to `devDependencies` (0.15.0, what the full suite is run on). Th
 
 ## 6. Steps once the gate passes
 
-1. Push `main` here. Publish 0.2.0 to npm (the name is free; `"private": true` comes out in the same commit).
+1. Push `main` here. Publish 0.2.0 to npm by hand the first time, then by tag (README, "Releasing"); `"private": true` is already out.
 2. In the client: pin `npc-minds` at `0.2.0` exactly, drop its `overrides`, apply the change that shrinks its modules
    onto `household`, run its tests and replay its kept days to identical reports.
 3. If the gate fails: nothing is pushed; the reason goes at the top of this file.
@@ -114,3 +114,14 @@ exact pin moves to `devDependencies` (0.15.0, what the full suite is run on). Th
   linked, and not committed there): its own test suite unchanged, one engine in `node_modules` with no `overrides`, and
   its three latest kept days replayed with no model to byte-identical reports. A replay gives each recorded reply only to
   the request it first answered, so it also proves every text here is word for word what those days were lived with.
+
+## 8. Two optional additions for a client with days in its memory (2026-12-22, before 0.2.0 is published)
+
+The client's world `week` (days one after another) needed two things the first cut lacked. Both are optional and change nothing
+for a client that does not pass them, and no text changed:
+
+- `since` on `saidBefore`, `askChoice`, `askAnswer` and `otherActs`: only a line said at that minute or later counts as said
+  before ("Good morning" said yesterday is not refused today).
+- `when` on `talkLines`: how a line's time is worded (default the clock), so a client can say "yesterday" or the weekday.
+
+The probe counter the client keeps while it weighs candidates stays in the client, around `chooseOverHorizon`.

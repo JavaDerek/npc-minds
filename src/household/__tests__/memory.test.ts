@@ -95,6 +95,11 @@ describe("what was said: one's own words, and what the others said where one was
       "  Cy, to you, at 00:40: \"Found them.\"",
     ]);
   });
+  it("tells when each line was said as the client words it, the clock where it does not", () => {
+    const lines = talkLines(acts, "ann", { room: "hall", nameOf: name, others: 2, when: (a) => `${clock(a.start)} yesterday` });
+    expect(lines).toContain("  You, at 00:00 yesterday: \"Tea, anyone?\"");
+    expect(lines).toContain("  Cy, to you, at 00:40 yesterday: \"Found them.\"");
+  });
   it("says nothing where nothing was said, and keeps only the latest of each", () => {
     expect(talkLines([act("ann", 0, 10)], "ann", { room: "kitchen", nameOf: name, others: 2 })).toEqual([]);
     const many: Act[] = [act("ann", 0, 5, { n: 0 }), ...Array.from({ length: 20 }, (_, i) => act("ben", 10 + i, 11 + i, { say: `line ${i}`, n: i + 1 })), act("ann", 40, 50, { n: 30 })];
