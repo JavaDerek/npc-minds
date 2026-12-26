@@ -122,7 +122,7 @@ describe("probe and probeSync: ask the real rules, then take the answer back", (
 
 describe("the public entry", () => {
   it("exports exactly the generic choice and the texts a client needs", () => {
-    expect(Object.keys(entry).sort()).toEqual(["ALTERNATIVES_QUESTION", "DECIDE_VERSION", "HELD_BACK", "chooseAmong", "didThis", "household", "probe", "probeSync", "relativeTo", "touched", "worthOf"]);
+    expect(Object.keys(entry).sort()).toEqual(["ALTERNATIVES_QUESTION", "DECIDE_VERSION", "HELD_BACK", "chooseAmong", "didThis", "household", "probe", "probeSync", "relativeTo", "renderConditions", "touched", "worthOf"]);
     const s: EntryStake = { value: 1, min: 0, weight: 2 };
     expect(entry.worthOf([s])).toBeCloseTo(2 * Math.log(2));
     expect(entry.chooseAmong).toBe(chooseAmong);
