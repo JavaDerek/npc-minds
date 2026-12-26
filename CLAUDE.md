@@ -89,9 +89,7 @@ generic piece is the mixed-world mind's choice, `src/mind/choice.ts`. The second
 `src/household/`, `docs/PLAN-2026-12-21-HOUSEHOLD.md`): the pieces for many minds in a world on a clock, exported under
 that one name and listed by the same test. **Its texts are frozen**: the seats' words and the memory's lines are word
 for word what a client's kept days were lived with, and that client replays a kept day by giving each recorded reply
-only to the request it first answered. Changing one is a new version of the protocol, decided as one. The third is
-`renderConditions` (2026-12-26; `src/mind/conditions.ts`): what unlocks an act, as a flat numbered list; the client writes
-the clauses from its own constants, and no mind has been measured with it yet.
+only to the request it first answered. Changing one is a new version of the protocol, decided as one.
 
 ## TDD is mandatory
 
